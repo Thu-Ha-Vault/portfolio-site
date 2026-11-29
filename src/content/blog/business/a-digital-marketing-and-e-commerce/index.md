@@ -1,0 +1,26 @@
+---
+title: Google Digital Marketing & E-commerce (Marketing số và Thương mại điện tử)
+type: MOC
+tags:
+  - business
+  - digital-marketing
+section: Business
+folder: Business / A - Digital Marketing and E-commerce
+vaultPath: >-
+  Resources/Business/A - Digital Marketing and E-commerce/_MOC - A - Digital
+  Marketing and E-commerce.md
+url: /topics/digital-marketing-and-e-commerce/
+topic: business
+updated: '2026-11-10'
+source: >-
+  https://www.coursera.org/professional-certificates/google-digital-marketing-ecommerce
+isIndex: true
+---
+## Map of Content
+- [Course 1: Foundations of Digital Marketing and E-commerce](/blog/foundations-of-digital-marketing-and-e-commerce/)
+- Course 2: Attract and Engage Customers with Digital Marketing
+- Course 3: From Likes to Leads: Interact with Customers Online
+- Course 4: Think Outside the Inbox: Email Marketing
+- Course 5: Assess for Success: Marketing Analytics and Measurement
+- Course 6: Make the Sale: Build, Launch, and Manage E-commerce Stores
+- Course 7: Satisfaction Guaranteed: Develop Customer Loyalty Online
