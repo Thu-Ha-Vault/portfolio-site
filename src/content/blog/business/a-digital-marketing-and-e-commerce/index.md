@@ -18,7 +18,7 @@ isIndex: true
 ---
 ## Map of Content
 - [Course 1: Foundations of Digital Marketing and E-commerce](/blog/foundations-of-digital-marketing-and-e-commerce/)
-- Course 2: Attract and Engage Customers with Digital Marketing
+- [Course 2: Attract and Engage Customers with Digital Marketing](/blog/attract-and-engage-customers-with-digital-marketing/)
 - Course 3: From Likes to Leads: Interact with Customers Online
 - Course 4: Think Outside the Inbox: Email Marketing
 - Course 5: Assess for Success: Marketing Analytics and Measurement

@@ -415,7 +415,7 @@ The funnel is a map, not a required route. Use the stages to measure and divide 
 5. Is the data behind it biased, or does it carry privacy risk?
 6. If you dropped this KPI, which decision would change?
 
-The next article in the series turns to search: how many of the orders credited to paid search ads would have happened without them (the article on search).
+The next article in the series turns to search: how many of the orders credited to paid search ads would have happened without them ([the article on search](/en/blog/attract-and-engage-customers-with-digital-marketing/)).
 
 ## Frequently asked questions
 

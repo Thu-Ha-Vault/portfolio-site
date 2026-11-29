@@ -7,16 +7,16 @@
       "title": "Sinh học"
     },
     {
+      "topic": "business",
+      "notes": 4,
+      "url": "/topics/business/",
+      "title": "Business (Kinh doanh)"
+    },
+    {
       "topic": "ai-development",
       "notes": 3,
       "url": "/topics/ai-development/",
       "title": "AI và DEV"
-    },
-    {
-      "topic": "business",
-      "notes": 3,
-      "url": "/topics/business/",
-      "title": "Business (Kinh doanh)"
     },
     {
       "topic": "french",
@@ -39,7 +39,7 @@
     {
       "a": "ai-development",
       "b": "business",
-      "weight": 2
+      "weight": 4
     }
   ]
 }

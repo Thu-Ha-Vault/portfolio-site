@@ -414,7 +414,7 @@ Phễu là bản đồ, không phải lộ trình bắt buộc. Hãy dùng các 
 5. Dữ liệu đo nó có thiên lệch hoặc rủi ro quyền riêng tư không?
 6. Nếu bỏ KPI này, quyết định nào sẽ thay đổi?
 
-Bài tiếp theo của loạt bàn về search: quảng cáo tìm kiếm trả tiền thực sự tạo ra bao nhiêu đơn hàng mà không có nó vẫn xảy ra (bài về search).
+Bài tiếp theo của loạt bàn về search: quảng cáo tìm kiếm trả tiền thực sự tạo ra bao nhiêu đơn hàng mà không có nó vẫn xảy ra ([bài về search](/blog/attract-and-engage-customers-with-digital-marketing/)).
 
 ## Câu hỏi thường gặp
 
