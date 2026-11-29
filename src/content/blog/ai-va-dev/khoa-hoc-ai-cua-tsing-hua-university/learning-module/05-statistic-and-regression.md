@@ -44,7 +44,7 @@ Trước khi chạy hồi quy trên dữ liệu khảo sát Likert, bạn cần 
 
 ## 1. Kiểm tra dữ liệu khảo sát trước hồi quy là gì
 
-Độ tin cậy của một kết quả định lượng dựa trên ba trụ: chiến lược nhận diện (identification strategy, thiết kế cho phép tách hiệu ứng cần đo khỏi các yếu tố khác), quy trình thu thập dữ liệu và quy trình phân tích. Bài này nói về trụ thứ hai và phần nối sang trụ thứ ba. Trụ thứ nhất, câu hỏi "biến này có gây ra biến kia không", để cho bài suy luận nhân quả.
+Độ tin cậy của một kết quả định lượng dựa trên ba trụ: chiến lược nhận diện (identification strategy, thiết kế cho phép tách hiệu ứng cần đo khỏi các yếu tố khác), quy trình thu thập dữ liệu và quy trình phân tích. Bài này nói về trụ thứ hai và phần nối sang trụ thứ ba. Trụ thứ nhất, câu hỏi "biến này có gây ra biến kia không", để cho bài [suy luận nhân quả](/blog/causal-inference/).
 
 Kiểm tra dữ liệu khảo sát trước hồi quy là chuỗi bước đi từ cách đo, qua chất lượng từng phiếu, tới cách đưa dữ liệu vào mô hình. Mỗi khâu có phép kiểm tra riêng, và mỗi phép kiểm tra có điểm mù riêng.
 
@@ -432,7 +432,7 @@ Mô phỏng này có chủ đích đơn giản: SD được dựng là sai lệc
 9. Cỡ mẫu đủ cho phân tích nhóm con và hồi quy, không chỉ cho một tỷ lệ? (mục 7)
 10. Dùng đúng loại trọng số, đã so sánh có và không trọng số? (mục 7)
 11. LPM có sai số chuẩn robust, logit báo cáo AME hoặc odds ratio đúng cách? (mục 7)
-12. Kết luận có vượt quá thiết kế nhận diện không? (xem suy luận nhân quả)
+12. Kết luận có vượt quá thiết kế nhận diện không? (xem [suy luận nhân quả](/blog/causal-inference/))
 
 ## Câu hỏi thường gặp
 
@@ -448,7 +448,7 @@ Mô phỏng này có chủ đích đơn giản: SD được dựng là sai lệc
 
 Alpha 0,98, Harman 32,57% và CFI 0,91 cho biết dữ liệu đã qua những phép thử phổ biến. Chúng không cho biết dữ liệu không có sai lệch. Kết quả hồi quy trên dữ liệu khảo sát đáng tin bằng khâu yếu nhất trong chuỗi đo lường → làm sạch → mô hình. Điều này không làm giảm giá trị của các khảo sát lớn như CCSS. Thiết kế thang đo cẩn thận, lọc phiếu theo tiêu chí, kiểm tra sai lệch và cấu trúc nhân tố là một nền tốt. Phần việc còn lại thuộc về người phân tích. Với bộ dữ liệu của bạn, hãy đi qua 12 câu ở mục 9, rồi báo cáo thêm những gì một con số không trả lời được: ít nhất hai loại chỉ số careless, mô hình có và không có biến SD, alpha hoặc omega theo từng thang con, kết quả có và không trọng số.
 
-Ngay cả khi mọi bước trên đều tốt, hồi quy vẫn chỉ cho một liên hệ có điều kiện. Luo et al. (2018) có thể nói về bất bình đẳng giữa các nhóm SES, nhưng câu hỏi "nếu một sinh viên có SES cao hơn thì cơ hội của chính người đó thay đổi bao nhiêu" đòi hỏi một chiến lược nhận diện. Đó là chủ đề của bài suy luận nhân quả: biến công cụ, thí nghiệm ngẫu nhiên, khác biệt kép và hồi quy gián đoạn.
+Ngay cả khi mọi bước trên đều tốt, hồi quy vẫn chỉ cho một liên hệ có điều kiện. Luo et al. (2018) có thể nói về bất bình đẳng giữa các nhóm SES, nhưng câu hỏi "nếu một sinh viên có SES cao hơn thì cơ hội của chính người đó thay đổi bao nhiêu" đòi hỏi một chiến lược nhận diện. Đó là chủ đề của bài [suy luận nhân quả](/blog/causal-inference/): biến công cụ, thí nghiệm ngẫu nhiên, khác biệt kép và hồi quy gián đoạn.
 
 ## Tài liệu tham khảo
 

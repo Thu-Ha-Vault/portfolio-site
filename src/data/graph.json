@@ -8,7 +8,7 @@
     },
     {
       "topic": "ai-development",
-      "notes": 2,
+      "notes": 3,
       "url": "/topics/ai-development/",
       "title": "AI và DEV"
     },
@@ -29,7 +29,7 @@
     {
       "a": "ai-development",
       "b": "biology",
-      "weight": 10
+      "weight": 11
     },
     {
       "a": "biology",

@@ -28,7 +28,7 @@ isIndex: true
 - 07 - Application of Structural Equation Modeling 1
 - 08 - Social Psychology
 - 09 - Sociology of Education
-- 10 - Causal Inference
+- [10 - Causal Inference](/blog/causal-inference/)
 - 11 - The Major Schools of Educational Theory
 - 12 - Educational Psychology
 - 13 - Artificial Intelligence in Education (→ GitHub)

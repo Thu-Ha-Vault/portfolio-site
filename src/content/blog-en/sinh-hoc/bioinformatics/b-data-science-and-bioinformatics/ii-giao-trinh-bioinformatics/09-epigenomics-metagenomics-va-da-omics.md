@@ -390,7 +390,7 @@ print(analyze(d))
 
 **The proportional hazards (PH) assumption.** The two OS curves nearly touch around 60 months, so a PH violation is worth suspecting. The test based on Schoenfeld residuals (equivalent to R's `cox.zph` with the KM time transform; Therneau & Grambsch, 2000) gives χ² = 0.46, p = 0.50: no evidence of a violation, although with 7 patients in the tail this test has little power.
 
-**Confounding.** Stage is a strong prognostic factor (HR 2.47). In this sample the share of stage III–IV is 25/105 (24%) in the mutant group and 66/241 (27%) in WT, so there is no sign of strong confounding by stage; even so, adjustment moves the HR from 1.39 to 1.51. This is still an observational association, not a causal relationship (see causal inference).
+**Confounding.** Stage is a strong prognostic factor (HR 2.47). In this sample the share of stage III–IV is 25/105 (24%) in the mutant group and 66/241 (27%) in WT, so there is no sign of strong confounding by stage; even so, adjustment moves the HR from 1.39 to 1.51. This is still an observational association, not a causal relationship (see [causal inference](/en/blog/causal-inference/)).
 
 **Group definitions and multiple testing.** Three endpoints times three group definitions (any mutation, truncating, missense) make at least 9 tests. Report them all, correct for multiple testing, or pre-specify one primary analysis.
 

@@ -45,7 +45,7 @@ Before you run a regression on Likert-scale survey data, you need to check four 
 
 ## 1. What pre-regression survey checking means
 
-The credibility of a quantitative finding rests on three pillars: the identification strategy (a design that separates the effect you want from everything else), the data collection process, and the analysis process. This article covers the second pillar and the bridge into the third. The first pillar, the question of whether one variable causes another, belongs to the article on causal inference.
+The credibility of a quantitative finding rests on three pillars: the identification strategy (a design that separates the effect you want from everything else), the data collection process, and the analysis process. This article covers the second pillar and the bridge into the third. The first pillar, the question of whether one variable causes another, belongs to the article on [causal inference](/en/blog/causal-inference/).
 
 Checking survey data before regression is a sequence of steps that runs from how a concept is measured, through the quality of each questionnaire, to how the data go into a model. Each stage has its own test, and each test has its own blind spot.
 
@@ -433,7 +433,7 @@ This simulation is deliberately simple: SD is built as pure bias, so controlling
 9. Is the sample large enough for subgroup analysis and regression, not just one proportion? (Section 7)
 10. Are you using the right type of weight, and have you compared weighted and unweighted results? (Section 7)
 11. Does the LPM have robust standard errors, and does the logit report the AME or odds ratio correctly? (Section 7)
-12. Do your conclusions go beyond what the identification design supports? (see causal inference)
+12. Do your conclusions go beyond what the identification design supports? (see [causal inference](/en/blog/causal-inference/))
 
 ## Frequently asked questions
 
@@ -449,7 +449,7 @@ This simulation is deliberately simple: SD is built as pure bias, so controlling
 
 An alpha of 0.98, a Harman figure of 32.57%, and a CFI of 0.91 tell you the data passed the usual tests. They don't tell you the data are free of bias. A regression result on survey data is only as trustworthy as the weakest link in the measurement → cleaning → modeling chain. None of this lowers the value of large surveys like CCSS. Careful scale design, rule-based screening, bias checks, and factor-structure checks are a solid foundation. The rest of the work falls to the analyst. With your own dataset, go through the 12 questions in Section 9, then report what a single number can't answer: at least two kinds of careless-responding indices, models with and without the SD variable, alpha or omega for each subscale, and weighted and unweighted results.
 
-Even when every step above is done well, a regression still gives only a conditional association. Luo et al. (2018) can speak to inequality between SES groups, but the question "if a given student had higher SES, how much would that student's chances change" requires an identification strategy. That is the subject of the article on causal inference: instrumental variables, randomized experiments, difference-in-differences, and regression discontinuity.
+Even when every step above is done well, a regression still gives only a conditional association. Luo et al. (2018) can speak to inequality between SES groups, but the question "if a given student had higher SES, how much would that student's chances change" requires an identification strategy. That is the subject of the article on [causal inference](/en/blog/causal-inference/): instrumental variables, randomized experiments, difference-in-differences, and regression discontinuity.
 
 ## References
 

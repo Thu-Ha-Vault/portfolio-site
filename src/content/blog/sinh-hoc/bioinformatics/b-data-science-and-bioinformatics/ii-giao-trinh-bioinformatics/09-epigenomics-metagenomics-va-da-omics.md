@@ -389,7 +389,7 @@ print(phan_tich(d))
 
 **Giả định tỷ lệ nguy cơ (PH).** Hai đường OS gần chạm nhau quanh 60 tháng, nên đáng nghi PH bị vi phạm. Kiểm định dựa trên phần dư Schoenfeld (tương đương `cox.zph` của R với biến đổi thời gian theo KM; Therneau & Grambsch, 2000) cho χ² = 0,46, p = 0,50: không có bằng chứng vi phạm, dù với 7 bệnh nhân ở đuôi thì kiểm định này có lực thấp.
 
-**Nhiễu.** Giai đoạn bệnh là yếu tố tiên lượng mạnh (HR 2,47). Trong mẫu này tỷ lệ giai đoạn III–IV ở nhóm đột biến là 25/105 (24%) và ở WT là 66/241 (27%), nên chưa thấy nhiễu mạnh theo giai đoạn; dù vậy hiệu chỉnh vẫn đổi HR từ 1,39 sang 1,51. Đây vẫn là liên kết quan sát, không phải quan hệ nhân quả (xem suy luận nhân quả).
+**Nhiễu.** Giai đoạn bệnh là yếu tố tiên lượng mạnh (HR 2,47). Trong mẫu này tỷ lệ giai đoạn III–IV ở nhóm đột biến là 25/105 (24%) và ở WT là 66/241 (27%), nên chưa thấy nhiễu mạnh theo giai đoạn; dù vậy hiệu chỉnh vẫn đổi HR từ 1,39 sang 1,51. Đây vẫn là liên kết quan sát, không phải quan hệ nhân quả (xem [suy luận nhân quả](/blog/causal-inference/)).
 
 **Định nghĩa nhóm và kiểm định nhiều lần.** Ba endpoint nhân với ba cách định nghĩa nhóm (mọi đột biến, cắt cụt, missense) cho ít nhất 9 kiểm định. Báo cáo tất cả, hiệu chỉnh cho kiểm định nhiều lần, hoặc khai báo trước một phân tích chính.
 
