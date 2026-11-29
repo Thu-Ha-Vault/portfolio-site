@@ -14,7 +14,7 @@ source: 'https://www.coursera.org/professional-certificates/google-project-manag
 isIndex: true
 ---
 ## Map of Content
-- Course 1: Foundations of Project Management
+- [Course 1: Foundations of Project Management](/blog/foundations-of-project-management/)
 - Course 2: Project Initiation: Starting a Successful Project
 - Course 3: Project Planning: Putting It All Together
 - Course 4: Project Execution: Running the Project

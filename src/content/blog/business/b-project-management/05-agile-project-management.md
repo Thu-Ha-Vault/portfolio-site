@@ -115,7 +115,7 @@ Moløkken-Østvold và Jørgensen (2005) khảo sát sâu các dự án phần m
 
 Ba lưu ý về phương pháp:
 
-- **Cắt ngang, tự báo cáo.** Người trả lời tự chọn dự án, tự đánh giá mức dùng Agile và mức thành công. Thiết kế "một thành công, một kém" có thể phóng đại tương quan: đã biết dự án nào thành công thì dễ nhớ nó "linh hoạt" hơn. Số liệu tự báo cáo từ cộng đồng PMI về tỷ lệ thất bại dự án cũng gặp đúng vấn đề này (xem bài 01).
+- **Cắt ngang, tự báo cáo.** Người trả lời tự chọn dự án, tự đánh giá mức dùng Agile và mức thành công. Thiết kế "một thành công, một kém" có thể phóng đại tương quan: đã biết dự án nào thành công thì dễ nhớ nó "linh hoạt" hơn. Số liệu tự báo cáo từ cộng đồng PMI về tỷ lệ thất bại dự án cũng gặp đúng vấn đề này (xem [bài 01](/blog/foundations-of-project-management/)).
 - **Phần lớn biến thiên chưa được giải thích.** R² tối đa 0,41 nghĩa là hơn một nửa khác biệt về thành công nằm ngoài mô hình.
 - **Không có thử nghiệm ngẫu nhiên.** Bản tóm tắt của APM trích nhận xét của một tác giả rằng Agile "dẫn đến" dự án thành công hơn; cách nói nhân quả đó mạnh hơn những gì khảo sát cắt ngang cho phép.
 

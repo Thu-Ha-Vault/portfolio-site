@@ -14,7 +14,7 @@
     },
     {
       "topic": "business",
-      "notes": 2,
+      "notes": 3,
       "url": "/topics/business/",
       "title": "Business (Kinh doanh)"
     },
@@ -34,7 +34,7 @@
     {
       "a": "biology",
       "b": "business",
-      "weight": 2
+      "weight": 3
     },
     {
       "a": "ai-development",

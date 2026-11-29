@@ -115,7 +115,7 @@ Moløkken-Østvold and Jørgensen (2005) surveyed software projects in depth and
 
 Three methodological caveats:
 
-- **Cross-sectional and self-reported.** Respondents chose their own projects and rated both their degree of Agile use and their level of success. The "one success, one less successful" design can inflate the correlation: once you know which project succeeded, it is easy to remember it as more "flexible." Self-reported data from the PMI community on project failure rates have exactly the same problem (see article 01).
+- **Cross-sectional and self-reported.** Respondents chose their own projects and rated both their degree of Agile use and their level of success. The "one success, one less successful" design can inflate the correlation: once you know which project succeeded, it is easy to remember it as more "flexible." Self-reported data from the PMI community on project failure rates have exactly the same problem (see [article 01](/en/blog/foundations-of-project-management/)).
 - **Most of the variation is unexplained.** A maximum R² of 0.41 means more than half of the differences in success lie outside the model.
 - **No randomized trials.** The APM (Association for Project Management, the UK professional body) summary quotes one author as saying that Agile "leads to" more successful projects; that causal wording is stronger than a cross-sectional survey allows.
 
