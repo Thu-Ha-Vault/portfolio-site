@@ -233,7 +233,7 @@ Colicev và cộng sự (2018) dùng dữ liệu theo ngày của 45 thương hi
 | Earned social | Tăng (Colicev et al., 2018) | Tăng (Colicev et al., 2018) | Tăng; elasticity lớn hơn sau điều chỉnh tần suất (Stephen & Galak, 2012) | Valence tác động mạnh nhất (Colicev et al., 2018) |
 | Earned truyền thống | Chưa có bằng chứng | Chưa có bằng chứng | Tăng; mỗi lần xuất hiện tác động mạnh hơn (Stephen & Galak, 2012) | Chưa có bằng chứng |
 
-Ô Awareness của paid để trống vì Hoban và Bucklin (2015) đo lượt ghé website, không đo nhận biết thương hiệu. Các ô "chưa có bằng chứng" không có nghĩa là không có tác động, chỉ có nghĩa là các nghiên cứu trong bài không đo ô đó. Phần social media được đào sâu trong bài về social media.
+Ô Awareness của paid để trống vì Hoban và Bucklin (2015) đo lượt ghé website, không đo nhận biết thương hiệu. Các ô "chưa có bằng chứng" không có nghĩa là không có tác động, chỉ có nghĩa là các nghiên cứu trong bài không đo ô đó. Phần social media được đào sâu trong [bài về social media](/blog/from-likes-to-leads-interact-with-customers-online/).
 
 ## 7. Attribution: quy tắc chia credit không phải nhân quả
 

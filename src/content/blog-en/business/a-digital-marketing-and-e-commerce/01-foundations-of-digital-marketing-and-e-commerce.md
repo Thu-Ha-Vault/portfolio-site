@@ -234,7 +234,7 @@ At the descriptive level, this fits stage-based thinking: each type of media mov
 | Earned social | Increases (Colicev et al., 2018) | Increases (Colicev et al., 2018) | Increases; larger elasticity after adjusting for frequency (Stephen & Galak, 2012) | Valence has the strongest effect (Colicev et al., 2018) |
 | Traditional earned | No evidence yet | No evidence yet | Increases; stronger effect per appearance (Stephen & Galak, 2012) | No evidence yet |
 
-The Awareness cell for paid media is empty because Hoban and Bucklin (2015) measured site visits, not brand awareness. A "no evidence yet" cell doesn't mean there is no effect, only that the studies cited here didn't measure it. Social media gets a deeper treatment in the article on social media.
+The Awareness cell for paid media is empty because Hoban and Bucklin (2015) measured site visits, not brand awareness. A "no evidence yet" cell doesn't mean there is no effect, only that the studies cited here didn't measure it. Social media gets a deeper treatment in [the article on social media](/en/blog/from-likes-to-leads-interact-with-customers-online/).
 
 ## 7. Attribution: credit rules are not causation
 
