@@ -340,7 +340,7 @@ Quản lý dự án **có** bằng chứng về giá trị, nhưng giá trị đ
 
 Khoảng trống lớn nhất là thiếu dữ liệu **đo khách quan, độc lập, có mẫu xác suất** về tỷ lệ thành công của dự án thông thường, ngoài megaproject. Cho đến khi có loại dữ liệu đó, câu trả lời trung thực cho câu hỏi "bao nhiêu phần trăm dự án thất bại" là: chưa ai biết chắc, và câu trả lời phụ thuộc vào định nghĩa thất bại.
 
-Các bài tiếp theo của loạt đi sâu vào từng mắt xích: định nghĩa thành công và mục tiêu trong bài về khởi tạo dự án, vì sao dự án trễ hạn trong bài về lập kế hoạch, nhóm và an toàn tâm lý trong bài về thực thi dự án, và Agile so với Waterfall trong bài [Agile có hiệu quả hơn Waterfall?](/blog/agile-project-management/).
+Các bài tiếp theo của loạt đi sâu vào từng mắt xích: định nghĩa thành công và mục tiêu trong bài về [khởi tạo dự án](/blog/project-initiation-starting-a-successful-project/), vì sao dự án trễ hạn trong bài về lập kế hoạch, nhóm và an toàn tâm lý trong bài về thực thi dự án, và Agile so với Waterfall trong bài [Agile có hiệu quả hơn Waterfall?](/blog/agile-project-management/).
 
 ## Tài liệu tham khảo
 

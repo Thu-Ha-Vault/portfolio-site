@@ -15,7 +15,7 @@ isIndex: true
 ---
 ## Map of Content
 - [Course 1: Foundations of Project Management](/blog/foundations-of-project-management/)
-- Course 2: Project Initiation: Starting a Successful Project
+- [Course 2: Project Initiation: Starting a Successful Project](/blog/project-initiation-starting-a-successful-project/)
 - Course 3: Project Planning: Putting It All Together
 - Course 4: Project Execution: Running the Project
 - [Course 5: Agile Project Management](/blog/agile-project-management/)
