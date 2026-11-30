@@ -112,7 +112,7 @@ The Standish Group's 1994 CHAOS report stated that only 16% of software projects
 
 Change management offers a similar case. Hughes (2011) examined five sources that published the claim that "70% of organizational change initiatives fail" and found no valid, reliable empirical evidence for it. The pattern is the same: a round number that serves a crisis argument gets repeated so often that nobody goes back to the source.
 
-None of this means projects don't run late or over budget. Flyvbjerg (2014) compiled data **measured on real projects** for megaprojects and called the recurring pattern the "iron law of megaprojects": over budget, over time, over and over again. The issue is the type of evidence. The question "how far off are projects?" needs measured data; a self-report survey only answers "how do people in the field perceive it?" Why projects run late is covered in depth in the article on project planning.
+None of this means projects don't run late or over budget. Flyvbjerg (2014) compiled data **measured on real projects** for megaprojects and called the recurring pattern the "iron law of megaprojects": over budget, over time, over and over again. The issue is the type of evidence. The question "how far off are projects?" needs measured data; a self-report survey only answers "how do people in the field perceive it?" Why projects run late is covered in depth in the article on [project planning](/en/blog/project-planning-putting-it-all-together/).
 
 ### 2.5. Worked example: one dataset, three denominators
 
@@ -342,7 +342,7 @@ This is a narrative review without a systematic search protocol. Some sources we
 
 The biggest gap is the lack of **objective, independent, probability-sampled** data on the success rates of ordinary projects, outside megaprojects. Until that kind of data exists, the honest answer to "what percentage of projects fail?" is that nobody knows for sure, and the answer depends on how failure is defined.
 
-Later articles in this series dig into each link in the chain: defining success and objectives in the article on [project initiation](/en/blog/project-initiation-starting-a-successful-project/), why projects run late in the article on project planning, teams and psychological safety in the article on project execution, and Agile versus Waterfall in [Is Agile more effective than Waterfall?](/en/blog/agile-project-management/).
+Later articles in this series dig into each link in the chain: defining success and objectives in the article on [project initiation](/en/blog/project-initiation-starting-a-successful-project/), why projects run late in the article on [project planning](/en/blog/project-planning-putting-it-all-together/), teams and psychological safety in the article on project execution, and Agile versus Waterfall in [Is Agile more effective than Waterfall?](/en/blog/agile-project-management/).
 
 ## References
 

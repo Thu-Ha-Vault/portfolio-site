@@ -172,7 +172,7 @@ The general lesson: vendor surveys tell you about self-reported trends, not abou
 
 The familiar argument in the Scrum community goes like this: people tend to underestimate how long things take, so instead of **absolute estimation** (in hours or days), teams use **relative estimation** (comparing the size of one piece of work with another), via T-shirt sizes or **story points** on a Fibonacci sequence. In **Planning Poker**, each person places an estimate card face down, the group reveals all cards at once and then discusses estimates that are far apart, thereby avoiding **anchoring bias**.
 
-The "people tend to underestimate" part belongs to the topic of the planning fallacy (see article 03 on the planning fallacy). Here it is enough to know that expert estimation is the most common strategy in software projects, and that there is no substantial evidence that formal estimation models do better (Jørgensen, 2004). Planning Poker is **a structured way of combining the estimates of several experts**; the right question is whether it beats other ways of combining them, or beats a single expert.
+The "people tend to underestimate" part belongs to the topic of the planning fallacy (see [article 03 on the planning fallacy](/en/blog/project-planning-putting-it-all-together/)). Here it is enough to know that expert estimation is the most common strategy in software projects, and that there is no substantial evidence that formal estimation models do better (Jørgensen, 2004). Planning Poker is **a structured way of combining the estimates of several experts**; the right question is whether it beats other ways of combining them, or beats a single expert.
 
 ### 6.2. The evidence
 

@@ -111,7 +111,7 @@ Báo cáo CHAOS 1994 của Standish Group từng nêu chỉ 16% dự án phần 
 
 Một ví dụ cùng kiểu đến từ quản trị thay đổi: Hughes (2011) xem xét năm nguồn công bố con số "70% sáng kiến thay đổi tổ chức thất bại" và không tìm thấy bằng chứng thực nghiệm hợp lệ, tin cậy cho nó. Mẫu hình giống nhau: một con số tròn phục vụ lập luận khủng hoảng, được trích lại nhiều đến mức không ai quay về nguồn.
 
-Điều đó không có nghĩa là dự án không trễ hạn hay vượt chi phí. Flyvbjerg (2014) tổng hợp dữ liệu **đo trên dự án thật** ở các megaproject và gọi mẫu hình lặp lại là "iron law of megaprojects": vượt ngân sách, vượt thời gian, hết lần này đến lần khác. Vấn đề nằm ở loại bằng chứng. Câu hỏi "dự án lệch bao nhiêu" cần dữ liệu đo; khảo sát tự báo cáo chỉ trả lời "người trong nghề cảm nhận thế nào". Vì sao dự án trễ hạn được bàn sâu trong bài về lập kế hoạch dự án.
+Điều đó không có nghĩa là dự án không trễ hạn hay vượt chi phí. Flyvbjerg (2014) tổng hợp dữ liệu **đo trên dự án thật** ở các megaproject và gọi mẫu hình lặp lại là "iron law of megaprojects": vượt ngân sách, vượt thời gian, hết lần này đến lần khác. Vấn đề nằm ở loại bằng chứng. Câu hỏi "dự án lệch bao nhiêu" cần dữ liệu đo; khảo sát tự báo cáo chỉ trả lời "người trong nghề cảm nhận thế nào". Vì sao dự án trễ hạn được bàn sâu trong bài về [lập kế hoạch dự án](/blog/project-planning-putting-it-all-together/).
 
 ### 2.5. Hộp ví dụ: một dữ liệu, ba mẫu số
 
@@ -340,7 +340,7 @@ Quản lý dự án **có** bằng chứng về giá trị, nhưng giá trị đ
 
 Khoảng trống lớn nhất là thiếu dữ liệu **đo khách quan, độc lập, có mẫu xác suất** về tỷ lệ thành công của dự án thông thường, ngoài megaproject. Cho đến khi có loại dữ liệu đó, câu trả lời trung thực cho câu hỏi "bao nhiêu phần trăm dự án thất bại" là: chưa ai biết chắc, và câu trả lời phụ thuộc vào định nghĩa thất bại.
 
-Các bài tiếp theo của loạt đi sâu vào từng mắt xích: định nghĩa thành công và mục tiêu trong bài về [khởi tạo dự án](/blog/project-initiation-starting-a-successful-project/), vì sao dự án trễ hạn trong bài về lập kế hoạch, nhóm và an toàn tâm lý trong bài về thực thi dự án, và Agile so với Waterfall trong bài [Agile có hiệu quả hơn Waterfall?](/blog/agile-project-management/).
+Các bài tiếp theo của loạt đi sâu vào từng mắt xích: định nghĩa thành công và mục tiêu trong bài về [khởi tạo dự án](/blog/project-initiation-starting-a-successful-project/), vì sao dự án trễ hạn trong bài về [lập kế hoạch](/blog/project-planning-putting-it-all-together/), nhóm và an toàn tâm lý trong bài về thực thi dự án, và Agile so với Waterfall trong bài [Agile có hiệu quả hơn Waterfall?](/blog/agile-project-management/).
 
 ## Tài liệu tham khảo
 

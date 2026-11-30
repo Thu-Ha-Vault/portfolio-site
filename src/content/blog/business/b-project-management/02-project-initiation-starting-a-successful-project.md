@@ -348,7 +348,7 @@ Phần vững nhất là "mục tiêu cụ thể, đo được, có phản hồi
 
 </div>
 
-Mục tiêu khó dễ biến thành mục tiêu bất khả thi khi ước lượng lạc quan; đó là chủ đề của bài tiếp theo về lập kế hoạch (Project Planning). Còn để đội dám báo cáo một OKR chỉ đạt 0.3 mà không sợ, cần môi trường làm việc mà bài về thực thi dự án bàn tới (Project Execution). Câu hỏi "thành công là gì" ở đây nối tiếp câu hỏi "vì sao dự án thất bại" của bài mở đầu loạt ([Foundations of Project Management](/blog/foundations-of-project-management/)).
+Mục tiêu khó dễ biến thành mục tiêu bất khả thi khi ước lượng lạc quan; đó là chủ đề của bài tiếp theo về lập kế hoạch ([Project Planning](/blog/project-planning-putting-it-all-together/)). Còn để đội dám báo cáo một OKR chỉ đạt 0.3 mà không sợ, cần môi trường làm việc mà bài về thực thi dự án bàn tới (Project Execution). Câu hỏi "thành công là gì" ở đây nối tiếp câu hỏi "vì sao dự án thất bại" của bài mở đầu loạt ([Foundations of Project Management](/blog/foundations-of-project-management/)).
 
 ## Câu hỏi thường gặp
 

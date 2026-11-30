@@ -172,7 +172,7 @@ Bài học chung: khảo sát của vendor cho biết xu hướng tự báo cáo
 
 Lập luận quen thuộc trong cộng đồng Scrum như sau: con người hay ước lượng thấp thời gian hoàn thành, nên thay vì **ước lượng tuyệt đối** (absolute estimation, theo giờ hoặc ngày), đội dùng **ước lượng tương đối** (relative estimation, so khối lượng việc này với việc khác), qua cỡ áo (T-shirt sizes) hoặc **story point** theo dãy Fibonacci. Trong **Planning Poker**, mỗi người úp lá bài ước lượng, cả nhóm lật cùng lúc rồi thảo luận các ước lượng chênh xa, nhờ đó tránh **thiên kiến mỏ neo** (anchoring bias).
 
-Vế "con người hay ước lượng thấp" thuộc chủ đề ngụy biện lập kế hoạch (xem bài 03 về planning fallacy). Ở đây chỉ cần biết ước lượng chuyên gia (expert estimation) là chiến lược phổ biến nhất trong dự án phần mềm, và chưa có bằng chứng đáng kể rằng mô hình ước lượng hình thức tốt hơn (Jørgensen, 2004). Planning Poker là **một cách có cấu trúc để kết hợp ước lượng của nhiều chuyên gia**; câu hỏi đúng là nó có tốt hơn các cách kết hợp khác, hay tốt hơn một chuyên gia, không.
+Vế "con người hay ước lượng thấp" thuộc chủ đề ngụy biện lập kế hoạch (xem [bài 03 về planning fallacy](/blog/project-planning-putting-it-all-together/)). Ở đây chỉ cần biết ước lượng chuyên gia (expert estimation) là chiến lược phổ biến nhất trong dự án phần mềm, và chưa có bằng chứng đáng kể rằng mô hình ước lượng hình thức tốt hơn (Jørgensen, 2004). Planning Poker là **một cách có cấu trúc để kết hợp ước lượng của nhiều chuyên gia**; câu hỏi đúng là nó có tốt hơn các cách kết hợp khác, hay tốt hơn một chuyên gia, không.
 
 ### 6.2. Bằng chứng
 
