@@ -336,7 +336,7 @@ Bảng 5 lần theo nguồn của năm con số hay gặp trong các bài nhập
 
 Hai con số đầu được nhắc lại nhiều đến mức trông như sự thật, dù không truy được nghiên cứu gốc. Con số touchpoint còn vướng định nghĩa: một lần xem story hay một lần gõ tên thương hiệu trên Google có tính không thì tuỳ hệ thống tracking.
 
-Ba con số còn lại có nguồn nhưng cần bối cảnh. Không phải mọi giỏ bị bỏ đều là doanh số mất: theo khảo sát của Baymard, 42% người mua online ở Mỹ bỏ giỏ vì chỉ đang xem hoặc chưa sẵn sàng mua (bài về bỏ giỏ hàng phân tích kỹ hơn). Con số email của Data & Marketing Association (2019) là số do marketer ở Anh tự báo cáo, tính bằng bảng Anh, không phải ROI đo bằng thực nghiệm có nhóm đối chứng (bài về email marketing). Tỷ lệ dùng Internet thì đã vượt xa mốc 60% (International Telecommunication Union, 2025). Trước khi dùng một con số, hãy hỏi: ai đo, đo cái gì, năm nào, bằng phương pháp gì.
+Ba con số còn lại có nguồn nhưng cần bối cảnh. Không phải mọi giỏ bị bỏ đều là doanh số mất: theo khảo sát của Baymard, 42% người mua online ở Mỹ bỏ giỏ vì chỉ đang xem hoặc chưa sẵn sàng mua (bài về bỏ giỏ hàng phân tích kỹ hơn). Con số email của Data & Marketing Association (2019) là số do marketer ở Anh tự báo cáo, tính bằng bảng Anh, không phải ROI đo bằng thực nghiệm có nhóm đối chứng ([bài về email marketing](/blog/think-outside-the-inbox-email-marketing/)). Tỷ lệ dùng Internet thì đã vượt xa mốc 60% (International Telecommunication Union, 2025). Trước khi dùng một con số, hãy hỏi: ai đo, đo cái gì, năm nào, bằng phương pháp gì.
 
 ## 9. Data ethics: đo phễu bằng dữ liệu của ai?
 
