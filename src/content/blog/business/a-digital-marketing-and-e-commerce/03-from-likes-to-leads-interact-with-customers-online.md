@@ -389,7 +389,7 @@ Với doanh nghiệp nhỏ: dùng engagement làm chỉ báo nội dung; với q
 3. Ghi trước khi chạy: thời gian test, mức tăng tối thiểu đáng quan tâm, cách tính chênh lệch.
 4. So chênh lệch giữa hai nhóm trước và trong thời gian test (difference-in-differences), như [bài về quảng cáo tìm kiếm](/blog/attract-and-engage-customers-with-digital-marketing/) đã mô tả.
 
-Kết quả holdout ở quy mô nhỏ sẽ có khoảng tin cậy rộng (Hình 2), nên nó phù hợp để phát hiện quảng cáo gần như không có tác dụng, ít phù hợp để phân biệt mức tăng 2% với 4%. Phần thiết kế thí nghiệm và attribution được bàn kỹ hơn ở bài về đo lường marketing.
+Kết quả holdout ở quy mô nhỏ sẽ có khoảng tin cậy rộng (Hình 2), nên nó phù hợp để phát hiện quảng cáo gần như không có tác dụng, ít phù hợp để phân biệt mức tăng 2% với 4%. Phần thiết kế thí nghiệm và attribution được bàn kỹ hơn ở [bài về đo lường marketing](/blog/assess-for-success-marketing-analytics-and-measurement/).
 
 Bài này cũng có giới hạn riêng. Đây là tổng quan tường thuật (narrative review), không phải tổng quan hệ thống: nguồn được chọn theo mức liên quan và uy tín tạp chí, nên có thể thiên về nghiên cứu Mỹ, châu Âu và giai đoạn Facebook là nền tảng chính. Nhiều nghiên cứu chỉ dựa trên một công ty hoặc một bối cảnh (một sàn cho vay vi mô, một hãng du lịch trực tuyến, một tờ báo), nên không nên suy rộng thành quy luật cho TikTok hay cho thị trường khác. Một số kết luận dựa trên tóm tắt (abstract) đã công bố của các bài báo; muốn biết độ lớn hiệu ứng chi tiết thì cần đọc toàn văn. Cách xếp mức A–F ở Hình 3 là phân loại của bài, dùng để định hướng, không phải đánh giá chính thức.
 

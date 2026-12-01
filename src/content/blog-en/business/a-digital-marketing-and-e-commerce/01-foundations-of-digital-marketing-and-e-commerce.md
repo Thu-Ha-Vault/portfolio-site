@@ -319,7 +319,7 @@ Retargeting is always the last touch for people who were about to buy anyway, so
 
 </div>
 
-Ways to measure incremental impact (holdouts, geo experiments, MMM) are covered in the article on marketing measurement.
+Ways to measure incremental impact (holdouts, geo experiments, MMM) are covered in [the article on marketing measurement](/en/blog/assess-for-success-marketing-analytics-and-measurement/).
 
 ## 8. Five frequently quoted numbers: where they come from and their limits
 

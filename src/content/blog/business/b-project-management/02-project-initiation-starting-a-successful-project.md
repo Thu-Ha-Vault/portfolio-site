@@ -295,7 +295,7 @@ print(f"58,7% trong 3 năm ≈ {(1+roi)**(1/3)-1:.1%}/năm (kép); {roi/3:.1%}/n
 
 Kết quả: PV chi phí ≈ 6.285 USD. Nếu 10.000 USD về sau 1 năm, NPV ≈ 2.806 USD (≈ 44,6% PV chi phí); sau 3 năm, NPV ≈ 1.228 USD (≈ 19,5%). Cùng ROI 58,7% trải trên 3 năm chỉ tương đương khoảng 16,7%/năm lãi kép. Graham và Harvey (2001) khảo sát 392 CFO và thấy phần lớn doanh nghiệp dùng NPV và IRR để thẩm định dự án; doanh nghiệp nhỏ dùng thời gian hoàn vốn (payback) nhiều hơn.
 
-Ba giả định trong đoạn code cần nói rõ khi trình bày cho sponsor: suất chiết khấu 10%/năm, phí tháng trả cuối mỗi tháng, và lợi ích về một lần vào cuối kỳ. Đổi bất kỳ giả định nào thì NPV đổi theo. ROI vẫn hữu ích để so sánh nhanh hai phương án cùng quy mô và cùng khung thời gian; nó không nên là con số duy nhất trong business case. Phần ROI ở cấp chiến dịch marketing, với các chỉ số như ROAS, là một bài toán khác (Marketing Analytics).
+Ba giả định trong đoạn code cần nói rõ khi trình bày cho sponsor: suất chiết khấu 10%/năm, phí tháng trả cuối mỗi tháng, và lợi ích về một lần vào cuối kỳ. Đổi bất kỳ giả định nào thì NPV đổi theo. ROI vẫn hữu ích để so sánh nhanh hai phương án cùng quy mô và cùng khung thời gian; nó không nên là con số duy nhất trong business case. Phần ROI ở cấp chiến dịch marketing, với các chỉ số như ROAS, là một bài toán khác ([Marketing Analytics](/blog/assess-for-success-marketing-analytics-and-measurement/)).
 
 ## 8. Case study: viết mục tiêu cho ứng dụng Dictionaire
 

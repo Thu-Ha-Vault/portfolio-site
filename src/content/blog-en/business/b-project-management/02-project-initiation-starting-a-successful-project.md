@@ -296,7 +296,7 @@ print(f"58.7% over 3 years ≈ {(1+roi)**(1/3)-1:.1%}/year (compound); {roi/3:.1
 
 Output: PV of cost ≈ 6,285 USD. If the 10,000 USD arrives after 1 year, NPV ≈ 2,806 USD (≈ 44.6% of the PV of cost); after 3 years, NPV ≈ 1,228 USD (≈ 19.5%). The same 58.7% ROI spread over 3 years works out to only about 16.7% per year compounded. Graham and Harvey (2001) surveyed 392 CFOs and found that most firms use NPV and IRR to evaluate projects, while smaller firms rely more on the payback period.
 
-Spell out the three assumptions in the code when you present to a sponsor: a 10% annual discount rate, monthly fees paid at the end of each month, and the gain arriving in a single lump at the end. Change any of them and the NPV changes too. ROI is still handy for a quick comparison of two options of similar size over the same time frame; it shouldn't be the only number in a business case. ROI for marketing campaigns, with metrics like ROAS, is a different problem (Marketing Analytics).
+Spell out the three assumptions in the code when you present to a sponsor: a 10% annual discount rate, monthly fees paid at the end of each month, and the gain arriving in a single lump at the end. Change any of them and the NPV changes too. ROI is still handy for a quick comparison of two options of similar size over the same time frame; it shouldn't be the only number in a business case. ROI for marketing campaigns, with metrics like ROAS, is a different problem ([Marketing Analytics](/en/blog/assess-for-success-marketing-analytics-and-measurement/)).
 
 ## 8. Case study: writing goals for the Dictionaire app
 

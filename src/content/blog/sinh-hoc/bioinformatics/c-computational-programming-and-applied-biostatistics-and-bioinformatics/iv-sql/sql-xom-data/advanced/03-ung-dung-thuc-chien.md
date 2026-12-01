@@ -479,7 +479,7 @@ Bộ UCI đã ẩn danh và công khai. Với dữ liệu người hiến, bện
 7. Ô không ai hoạt động hiện 0; ô chưa quan sát là `NULL`.
 8. Không lấy trung bình thô giữa cohort mới và cũ; cần một con số chung thì định nghĩa rời đi, dùng Kaplan–Meier và đối chiếu với thư viện thống kê.
 
-RFM là tấm ảnh chụp, đủ dùng để xếp ưu tiên nhưng chỉ đúng tại ngày chốt. Cohort analysis là đoạn phim, và phim nào cũng bị cắt ở ngày chốt; cohort mới bị cắt sớm nhất. Dịch tễ học đã có công cụ cho đúng vấn đề này từ ước lượng của Kaplan và Meier (1958) và hồi quy Cox (Cox, 1972). Việc nên làm tiếp là chạy lại các truy vấn trên với dữ liệu của bạn, đặt ngày chốt cố định, rồi so đường Kaplan–Meier với bảng retention thô. Muốn đọc thêm, bắt đầu với Fader và cộng sự (2005b), Fader và Hardie (2007), Clark và cộng sự (2003); về chỉ số retention trong công cụ phân tích web, xem Marketing Analytics.
+RFM là tấm ảnh chụp, đủ dùng để xếp ưu tiên nhưng chỉ đúng tại ngày chốt. Cohort analysis là đoạn phim, và phim nào cũng bị cắt ở ngày chốt; cohort mới bị cắt sớm nhất. Dịch tễ học đã có công cụ cho đúng vấn đề này từ ước lượng của Kaplan và Meier (1958) và hồi quy Cox (Cox, 1972). Việc nên làm tiếp là chạy lại các truy vấn trên với dữ liệu của bạn, đặt ngày chốt cố định, rồi so đường Kaplan–Meier với bảng retention thô. Muốn đọc thêm, bắt đầu với Fader và cộng sự (2005b), Fader và Hardie (2007), Clark và cộng sự (2003); về chỉ số retention trong công cụ phân tích web, xem [Marketing Analytics](/blog/assess-for-success-marketing-analytics-and-measurement/).
 
 ## Câu hỏi thường gặp
 

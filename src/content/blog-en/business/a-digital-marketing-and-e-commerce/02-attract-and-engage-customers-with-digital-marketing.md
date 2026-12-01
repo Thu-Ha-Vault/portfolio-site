@@ -293,7 +293,7 @@ print("Share of sales attributed to ads:",
 
 Difference-in-differences estimates that the paused group loses about 33.1 USD per region per week, or about 3.0% of sales, matching the true effect built into the simulation. The "attributed to ads" report still shows 25%, more than eight times higher. Note also that the test group was already selling less before the ads were paused, so only the changes can be compared, not the absolute levels.
 
-This simulation is much easier than real life: the noise is only 5% and the effect is known in advance. With real sales, the swings dwarf the effect of advertising, so small experiments often lack the power to detect it (Lewis & Rao, 2015). "No statistically significant difference" may simply mean the experiment was too small. Attribution, marketing mix modeling and conversion lift are discussed in the article on marketing measurement; Gordon et al. (2019) set these methods against the results of large experiments at Facebook.
+This simulation is much easier than real life: the noise is only 5% and the effect is known in advance. With real sales, the swings dwarf the effect of advertising, so small experiments often lack the power to detect it (Lewis & Rao, 2015). "No statistically significant difference" may simply mean the experiment was too small. Attribution, marketing mix modeling and conversion lift are discussed in the article on [marketing measurement](/en/blog/assess-for-success-marketing-analytics-and-measurement/); Gordon et al. (2019) set these methods against the results of large experiments at Facebook.
 
 ## 6. Some search marketing numbers: sources and scope
 

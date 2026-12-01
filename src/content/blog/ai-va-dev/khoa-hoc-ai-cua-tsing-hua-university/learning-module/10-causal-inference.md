@@ -150,7 +150,7 @@ Thử nghiệm Success for All là một cluster RCT quy mô lớn. Năm đầu,
 
 ### 3.4. Các mối đe doạ
 
-Ngoài không tuân thủ và cụm, RCT giáo dục còn gặp spillover giữa nhóm; hiệu ứng Hawthorne (nhóm can thiệp thay đổi hành vi vì biết đang được quan sát); hiệu ứng John Henry (nhóm đối chứng cố gắng hơn để "không thua"); crossover (học sinh chuyển nhóm); mất mẫu khác nhau giữa hai nhóm; giới hạn đạo đức khi can thiệp có thể gây hại; và chi phí. Những giới hạn này là lý do các phương pháp ở mục 4–7 tồn tại. Người quen A/B testing trong đo lường marketing sẽ nhận ra cùng logic, chỉ khác là trong giáo dục đơn vị bốc thăm thường là lớp hay trường chứ không phải từng người dùng. Các thử nghiệm EdTech, như hệ thống gia sư thông minh, cũng nên được đọc qua đúng những câu hỏi này: ai được bốc thăm, ai thực sự dùng sản phẩm, và sai số chuẩn có tính đến cụm không.
+Ngoài không tuân thủ và cụm, RCT giáo dục còn gặp spillover giữa nhóm; hiệu ứng Hawthorne (nhóm can thiệp thay đổi hành vi vì biết đang được quan sát); hiệu ứng John Henry (nhóm đối chứng cố gắng hơn để "không thua"); crossover (học sinh chuyển nhóm); mất mẫu khác nhau giữa hai nhóm; giới hạn đạo đức khi can thiệp có thể gây hại; và chi phí. Những giới hạn này là lý do các phương pháp ở mục 4–7 tồn tại. Người quen A/B testing trong [đo lường marketing](/blog/assess-for-success-marketing-analytics-and-measurement/) sẽ nhận ra cùng logic, chỉ khác là trong giáo dục đơn vị bốc thăm thường là lớp hay trường chứ không phải từng người dùng. Các thử nghiệm EdTech, như hệ thống gia sư thông minh, cũng nên được đọc qua đúng những câu hỏi này: ai được bốc thăm, ai thực sự dùng sản phẩm, và sai số chuẩn có tính đến cụm không.
 
 ## 4. Biến công cụ: Angrist & Krueger (1991) và bài học công cụ yếu
 

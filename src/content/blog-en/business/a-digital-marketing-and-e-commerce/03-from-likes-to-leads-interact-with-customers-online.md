@@ -390,7 +390,7 @@ For small businesses: use engagement as a content signal; for big budget decisio
 3. Write down before you start: the test period, the smallest lift worth caring about, and how you'll compute the difference.
 4. Compare the difference between the two groups before and during the test (difference-in-differences), as described in the [article on search ads](/en/blog/attract-and-engage-customers-with-digital-marketing/).
 
-A small-scale holdout will have a wide confidence interval (Figure 2), so it's good for catching ads that do almost nothing and less good for telling a 2% lift from a 4% one. Experimental design and attribution are covered in more depth in the article on marketing measurement.
+A small-scale holdout will have a wide confidence interval (Figure 2), so it's good for catching ads that do almost nothing and less good for telling a 2% lift from a 4% one. Experimental design and attribution are covered in more depth in the [article on marketing measurement](/en/blog/assess-for-success-marketing-analytics-and-measurement/).
 
 This article has its own limits. It's a narrative review, not a systematic review: sources were chosen for relevance and journal standing, so it may lean toward US and European research and toward the period when Facebook was the dominant platform. Many studies rely on a single company or setting (one microlending marketplace, one online travel firm, one newspaper), so they shouldn't be generalized into rules for TikTok or for other markets. Some conclusions rely on the published abstracts of the papers; for detailed effect sizes, read the full text. The A–F grading in Figure 3 is this article's own classification, meant as a guide, not an official assessment.
 

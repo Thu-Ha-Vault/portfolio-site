@@ -80,7 +80,7 @@ ROI (return on investment), strictly defined, is net profit divided by cost:
 
 $$\text{ROI} = \frac{\text{Profit} - \text{Cost}}{\text{Cost}} \times 100\%$$
 
-Revenue over cost, $\frac{\text{Revenue}}{\text{Cost}} \times 100\%$, is a different metric, close to the ROAS (return on ad spend) covered in article 05. Table 1 applies all three calculations to the same example.
+Revenue over cost, $\frac{\text{Revenue}}{\text{Cost}} \times 100\%$, is a different metric, close to the ROAS (return on ad spend) covered in [article 05](/en/blog/assess-for-success-marketing-analytics-and-measurement/). Table 1 applies all three calculations to the same example.
 
 **Table 1.** Three ways to calculate "ROI" for a campaign with $800 in revenue and $200 in cost (illustrative figures)
 
@@ -298,7 +298,7 @@ With a list of a few thousand people, a 5–10% holdout holds only a few hundred
 
 ## 10. Conclusion
 
-"$42 for every $1" is a real figure, but it is a self-reported £42.24 from a small UK survey in 2019. Personalization has a measurable effect in experiments, but it is smaller than the numbers that circulate, and it has a downside. Apple MPP distorts open rates, and the other metrics need consistent denominators. Email is still worth doing. How much it is worth to your business is something you have to measure on your own list. The first step is to split off a random 5–10% of your list as a holdout before your next campaign, keep that group across several sends, and compare revenue after a quarter. Article 05 extends this to attribution, marketing mix modeling, and ROAS.
+"$42 for every $1" is a real figure, but it is a self-reported £42.24 from a small UK survey in 2019. Personalization has a measurable effect in experiments, but it is smaller than the numbers that circulate, and it has a downside. Apple MPP distorts open rates, and the other metrics need consistent denominators. Email is still worth doing. How much it is worth to your business is something you have to measure on your own list. The first step is to split off a random 5–10% of your list as a holdout before your next campaign, keep that group across several sends, and compare revenue after a quarter. [Article 05](/en/blog/assess-for-success-marketing-analytics-and-measurement/) extends this to attribution, marketing mix modeling, and ROAS.
 
 ## References
 

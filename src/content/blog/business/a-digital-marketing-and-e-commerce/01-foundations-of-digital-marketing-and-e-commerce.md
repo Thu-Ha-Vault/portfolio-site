@@ -318,7 +318,7 @@ Retargeting luôn là lần chạm cuối của những người vốn sắp mua
 
 </div>
 
-Cách đo tác động gia tăng (holdout, geo experiment, MMM) được bàn trong bài về đo lường marketing.
+Cách đo tác động gia tăng (holdout, geo experiment, MMM) được bàn trong [bài về đo lường marketing](/blog/assess-for-success-marketing-analytics-and-measurement/).
 
 ## 8. Năm con số hay được nhắc: nguồn gốc và giới hạn
 

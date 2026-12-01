@@ -292,7 +292,7 @@ print("Tỉ lệ doanh số được quy cho quảng cáo:",
 
 Difference-in-differences ước lượng nhóm tắt quảng cáo mất khoảng 33,1 USD mỗi vùng mỗi tuần, tức khoảng 3,0% doanh số, khớp với tác động thật đã đặt trong mô phỏng. Báo cáo "quy cho quảng cáo" vẫn hiện 25%, gấp hơn tám lần. Để ý thêm: nhóm thử vốn bán ít hơn ngay từ trước khi tắt quảng cáo, nên chỉ so được mức thay đổi, không so được mức tuyệt đối.
 
-Mô phỏng này dễ hơn thực tế nhiều: nhiễu chỉ 5% và tác động biết trước. Với doanh số thật, biến động lớn hơn tác động của quảng cáo rất nhiều, nên thí nghiệm nhỏ thường không đủ sức phát hiện tác động (Lewis & Rao, 2015). "Không có khác biệt có ý nghĩa thống kê" có thể chỉ có nghĩa là thí nghiệm quá nhỏ. Attribution, marketing mix modeling và conversion lift được bàn ở bài về đo lường marketing; Gordon et al. (2019) đặt các cách đo này cạnh kết quả của những thí nghiệm lớn trên Facebook.
+Mô phỏng này dễ hơn thực tế nhiều: nhiễu chỉ 5% và tác động biết trước. Với doanh số thật, biến động lớn hơn tác động của quảng cáo rất nhiều, nên thí nghiệm nhỏ thường không đủ sức phát hiện tác động (Lewis & Rao, 2015). "Không có khác biệt có ý nghĩa thống kê" có thể chỉ có nghĩa là thí nghiệm quá nhỏ. Attribution, marketing mix modeling và conversion lift được bàn ở bài về [đo lường marketing](/blog/assess-for-success-marketing-analytics-and-measurement/); Gordon et al. (2019) đặt các cách đo này cạnh kết quả của những thí nghiệm lớn trên Facebook.
 
 ## 6. Một số con số về search marketing: nguồn và phạm vi
 

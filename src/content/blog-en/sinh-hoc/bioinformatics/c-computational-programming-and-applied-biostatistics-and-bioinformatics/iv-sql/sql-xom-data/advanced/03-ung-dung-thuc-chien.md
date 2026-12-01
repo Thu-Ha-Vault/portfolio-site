@@ -482,7 +482,7 @@ The UCI dataset is anonymized and public. With real donor data, follow-up patien
 7. A cell with nobody active shows 0; an unobserved cell is `NULL`.
 8. Don't take a crude average across new and old cohorts; if you need one number, define churn, use Kaplan–Meier, and check it against a statistics library.
 
-RFM is a snapshot. It is good enough for setting priorities, but it is only true on the cutoff date. Cohort analysis is a movie, and every movie is cut at the cutoff date; the newest cohorts are cut the earliest. Epidemiology has had tools for exactly this problem since the Kaplan and Meier (1958) estimator and Cox regression (Cox, 1972). A good next step is to run the queries above on your own data, set a fixed cutoff, and compare the Kaplan–Meier curve with the crude retention table. For further reading, start with Fader and colleagues (2005b), Fader and Hardie (2007), and Clark and colleagues (2003); for retention metrics in web analytics tools, see Marketing Analytics.
+RFM is a snapshot. It is good enough for setting priorities, but it is only true on the cutoff date. Cohort analysis is a movie, and every movie is cut at the cutoff date; the newest cohorts are cut the earliest. Epidemiology has had tools for exactly this problem since the Kaplan and Meier (1958) estimator and Cox regression (Cox, 1972). A good next step is to run the queries above on your own data, set a fixed cutoff, and compare the Kaplan–Meier curve with the crude retention table. For further reading, start with Fader and colleagues (2005b), Fader and Hardie (2007), and Clark and colleagues (2003); for retention metrics in web analytics tools, see [Marketing Analytics](/en/blog/assess-for-success-marketing-analytics-and-measurement/).
 
 ## Frequently asked questions
 

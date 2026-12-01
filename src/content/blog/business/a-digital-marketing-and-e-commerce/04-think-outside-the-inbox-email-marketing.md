@@ -79,7 +79,7 @@ ROI (return on investment) theo đúng nghĩa là lợi nhuận ròng chia cho c
 
 $$\text{ROI} = \frac{\text{Lợi nhuận} - \text{Chi phí}}{\text{Chi phí}} \times 100\%$$
 
-Tỉ số doanh thu trên chi phí, $\frac{\text{Doanh thu}}{\text{Chi phí}} \times 100\%$, là một chỉ số khác, gần với ROAS (return on ad spend) sẽ bàn trong bài 05. Bảng 1 tính ba cách trên cùng một ví dụ.
+Tỉ số doanh thu trên chi phí, $\frac{\text{Doanh thu}}{\text{Chi phí}} \times 100\%$, là một chỉ số khác, gần với ROAS (return on ad spend) sẽ bàn trong [bài 05](/blog/assess-for-success-marketing-analytics-and-measurement/). Bảng 1 tính ba cách trên cùng một ví dụ.
 
 **Bảng 1.** Ba cách tính "ROI" cho một chiến dịch thu $800 doanh thu từ $200 chi phí (số liệu minh hoạ)
 
@@ -297,7 +297,7 @@ Với list vài nghìn người, nhóm holdout 5–10% chỉ có vài trăm ngư
 
 ## 10. Kết luận
 
-"$42 cho mỗi $1" là con số có thật, nhưng là £42,24 tự báo cáo trong một khảo sát nhỏ ở Anh năm 2019. Cá nhân hoá có tác dụng đo được trong thử nghiệm, nhưng nhỏ hơn những gì lan truyền và có mặt trái. Open rate bị Apple MPP làm nhiễu, còn các chỉ số khác cần thống nhất mẫu số. Email vẫn đáng làm. Còn nó đáng bao nhiêu với doanh nghiệp của bạn thì phải đo trên chính list của bạn. Việc đầu tiên nên làm là tách ngẫu nhiên 5–10% list thành nhóm holdout trước chiến dịch kế tiếp, giữ nhóm đó qua nhiều lần gửi, rồi so doanh thu sau một quý. Bài 05 sẽ mở rộng sang attribution, marketing mix modeling và ROAS.
+"$42 cho mỗi $1" là con số có thật, nhưng là £42,24 tự báo cáo trong một khảo sát nhỏ ở Anh năm 2019. Cá nhân hoá có tác dụng đo được trong thử nghiệm, nhưng nhỏ hơn những gì lan truyền và có mặt trái. Open rate bị Apple MPP làm nhiễu, còn các chỉ số khác cần thống nhất mẫu số. Email vẫn đáng làm. Còn nó đáng bao nhiêu với doanh nghiệp của bạn thì phải đo trên chính list của bạn. Việc đầu tiên nên làm là tách ngẫu nhiên 5–10% list thành nhóm holdout trước chiến dịch kế tiếp, giữ nhóm đó qua nhiều lần gửi, rồi so doanh thu sau một quý. [Bài 05](/blog/assess-for-success-marketing-analytics-and-measurement/) sẽ mở rộng sang attribution, marketing mix modeling và ROAS.
 
 ## Tài liệu tham khảo
 
