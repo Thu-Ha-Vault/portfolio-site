@@ -357,7 +357,7 @@ The familiar team toolkit of project management mixes very different levels of e
 
 If you do just one thing next week, pull up the notes from your team's most recent retrospective. Were there action items? Did each one have an owner's name on it? Did anyone revisit that list at the next session? Retrospectives, understood as debriefs, are the part of this article with the best quantitative data, and all three of those conditions are within a PM's control.
 
-Other topics from the execution phase, such as quality management, DMAIC, and PDCA, are covered in [Foundations of Project Management](/en/blog/foundations-of-project-management/); project closing is covered in Capstone.
+Other topics from the execution phase, such as quality management, DMAIC, and PDCA, are covered in [Foundations of Project Management](/en/blog/foundations-of-project-management/); project closing is covered in [Capstone](/en/blog/capstone-applying-project-management-in-the-real-world/).
 
 ## References
 

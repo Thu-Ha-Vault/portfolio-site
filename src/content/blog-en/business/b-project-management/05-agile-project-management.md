@@ -195,7 +195,7 @@ Two other studies add nuance; for these two, the article relies on the abstracts
 
 **"Planning Poker avoids anchoring."** Placing cards face down and revealing them at once is a sensible mechanism, but none of the studies above measured anchoring directly. What has been shown is narrower: group consensus beats mechanical combination, does not beat a single expert, and for less experienced people, discussion can make estimates more optimistic.
 
-**"Story points are more accurate than hours."** This article's sources include no study that compares the two directly. Story points mainly **change the unit**; to compute an error you still have to convert back to actual effort. The counterweight is three-point estimating and PERT (see article 06 on three-point estimating). The more reliable value of Planning Poker probably lies in the **discussion**: estimates that diverge force people to say what they know about the complexity.
+**"Story points are more accurate than hours."** This article's sources include no study that compares the two directly. Story points mainly **change the unit**; to compute an error you still have to convert back to actual effort. The counterweight is three-point estimating and PERT (see [article 06 on three-point estimating](/en/blog/capstone-applying-project-management-in-the-real-world/)). The more reliable value of Planning Poker probably lies in the **discussion**: estimates that diverge force people to say what they know about the complexity.
 
 <div class="callout callout-note">
 <p class="callout-title">Statistics box: why estimation research often uses the median</p>

@@ -8,7 +8,7 @@
     },
     {
       "topic": "business",
-      "notes": 10,
+      "notes": 11,
       "url": "/topics/business/",
       "title": "Business (Kinh doanh)"
     },
@@ -39,7 +39,7 @@
     {
       "a": "biology",
       "b": "business",
-      "weight": 10
+      "weight": 11
     }
   ]
 }

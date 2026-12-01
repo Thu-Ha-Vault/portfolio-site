@@ -167,7 +167,7 @@ The 2006 paper gives figures from the first application, for the UK Department f
 
 The first real-world application was the Edinburgh Tram Line 2. The project's business case put the base cost at 255 million pounds, plus 64 million pounds (25%) for contingency and optimism bias. Applying the Department's uplifts, the reviewers put the total cost at 400 million pounds at the 80th percentile and 357 million pounds at the 50th percentile, well above the business case figure (Flyvbjerg, 2006). The method was later used on larger projects, including the 15-billion-pound Crossrail (Flyvbjerg, 2008).
 
-At a small scale, the principle is the same. A software team with a history of 30 shipped features can compute the ratio of actual time to original estimate for each feature, then use the median or the 80th percentile of that ratio to adjust new estimates. The more detailed quantitative side (three-point estimates, simulation) is covered in article 06.
+At a small scale, the principle is the same. A software team with a history of 30 shipped features can compute the ratio of actual time to original estimate for each feature, then use the median or the 80th percentile of that ratio to adjust new estimates. The more detailed quantitative side (three-point estimates, simulation) is covered in [article 06](/en/blog/capstone-applying-project-management-in-the-real-world/).
 
 ### 4.2. Unpacking: list the subtasks
 
@@ -208,7 +208,7 @@ The logic of reference class forecasting suggests another way: the reserve shoul
 
 ### 5.1. Where CPM came from
 
-The Critical Path Method (CPM) was presented by Kelley and Walker (1959) at the Eastern Joint IRE-AIEE-ACM Computer Conference in December 1959; Kelley (1961) published its mathematical basis two years later. PERT, a technique that uses three estimates for each task, appeared at the same time; that part is left for article 06.
+The Critical Path Method (CPM) was presented by Kelley and Walker (1959) at the Eastern Joint IRE-AIEE-ACM Computer Conference in December 1959; Kelley (1961) published its mathematical basis two years later. PERT, a technique that uses three estimates for each task, appeared at the same time; that part is left for [article 06](/en/blog/capstone-applying-project-management-in-the-real-world/).
 
 ### 5.2. Data and calculation
 
@@ -350,7 +350,7 @@ print("Share of runs where H waits more than 4 days:", round(sum(x > 4 for x in 
 # Share of runs where H waits more than 4 days: 0.72
 ```
 
-Even if every individual estimate is "right on average," the deterministic schedule still promises 4 days, while the simulated mean is about 4.5 days and in about 72% of runs H waits longer than 4 days. The behavioral biases from section 2 and this structural optimism **add up**. The full quantitative treatment (PERT, Monte Carlo for the whole network) is in article 06.
+Even if every individual estimate is "right on average," the deterministic schedule still promises 4 days, while the simulated mean is about 4.5 days and in about 72% of runs H waits longer than 4 days. The behavioral biases from section 2 and this structural optimism **add up**. The full quantitative treatment (PERT, Monte Carlo for the whole network) is in [article 06](/en/blog/capstone-applying-project-management-in-the-real-world/).
 
 ### 5.5. From time to money: the total can hide the variance
 

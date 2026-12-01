@@ -315,7 +315,7 @@ Each row traces back to an earlier section. Phase 3 is the newest work technical
 
 Phase 5 is different: the approach is clear, and the question is whether users get value. Here OKRs help, with one committed KR (enough testers to draw a conclusion) and two aspirational KRs based on HEART (Rodden et al., 2010). Splitting KR types the way Google does (Google, n.d.) makes the results readable: a missed KR1 is a planning problem, while KR2 at 0.6 is information about the product.
 
-"Land" success criteria are measured after release, when there's no deadline left to anchor them, so who measures and how often must be written down in advance. A full RACI for a solo developer would be nothing but Rs and As; keeping C and I is enough. The way project charter goals are written in the capstone article (Capstone) follows the same logic.
+"Land" success criteria are measured after release, when there's no deadline left to anchor them, so who measures and how often must be written down in advance. A full RACI for a solo developer would be nothing but Rs and As; keeping C and I is enough. The way project charter goals are written in the capstone article ([Capstone](/en/blog/capstone-applying-project-management-in-the-real-world/)) follows the same logic.
 
 ## 9. Conclusion and checklist
 

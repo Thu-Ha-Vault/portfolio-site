@@ -314,7 +314,7 @@ Lý do của từng dòng nối thẳng về các mục trước. Phase 3 là ph
 
 Phase 5 thì khác: cách làm đã rõ, và câu hỏi là người dùng có nhận giá trị không. Ở đây OKR có ích, với một KR cam kết (đủ người thử để kết luận được) và hai KR tham vọng theo HEART (Rodden et al., 2010). Tách loại KR theo cách của Google (Google, n.d.) giúp đọc kết quả đúng: KR1 trượt là vấn đề kế hoạch, KR2 đạt 0.6 là thông tin về sản phẩm.
 
-Success criteria "land" đo sau phát hành, khi không còn hạn chót nào để bám vào, nên phải ghi sẵn ai đo và bao lâu một lần. RACI đầy đủ với một người phát triển chỉ toàn R và A; giữ C và I là đủ. Cách viết mục tiêu trong project charter ở dự án tổng kết (Capstone) đi theo cùng logic này.
+Success criteria "land" đo sau phát hành, khi không còn hạn chót nào để bám vào, nên phải ghi sẵn ai đo và bao lâu một lần. RACI đầy đủ với một người phát triển chỉ toàn R và A; giữ C và I là đủ. Cách viết mục tiêu trong project charter ở dự án tổng kết ([Capstone](/blog/capstone-applying-project-management-in-the-real-world/)) đi theo cùng logic này.
 
 ## 9. Kết luận và checklist
 

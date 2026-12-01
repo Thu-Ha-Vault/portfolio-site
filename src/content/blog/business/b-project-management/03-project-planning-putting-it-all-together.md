@@ -165,7 +165,7 @@ Bài báo năm 2006 cho số liệu cụ thể của lần áp dụng đầu ti�
 
 Ví dụ áp dụng thực tế đầu tiên là tuyến Edinburgh Tram Line 2. Hồ sơ dự án ước chi phí gốc 255 triệu bảng, cộng 64 triệu bảng (25%) cho dự phòng và optimism bias. Áp mức uplift của Bộ Giao thông, đơn vị thẩm định tính tổng chi phí ở bách phân vị 80 là 400 triệu bảng và ở bách phân vị 50 là 357 triệu bảng, cao hơn đáng kể con số trong hồ sơ (Flyvbjerg, 2006). Phương pháp sau đó được dùng cho các dự án lớn hơn, kể cả Crossrail trị giá 15 tỷ bảng (Flyvbjerg, 2008).
 
-Ở quy mô nhỏ, nguyên lý vẫn vậy. Một nhóm phần mềm có lịch sử 30 tính năng đã làm có thể tính tỷ lệ "thời gian thực tế / ước lượng ban đầu" của từng tính năng, rồi dùng trung vị hoặc bách phân vị 80 của tỷ lệ đó để điều chỉnh ước lượng mới. Phần định lượng chi tiết hơn (ước lượng ba điểm, mô phỏng) nằm ở bài 06.
+Ở quy mô nhỏ, nguyên lý vẫn vậy. Một nhóm phần mềm có lịch sử 30 tính năng đã làm có thể tính tỷ lệ "thời gian thực tế / ước lượng ban đầu" của từng tính năng, rồi dùng trung vị hoặc bách phân vị 80 của tỷ lệ đó để điều chỉnh ước lượng mới. Phần định lượng chi tiết hơn (ước lượng ba điểm, mô phỏng) nằm ở [bài 06](/blog/capstone-applying-project-management-in-the-real-world/).
 
 ### 4.2. Unpacking: liệt kê việc con
 
@@ -206,7 +206,7 @@ Logic của reference class forecasting cho một cách khác: mức dự phòng
 
 ### 5.1. Nguồn gốc CPM
 
-Phương pháp đường găng (Critical Path Method, CPM) được Kelley và Walker (1959) trình bày tại hội nghị máy tính Eastern Joint IRE-AIEE-ACM tháng 12/1959; Kelley (1961) công bố cơ sở toán học hai năm sau. Cùng thời có PERT, kỹ thuật dùng ba điểm ước lượng cho mỗi việc; phần đó để cho bài 06.
+Phương pháp đường găng (Critical Path Method, CPM) được Kelley và Walker (1959) trình bày tại hội nghị máy tính Eastern Joint IRE-AIEE-ACM tháng 12/1959; Kelley (1961) công bố cơ sở toán học hai năm sau. Cùng thời có PERT, kỹ thuật dùng ba điểm ước lượng cho mỗi việc; phần đó để cho [bài 06](/blog/capstone-applying-project-management-in-the-real-world/).
 
 ### 5.2. Dữ liệu và cách tính
 
@@ -348,7 +348,7 @@ print("Tỷ lệ lần chạy H phải chờ quá 4 ngày:", round(sum(x > 4 for
 # Tỷ lệ lần chạy H phải chờ quá 4 ngày: 0.72
 ```
 
-Dù từng ước lượng "đúng trung bình", lịch tất định vẫn hứa 4 ngày, còn trung bình mô phỏng là khoảng 4,5 ngày và khoảng 72% số lần chạy H phải chờ lâu hơn 4 ngày. Thiên kiến hành vi ở mục 2 và độ lạc quan cấu trúc này **cộng dồn**. Phần định lượng đầy đủ (PERT, Monte Carlo cho cả mạng) nằm ở bài 06.
+Dù từng ước lượng "đúng trung bình", lịch tất định vẫn hứa 4 ngày, còn trung bình mô phỏng là khoảng 4,5 ngày và khoảng 72% số lần chạy H phải chờ lâu hơn 4 ngày. Thiên kiến hành vi ở mục 2 và độ lạc quan cấu trúc này **cộng dồn**. Phần định lượng đầy đủ (PERT, Monte Carlo cho cả mạng) nằm ở [bài 06](/blog/capstone-applying-project-management-in-the-real-world/).
 
 ### 5.5. Từ thời gian sang tiền: tổng ngân sách có thể che chênh lệch
 

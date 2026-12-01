@@ -50,7 +50,7 @@ description: >-
   Peta triển khai thí điểm máy tính bảng gọi món tại 2/5 nhà hàng của chuỗi
   Sauce & Spoon, và tự làm bộ tài liệu dự án (artifacts) qua từng giai đo
 ---
-> Course 6 của chứng chỉ Google Project Management: theo dõi project manager **Peta** triển khai thí điểm máy tính bảng gọi món tại 2/5 nhà hàng của chuỗi **Sauce & Spoon**, và tự làm bộ **tài liệu dự án (artifacts)** qua từng giai đoạn. Nội dung course nằm ở Course 6: Capstone.
+> Course 6 của chứng chỉ Google Project Management: theo dõi project manager **Peta** triển khai thí điểm máy tính bảng gọi món tại 2/5 nhà hàng của chuỗi **Sauce & Spoon**, và tự làm bộ **tài liệu dự án (artifacts)** qua từng giai đoạn. Nội dung course nằm ở [Course 6: Capstone](/blog/capstone-applying-project-management-in-the-real-world/).
 
 ## Mục tiêu & sản phẩm
 - **Có bắt buộc không**: các bài thực hành trong capstone không chấm điểm riêng (tự so với bài mẫu), nhưng quiz có chấm điểm của course hỏi trực tiếp về các tài liệu này, và chứng chỉ cần qua mọi bài có chấm điểm (≥ 80%). Bộ tài liệu cũng là portfolio quản lý dự án duy nhất của khoá, nên nên làm đầy đủ.

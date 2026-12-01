@@ -356,7 +356,7 @@ Bộ công cụ nhóm quen thuộc của PM trộn nhiều mức bằng chứng 
 
 Nếu chỉ làm một việc trong tuần tới, hãy mở lại biên bản retrospective gần nhất của nhóm. Có action item không? Mỗi việc có tên người chịu trách nhiệm không? Buổi sau có ai xem lại danh sách đó không? Retrospective, hiểu như debrief, là phần có số liệu định lượng tốt nhất trong bài, và cả ba điều kiện trên đều nằm trong tay PM.
 
-Các chủ đề khác của giai đoạn thực thi như quản lý chất lượng, DMAIC và PDCA có ở bài [Foundations of Project Management](/blog/foundations-of-project-management/); phần đóng dự án có ở bài Capstone.
+Các chủ đề khác của giai đoạn thực thi như quản lý chất lượng, DMAIC và PDCA có ở bài [Foundations of Project Management](/blog/foundations-of-project-management/); phần đóng dự án có ở bài [Capstone](/blog/capstone-applying-project-management-in-the-real-world/).
 
 ## Tài liệu tham khảo
 

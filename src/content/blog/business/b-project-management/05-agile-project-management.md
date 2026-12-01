@@ -195,7 +195,7 @@ Hai nghiên cứu khác thêm sắc thái; với hai nghiên cứu này, bài ch
 
 **"Planning Poker tránh anchoring."** Úp bài rồi lật cùng lúc là cơ chế hợp lý, nhưng không nghiên cứu nào ở trên đo anchoring trực tiếp. Điều đã được chứng minh hẹp hơn: đồng thuận nhóm tốt hơn gộp máy móc, không tốt hơn một chuyên gia, và với người ít kinh nghiệm, thảo luận có thể làm ước lượng lạc quan hơn.
 
-**"Story point chính xác hơn giờ."** Các nguồn của bài chưa có nghiên cứu nào so sánh trực tiếp hai cách này. Story point chủ yếu **đổi đơn vị**; muốn tính sai số vẫn phải quy về effort thực tế. Đối trọng là ước lượng ba điểm và PERT (xem bài 06 về three-point estimating). Giá trị chắc hơn của Planning Poker có lẽ nằm ở **thảo luận**: ước lượng chênh nhau buộc mọi người nói ra điều họ biết về độ phức tạp.
+**"Story point chính xác hơn giờ."** Các nguồn của bài chưa có nghiên cứu nào so sánh trực tiếp hai cách này. Story point chủ yếu **đổi đơn vị**; muốn tính sai số vẫn phải quy về effort thực tế. Đối trọng là ước lượng ba điểm và PERT (xem [bài 06 về three-point estimating](/blog/capstone-applying-project-management-in-the-real-world/)). Giá trị chắc hơn của Planning Poker có lẽ nằm ở **thảo luận**: ước lượng chênh nhau buộc mọi người nói ra điều họ biết về độ phức tạp.
 
 <div class="callout callout-note">
 <p class="callout-title">Hộp thống kê: vì sao nghiên cứu ước lượng hay dùng trung vị</p>
