@@ -432,7 +432,7 @@ Với dự án có cạnh tranh để được duyệt, thêm **thẩm định �
 
 Bài này là một tổng quan tường thuật (narrative review), không phải tổng quan hệ thống hay phân tích gộp. Phần lớn thí nghiệm planning fallacy làm trên sinh viên và việc cá nhân; dữ liệu vượt chi phí của Flyvbjerg là dự án hạ tầng giao thông. Bằng chứng về dự án nhóm có hợp đồng ở các nước đang phát triển, kể cả Việt Nam, còn thiếu.
 
-Kế hoạch trễ thường không phải vì người lập kém mà vì họ nhìn dự án từ bên trong. Lần tới khi bị hỏi "việc này mất bao lâu?", trước khi trả lời, hãy mở log của vài việc tương tự gần nhất và xem chúng thật sự mất bao lâu. Rồi dựng mạng công việc để biết float nằm ở đâu. Theo dõi các con số này trong pha thực thi là chủ đề của bài 04.
+Kế hoạch trễ thường không phải vì người lập kém mà vì họ nhìn dự án từ bên trong. Lần tới khi bị hỏi "việc này mất bao lâu?", trước khi trả lời, hãy mở log của vài việc tương tự gần nhất và xem chúng thật sự mất bao lâu. Rồi dựng mạng công việc để biết float nằm ở đâu. Theo dõi các con số này trong pha thực thi là chủ đề của [bài 04](/blog/project-execution-running-the-project/).
 
 ## Tài liệu tham khảo
 

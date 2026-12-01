@@ -59,7 +59,7 @@ Quy trình phân tích dữ liệu của chương trình Google Data Analytics g
 - **Share**: trình bày và diễn giải kết quả cho người ra quyết định.
 - **Act**: đưa kết quả vào hành động.
 
-Mô hình bắt đầu từ **stakeholder** và **business task**, tức câu hỏi thường được giao từ bên ngoài, và gộp một số chức năng vào pha khác: thiết kế việc tạo dữ liệu nằm trong Prepare, diễn giải nằm trong Share. Cách sáu pha ăn khớp với giai đoạn thực thi của một dự án nói chung được bàn ở Project Execution.
+Mô hình bắt đầu từ **stakeholder** và **business task**, tức câu hỏi thường được giao từ bên ngoài, và gộp một số chức năng vào pha khác: thiết kế việc tạo dữ liệu nằm trong Prepare, diễn giải nằm trong Share. Cách sáu pha ăn khớp với giai đoạn thực thi của một dự án nói chung được bàn ở [Project Execution](/blog/project-execution-running-the-project/).
 
 Giới doanh nghiệp còn những cách chia khác. EMC Education Services (2015) mô tả một **vòng đời phân tích dữ liệu (Data Analytics Lifecycle)** sáu pha: discovery, data preparation, model planning, model building, communicate results và operationalize, trong đó việc lập kế hoạch mô hình là một pha riêng.
 

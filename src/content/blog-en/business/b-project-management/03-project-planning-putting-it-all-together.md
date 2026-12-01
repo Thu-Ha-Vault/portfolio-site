@@ -434,7 +434,7 @@ For projects that compete for approval, add an **independent review** and accoun
 
 This article is a narrative review, not a systematic review or a meta-analysis. Most planning fallacy experiments were run with students on individual tasks; Flyvbjerg's cost overrun data come from transportation infrastructure. Evidence on contracted team projects in developing countries, including Vietnam, is still lacking.
 
-Plans usually run late not because the planner is bad but because they look at the project from the inside. The next time someone asks "how long will this take?", before you answer, open the logs for a few recent similar tasks and see how long they actually took. Then build the task network so you know where the float sits. Tracking these numbers during execution is the subject of article 04.
+Plans usually run late not because the planner is bad but because they look at the project from the inside. The next time someone asks "how long will this take?", before you answer, open the logs for a few recent similar tasks and see how long they actually took. Then build the task network so you know where the float sits. Tracking these numbers during execution is the subject of [article 04](/en/blog/project-execution-running-the-project/).
 
 ## References
 

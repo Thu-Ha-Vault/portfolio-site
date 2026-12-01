@@ -59,7 +59,7 @@ The data analysis process of the Google Data Analytics program has six phases (G
 - **Share**: present and interpret the results for decision-makers.
 - **Act**: put the results to work.
 
-The model starts from a **stakeholder** and a **business task**, that is, a question usually handed over from outside, and it folds several functions into other phases: designing how the data are generated sits inside Prepare, and interpretation sits inside Share. How the six phases fit into the execution stage of a project in general is discussed in Project Execution.
+The model starts from a **stakeholder** and a **business task**, that is, a question usually handed over from outside, and it folds several functions into other phases: designing how the data are generated sits inside Prepare, and interpretation sits inside Share. How the six phases fit into the execution stage of a project in general is discussed in [Project Execution](/en/blog/project-execution-running-the-project/).
 
 The business world divides the work in other ways too. EMC Education Services (2015) describes a six-phase **Data Analytics Lifecycle**: discovery, data preparation, model planning, model building, communicate results, and operationalize, in which planning the model is a phase of its own.
 

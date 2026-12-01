@@ -349,7 +349,7 @@ The most solid parts are "specific, measurable goals with feedback" and "success
 
 </div>
 
-Hard goals easily turn into impossible goals when estimates are optimistic; that is the subject of the next article, on planning ([Project Planning](/en/blog/project-planning-putting-it-all-together/)). And for a team to report an OKR at 0.3 without fear, it needs the kind of work environment discussed in the article on project execution (Project Execution). The question "what is success?" here picks up from the series opener's question, "why do projects fail?" ([Foundations of Project Management](/en/blog/foundations-of-project-management/)).
+Hard goals easily turn into impossible goals when estimates are optimistic; that is the subject of the next article, on planning ([Project Planning](/en/blog/project-planning-putting-it-all-together/)). And for a team to report an OKR at 0.3 without fear, it needs the kind of work environment discussed in the article on project execution ([Project Execution](/en/blog/project-execution-running-the-project/)). The question "what is success?" here picks up from the series opener's question, "why do projects fail?" ([Foundations of Project Management](/en/blog/foundations-of-project-management/)).
 
 ## Frequently asked questions
 

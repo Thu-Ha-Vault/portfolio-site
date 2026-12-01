@@ -140,7 +140,7 @@ A widely cited framework is that of Wang and Strong (1996), which builds data qu
 | *(missing)* sampling design | contextual | How were patients recruited, and who was excluded? |
 | *(missing)* metadata, license | representational, accessibility | Are protocols, units, versions, and reuse conditions given? |
 
-The last two rows are the two things ROCCC leaves out: "Original" does not tell you how the sample was selected, and "Cited" does not tell you what the data was measured with, which version it is, or under what conditions it can be reused. That is the job of metadata. Also, do not confuse "Current" (the data is up to date) with "currency" in data ethics principles, which refers to people being aware of financial transactions arising from their personal data (→ data ethics in project management).
+The last two rows are the two things ROCCC leaves out: "Original" does not tell you how the sample was selected, and "Cited" does not tell you what the data was measured with, which version it is, or under what conditions it can be reused. That is the job of metadata. Also, do not confuse "Current" (the data is up to date) with "currency" in data ethics principles, which refers to people being aware of financial transactions arising from their personal data (→ [data ethics in project management](/en/blog/project-execution-running-the-project/)).
 
 ## 3. Part 2: Metadata and the FAIR principles
 

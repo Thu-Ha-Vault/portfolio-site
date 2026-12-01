@@ -140,7 +140,7 @@ Khung được trích dẫn nhiều là của Wang và Strong (1996), xây dựn
 | *(thiếu)* thiết kế lấy mẫu | contextual | Bệnh nhân được tuyển thế nào, ai bị loại? |
 | *(thiếu)* metadata, giấy phép | representational, accessibility | Có giao thức, đơn vị, phiên bản, điều kiện dùng lại không? |
 
-Hai dòng cuối là hai điểm ROCCC bỏ sót: "Original" không cho biết mẫu được chọn ra sao, và "Cited" chưa cho biết dữ liệu đo bằng gì, phiên bản nào, dùng lại theo điều kiện gì. Đó là việc của metadata. Cũng đừng nhầm "Current" (dữ liệu còn cập nhật) với "currency" trong các bộ nguyên tắc đạo đức dữ liệu, chỉ việc người cho dữ liệu được biết về các giao dịch tài chính phát sinh từ dữ liệu cá nhân của họ (→ đạo đức dữ liệu trong quản lý dự án).
+Hai dòng cuối là hai điểm ROCCC bỏ sót: "Original" không cho biết mẫu được chọn ra sao, và "Cited" chưa cho biết dữ liệu đo bằng gì, phiên bản nào, dùng lại theo điều kiện gì. Đó là việc của metadata. Cũng đừng nhầm "Current" (dữ liệu còn cập nhật) với "currency" trong các bộ nguyên tắc đạo đức dữ liệu, chỉ việc người cho dữ liệu được biết về các giao dịch tài chính phát sinh từ dữ liệu cá nhân của họ (→ [đạo đức dữ liệu trong quản lý dự án](/blog/project-execution-running-the-project/)).
 
 ## 3. Phần 2: Metadata và nguyên tắc FAIR
 

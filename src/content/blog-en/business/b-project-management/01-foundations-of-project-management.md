@@ -342,7 +342,7 @@ This is a narrative review without a systematic search protocol. Some sources we
 
 The biggest gap is the lack of **objective, independent, probability-sampled** data on the success rates of ordinary projects, outside megaprojects. Until that kind of data exists, the honest answer to "what percentage of projects fail?" is that nobody knows for sure, and the answer depends on how failure is defined.
 
-Later articles in this series dig into each link in the chain: defining success and objectives in the article on [project initiation](/en/blog/project-initiation-starting-a-successful-project/), why projects run late in the article on [project planning](/en/blog/project-planning-putting-it-all-together/), teams and psychological safety in the article on project execution, and Agile versus Waterfall in [Is Agile more effective than Waterfall?](/en/blog/agile-project-management/).
+Later articles in this series dig into each link in the chain: defining success and objectives in the article on [project initiation](/en/blog/project-initiation-starting-a-successful-project/), why projects run late in the article on [project planning](/en/blog/project-planning-putting-it-all-together/), teams and psychological safety in the article on [project execution](/en/blog/project-execution-running-the-project/), and Agile versus Waterfall in [Is Agile more effective than Waterfall?](/en/blog/agile-project-management/).
 
 ## References
 
