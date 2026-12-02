@@ -415,7 +415,7 @@ Checklist cho shop nhỏ:
 7. Xem attribution như giả thuyết, không như kết luận.
 8. Kiểm tra trang chính thức của công cụ trước khi làm theo hướng dẫn cũ.
 
-Định nghĩa ROAS, iROAS và LTV ở mục 6 áp dụng được cho [ghi chú về bán hàng thương mại điện tử](/blog/make-the-sale-build-launch-and-manage-e-commerce-stores/) và ghi chú về khách hàng trung thành.
+Định nghĩa ROAS, iROAS và LTV ở mục 6 áp dụng được cho [ghi chú về bán hàng thương mại điện tử](/blog/make-the-sale-build-launch-and-manage-e-commerce-stores/) và [ghi chú về khách hàng trung thành](/blog/satisfaction-guaranteed-develop-customer-loyalty-online/).
 
 ## Câu hỏi thường gặp
 

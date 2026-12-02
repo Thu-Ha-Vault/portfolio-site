@@ -416,7 +416,7 @@ A checklist for a small store:
 7. Treat attribution as a hypothesis, not a conclusion.
 8. Check the tool's official page before following an old tutorial.
 
-The definitions of ROAS, iROAS, and LTV in section 6 also apply to [the notes on e-commerce sales](/en/blog/make-the-sale-build-launch-and-manage-e-commerce-stores/) and the notes on customer loyalty.
+The definitions of ROAS, iROAS, and LTV in section 6 also apply to [the notes on e-commerce sales](/en/blog/make-the-sale-build-launch-and-manage-e-commerce-stores/) and [the notes on customer loyalty](/en/blog/satisfaction-guaranteed-develop-customer-loyalty-online/).
 
 ## Frequently asked questions
 

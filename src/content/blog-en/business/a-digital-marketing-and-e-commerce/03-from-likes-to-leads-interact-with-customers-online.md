@@ -296,7 +296,7 @@ print(f"Promoters {promoters:.0%}, detractors {detractors:.0%}, NPS = {nps}")
 # Promoters 42%, detractors 25%, NPS = 17
 ```
 
-NPS measures willingness to recommend, which is close to loyalty. Keiningham et al. (2007) used longitudinal data from 21 companies with more than 15,500 interviews and could not replicate the claim that NPS beats other metrics at predicting revenue growth. A deeper look belongs in the article on loyalty.
+NPS measures willingness to recommend, which is close to loyalty. Keiningham et al. (2007) used longitudinal data from 21 companies with more than 15,500 interviews and could not replicate the claim that NPS beats other metrics at predicting revenue growth. A deeper look belongs in the [article on loyalty](/en/blog/satisfaction-guaranteed-develop-customer-loyalty-online/).
 
 ### 8.4. Social testing
 

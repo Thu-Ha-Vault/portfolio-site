@@ -295,7 +295,7 @@ print(f"Promoter {promoters:.0%}, detractor {detractors:.0%}, NPS = {nps}")
 # Promoter 42%, detractor 25%, NPS = 17
 ```
 
-NPS đo ý định giới thiệu, gần với loyalty. Keiningham et al. (2007) dùng dữ liệu dọc của 21 công ty với hơn 15.500 cuộc phỏng vấn và không tái lập được tuyên bố NPS vượt trội các chỉ số khác trong dự báo tăng trưởng doanh thu. Phân tích sâu hơn thuộc về bài về loyalty.
+NPS đo ý định giới thiệu, gần với loyalty. Keiningham et al. (2007) dùng dữ liệu dọc của 21 công ty với hơn 15.500 cuộc phỏng vấn và không tái lập được tuyên bố NPS vượt trội các chỉ số khác trong dự báo tăng trưởng doanh thu. Phân tích sâu hơn thuộc về [bài về loyalty](/blog/satisfaction-guaranteed-develop-customer-loyalty-online/).
 
 ### 8.4. Social testing
 

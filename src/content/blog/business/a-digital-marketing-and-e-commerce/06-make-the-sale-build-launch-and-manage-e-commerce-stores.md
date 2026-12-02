@@ -362,7 +362,7 @@ Sáu việc dưới đây xếp theo chi phí tăng dần; bằng chứng cho m�
 
 Các kết luận trong bài không chắc như nhau. Chắc nhất là phần checkout: khảo sát ngành và nghiên cứu học thuật cùng chỉ về phí phát sinh, bất tiện và rủi ro. Review và remarketing có tác dụng, nhưng nhỏ hơn và kén bối cảnh hơn lời quảng cáo, và báo cáo remarketing của nền tảng không phải bằng chứng nhân quả. Với ngân sách, việc nên làm ngay là tính ROAS hoà vốn từ biên gộp của từng nhóm hàng, rồi chỉ tăng ngân sách khi ROAS biên của bậc tiếp theo còn vượt ngưỡng đó.
 
-Bài về giữ chân khách hàng mở rộng phép tính ở mục 5: khi tính giá trị trọn đời của khách (customer lifetime value), ngưỡng ROAS hoà vốn của lần mua đầu có thể thấp hơn 1 ÷ biên gộp, với điều kiện khách thật sự quay lại.
+Bài về [giữ chân khách hàng](/blog/satisfaction-guaranteed-develop-customer-loyalty-online/) mở rộng phép tính ở mục 5: khi tính giá trị trọn đời của khách (customer lifetime value), ngưỡng ROAS hoà vốn của lần mua đầu có thể thấp hơn 1 ÷ biên gộp, với điều kiện khách thật sự quay lại.
 
 ## Câu hỏi thường gặp
 

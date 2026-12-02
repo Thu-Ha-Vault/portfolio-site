@@ -363,7 +363,7 @@ The six steps below are ordered by rising cost; the evidence behind each one als
 
 The findings in this article are not equally solid. The checkout evidence is the strongest: industry surveys and academic research both point to extra costs, inconvenience, and risk. Reviews and remarketing work, but their effects are smaller and more context-dependent than the marketing around them suggests, and a platform's remarketing report is not causal evidence. On budgets, the first thing to do is compute break-even ROAS from the gross margin of each product group, then raise the budget only while the marginal ROAS of the next step stays above that line.
 
-The article on customer retention extends the math in section 5: once you account for customer lifetime value, the break-even ROAS for a first purchase can be lower than 1 ÷ gross margin, provided customers really do come back.
+The article on [customer retention](/en/blog/satisfaction-guaranteed-develop-customer-loyalty-online/) extends the math in section 5: once you account for customer lifetime value, the break-even ROAS for a first purchase can be lower than 1 ÷ gross margin, provided customers really do come back.
 
 ## FAQ
 
