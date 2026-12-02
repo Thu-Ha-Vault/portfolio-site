@@ -308,7 +308,7 @@ Tài liệu về search marketing hay lặp lại vài con số mà ít ai truy 
 
 *Bảng 4. Nguồn và phạm vi của năm con số về search marketing.*
 
-Với tốc độ trang, "tới 7%" và "tới khoảng 22%" là mức tối đa trong một tương quan quan sát, không phải mức trung bình (Taylor, 2017) (xem thêm bài về cửa hàng e-commerce). StatCounter đo lượt xem trang trên các site cài mã của họ, nên thị phần có thể khác với nguồn đo bằng số truy vấn.
+Với tốc độ trang, "tới 7%" và "tới khoảng 22%" là mức tối đa trong một tương quan quan sát, không phải mức trung bình (Taylor, 2017) (xem thêm bài về [cửa hàng e-commerce](/blog/make-the-sale-build-launch-and-manage-e-commerce-stores/)). StatCounter đo lượt xem trang trên các site cài mã của họ, nên thị phần có thể khác với nguồn đo bằng số truy vấn.
 
 Khi tính tác động của conversion rate lên doanh thu, phần trăm thay đổi luôn tính trên mốc xuất phát. Với 1.000 lượt truy cập và giá trị đơn 500.000 đồng, conversion 2% cho 20 đơn (10 triệu đồng), 3% cho 30 đơn (15 triệu đồng). Từ 2% lên 3%, doanh thu tăng 50% nếu traffic và giá trị đơn không đổi. Đi ngược từ 15 xuống 10 triệu là giảm một phần ba.
 

@@ -337,7 +337,7 @@ The table below uses a hypothetical revenue curve with diminishing returns, R = 
 | $30,000 | $129,700 | $99,700 | $21,880 |
 | $40,000 | $139,577 | $99,577 | $15,831 |
 
-If you call "revenue − ad spend" profit, the best spend level is about $34,500. Subtract the cost of goods at a 40% margin and the best spend level is only about $20,800. Forget the cost of goods and you'll spend nearly one and a half times the optimum. Diminishing-returns tables in the notes on e-commerce sales should be read the same way.
+If you call "revenue − ad spend" profit, the best spend level is about $34,500. Subtract the cost of goods at a 40% margin and the best spend level is only about $20,800. Forget the cost of goods and you'll spend nearly one and a half times the optimum. Diminishing-returns tables in [the notes on e-commerce sales](/en/blog/make-the-sale-build-launch-and-manage-e-commerce-stores/) should be read the same way.
 
 <div class="callout callout-warning">
 <p class="callout-title">Common ROAS and ROI mistakes</p>
@@ -416,7 +416,7 @@ A checklist for a small store:
 7. Treat attribution as a hypothesis, not a conclusion.
 8. Check the tool's official page before following an old tutorial.
 
-The definitions of ROAS, iROAS, and LTV in section 6 also apply to the notes on e-commerce sales and the notes on customer loyalty.
+The definitions of ROAS, iROAS, and LTV in section 6 also apply to [the notes on e-commerce sales](/en/blog/make-the-sale-build-launch-and-manage-e-commerce-stores/) and the notes on customer loyalty.
 
 ## Frequently asked questions
 

@@ -309,7 +309,7 @@ Writing about search marketing tends to repeat a handful of numbers that few peo
 
 *Table 4. Sources and scope of five search marketing numbers.*
 
-On page speed, "up to 7%" and "up to about 22%" are maximums in an observed correlation, not averages (Taylor, 2017) (see also the article on e-commerce stores). StatCounter measures page views on sites that run its tracking code, so its market shares can differ from sources that count queries.
+On page speed, "up to 7%" and "up to about 22%" are maximums in an observed correlation, not averages (Taylor, 2017) (see also the article on [e-commerce stores](/en/blog/make-the-sale-build-launch-and-manage-e-commerce-stores/)). StatCounter measures page views on sites that run its tracking code, so its market shares can differ from sources that count queries.
 
 When working out how conversion rate affects revenue, percentage change is always calculated from the starting point. With 1,000 visits and an order value of 500,000 VND (Vietnamese dong), a 2% conversion rate gives 20 orders (10 million VND) and 3% gives 30 orders (15 million VND). Going from 2% to 3% raises revenue by 50%, assuming traffic and order value stay the same. Going back from 15 to 10 million is a one-third drop.
 

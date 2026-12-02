@@ -358,7 +358,7 @@ Li and Kannan (2014) built an individual-level attribution model and tested it i
 | Lookalike audiences | No peer-reviewed study found | Level F, test it yourself |
 | "Best format by objective" charts | No source yet | Level F |
 
-Technically, retargeting relies on a pixel (a snippet of code that records website visitors) or a customer list (emails or phone numbers hashed before upload). Both involve personal data, so you need to follow the privacy rules wherever you sell. On pricing, CPC (cost per click) is the price per click, CPM (cost per mille) is the price per thousand impressions, and CPA (cost per acquisition, also called cost per action) is the price per target action, usually a purchase or sign-up. Dynamic remarketing in e-commerce is covered further in the article on selling online.
+Technically, retargeting relies on a pixel (a snippet of code that records website visitors) or a customer list (emails or phone numbers hashed before upload). Both involve personal data, so you need to follow the privacy rules wherever you sell. On pricing, CPC (cost per click) is the price per click, CPM (cost per mille) is the price per thousand impressions, and CPA (cost per acquisition, also called cost per action) is the price per target action, usually a purchase or sign-up. Dynamic remarketing in e-commerce is covered further in the [article on selling online](/en/blog/make-the-sale-build-launch-and-manage-e-commerce-stores/).
 
 ## 10. The numbers everyone quotes: where they come from and their limits
 

@@ -114,7 +114,7 @@ Kết quả này có vẻ trái với Sahni et al. (2018). Một số khác bi�
 
 Ansari và Mela (2003) xây dựng mô hình thống kê và thuật toán tối ưu để chọn nội dung email cho từng người, ước lượng trên dữ liệu clickstream của một website thuộc nhóm 10 trang có lưu lượng lớn nhất. Mô hình dự báo cách chọn nội dung này có thể tăng số click-through kỳ vọng 62%. Đây là dự báo từ mô hình, chưa phải kết quả thử nghiệm ngẫu nhiên.
 
-Goic et al. (2021) cung cấp bằng chứng thử nghiệm cho triggered email. Tại một nhà bán lẻ đa kênh, khoảng một nửa số khách đã xem sản phẩm mà không mua được nhận email nhắc (browse abandonment), nửa còn lại không. Email làm tăng doanh thu kênh online, đặc biệt ở đúng ngành hàng được nhắc; nhắc dựa trên lịch sử duyệt dài hơn đi kèm tỉ lệ chuyển đổi cao hơn. Loại email này liên quan trực tiếp đến cart abandonment trong vận hành cửa hàng thương mại điện tử.
+Goic et al. (2021) cung cấp bằng chứng thử nghiệm cho triggered email. Tại một nhà bán lẻ đa kênh, khoảng một nửa số khách đã xem sản phẩm mà không mua được nhận email nhắc (browse abandonment), nửa còn lại không. Email làm tăng doanh thu kênh online, đặc biệt ở đúng ngành hàng được nhắc; nhắc dựa trên lịch sử duyệt dài hơn đi kèm tỉ lệ chuyển đổi cao hơn. Loại email này liên quan trực tiếp đến cart abandonment trong [vận hành cửa hàng thương mại điện tử](/blog/make-the-sale-build-launch-and-manage-e-commerce-stores/).
 
 ### 3.4. Những con số cá nhân hoá hay được trích lại
 

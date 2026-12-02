@@ -115,7 +115,7 @@ This finding seems to contradict Sahni et al. (2018). Several differences might 
 
 Ansari and Mela (2003) built a statistical model and an optimization algorithm to choose email content for each person, estimated on clickstream data from a website ranked among the top 10 by traffic. The model predicted that this content selection could raise expected click-throughs by 62%. That is a model forecast, not the result of a randomized experiment.
 
-Goic et al. (2021) provide experimental evidence for triggered email. At a multichannel retailer, about half of the customers who viewed a product without buying received a reminder email (browse abandonment), and the other half did not. The email raised online revenue, especially in the product category it mentioned, and reminders based on a longer browsing history went with higher conversion rates. This type of email ties directly to cart abandonment in running an e-commerce store.
+Goic et al. (2021) provide experimental evidence for triggered email. At a multichannel retailer, about half of the customers who viewed a product without buying received a reminder email (browse abandonment), and the other half did not. The email raised online revenue, especially in the product category it mentioned, and reminders based on a longer browsing history went with higher conversion rates. This type of email ties directly to cart abandonment in [running an e-commerce store](/en/blog/make-the-sale-build-launch-and-manage-e-commerce-stores/).
 
 ### 3.4. Personalization figures that keep getting repeated
 

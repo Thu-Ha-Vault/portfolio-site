@@ -357,7 +357,7 @@ Li và Kannan (2014) xây dựng mô hình attribution ở cấp cá nhân và k
 | Lookalike audience | Chưa tìm được nghiên cứu bình duyệt | Mức F, tự test |
 | Bảng "định dạng tốt nhất theo mục tiêu" | Chưa có nguồn | Mức F |
 
-Về kỹ thuật, retargeting dựa trên pixel (đoạn code ghi nhận người ghé website) hoặc danh sách khách hàng (email, số điện thoại được mã hoá bằng hàm băm trước khi tải lên). Cả hai đều dùng dữ liệu cá nhân, nên cần tuân thủ quy định quyền riêng tư nơi bạn bán hàng. Về giá, CPC (cost per click) là giá mỗi lượt click, CPM (cost per mille) là giá mỗi nghìn lượt hiển thị, CPA (cost per acquisition, còn gọi cost per action) là giá mỗi hành động mục tiêu, thường là một lượt mua hoặc đăng ký. Dynamic remarketing trong thương mại điện tử được bàn thêm ở bài về bán hàng online.
+Về kỹ thuật, retargeting dựa trên pixel (đoạn code ghi nhận người ghé website) hoặc danh sách khách hàng (email, số điện thoại được mã hoá bằng hàm băm trước khi tải lên). Cả hai đều dùng dữ liệu cá nhân, nên cần tuân thủ quy định quyền riêng tư nơi bạn bán hàng. Về giá, CPC (cost per click) là giá mỗi lượt click, CPM (cost per mille) là giá mỗi nghìn lượt hiển thị, CPA (cost per acquisition, còn gọi cost per action) là giá mỗi hành động mục tiêu, thường là một lượt mua hoặc đăng ký. Dynamic remarketing trong thương mại điện tử được bàn thêm ở [bài về bán hàng online](/blog/make-the-sale-build-launch-and-manage-e-commerce-stores/).
 
 ## 10. Những con số hay được nhắc: nguồn gốc và giới hạn
 

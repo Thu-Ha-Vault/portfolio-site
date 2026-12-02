@@ -336,7 +336,7 @@ Bảng sau dùng một đường doanh thu giả định có lợi suất giảm
 | $30.000 | $129.700 | $99.700 | $21.880 |
 | $40.000 | $139.577 | $99.577 | $15.831 |
 
-Nếu gọi "doanh thu − chi phí quảng cáo" là lợi nhuận, mức chi tốt nhất khoảng $34.500. Trừ cả giá vốn với biên 40%, mức chi tốt nhất chỉ khoảng $20.800. Quên giá vốn, bạn sẽ chi gần gấp rưỡi mức tối ưu. Các bảng lợi suất giảm dần trong ghi chú về bán hàng thương mại điện tử cũng nên đọc theo cách này.
+Nếu gọi "doanh thu − chi phí quảng cáo" là lợi nhuận, mức chi tốt nhất khoảng $34.500. Trừ cả giá vốn với biên 40%, mức chi tốt nhất chỉ khoảng $20.800. Quên giá vốn, bạn sẽ chi gần gấp rưỡi mức tối ưu. Các bảng lợi suất giảm dần trong [ghi chú về bán hàng thương mại điện tử](/blog/make-the-sale-build-launch-and-manage-e-commerce-stores/) cũng nên đọc theo cách này.
 
 <div class="callout callout-warning">
 <p class="callout-title">Lỗi hay gặp với ROAS và ROI</p>
@@ -415,7 +415,7 @@ Checklist cho shop nhỏ:
 7. Xem attribution như giả thuyết, không như kết luận.
 8. Kiểm tra trang chính thức của công cụ trước khi làm theo hướng dẫn cũ.
 
-Định nghĩa ROAS, iROAS và LTV ở mục 6 áp dụng được cho ghi chú về bán hàng thương mại điện tử và ghi chú về khách hàng trung thành.
+Định nghĩa ROAS, iROAS và LTV ở mục 6 áp dụng được cho [ghi chú về bán hàng thương mại điện tử](/blog/make-the-sale-build-launch-and-manage-e-commerce-stores/) và ghi chú về khách hàng trung thành.
 
 ## Câu hỏi thường gặp
 
