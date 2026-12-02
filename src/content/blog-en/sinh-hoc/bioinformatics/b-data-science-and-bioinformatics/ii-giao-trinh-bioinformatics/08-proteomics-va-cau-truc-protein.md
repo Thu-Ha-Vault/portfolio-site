@@ -481,7 +481,7 @@ Pappin, D. J. C., Hojrup, P., & Bleasby, A. J. (1993). Rapid identification of p
 
 Perez-Riverol, Y., Bai, J., Bandla, C., García-Seisdedos, D., et al. (2022). The PRIDE database resources in 2022: A hub for mass spectrometry-based proteomics evidences. *Nucleic Acids Research, 50*(D1), D543–D552. https://doi.org/10.1093/nar/gkab1038
 
-Perkins, D. N., Pappin, D. J. C., Creasy, D. M., & Cottrell, J. S. (1999). Probability-based protein identification by searching sequence databases using mass spectrometry data. *Electrophoresis, 20*(18), 3551–3567. https://doi.org/10.1002/(SICI)1522-2683(19991201)20:18<3551::AID-ELPS3551>3.0.CO;2-2
+Perkins, D. N., Pappin, D. J. C., Creasy, D. M., & Cottrell, J. S. (1999). Probability-based protein identification by searching sequence databases using mass spectrometry data. *Electrophoresis, 20*(18), 3551–3567. [https://doi.org/10.1002/(SICI)1522-2683(19991201)20:18\<3551::AID-ELPS3551\>3.0.CO;2-2](https://doi.org/10.1002/(SICI)1522-2683(19991201)20:18%3C3551::AID-ELPS3551%3E3.0.CO;2-2)
 
 PRIDE Archive. (2014). *PXD000279: MaxLFQ label-free quantification algorithm benchmark datasets*. EMBL-EBI. https://www.ebi.ac.uk/pride/archive/projects/PXD000279
 
