@@ -16,7 +16,7 @@ vaultPath: >-
   protein.md
 url: /blog/proteomics-va-cau-truc-protein/
 topic: biology
-updated: '2026-11-27'
+updated: '2026-12-02'
 date: '2026-11-27'
 status: draft
 order: 8
@@ -44,7 +44,7 @@ Proteomics khối phổ (mass spectrometry-based proteomics) và dự đoán c�
 
 Proteomics là việc đo hàng loạt protein trong một mẫu: có những protein nào, bao nhiêu, mang biến đổi gì và tương tác với ai. Khối phổ đã thành công cụ chính để khám phá cấu trúc và chức năng của proteome (Aebersold & Mann, 2016). Bài này chỉ bàn hướng **bottom-up**. Protein bị cắt thành peptide, peptide được đo trong máy khối phổ, rồi phần mềm suy ngược ra protein. Top-down, cross-linking MS, HDX-MS và proteomics đơn bào nằm ngoài phạm vi.
 
-Protein là sản phẩm cuối của dòng thông tin di truyền và trực tiếp làm phần lớn việc của tế bào (thành phần hoá học của tế bào). [Bài 7](/blog/transcriptomics-rna-seq-va-single-cell/) dừng ở mức RNA, nhưng lượng mRNA không cho biết protein có bị cắt, bị phosphoryl hoá hay bị phân huỷ nhanh hay không.
+Protein là sản phẩm cuối của dòng thông tin di truyền và trực tiếp làm phần lớn việc của tế bào ([thành phần hoá học của tế bào](/blog/thanh-phan-hoa-hoc-cua-te-bao/)). [Bài 7](/blog/transcriptomics-rna-seq-va-single-cell/) dừng ở mức RNA, nhưng lượng mRNA không cho biết protein có bị cắt, bị phosphoryl hoá hay bị phân huỷ nhanh hay không.
 
 Định danh là so dữ liệu đo với hàng trăm nghìn protein trong cơ sở dữ liệu, nên luôn có trùng khớp ngẫu nhiên. Các con số tin cậy ra đời để định lượng xác suất đó (Perkins et al., 1999; Elias & Gygi, 2007). Ở phía cấu trúc, AlphaFold đạt độ chính xác cạnh tranh với cấu trúc thực nghiệm trong đa số mục tiêu của CASP14 (Jumper et al., 2021), và mỗi mô hình cũng đi kèm chỉ số tin cậy riêng.
 

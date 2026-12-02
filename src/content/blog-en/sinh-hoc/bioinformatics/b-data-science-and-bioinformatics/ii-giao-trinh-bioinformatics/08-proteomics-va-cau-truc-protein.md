@@ -16,7 +16,7 @@ vaultPath: >-
   protein (EN).md
 url: /en/blog/proteomics-va-cau-truc-protein/
 topic: biology
-updated: '2026-11-27'
+updated: '2026-12-02'
 date: '2026-11-27'
 status: draft
 order: 8
@@ -45,7 +45,7 @@ Mass spectrometry-based proteomics and AlphaFold structure prediction attach six
 
 Proteomics measures proteins in bulk: which proteins a sample contains, how much of each, what modifications they carry, and what they interact with. Mass spectrometry has become the main tool for exploring the structure and function of the proteome (Aebersold & Mann, 2016). This article covers only the **bottom-up** approach. Proteins are cut into peptides, the peptides are measured in a mass spectrometer, and software works backward to the proteins. Top-down, cross-linking MS, HDX-MS, and single-cell proteomics are out of scope.
 
-Proteins are the end product of the flow of genetic information and do most of the cell's work directly (the chemical composition of the cell). [Article 7](/en/blog/transcriptomics-rna-seq-va-single-cell/) stopped at RNA, but mRNA levels cannot tell you whether a protein has been cleaved, phosphorylated, or rapidly degraded.
+Proteins are the end product of the flow of genetic information and do most of the cell's work directly ([the chemical composition of the cell](/en/blog/thanh-phan-hoa-hoc-cua-te-bao/)). [Article 7](/en/blog/transcriptomics-rna-seq-va-single-cell/) stopped at RNA, but mRNA levels cannot tell you whether a protein has been cleaved, phosphorylated, or rapidly degraded.
 
 Identification means comparing measured data with hundreds of thousands of proteins in a database, so random matches are always possible. Confidence numbers exist to quantify that probability (Perkins et al., 1999; Elias & Gygi, 2007). On the structure side, AlphaFold reached accuracy competitive with experimental structures for most CASP14 targets (Jumper et al., 2021), and every model it produces comes with confidence metrics of its own.
 
