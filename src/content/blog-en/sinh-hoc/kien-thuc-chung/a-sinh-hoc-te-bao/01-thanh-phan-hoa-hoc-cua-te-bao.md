@@ -104,7 +104,7 @@ Three properties follow (Campbell et al., n.d.): a **high specific heat**, becau
 
 Inside the cell, **free water** serves as solvent and reaction medium; **bound water** is the oriented layer around polar and charged groups on macromolecule surfaces, and it is less mobile. Ball (2008) argues that water takes an active part in molecular structure, dynamics, and recognition, rather than being a passive medium.
 
-Besides water, cells contain mineral ions such as Na⁺, K⁺, Ca²⁺, Mg²⁺, and Cl⁻, and dissolved gases such as O₂ and CO₂; the role of ions in transport is covered in the article on cell membranes.
+Besides water, cells contain mineral ions such as Na⁺, K⁺, Ca²⁺, Mg²⁺, and Cl⁻, and dissolved gases such as O₂ and CO₂; the role of ions in transport is covered in the [article on cell membranes](/en/blog/mang-te-bao-va-trao-doi-chat-qua-mang/).
 
 ## 3. Carbohydrates: α or β decides storage or structure
 
@@ -130,7 +130,7 @@ Lipids are a diverse group of substances that are hydrophobic or poorly soluble 
 
 A phospholipid is **amphipathic**: it has two hydrophobic fatty acid tails and a hydrophilic phosphate-containing head. In water, phospholipids self-assemble into micelles, liposomes, or bilayer membranes, with hydrophilic heads facing water and hydrophobic tails tucked inside (Hoàng Trọng Phán, 2012). The main driving force is the **hydrophobic effect**, not a "hydrophobic bond" between tails (Tanford, 1978). Once the tails sit side by side, van der Waals interactions between them tighten the bilayer.
 
-There is **no covalent bond at all** between phospholipid molecules in a membrane. The membrane is held together by weak interactions and the hydrophobic effect, so lipids and proteins can move sideways. This is the basis of the fluid mosaic model of Singer and Nicolson (1972), covered in article 02 of the series. Saturated tails are straight and pack closely; unsaturated tails have kinking cis double bonds, pack loosely, and make the membrane more fluid (Campbell et al., n.d.).
+There is **no covalent bond at all** between phospholipid molecules in a membrane. The membrane is held together by weak interactions and the hydrophobic effect, so lipids and proteins can move sideways. This is the basis of the fluid mosaic model of Singer and Nicolson (1972), covered in [article 02 of the series](/en/blog/mang-te-bao-va-trao-doi-chat-qua-mang/). Saturated tails are straight and pack closely; unsaturated tails have kinking cis double bonds, pack loosely, and make the membrane more fluid (Campbell et al., n.d.).
 
 ## 5. Proteins: sequence determines shape
 
@@ -266,7 +266,7 @@ Numbers in this topic are often remembered without the conditions attached to th
 
 Covalent bonds keep sequence; weak interactions turn sequence into shape. When you meet a new macromolecule, you can ask two questions in order: which covalent bond links its monomers and what can cut it; then which weak interactions hold its shape and which conditions can break them.
 
-The next article in the series, on cell membranes and membrane transport, looks at the membrane as a dynamic structure built from weak interactions.
+The next article in the series, on [cell membranes and membrane transport](/en/blog/mang-te-bao-va-trao-doi-chat-qua-mang/), looks at the membrane as a dynamic structure built from weak interactions.
 
 ## Frequently asked questions
 

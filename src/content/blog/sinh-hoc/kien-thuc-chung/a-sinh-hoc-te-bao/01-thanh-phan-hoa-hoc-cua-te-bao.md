@@ -102,7 +102,7 @@ Từ đó có ba đặc tính (Campbell et al., n.d.): **nhiệt dung riêng cao
 
 Trong tế bào, **nước tự do** làm dung môi và môi trường phản ứng; **nước liên kết** là lớp nước định hướng quanh nhóm phân cực, tích điện trên bề mặt đại phân tử, kém linh động hơn. Ball (2008) lập luận rằng nước tham gia tích cực vào cấu trúc, động lực học và sự nhận biết giữa các phân tử, không chỉ là môi trường thụ động.
 
-Ngoài nước, tế bào còn chứa ion khoáng như Na⁺, K⁺, Ca²⁺, Mg²⁺, Cl⁻ và khí hoà tan O₂, CO₂; vai trò của ion trong vận chuyển được trình bày ở bài về màng tế bào.
+Ngoài nước, tế bào còn chứa ion khoáng như Na⁺, K⁺, Ca²⁺, Mg²⁺, Cl⁻ và khí hoà tan O₂, CO₂; vai trò của ion trong vận chuyển được trình bày ở [bài về màng tế bào](/blog/mang-te-bao-va-trao-doi-chat-qua-mang/).
 
 ## 3. Carbohydrate: α hay β quyết định dự trữ hay xây dựng
 
@@ -128,7 +128,7 @@ Lipid là nhóm chất đa dạng, kị nước hoặc ít tan trong nước, v�
 
 Phospholipid là phân tử **lưỡng cực (amphipathic)**: hai đuôi acid béo kị nước, một đầu chứa phosphate ưa nước. Trong nước, phospholipid tự xếp thành micelle, liposome hoặc màng hai lớp, đầu ưa nước hướng ra nước, đuôi kị nước giấu vào trong (Hoàng Trọng Phán, 2012). Động lực chính là **hiệu ứng kị nước**, không phải một "liên kết kị nước" giữa các đuôi (Tanford, 1978). Khi các đuôi đã nằm sát nhau, tương tác Van der Waals giữa chúng làm lớp kép chặt hơn.
 
-Giữa các phân tử phospholipid trong màng **không có liên kết cộng hoá trị nào**. Màng được giữ bằng tương tác yếu và hiệu ứng kị nước, nên lipid và protein di chuyển ngang được. Đây là nền tảng của mô hình khảm động (fluid mosaic model) của Singer và Nicolson (1972), sẽ trình bày ở bài 02 của series. Đuôi no thẳng, xếp sát; đuôi không no có liên kết đôi cis gấp khúc, xếp không khít, làm màng lỏng hơn (Campbell et al., n.d.).
+Giữa các phân tử phospholipid trong màng **không có liên kết cộng hoá trị nào**. Màng được giữ bằng tương tác yếu và hiệu ứng kị nước, nên lipid và protein di chuyển ngang được. Đây là nền tảng của mô hình khảm động (fluid mosaic model) của Singer và Nicolson (1972), sẽ trình bày ở [bài 02 của series](/blog/mang-te-bao-va-trao-doi-chat-qua-mang/). Đuôi no thẳng, xếp sát; đuôi không no có liên kết đôi cis gấp khúc, xếp không khít, làm màng lỏng hơn (Campbell et al., n.d.).
 
 ## 5. Protein: trình tự quyết định hình dạng
 
@@ -264,7 +264,7 @@ Các con số trong chủ đề này hay bị nhớ thiếu điều kiện đi k
 
 Liên kết cộng hoá trị giữ trình tự, tương tác yếu biến trình tự thành hình dạng. Khi gặp một đại phân tử mới, bạn có thể hỏi hai câu theo thứ tự: đơn phân nối bằng liên kết cộng hoá trị nào và cái gì cắt được nó; rồi tương tác yếu nào giữ hình dạng và điều kiện nào phá được chúng.
 
-Bài tiếp theo của series, màng tế bào và trao đổi chất qua màng, xem màng như một cấu trúc động dựng từ tương tác yếu.
+Bài tiếp theo của series, [màng tế bào và trao đổi chất qua màng](/blog/mang-te-bao-va-trao-doi-chat-qua-mang/), xem màng như một cấu trúc động dựng từ tương tác yếu.
 
 ## Câu hỏi thường gặp
 
