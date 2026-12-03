@@ -31,7 +31,7 @@ isIndex: true
 - [03 - Tế bào chất, bào quan và nhân tế bào](/blog/te-bao-chat-bao-quan-va-nhan-te-bao/)
 
 ### Cơ chế di truyền và biến dị
-- 04 - Nhân đôi DNA, phiên mã và dịch mã
+- [04 - Nhân đôi DNA, phiên mã và dịch mã](/blog/nhan-doi-dna-phien-ma-va-dich-ma/)
 - 05 - Điều hoà hoạt động gen
 - 06 - Đột biến gen
 - 07 - Đột biến nhiễm sắc thể

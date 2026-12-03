@@ -45,7 +45,7 @@ This article follows the order in which those decisions come up in a real projec
 
 ## 1. What RNA-seq is: one question, two resolutions
 
-RNA-seq (RNA sequencing) measures how much RNA each gene produces in a sample. RNA is converted to cDNA, tens of millions of short fragments are sequenced, and the fragments are counted by gene. RNA levels reflect transcription, the first layer of the flow of information from DNA to protein (see transcription and translation).
+RNA-seq (RNA sequencing) measures how much RNA each gene produces in a sample. RNA is converted to cDNA, tens of millions of short fragments are sequenced, and the fragments are counted by gene. RNA levels reflect transcription, the first layer of the flow of information from DNA to protein (see [transcription and translation](/en/blog/nhan-doi-dna-phien-ma-va-dich-ma/)).
 
 **Bulk RNA-seq** grinds up a whole tissue sample and measures the average expression of millions of cells. **Single-cell RNA-seq** (scRNA-seq) tags each cell with a barcode, so it measures expression cell by cell. The price is data that are much sparser and noisier, with a count matrix full of zeros (Luecken & Theis, 2019). The two methods answer different questions. Bulk asks, "In tumor tissue, which genes and functional programs change compared with normal tissue?" Single-cell asks, "Which cell types make up this sample, and what does each one express?"
 

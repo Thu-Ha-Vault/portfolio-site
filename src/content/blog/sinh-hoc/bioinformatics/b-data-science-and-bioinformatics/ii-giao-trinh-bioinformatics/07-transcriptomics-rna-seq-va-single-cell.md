@@ -44,7 +44,7 @@ Bài đi theo đúng thứ tự quyết định của một dự án và chỉ r
 
 ## 1. RNA-seq là gì: một câu hỏi, hai độ phân giải
 
-RNA-seq (RNA sequencing) đo lượng RNA của mỗi gen trong mẫu bằng cách chuyển RNA thành cDNA, giải trình tự hàng chục triệu đoạn ngắn rồi đếm xem bao nhiêu đoạn thuộc về mỗi gen. Lượng RNA phản ánh bước phiên mã, tầng đầu tiên của dòng thông tin từ DNA đến protein (xem phiên mã và dịch mã).
+RNA-seq (RNA sequencing) đo lượng RNA của mỗi gen trong mẫu bằng cách chuyển RNA thành cDNA, giải trình tự hàng chục triệu đoạn ngắn rồi đếm xem bao nhiêu đoạn thuộc về mỗi gen. Lượng RNA phản ánh bước phiên mã, tầng đầu tiên của dòng thông tin từ DNA đến protein (xem [phiên mã và dịch mã](/blog/nhan-doi-dna-phien-ma-va-dich-ma/)).
 
 **Bulk RNA-seq** nghiền cả mẫu mô và đo trung bình biểu hiện của hàng triệu tế bào. **Single-cell RNA-seq** (scRNA-seq) gắn mã vạch cho từng tế bào nên đo được biểu hiện của từng tế bào riêng, đổi lại dữ liệu thưa hơn và nhiễu hơn nhiều, ma trận đếm có rất nhiều giá trị bằng 0 (Luecken & Theis, 2019). Hai cách đo trả lời hai câu hỏi khác nhau. Bulk hỏi "trong mô khối u, gen nào và chương trình chức năng nào thay đổi so với mô lành?". Single-cell hỏi "mẫu này gồm những loại tế bào nào, và mỗi loại biểu hiện gì?".
 

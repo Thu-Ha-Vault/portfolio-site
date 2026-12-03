@@ -257,7 +257,7 @@ Tế bào nhân thực là kết quả của hai quá trình chồng lên nhau. 
 
 Câu hỏi còn mở là thứ tự: nhân và hệ nội màng xuất hiện trước, hay ti thể đến trước rồi mới thúc đẩy phần còn lại (Roger et al., 2017; Imachi et al., 2020).
 
-Bài tiếp theo, nhân đôi DNA, phiên mã và dịch mã, đi theo dòng thông tin từ DNA trong nhân ra ribosome.
+Bài tiếp theo, [nhân đôi DNA, phiên mã và dịch mã](/blog/nhan-doi-dna-phien-ma-va-dich-ma/), đi theo dòng thông tin từ DNA trong nhân ra ribosome.
 
 ## Câu hỏi tự kiểm tra
 

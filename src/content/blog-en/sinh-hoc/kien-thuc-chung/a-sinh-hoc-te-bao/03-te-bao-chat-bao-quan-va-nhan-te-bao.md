@@ -259,7 +259,7 @@ The eukaryotic cell is the product of two overlapping processes. In one, interna
 
 The open question is the order of events: did the nucleus and endomembrane system appear first, or did the mitochondrion arrive first and drive the rest (Roger et al., 2017; Imachi et al., 2020)?
 
-The next article, DNA replication, transcription, and translation, follows the flow of information from DNA in the nucleus to the ribosome.
+The next article, [DNA replication, transcription, and translation](/en/blog/nhan-doi-dna-phien-ma-va-dich-ma/), follows the flow of information from DNA in the nucleus to the ribosome.
 
 ## Self-check questions
 
