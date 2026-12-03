@@ -44,7 +44,7 @@ The cell membrane (plasma membrane) is a phospholipid bilayer with proteins embe
 
 ## 1. What the cell membrane is: the fluid mosaic model on one page
 
-Every cell is surrounded by a plasma membrane that encloses its cytoplasm. In eukaryotic cells, internal membranes also divide the cytoplasm into compartments and organelles so that reactions run in an orderly way (see the article on the cytoplasm, organelles and nucleus). The plasma membrane and organelle membranes are together called biological membranes, and they share the same basic architecture.
+Every cell is surrounded by a plasma membrane that encloses its cytoplasm. In eukaryotic cells, internal membranes also divide the cytoplasm into compartments and organelles so that reactions run in an orderly way (see [the article on the cytoplasm, organelles and nucleus](/en/blog/te-bao-chat-bao-quan-va-nhan-te-bao/)). The plasma membrane and organelle membranes are together called biological membranes, and they share the same basic architecture.
 
 The plasma membrane has four groups of components (Singer & Nicolson, 1972; Alberts et al., 2002):
 
@@ -301,7 +301,7 @@ The fluid mosaic model of 1972 came out of a series of fairly simple experiments
 | Water diffuses through the bilayer | In many cells, water moves much faster through aquaporins; in plants the channels are gated | Preston et al. (1992); Törnroth-Horsefield et al. (2006) |
 | Active transport uses ATP | Primary uses ATP, secondary uses ion gradients | Skou (1957); Rolfe & Brown (1997) |
 
-Each addition in the table came from a new technique, from electron microscopy and spin labels to single-molecule tracking and crystallography, not from overturning the old model. To keep going, the next article in the series, the cytoplasm, organelles and nucleus, moves inside the membrane: how internal membranes divide the cell into compartments.
+Each addition in the table came from a new technique, from electron microscopy and spin labels to single-molecule tracking and crystallography, not from overturning the old model. To keep going, the next article in the series, [the cytoplasm, organelles and nucleus](/en/blog/te-bao-chat-bao-quan-va-nhan-te-bao/), moves inside the membrane: how internal membranes divide the cell into compartments.
 
 ## Frequently asked questions
 

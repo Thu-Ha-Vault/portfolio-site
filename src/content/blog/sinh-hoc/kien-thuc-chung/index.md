@@ -28,7 +28,7 @@ isIndex: true
 ### Sinh học tế bào
 - [01 - Thành phần hoá học của tế bào](/blog/thanh-phan-hoa-hoc-cua-te-bao/)
 - [02 - Màng tế bào và trao đổi chất qua màng](/blog/mang-te-bao-va-trao-doi-chat-qua-mang/)
-- 03 - Tế bào chất, bào quan và nhân tế bào
+- [03 - Tế bào chất, bào quan và nhân tế bào](/blog/te-bao-chat-bao-quan-va-nhan-te-bao/)
 
 ### Cơ chế di truyền và biến dị
 - 04 - Nhân đôi DNA, phiên mã và dịch mã

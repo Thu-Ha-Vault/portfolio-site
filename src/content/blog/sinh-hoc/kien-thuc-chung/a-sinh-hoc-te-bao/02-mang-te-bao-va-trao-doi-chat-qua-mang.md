@@ -42,7 +42,7 @@ Màng tế bào (màng sinh chất) là lớp kép phospholipid có protein xen 
 
 ## 1. Màng tế bào là gì: mô hình khảm động trong một trang
 
-Mọi tế bào đều có màng sinh chất bao quanh khối tế bào chất. Ở tế bào nhân thực, hệ thống màng còn chia tế bào chất thành nhiều xoang và bào quan để các phản ứng diễn ra có trật tự (xem bài về tế bào chất, bào quan và nhân tế bào). Màng sinh chất và màng bào quan gọi chung là màng sinh học, có cùng một kiến trúc cơ bản.
+Mọi tế bào đều có màng sinh chất bao quanh khối tế bào chất. Ở tế bào nhân thực, hệ thống màng còn chia tế bào chất thành nhiều xoang và bào quan để các phản ứng diễn ra có trật tự (xem [bài về tế bào chất, bào quan và nhân tế bào](/blog/te-bao-chat-bao-quan-va-nhan-te-bao/)). Màng sinh chất và màng bào quan gọi chung là màng sinh học, có cùng một kiến trúc cơ bản.
 
 Màng sinh chất gồm bốn nhóm chất (Singer & Nicolson, 1972; Alberts et al., 2002):
 
@@ -299,7 +299,7 @@ Mô hình khảm động ra đời năm 1972 từ một chuỗi thí nghiệm kh
 | Nước khuếch tán qua lớp kép | Ở nhiều tế bào, nước qua aquaporin nhanh hơn nhiều; ở thực vật kênh có cổng | Preston et al. (1992); Törnroth-Horsefield et al. (2006) |
 | Vận chuyển chủ động tốn ATP | Sơ cấp dùng ATP, thứ cấp dùng gradient ion | Skou (1957); Rolfe & Brown (1997) |
 
-Mỗi bổ sung trong bảng đến từ một kỹ thuật mới, từ kính hiển vi điện tử, nhãn spin đến theo dõi đơn phân tử và tinh thể học, chứ không đến từ việc bác bỏ mô hình cũ. Nếu muốn đi tiếp, bài sau trong chuỗi, tế bào chất, bào quan và nhân tế bào, đi vào bên trong màng: hệ thống màng nội bào chia tế bào thành các xoang như thế nào.
+Mỗi bổ sung trong bảng đến từ một kỹ thuật mới, từ kính hiển vi điện tử, nhãn spin đến theo dõi đơn phân tử và tinh thể học, chứ không đến từ việc bác bỏ mô hình cũ. Nếu muốn đi tiếp, bài sau trong chuỗi, [tế bào chất, bào quan và nhân tế bào](/blog/te-bao-chat-bao-quan-va-nhan-te-bao/), đi vào bên trong màng: hệ thống màng nội bào chia tế bào thành các xoang như thế nào.
 
 ## Câu hỏi thường gặp
 
