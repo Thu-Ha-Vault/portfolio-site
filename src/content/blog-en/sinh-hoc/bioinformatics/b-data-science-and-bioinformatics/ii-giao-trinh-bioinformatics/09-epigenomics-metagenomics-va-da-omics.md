@@ -73,7 +73,7 @@ Epigenomics measures changes on chromatin that regulate which genes are transcri
 
 ### 2.1 Biological background
 
-DNA in the nucleus wraps around histone octamers to form nucleosomes. Histone acetylation usually goes with open chromatin and active transcription; histone methylation can activate or repress depending on the residue; and chromatin remodelling complexes slide or evict nucleosomes so transcription factors can reach the DNA (see also gene regulation).
+DNA in the nucleus wraps around histone octamers to form nucleosomes. Histone acetylation usually goes with open chromatin and active transcription; histone methylation can activate or repress depending on the residue; and chromatin remodelling complexes slide or evict nucleosomes so transcription factors can reach the DNA (see also [gene regulation](/en/blog/dieu-hoa-hoat-dong-gen/)).
 
 In mammals, DNA methylation means adding a methyl group to cytosine to form 5-methylcytosine (5-mC), a job carried out by the enzymes DNMT1, DNMT3A and DNMT3B (Carey, 2013). Methylation mostly occurs on cytosines in CpG dinucleotides, and those CpGs are spread across the genome rather than confined to CpG islands. The first base-resolution map of the human methylome also showed that in embryonic stem cells, nearly a quarter of methylation sits outside the CG context (Lister et al., 2009).
 

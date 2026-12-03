@@ -32,7 +32,7 @@ isIndex: true
 
 ### Cơ chế di truyền và biến dị
 - [04 - Nhân đôi DNA, phiên mã và dịch mã](/blog/nhan-doi-dna-phien-ma-va-dich-ma/)
-- 05 - Điều hoà hoạt động gen
+- [05 - Điều hoà hoạt động gen](/blog/dieu-hoa-hoat-dong-gen/)
 - 06 - Đột biến gen
 - 07 - Đột biến nhiễm sắc thể
 - 08 - Nguyên phân, giảm phân và bài tập giao tử

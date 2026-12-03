@@ -354,7 +354,7 @@ assert n_primers([3, 3, 4, 2, 5, 5]) == 22 + 2 * 3    # 3 replicons, m = 22
 
 ## 10. Conclusion
 
-Three ideas are worth keeping. Each principle stands because an experiment ruled out the competing hypotheses. Each formula is a counting model, so before you use one, ask what it assumes (Table 4). "Universal" means nearly universal, and the exceptions are data about how the code evolved. The next article in the series, on gene regulation, takes up the next question: how does a cell decide which genes to transcribe, and when?
+Three ideas are worth keeping. Each principle stands because an experiment ruled out the competing hypotheses. Each formula is a counting model, so before you use one, ask what it assumes (Table 4). "Universal" means nearly universal, and the exceptions are data about how the code evolved. The next article in the series, on [gene regulation](/en/blog/dieu-hoa-hoat-dong-gen/), takes up the next question: how does a cell decide which genes to transcribe, and when?
 
 ## Frequently asked questions
 

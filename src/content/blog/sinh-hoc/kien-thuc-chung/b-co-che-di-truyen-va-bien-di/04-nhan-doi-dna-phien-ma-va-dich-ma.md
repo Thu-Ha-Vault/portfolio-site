@@ -353,7 +353,7 @@ assert so_moi([3, 3, 4, 2, 5, 5]) == 22 + 2 * 3     # 3 đơn vị tái bản, m
 
 ## 10. Kết luận
 
-Có ba ý nên giữ lại. Mỗi nguyên tắc đứng được vì có một thí nghiệm loại trừ giả thuyết cạnh tranh. Mỗi công thức là một mô hình đếm, nên trước khi dùng, hãy hỏi nó giả định điều gì (Bảng 4). "Phổ biến" nghĩa là gần như phổ biến, và các ngoại lệ là dữ liệu về tiến hoá của mã. Bài tiếp theo trong series, điều hoà hoạt động gen, hỏi câu tiếp: tế bào quyết định phiên mã gen nào, lúc nào.
+Có ba ý nên giữ lại. Mỗi nguyên tắc đứng được vì có một thí nghiệm loại trừ giả thuyết cạnh tranh. Mỗi công thức là một mô hình đếm, nên trước khi dùng, hãy hỏi nó giả định điều gì (Bảng 4). "Phổ biến" nghĩa là gần như phổ biến, và các ngoại lệ là dữ liệu về tiến hoá của mã. Bài tiếp theo trong series, [điều hoà hoạt động gen](/blog/dieu-hoa-hoat-dong-gen/), hỏi câu tiếp: tế bào quyết định phiên mã gen nào, lúc nào.
 
 ## Câu hỏi thường gặp
 

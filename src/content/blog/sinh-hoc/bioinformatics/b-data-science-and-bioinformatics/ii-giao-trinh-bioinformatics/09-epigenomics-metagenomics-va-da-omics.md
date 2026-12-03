@@ -72,7 +72,7 @@ Epigenomics đo những thay đổi trên chromatin điều hoà việc gen nào
 
 ### 2.1 Nền sinh học
 
-DNA trong nhân quấn quanh các octamer histone thành nucleosome. Acetyl hoá histone thường gắn với chromatin mở và phiên mã hoạt động, methyl hoá histone có thể kích hoạt hoặc ức chế tuỳ vị trí, còn các phức hợp tái cấu trúc chromatin (chromatin remodelling) đẩy hoặc tháo nucleosome để yếu tố phiên mã tiếp cận DNA (xem thêm điều hoà hoạt động gen).
+DNA trong nhân quấn quanh các octamer histone thành nucleosome. Acetyl hoá histone thường gắn với chromatin mở và phiên mã hoạt động, methyl hoá histone có thể kích hoạt hoặc ức chế tuỳ vị trí, còn các phức hợp tái cấu trúc chromatin (chromatin remodelling) đẩy hoặc tháo nucleosome để yếu tố phiên mã tiếp cận DNA (xem thêm [điều hoà hoạt động gen](/blog/dieu-hoa-hoat-dong-gen/)).
 
 Methyl hoá DNA ở động vật có vú là việc gắn nhóm methyl vào cytosine, tạo 5-methylcytosine (5-mC), do các enzyme DNMT1, DNMT3A và DNMT3B đảm nhận (Carey, 2013). Methyl hoá xảy ra chủ yếu ở cytosine trong dinucleotide CpG, và các CpG này trải khắp genome chứ không nằm gọn trong các đảo CpG (CpG island). Bản đồ độ phân giải base đầu tiên của methylome người còn cho thấy ở tế bào gốc phôi, gần một phần tư lượng methyl hoá nằm ngoài ngữ cảnh CG (Lister et al., 2009).
 
