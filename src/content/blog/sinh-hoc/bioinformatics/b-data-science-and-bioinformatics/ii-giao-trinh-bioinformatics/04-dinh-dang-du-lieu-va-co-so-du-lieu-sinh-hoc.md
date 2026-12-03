@@ -44,7 +44,7 @@ FASTA, FASTQ, SAM/BAM, VCF và BED là năm định dạng file mà gần như m
 
 ## 1. Một đột biến, năm địa chỉ
 
-TP53 mã hoá protein p53, một yếu tố ức chế khối u. Đột biến TP53 rất hay gặp trong ung thư. Phần lớn là đột biến sai nghĩa (missense), chiếm khoảng 70% các thay đổi của TP53, và một số vị trí lặp lại nhiều đến mức được gọi là điểm nóng (hotspot) (Hassin & Oren, 2023). R175H, tức arginine ở vị trí 175 bị thay bằng histidine, là một đột biến cấu trúc điển hình: nó làm protein p53 mất cấu dạng bình thường (Hassin & Oren, 2023). Ở mức DNA, đây là một đột biến thay thế một cặp base.
+TP53 mã hoá protein p53, một yếu tố ức chế khối u. Đột biến TP53 rất hay gặp trong ung thư. Phần lớn là đột biến sai nghĩa (missense), chiếm khoảng 70% các thay đổi của TP53, và một số vị trí lặp lại nhiều đến mức được gọi là điểm nóng (hotspot) (Hassin & Oren, 2023). R175H, tức arginine ở vị trí 175 bị thay bằng histidine, là một đột biến cấu trúc điển hình: nó làm protein p53 mất cấu dạng bình thường (Hassin & Oren, 2023). Ở mức DNA, đây là một [đột biến thay thế một cặp base](/blog/dot-bien-gen/).
 
 Cùng một thay đổi đó được ghi bằng năm con số khác nhau, tuỳ nguồn bạn mở:
 

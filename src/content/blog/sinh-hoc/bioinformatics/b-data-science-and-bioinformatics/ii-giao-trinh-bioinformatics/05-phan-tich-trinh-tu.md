@@ -45,7 +45,7 @@ Sắp gióng trình tự (sequence alignment) là phép đặt hai hay nhiều t
 
 Sắp gióng hai trình tự là tìm cách chèn khoảng trống (gap) vào mỗi trình tự sao cho các ký tự đặt cùng cột có tổng điểm cao nhất theo một hệ thống tính điểm. Sắp gióng toàn cục (global alignment) gióng hai trình tự từ đầu đến cuối; sắp gióng cục bộ (local alignment) chỉ tìm đoạn giống nhau nhất. Khi so một trình tự với cả cơ sở dữ liệu, người ta dùng heuristic như BLAST. Khi đã có một nhóm trình tự tương đồng, sắp gióng đa trình tự (multiple sequence alignment, MSA) đặt tất cả vào chung một bảng cột, và bảng này là đầu vào để dựng cây phát sinh loài.
 
-p53 hợp để đi hết chuỗi bước này vì hai lẽ. Đột biến TP53 rất thường gặp trong ung thư, và khoảng 70% các biến đổi của TP53 là đột biến missense (Hassin & Oren, 2023) (→ Đột biến gen). Họ gen p53/p63/p73 đã giữ cấu trúc và chức năng qua hơn một tỷ năm tiến hoá (Belyi et al., 2010), nên có đủ trình tự ở cả động vật có xương sống lẫn không xương sống để thấy rõ cả phần bảo tồn lẫn phần khác biệt.
+p53 hợp để đi hết chuỗi bước này vì hai lẽ. Đột biến TP53 rất thường gặp trong ung thư, và khoảng 70% các biến đổi của TP53 là đột biến missense (Hassin & Oren, 2023) (→ [Đột biến gen](/blog/dot-bien-gen/)). Họ gen p53/p63/p73 đã giữ cấu trúc và chức năng qua hơn một tỷ năm tiến hoá (Belyi et al., 2010), nên có đủ trình tự ở cả động vật có xương sống lẫn không xương sống để thấy rõ cả phần bảo tồn lẫn phần khác biệt.
 
 ```mermaid
 flowchart TB

@@ -45,7 +45,7 @@ FASTA, FASTQ, SAM/BAM, VCF and BED are the five file formats that almost every s
 
 ## 1. One mutation, five addresses
 
-TP53 encodes p53, a tumor suppressor protein. TP53 mutations are very common in cancer. Most are missense mutations, about 70% of TP53 alterations, and some positions recur so often that they are called hotspots (Hassin & Oren, 2023). R175H, where arginine at position 175 is replaced by histidine, is a classic structural mutation: it makes p53 lose its normal fold (Hassin & Oren, 2023). At the DNA level it is a single base-pair substitution.
+TP53 encodes p53, a tumor suppressor protein. TP53 mutations are very common in cancer. Most are missense mutations, about 70% of TP53 alterations, and some positions recur so often that they are called hotspots (Hassin & Oren, 2023). R175H, where arginine at position 175 is replaced by histidine, is a classic structural mutation: it makes p53 lose its normal fold (Hassin & Oren, 2023). At the DNA level it is a [single base-pair substitution](/en/blog/dot-bien-gen/).
 
 That same change is written as five different numbers, depending on which source you open:
 

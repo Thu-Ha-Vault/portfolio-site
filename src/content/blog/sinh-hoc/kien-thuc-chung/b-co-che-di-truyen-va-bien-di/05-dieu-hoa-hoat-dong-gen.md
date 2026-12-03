@@ -130,7 +130,7 @@ Bảng 2 tóm tắt logic này bằng vài kiểu gen minh hoạ, dựng lại t
 | F′ i⁺ o^c z⁻ / i⁺ o⁺ z⁺ | không | có | o^c không ảnh hưởng phân tử kia: tác động cis |
 | F′ i^s o⁺ z⁺ / i⁺ o⁺ z⁺ | không | không | i^s trội, không cảm ứng được |
 
-Định nghĩa trong Bảng 1 vì thế có cơ sở thực nghiệm: gen điều hoà tạo sản phẩm khuếch tán (trans), operator là đoạn DNA không tạo sản phẩm (cis). lacI⁻ và lacO^c cũng là ví dụ điển hình của đột biến điều hoà, loại không làm hỏng enzyme mà làm sai thời điểm và mức biểu hiện (xem bài đột biến gen).
+Định nghĩa trong Bảng 1 vì thế có cơ sở thực nghiệm: gen điều hoà tạo sản phẩm khuếch tán (trans), operator là đoạn DNA không tạo sản phẩm (cis). lacI⁻ và lacO^c cũng là ví dụ điển hình của đột biến điều hoà, loại không làm hỏng enzyme mà làm sai thời điểm và mức biểu hiện (xem bài [đột biến gen](/blog/dot-bien-gen/)).
 
 ### 3.4. Đột biến i^s: một dự đoán đúng
 
@@ -283,7 +283,7 @@ Khi trả lời câu hỏi cơ chế, bạn có thể viết "lactose (thực ch
 
 ## Kết luận
 
-Sau hơn sáu mươi năm, phần lõi của mô hình Jacob–Monod vẫn đứng vững: một protein ức chế khuếch tán, tác động trans, khoá một trình tự DNA tác động cis, và chất cảm ứng mở khoá bằng cách đổi hình dạng protein ức chế. Thứ thay đổi là chi tiết. Chìa khoá thật là allolactose, ổ khoá có ba operator và một vòng DNA, operon cần thêm chìa dương CAP–cAMP, và glucose chặn chủ yếu ở cửa vào. Các đột biến lacI⁻, lacO^c và i^s từng giúp dựng mô hình cũng là cầu nối sang bài tiếp theo về đột biến gen.
+Sau hơn sáu mươi năm, phần lõi của mô hình Jacob–Monod vẫn đứng vững: một protein ức chế khuếch tán, tác động trans, khoá một trình tự DNA tác động cis, và chất cảm ứng mở khoá bằng cách đổi hình dạng protein ức chế. Thứ thay đổi là chi tiết. Chìa khoá thật là allolactose, ổ khoá có ba operator và một vòng DNA, operon cần thêm chìa dương CAP–cAMP, và glucose chặn chủ yếu ở cửa vào. Các đột biến lacI⁻, lacO^c và i^s từng giúp dựng mô hình cũng là cầu nối sang bài tiếp theo về [đột biến gen](/blog/dot-bien-gen/).
 
 ## Tài liệu tham khảo
 

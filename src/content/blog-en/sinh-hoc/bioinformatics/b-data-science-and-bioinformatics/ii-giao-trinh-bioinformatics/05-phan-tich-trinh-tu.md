@@ -48,7 +48,7 @@ Sequence alignment means lining up two or more DNA or protein sequences to find 
 
 Aligning two sequences means inserting gaps into each of them so that the characters placed in the same column add up to the highest total score under a given scoring system. Global alignment lines up two sequences from end to end; local alignment looks only for the most similar stretch. To compare one sequence against an entire database, people use heuristics such as BLAST. Once you have a set of homologous sequences, a multiple sequence alignment (MSA) puts all of them into one shared table of columns, and that table is the input for building a phylogenetic tree.
 
-p53 suits this whole chain of steps for two reasons. TP53 mutations are very common in cancer, and about 70% of TP53 alterations are missense mutations (Hassin & Oren, 2023) (→ Gene mutations). And the p53/p63/p73 gene family has kept its structure and function for more than a billion years of evolution (Belyi et al., 2010), so there are enough sequences in both vertebrates and invertebrates to see clearly what is conserved and what differs.
+p53 suits this whole chain of steps for two reasons. TP53 mutations are very common in cancer, and about 70% of TP53 alterations are missense mutations (Hassin & Oren, 2023) (→ [Gene mutations](/en/blog/dot-bien-gen/)). And the p53/p63/p73 gene family has kept its structure and function for more than a billion years of evolution (Belyi et al., 2010), so there are enough sequences in both vertebrates and invertebrates to see clearly what is conserved and what differs.
 
 ```mermaid
 flowchart TB

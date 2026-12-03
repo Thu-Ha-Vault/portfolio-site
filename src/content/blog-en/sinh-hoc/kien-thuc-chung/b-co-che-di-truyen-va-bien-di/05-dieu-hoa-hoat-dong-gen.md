@@ -131,7 +131,7 @@ Table 2 sums up this logic with a few illustrative genotypes, reconstructed from
 | F′ i⁺ o^c z⁻ / i⁺ o⁺ z⁺ | no | yes | o^c does not affect the other molecule: acts in cis |
 | F′ i^s o⁺ z⁺ / i⁺ o⁺ z⁺ | no | no | i^s dominant, uninducible |
 
-The definitions in Table 1 therefore rest on experiments: the regulatory gene makes a diffusible product (trans), and the operator is a stretch of DNA that makes no product (cis). lacI⁻ and lacO^c are also classic examples of regulatory mutations, the kind that does not break an enzyme but gets the timing and level of expression wrong (see gene mutations).
+The definitions in Table 1 therefore rest on experiments: the regulatory gene makes a diffusible product (trans), and the operator is a stretch of DNA that makes no product (cis). lacI⁻ and lacO^c are also classic examples of regulatory mutations, the kind that does not break an enzyme but gets the timing and level of expression wrong (see [gene mutations](/en/blog/dot-bien-gen/)).
 
 ### 3.4. The i^s mutant: a prediction that came true
 
@@ -284,7 +284,7 @@ When answering a mechanism question on an exam, you can write "lactose (in fact 
 
 ## Conclusion
 
-After more than sixty years, the core of the Jacob–Monod model still stands: a diffusible repressor acting in trans locks a DNA sequence acting in cis, and the inducer unlocks it by changing the repressor's shape. What has changed is the detail. The real key is allolactose, the lock has three operators and a DNA loop, the operon also needs the positive key CAP–cAMP, and glucose blocks it mainly at the entrance. The lacI⁻, lacO^c, and i^s mutants that helped build the model also lead into the next article, on gene mutations.
+After more than sixty years, the core of the Jacob–Monod model still stands: a diffusible repressor acting in trans locks a DNA sequence acting in cis, and the inducer unlocks it by changing the repressor's shape. What has changed is the detail. The real key is allolactose, the lock has three operators and a DNA loop, the operon also needs the positive key CAP–cAMP, and glucose blocks it mainly at the entrance. The lacI⁻, lacO^c, and i^s mutants that helped build the model also lead into the next article, on [gene mutations](/en/blog/dot-bien-gen/).
 
 ## References
 
