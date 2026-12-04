@@ -111,7 +111,7 @@ When $\Omega$ is finite and all outcomes are **equally likely**, we have the **u
 
 $$\binom{n}{k} = \frac{n!}{k!\,(n-k)!}, \qquad \binom{n}{0} = \binom{n}{n} = 1, \qquad \binom{n}{k} = \binom{n}{n-k}.$$
 
-**Counting gametes and genotypes.** An individual heterozygous for $n$ independently assorting gene pairs produces $2^n$ kinds of gametes. When two such individuals are crossed, there are $4^n$ equally likely gamete combinations, which fall into $3^n$ genotypes and, under complete dominance, $2^n$ phenotypes (Table 2; IGNOU, n.d.-a). See also gamete problems.
+**Counting gametes and genotypes.** An individual heterozygous for $n$ independently assorting gene pairs produces $2^n$ kinds of gametes. When two such individuals are crossed, there are $4^n$ equally likely gamete combinations, which fall into $3^n$ genotypes and, under complete dominance, $2^n$ phenotypes (Table 2; IGNOU, n.d.-a). See also [gamete problems](/en/blog/nguyen-phan-giam-phan-va-bai-tap-giao-tu/).
 
 **Table 2.** A cross between two individuals heterozygous for $n$ independently assorting gene pairs, complete dominance
 

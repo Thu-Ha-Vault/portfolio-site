@@ -321,7 +321,7 @@ Aneuploidy, deletions and duplications **skew the dosage ratio**. Polyploidy mul
 
 ## 6. Conclusion
 
-All three groups of chromosome mutations come down to two questions: how chromosomes behave during cell division, and how gene dosage changes. When you meet a new type of mutation, you can ask exactly those two questions. Did the error happen in meiosis I or II, in one pair or in the whole set? What is the dosage ratio between the affected region and the rest of the genome? The two answers are usually enough to predict which gametes form and whether the consequences will be mild or severe. The next article, mitosis, meiosis and gamete problems, extends the gamete table from Section 2 to several chromosome pairs.
+All three groups of chromosome mutations come down to two questions: how chromosomes behave during cell division, and how gene dosage changes. When you meet a new type of mutation, you can ask exactly those two questions. Did the error happen in meiosis I or II, in one pair or in the whole set? What is the dosage ratio between the affected region and the rest of the genome? The two answers are usually enough to predict which gametes form and whether the consequences will be mild or severe. The next article, [mitosis, meiosis and gamete problems](/en/blog/nguyen-phan-giam-phan-va-bai-tap-giao-tu/), extends the gamete table from Section 2 to several chromosome pairs.
 
 ## Frequently asked questions
 

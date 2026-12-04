@@ -320,7 +320,7 @@ Lệch bội, mất đoạn và lặp đoạn làm **lệch tỉ lệ liều**. 
 
 ## 6. Kết luận
 
-Ba nhóm đột biến NST đều quy về hai câu hỏi: NST hành xử thế nào trong phân bào, và liều gen thay đổi ra sao. Khi gặp một dạng đột biến mới, bạn có thể hỏi đúng hai câu đó. Lỗi xảy ra ở giảm phân I hay II, ở một cặp hay cả bộ? Tỉ lệ liều giữa vùng bị ảnh hưởng và phần còn lại là bao nhiêu? Hai câu trả lời thường đủ để đoán giao tử nào được tạo ra và hậu quả nặng hay nhẹ. Bài sau, nguyên phân, giảm phân và bài tập giao tử, mở rộng bảng giao tử ở mục 2 sang nhiều cặp NST.
+Ba nhóm đột biến NST đều quy về hai câu hỏi: NST hành xử thế nào trong phân bào, và liều gen thay đổi ra sao. Khi gặp một dạng đột biến mới, bạn có thể hỏi đúng hai câu đó. Lỗi xảy ra ở giảm phân I hay II, ở một cặp hay cả bộ? Tỉ lệ liều giữa vùng bị ảnh hưởng và phần còn lại là bao nhiêu? Hai câu trả lời thường đủ để đoán giao tử nào được tạo ra và hậu quả nặng hay nhẹ. Bài sau, [nguyên phân, giảm phân và bài tập giao tử](/blog/nguyen-phan-giam-phan-va-bai-tap-giao-tu/), mở rộng bảng giao tử ở mục 2 sang nhiều cặp NST.
 
 ## Câu hỏi thường gặp
 

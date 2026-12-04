@@ -110,7 +110,7 @@ Khi $\Omega$ hữu hạn và mọi kết quả **đồng khả năng**, ta có *
 
 $$\binom{n}{k} = \frac{n!}{k!\,(n-k)!}, \qquad \binom{n}{0} = \binom{n}{n} = 1, \qquad \binom{n}{k} = \binom{n}{n-k}.$$
 
-**Đếm giao tử và kiểu gen.** Một cá thể dị hợp $n$ cặp gen phân li độc lập tạo $2^n$ loại giao tử. Khi hai cá thể như vậy lai với nhau, có $4^n$ tổ hợp giao tử đồng khả năng, rơi vào $3^n$ kiểu gen và, nếu trội hoàn toàn, $2^n$ kiểu hình (Bảng 2; IGNOU, n.d.-a). Xem thêm bài tập giao tử.
+**Đếm giao tử và kiểu gen.** Một cá thể dị hợp $n$ cặp gen phân li độc lập tạo $2^n$ loại giao tử. Khi hai cá thể như vậy lai với nhau, có $4^n$ tổ hợp giao tử đồng khả năng, rơi vào $3^n$ kiểu gen và, nếu trội hoàn toàn, $2^n$ kiểu hình (Bảng 2; IGNOU, n.d.-a). Xem thêm [bài tập giao tử](/blog/nguyen-phan-giam-phan-va-bai-tap-giao-tu/).
 
 **Bảng 2.** Phép lai giữa hai cá thể dị hợp $n$ cặp gen phân li độc lập, trội hoàn toàn
 

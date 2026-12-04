@@ -35,7 +35,7 @@ isIndex: true
 - [05 - Điều hoà hoạt động gen](/blog/dieu-hoa-hoat-dong-gen/)
 - [06 - Đột biến gen](/blog/dot-bien-gen/)
 - [07 - Đột biến nhiễm sắc thể](/blog/dot-bien-nhiem-sac-the/)
-- 08 - Nguyên phân, giảm phân và bài tập giao tử
+- [08 - Nguyên phân, giảm phân và bài tập giao tử](/blog/nguyen-phan-giam-phan-va-bai-tap-giao-tu/)
 
 ### Quy luật di truyền
 - 09 - Quy luật Mendel
