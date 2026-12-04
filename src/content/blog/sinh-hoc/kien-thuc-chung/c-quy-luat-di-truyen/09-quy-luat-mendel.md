@@ -450,7 +450,7 @@ Sau hơn 160 năm, phần cốt lõi của Mendel vẫn đứng vững, giờ c�
 
 Nếu chỉ giữ lại một ý, hãy giữ ý này: 3 : 1 là một hệ quả, không phải quy luật. Các tỉ lệ 1 : 2 : 1, 2 : 1 hay 1 : 1 đều đến từ cùng một sự phân li, chỉ khác ở quan hệ trội lặn, sức sống và cách đếm.
 
-Câu "một gene quy định một tính trạng" vì vậy là điểm xuất phát chứ không phải quy luật chung. Các bài tiếp theo của series lần lượt nới từng giả định: nhiều gene cùng quy định một tính trạng (Tương tác gen), gene nằm trên NST giới tính (Di truyền liên kết với giới tính), gene nằm gần nhau trên cùng một NST (Liên kết gen và hoán vị gen) và gene nằm ngoài nhân hoặc chịu ảnh hưởng của môi trường (Di truyền ngoài nhân, môi trường và biến dị).
+Câu "một gene quy định một tính trạng" vì vậy là điểm xuất phát chứ không phải quy luật chung. Các bài tiếp theo của series lần lượt nới từng giả định: nhiều gene cùng quy định một tính trạng ([Tương tác gen](/blog/tuong-tac-gen/)), gene nằm trên NST giới tính (Di truyền liên kết với giới tính), gene nằm gần nhau trên cùng một NST (Liên kết gen và hoán vị gen) và gene nằm ngoài nhân hoặc chịu ảnh hưởng của môi trường (Di truyền ngoài nhân, môi trường và biến dị).
 
 ```mermaid
 flowchart TB

@@ -121,7 +121,7 @@ $$\binom{n}{k} = \frac{n!}{k!\,(n-k)!}, \qquad \binom{n}{0} = \binom{n}{n} = 1, 
 | 2 | 4 | 16 | 9 | 4 | 9 : 3 : 3 : 1 |
 | 3 | 8 | 64 | 27 | 8 | (3 : 1)³ |
 
-Figure 2 is the sample space for $n = 2$: the 9 : 3 : 3 : 1 ratio is simply the result of counting 16 equally likely cells by color. Gene interaction changes how cells are grouped into phenotypes, giving ratios such as 9 : 7, but the 16-cell sample space stays the same.
+Figure 2 is the sample space for $n = 2$: the 9 : 3 : 3 : 1 ratio is simply the result of counting 16 equally likely cells by color. [Gene interaction](/en/blog/tuong-tac-gen/) changes how cells are grouped into phenotypes, giving ratios such as 9 : 7, but the 16-cell sample space stays the same.
 
 ![bv-01-probability-2-en](/vault-assets/bv-01-probability-2-en-6fd83380.webp)
 

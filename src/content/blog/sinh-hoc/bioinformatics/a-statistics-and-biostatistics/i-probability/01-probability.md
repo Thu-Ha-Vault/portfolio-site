@@ -120,7 +120,7 @@ $$\binom{n}{k} = \frac{n!}{k!\,(n-k)!}, \qquad \binom{n}{0} = \binom{n}{n} = 1, 
 | 2 | 4 | 16 | 9 | 4 | 9 : 3 : 3 : 1 |
 | 3 | 8 | 64 | 27 | 8 | (3 : 1)³ |
 
-Hình 2 là không gian mẫu khi $n = 2$: tỉ lệ 9 : 3 : 3 : 1 chỉ là kết quả đếm 16 ô đồng khả năng theo màu. Tương tác gen đổi cách gộp ô thành kiểu hình, cho các tỉ lệ như 9 : 7, nhưng không gian mẫu 16 ô giữ nguyên.
+Hình 2 là không gian mẫu khi $n = 2$: tỉ lệ 9 : 3 : 3 : 1 chỉ là kết quả đếm 16 ô đồng khả năng theo màu. [Tương tác gen](/blog/tuong-tac-gen/) đổi cách gộp ô thành kiểu hình, cho các tỉ lệ như 9 : 7, nhưng không gian mẫu 16 ô giữ nguyên.
 
 ![bv-01-probability-2](/vault-assets/bv-01-probability-2-7eed957b.webp)
 
