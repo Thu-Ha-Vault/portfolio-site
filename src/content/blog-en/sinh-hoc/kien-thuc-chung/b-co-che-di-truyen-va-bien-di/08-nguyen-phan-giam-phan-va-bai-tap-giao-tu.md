@@ -485,7 +485,7 @@ Mistakes in gamete problems usually fall into four groups: counting at the wrong
 
 ## 9. Conclusion
 
-Every formula in this article comes from one model: chromosomes replicate once before each division (once for the whole of meiosis), chromosome pairs segregate independently, and each crossover joins two of the four chromatids. The four counting rules applied to that model are enough. When you meet an unfamiliar problem, ask two questions before plugging in numbers: is it counting at the level of a cell, an individual, or a population, and which assumption from Table 2 is in play? When an assumption breaks, the formula breaks with it, and a few dozen lines of code tell you by how much. These tools come back in the series on Mendel's laws, gene interaction, and linkage.
+Every formula in this article comes from one model: chromosomes replicate once before each division (once for the whole of meiosis), chromosome pairs segregate independently, and each crossover joins two of the four chromatids. The four counting rules applied to that model are enough. When you meet an unfamiliar problem, ask two questions before plugging in numbers: is it counting at the level of a cell, an individual, or a population, and which assumption from Table 2 is in play? When an assumption breaks, the formula breaks with it, and a few dozen lines of code tell you by how much. These tools come back in the series on [Mendel's laws](/en/blog/quy-luat-mendel/), gene interaction, and linkage.
 
 ## Frequently asked questions
 

@@ -178,7 +178,7 @@ Một bài tập quen thuộc: một bệnh lặn trên nhiễm sắc thể thư
 
 ### 5.4. Khi độc lập bị phá vỡ
 
-Phân li độc lập của Mendel là một giả định độc lập giữa hai locus: cá thể $AaBb$ tạo bốn loại giao tử với tỉ lệ $1/4$ mỗi loại (Quy luật Mendel). Giả định ấy sai khi hai gen nằm gần nhau trên cùng một nhiễm sắc thể. Năm 1905, Bateson, Saunders và Punnett lai đậu ngọt (*Lathyrus odoratus*) và thấy ở F2 khoảng 89% cây mang tổ hợp tính trạng của bố mẹ (IGNOU, n.d.-b), trong khi phân li độc lập chỉ cho $9/16 + 1/16 = 62{,}5\%$.
+Phân li độc lập của Mendel là một giả định độc lập giữa hai locus: cá thể $AaBb$ tạo bốn loại giao tử với tỉ lệ $1/4$ mỗi loại ([Quy luật Mendel](/blog/quy-luat-mendel/)). Giả định ấy sai khi hai gen nằm gần nhau trên cùng một nhiễm sắc thể. Năm 1905, Bateson, Saunders và Punnett lai đậu ngọt (*Lathyrus odoratus*) và thấy ở F2 khoảng 89% cây mang tổ hợp tính trạng của bố mẹ (IGNOU, n.d.-b), trong khi phân li độc lập chỉ cho $9/16 + 1/16 = 62{,}5\%$.
 
 Mô hình sửa lại rất gọn. Một cá thể mang $AB$ trên một nhiễm sắc thể và $ab$ trên nhiễm sắc thể tương đồng tạo mỗi loại giao tử kiểu bố mẹ với tần số $(1 - r)/2$ và mỗi loại giao tử tái tổ hợp ($Ab$, $aB$) với tần số $r/2$, trong đó $r$ là tần số tái tổ hợp. Phân li độc lập là trường hợp riêng $r = 1/2$ (Liên kết gen và hoán vị gen).
 

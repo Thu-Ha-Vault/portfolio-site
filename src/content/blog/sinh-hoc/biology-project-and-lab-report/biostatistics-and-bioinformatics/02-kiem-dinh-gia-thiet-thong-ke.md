@@ -381,7 +381,7 @@ Cuối cùng, h² chỉ có nghĩa khi các nhóm là các kiểu gen trong cùn
 
 ### 8.1. Điều kiện tần số kỳ vọng
 
-Thống kê $\chi^2 = \sum (O - E)^2 / E$ chỉ xấp xỉ tốt phân phối χ² khi tần số kỳ vọng không quá nhỏ. Quy tắc thường dẫn từ Cochran (1954): không ô nào có tần số kỳ vọng nhỏ hơn 1, và không quá 20% số ô có tần số kỳ vọng nhỏ hơn 5. Với bảng 2×2 cỡ mẫu nhỏ, Campbell (2007) đề xuất dùng phiên bản χ² "N − 1" khi mọi tần số kỳ vọng từ 1 trở lên, và kiểm định Fisher–Irwin trong trường hợp còn lại. Khi điều kiện không thoả, p mô phỏng Monte Carlo (`chisq.test(..., simulate.p.value = TRUE)` trong R) là phương án đơn giản. Ví dụ vaccine ở mục 2 có tần số kỳ vọng nhỏ nhất 7,86, thoả điều kiện. Lý thuyết về kiểm định tính độc lập có ở ghi chú về suy luận tính độc lập, và một ứng dụng quen thuộc là kiểm định tỷ lệ phân ly Mendel.
+Thống kê $\chi^2 = \sum (O - E)^2 / E$ chỉ xấp xỉ tốt phân phối χ² khi tần số kỳ vọng không quá nhỏ. Quy tắc thường dẫn từ Cochran (1954): không ô nào có tần số kỳ vọng nhỏ hơn 1, và không quá 20% số ô có tần số kỳ vọng nhỏ hơn 5. Với bảng 2×2 cỡ mẫu nhỏ, Campbell (2007) đề xuất dùng phiên bản χ² "N − 1" khi mọi tần số kỳ vọng từ 1 trở lên, và kiểm định Fisher–Irwin trong trường hợp còn lại. Khi điều kiện không thoả, p mô phỏng Monte Carlo (`chisq.test(..., simulate.p.value = TRUE)` trong R) là phương án đơn giản. Ví dụ vaccine ở mục 2 có tần số kỳ vọng nhỏ nhất 7,86, thoả điều kiện. Lý thuyết về kiểm định tính độc lập có ở ghi chú về suy luận tính độc lập, và một ứng dụng quen thuộc là [kiểm định tỷ lệ phân ly Mendel](/blog/quy-luat-mendel/).
 
 ### 8.2. Phân bón và tỷ lệ ra hoa: xếp hạng theo tỷ lệ, không theo số cây
 

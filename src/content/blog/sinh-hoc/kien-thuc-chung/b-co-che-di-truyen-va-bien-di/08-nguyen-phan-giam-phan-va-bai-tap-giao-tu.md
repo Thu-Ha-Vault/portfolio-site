@@ -476,7 +476,7 @@ Lỗi khi giải bài tập giao tử thường rơi vào bốn nhóm: nhầm m�
 
 ## 9. Kết luận
 
-Mọi công thức trong bài đến từ một mô hình: NST nhân đôi một lần trước mỗi lần phân bào (một lần cho cả giảm phân), các cặp NST phân li độc lập, mỗi trao đổi chéo nối chéo hai trong bốn chromatid. Bốn quy tắc đếm áp lên mô hình đó là đủ. Gặp một dạng bài lạ, bạn hỏi hai câu trước khi thay số: đề đang đếm ở mức tế bào, cơ thể hay quần thể; và giả định nào trong Bảng 2 đang được dùng. Khi giả định gãy, công thức gãy theo, và vài chục dòng mã cho biết lệch bao nhiêu. Các công cụ này sẽ dùng lại ở chuỗi bài về quy luật Mendel, tương tác gen và liên kết gen.
+Mọi công thức trong bài đến từ một mô hình: NST nhân đôi một lần trước mỗi lần phân bào (một lần cho cả giảm phân), các cặp NST phân li độc lập, mỗi trao đổi chéo nối chéo hai trong bốn chromatid. Bốn quy tắc đếm áp lên mô hình đó là đủ. Gặp một dạng bài lạ, bạn hỏi hai câu trước khi thay số: đề đang đếm ở mức tế bào, cơ thể hay quần thể; và giả định nào trong Bảng 2 đang được dùng. Khi giả định gãy, công thức gãy theo, và vài chục dòng mã cho biết lệch bao nhiêu. Các công cụ này sẽ dùng lại ở chuỗi bài về [quy luật Mendel](/blog/quy-luat-mendel/), tương tác gen và liên kết gen.
 
 ## Câu hỏi thường gặp
 

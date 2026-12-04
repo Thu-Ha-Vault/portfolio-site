@@ -179,7 +179,7 @@ A familiar exercise: an autosomal recessive disease such as phenylketonuria (PKU
 
 ### 5.4. When independence breaks down
 
-Mendel's independent assortment is an independence assumption between two loci: an $AaBb$ individual produces four kinds of gametes at $1/4$ each (Mendel's laws). The assumption fails when two genes lie close together on the same chromosome. In 1905, Bateson, Saunders, and Punnett crossed sweet peas (*Lathyrus odoratus*) and found that about 89% of F2 plants carried the parental combinations of traits (IGNOU, n.d.-b), whereas independent assortment gives only $9/16 + 1/16 = 62.5\%$.
+Mendel's independent assortment is an independence assumption between two loci: an $AaBb$ individual produces four kinds of gametes at $1/4$ each ([Mendel's laws](/en/blog/quy-luat-mendel/)). The assumption fails when two genes lie close together on the same chromosome. In 1905, Bateson, Saunders, and Punnett crossed sweet peas (*Lathyrus odoratus*) and found that about 89% of F2 plants carried the parental combinations of traits (IGNOU, n.d.-b), whereas independent assortment gives only $9/16 + 1/16 = 62.5\%$.
 
 The corrected model is compact. An individual carrying $AB$ on one chromosome and $ab$ on its homolog produces each parental gamete type at frequency $(1 - r)/2$ and each recombinant type ($Ab$, $aB$) at frequency $r/2$, where $r$ is the recombination frequency. Independent assortment is the special case $r = 1/2$ (Linkage and crossing over).
 

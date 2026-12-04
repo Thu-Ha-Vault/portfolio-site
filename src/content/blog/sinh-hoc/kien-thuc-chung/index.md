@@ -38,7 +38,7 @@ isIndex: true
 - [08 - Nguyên phân, giảm phân và bài tập giao tử](/blog/nguyen-phan-giam-phan-va-bai-tap-giao-tu/)
 
 ### Quy luật di truyền
-- 09 - Quy luật Mendel
+- [09 - Quy luật Mendel](/blog/quy-luat-mendel/)
 - 10 - Tương tác gen
 - 11 - Di truyền liên kết với giới tính
 - 12 - Liên kết gen và hoán vị gen
