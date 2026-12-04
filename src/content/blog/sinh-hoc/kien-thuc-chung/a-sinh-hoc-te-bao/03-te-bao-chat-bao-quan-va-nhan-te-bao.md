@@ -237,7 +237,7 @@ Phần lớn tế bào có một nhân. Một số tế bào có nhiều nhân: 
 
 **Khung xương tế bào.** Khung xương gồm ba loại sợi: vi sợi actin, sợi trung gian và vi ống. Myosin là protein vận động di chuyển dọc vi sợi actin (Alberts et al., 2002). Vi ống là polymer của αβ-tubulin; dạng điển hình gồm 13 tiền sợi, dù số tiền sợi có thể khác ở một số loài và loại tế bào (Chaaban & Brouhard, 2017). Vi ống được tạo mầm từ trung tâm tổ chức vi ống, ở tế bào động vật là trung thể.
 
-**Trung thể và trung tử.** Trung tử và thể gốc là bào quan hình trụ cấu tạo từ vi ống, tạo mầm cho trung thể, lông và roi. Chúng là cấu trúc cổ, có ở mọi nhóm nhân thực lớn, dù kiến trúc và chức năng thay đổi (Carvalho-Santos et al., 2011). Đa bội có thể xảy ra khi thoi phân bào bị phá, ví dụ colchicine gắn tubulin và ngăn vi ống trùng hợp, nên nhiễm sắc thể đã nhân đôi không phân li (Alberts et al., 2002); xem bài đột biến nhiễm sắc thể.
+**Trung thể và trung tử.** Trung tử và thể gốc là bào quan hình trụ cấu tạo từ vi ống, tạo mầm cho trung thể, lông và roi. Chúng là cấu trúc cổ, có ở mọi nhóm nhân thực lớn, dù kiến trúc và chức năng thay đổi (Carvalho-Santos et al., 2011). Đa bội có thể xảy ra khi thoi phân bào bị phá, ví dụ colchicine gắn tubulin và ngăn vi ống trùng hợp, nên nhiễm sắc thể đã nhân đôi không phân li (Alberts et al., 2002); xem [bài đột biến nhiễm sắc thể](/blog/dot-bien-nhiem-sac-the/).
 
 **Không bào.** Ở tế bào thực vật, không bào trung tâm chứa nước, ion, sắc tố và chất thải, tạo áp suất trương giữ hình dạng tế bào. Một số sinh vật đơn bào nước ngọt có không bào co bóp bơm nước thừa ra ngoài (Alberts et al., 2002).
 

@@ -34,7 +34,7 @@ isIndex: true
 - [04 - Nhân đôi DNA, phiên mã và dịch mã](/blog/nhan-doi-dna-phien-ma-va-dich-ma/)
 - [05 - Điều hoà hoạt động gen](/blog/dieu-hoa-hoat-dong-gen/)
 - [06 - Đột biến gen](/blog/dot-bien-gen/)
-- 07 - Đột biến nhiễm sắc thể
+- [07 - Đột biến nhiễm sắc thể](/blog/dot-bien-nhiem-sac-the/)
 - 08 - Nguyên phân, giảm phân và bài tập giao tử
 
 ### Quy luật di truyền

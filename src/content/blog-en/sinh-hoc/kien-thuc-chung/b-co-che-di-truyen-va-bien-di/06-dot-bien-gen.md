@@ -46,7 +46,7 @@ One more distinction is needed: a **DNA lesion** is not the same thing as a **mu
 
 In 1935, J. B. S. Haldane published one of the earliest estimates of the spontaneous mutation rate of a human gene (Haldane, 1935). Today, research groups sequence the genomes of a father, a mother and their child, then count directly the variants found only in the child.
 
-This article covers gene mutations only. Chromosomal mutations belong to the next article, Chromosomal mutations.
+This article covers gene mutations only. Chromosomal mutations belong to the next article, [Chromosomal mutations](/en/blog/dot-bien-nhiem-sac-the/).
 
 ## 2. Mutation rate: one number, three units
 
@@ -327,7 +327,7 @@ Consequences depend on the **region of the genome**. Across the whole genome, mo
 | Neutral or harmful? | Depends on the genomic region and the environment |
 | Does a missense variant cause disease? | Not automatically; ACMG requires multiple lines of evidence |
 
-The next article in the series moves from the nucleotide level to the chromosome level: Chromosomal mutations. The previous article, [Gene regulation](/en/blog/dieu-hoa-hoat-dong-gen/), helps explain why mutations in regulatory regions can change the phenotype without changing the protein sequence.
+The next article in the series moves from the nucleotide level to the chromosome level: [Chromosomal mutations](/en/blog/dot-bien-nhiem-sac-the/). The previous article, [Gene regulation](/en/blog/dieu-hoa-hoat-dong-gen/), helps explain why mutations in regulatory regions can change the phenotype without changing the protein sequence.
 
 ## Frequently asked questions
 

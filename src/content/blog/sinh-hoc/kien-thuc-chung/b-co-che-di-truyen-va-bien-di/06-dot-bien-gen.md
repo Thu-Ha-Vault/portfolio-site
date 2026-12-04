@@ -45,7 +45,7 @@ Cần thêm một phân biệt: **tổn thương DNA** (DNA lesion) khác với 
 
 Năm 1935, J. B. S. Haldane công bố một trong những ước lượng sớm nhất về tốc độ đột biến tự phát của một gen người (Haldane, 1935). Ngày nay, các nhóm nghiên cứu giải trình tự genome của cha, mẹ và con rồi đếm trực tiếp những biến thể chỉ có ở con.
 
-Bài này chỉ bàn đột biến gen. Đột biến nhiễm sắc thể thuộc bài sau, Đột biến nhiễm sắc thể.
+Bài này chỉ bàn đột biến gen. Đột biến nhiễm sắc thể thuộc bài sau, [Đột biến nhiễm sắc thể](/blog/dot-bien-nhiem-sac-the/).
 
 ## 2. Tần số đột biến: một con số, ba đơn vị
 
@@ -326,7 +326,7 @@ Hậu quả tuỳ **vùng genome**. Tính trên toàn genome, đột biến ph�
 | Trung tính hay có hại? | Tuỳ vùng genome và môi trường |
 | Missense có gây bệnh không? | Không tự động; ACMG cần nhiều bằng chứng |
 
-Bài tiếp theo của series chuyển từ cấp nucleotide lên cấp nhiễm sắc thể: Đột biến nhiễm sắc thể. Bài trước, [Điều hoà hoạt động gen](/blog/dieu-hoa-hoat-dong-gen/), giúp hiểu vì sao đột biến ở vùng điều hoà cũng có thể đổi kiểu hình dù không đổi trình tự protein.
+Bài tiếp theo của series chuyển từ cấp nucleotide lên cấp nhiễm sắc thể: [Đột biến nhiễm sắc thể](/blog/dot-bien-nhiem-sac-the/). Bài trước, [Điều hoà hoạt động gen](/blog/dieu-hoa-hoat-dong-gen/), giúp hiểu vì sao đột biến ở vùng điều hoà cũng có thể đổi kiểu hình dù không đổi trình tự protein.
 
 ## Câu hỏi thường gặp
 
