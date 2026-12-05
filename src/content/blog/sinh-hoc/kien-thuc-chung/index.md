@@ -40,7 +40,7 @@ isIndex: true
 ### Quy luật di truyền
 - [09 - Quy luật Mendel](/blog/quy-luat-mendel/)
 - [10 - Tương tác gen](/blog/tuong-tac-gen/)
-- 11 - Di truyền liên kết với giới tính
+- [11 - Di truyền liên kết với giới tính](/blog/di-truyen-lien-ket-voi-gioi-tinh/)
 - 12 - Liên kết gen và hoán vị gen
 - 13 - Di truyền ngoài nhân, môi trường và biến dị
 
