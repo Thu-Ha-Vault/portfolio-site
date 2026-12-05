@@ -337,7 +337,7 @@ Với $f = 0$: 9/16 và 3/8. Với $f = 0{,}2$: 0,495 và 0,3825. Khi $f \to 0{,
 
 *Hình 3. Tỉ lệ A-B-D- ở F1 theo tần số hoán vị $f$; đường chấm là 9/16 và 3/8.*
 
-Xem thêm [Tương tác gen](/blog/tuong-tac-gen/) và Liên kết gen và hoán vị gen.
+Xem thêm [Tương tác gen](/blog/tuong-tac-gen/) và [Liên kết gen và hoán vị gen](/blog/lien-ket-gen-va-hoan-vi-gen/).
 
 ### 5.8. Từ tần số hoán vị đến khoảng cách bản đồ
 

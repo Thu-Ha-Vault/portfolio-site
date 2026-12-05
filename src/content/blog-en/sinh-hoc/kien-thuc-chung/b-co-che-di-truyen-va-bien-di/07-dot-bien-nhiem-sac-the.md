@@ -269,7 +269,7 @@ Kirkpatrick (2010) calls inversions a major engine of genome evolution. In heter
 
 ### 4.5. Translocation
 
-A translocation is an exchange of segments **within one chromosome** or **between nonhomologous chromosomes** (Bộ GD&ĐT, n.d.). An exchange of segments between two chromatids of a homologous pair is crossing over, whether normal or unequal as in 4.3, and is not called a translocation. Translocations change linkage groups (see gene linkage and recombination). Translocation heterozygotes usually have reduced fertility, because meiosis produces some unbalanced gametes (Bộ GD&ĐT, n.d.).
+A translocation is an exchange of segments **within one chromosome** or **between nonhomologous chromosomes** (Bộ GD&ĐT, n.d.). An exchange of segments between two chromatids of a homologous pair is crossing over, whether normal or unequal as in 4.3, and is not called a translocation. Translocations change linkage groups (see [gene linkage and recombination](/en/blog/lien-ket-gen-va-hoan-vi-gen/)). Translocation heterozygotes usually have reduced fertility, because meiosis produces some unbalanced gametes (Bộ GD&ĐT, n.d.).
 
 A famous medical example is the Philadelphia chromosome in chronic myeloid leukemia. Chromosome 22 in patients is shorter than normal, so it looks like a deletion. In 1973, Rowley used quinacrine fluorescence and Giemsa staining to show that the missing part of chromosome 22 is in fact attached to chromosome 9, meaning this is a **reciprocal translocation**, t(9;22) (Rowley, 1973).
 

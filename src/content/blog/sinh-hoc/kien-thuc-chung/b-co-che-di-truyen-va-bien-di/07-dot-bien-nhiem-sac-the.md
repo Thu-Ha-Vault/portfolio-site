@@ -268,7 +268,7 @@ Kirkpatrick (2010) gọi đảo đoạn là một động cơ lớn của tiến
 
 ### 4.5. Chuyển đoạn
 
-Chuyển đoạn là sự trao đổi đoạn **trong một NST** hoặc **giữa các NST không tương đồng** (Bộ GD&ĐT, n.d.). Trao đổi đoạn giữa hai chromatid của cặp NST tương đồng là trao đổi chéo, bình thường hoặc không cân như ở 4.3, không gọi là chuyển đoạn. Chuyển đoạn làm thay đổi nhóm gen liên kết (xem liên kết gen và hoán vị gen); thể dị hợp chuyển đoạn thường giảm khả năng sinh sản vì giảm phân tạo ra một phần giao tử mất cân bằng (Bộ GD&ĐT, n.d.).
+Chuyển đoạn là sự trao đổi đoạn **trong một NST** hoặc **giữa các NST không tương đồng** (Bộ GD&ĐT, n.d.). Trao đổi đoạn giữa hai chromatid của cặp NST tương đồng là trao đổi chéo, bình thường hoặc không cân như ở 4.3, không gọi là chuyển đoạn. Chuyển đoạn làm thay đổi nhóm gen liên kết (xem [liên kết gen và hoán vị gen](/blog/lien-ket-gen-va-hoan-vi-gen/)); thể dị hợp chuyển đoạn thường giảm khả năng sinh sản vì giảm phân tạo ra một phần giao tử mất cân bằng (Bộ GD&ĐT, n.d.).
 
 Ví dụ y học nổi tiếng là NST Philadelphia trong bệnh bạch cầu tuỷ mạn. NST 22 ở bệnh nhân ngắn hơn bình thường, nên trông như bị mất đoạn. Năm 1973, Rowley dùng nhuộm huỳnh quang quinacrine và nhuộm Giemsa để cho thấy phần bị mất của NST 22 thực ra gắn vào NST 9, tức đây là **chuyển đoạn tương hỗ** t(9;22) (Rowley, 1973).
 

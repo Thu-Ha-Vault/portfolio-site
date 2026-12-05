@@ -389,7 +389,7 @@ A test cross crosses an individual with the dominant trait, whose genotype you w
 
 ### 6.7. The extra condition for independent assortment
 
-Independent assortment needs one more condition: the genes sit on different homologous chromosome pairs (or very far apart on the same chromosome). Linked genes give ratios that depart from 9 : 3 : 3 : 1; that topic belongs to Gene linkage and crossing over.
+Independent assortment needs one more condition: the genes sit on different homologous chromosome pairs (or very far apart on the same chromosome). Linked genes give ratios that depart from 9 : 3 : 3 : 1; that topic belongs to [Gene linkage and crossing over](/en/blog/lien-ket-gen-va-hoan-vi-gen/).
 
 ## 7. Checking the combinatorial formulas by enumeration
 
@@ -451,7 +451,7 @@ More than 160 years on, the core of Mendel's work still stands, now with cellula
 
 If you keep only one idea, keep this one: 3 : 1 is a consequence, not a law. The ratios 1 : 2 : 1, 2 : 1 and 1 : 1 all come from the same segregation, differing only in dominance, viability and how individuals are counted.
 
-"One gene controls one trait" is therefore a starting point, not a general law. The next articles in the series relax one assumption at a time: several genes controlling one trait ([Gene interaction](/en/blog/tuong-tac-gen/)), genes on the sex chromosomes ([Sex-linked inheritance](/en/blog/di-truyen-lien-ket-voi-gioi-tinh/)), genes close together on the same chromosome (Gene linkage and crossing over), and genes outside the nucleus or influenced by the environment (Extranuclear inheritance, environment and variation).
+"One gene controls one trait" is therefore a starting point, not a general law. The next articles in the series relax one assumption at a time: several genes controlling one trait ([Gene interaction](/en/blog/tuong-tac-gen/)), genes on the sex chromosomes ([Sex-linked inheritance](/en/blog/di-truyen-lien-ket-voi-gioi-tinh/)), genes close together on the same chromosome ([Gene linkage and crossing over](/en/blog/lien-ket-gen-va-hoan-vi-gen/)), and genes outside the nucleus or influenced by the environment (Extranuclear inheritance, environment and variation).
 
 ```mermaid
 flowchart TB

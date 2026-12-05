@@ -41,7 +41,7 @@ Mendel làm việc với những tính trạng mà mỗi tính trạng do một 
 
 Sách giáo khoa Sinh học 12 định nghĩa tương tác gen là sự tác động qua lại giữa các gen không alen trong quá trình hình thành kiểu hình, và nhấn mạnh rằng các gen không tác động trực tiếp lên nhau: thứ tương tác là sản phẩm của chúng, thường là enzyme hoặc protein điều hoà (Bộ Giáo dục và Đào tạo [Bộ GD&ĐT], n.d.-a).
 
-Chuỗi suy luận chuẩn khi gặp một tỉ lệ lạ gồm ba bước. Thứ nhất, cộng các số trong tỉ lệ: 9 + 7 = 16. Thứ hai, 16 tổ hợp bằng 4 loại giao tử đực nhân 4 loại giao tử cái, nên mỗi bên F1 tạo 4 loại giao tử với tần số bằng nhau. Thứ ba, chỉ cơ thể dị hợp hai cặp gen phân li độc lập (AaBb) mới tạo 4 loại giao tử như thế, vậy tính trạng do hai gen quy định. Lập luận này đúng khi hai gen nằm trên hai cặp nhiễm sắc thể khác nhau, mọi kiểu gen có sức sống như nhau và việc phân loại kiểu hình không bị nhầm. Khi hai gen liên kết, tần số giao tử không còn bằng nhau và tổng 16 không còn đúng; trường hợp đó thuộc về liên kết gen và hoán vị gen.
+Chuỗi suy luận chuẩn khi gặp một tỉ lệ lạ gồm ba bước. Thứ nhất, cộng các số trong tỉ lệ: 9 + 7 = 16. Thứ hai, 16 tổ hợp bằng 4 loại giao tử đực nhân 4 loại giao tử cái, nên mỗi bên F1 tạo 4 loại giao tử với tần số bằng nhau. Thứ ba, chỉ cơ thể dị hợp hai cặp gen phân li độc lập (AaBb) mới tạo 4 loại giao tử như thế, vậy tính trạng do hai gen quy định. Lập luận này đúng khi hai gen nằm trên hai cặp nhiễm sắc thể khác nhau, mọi kiểu gen có sức sống như nhau và việc phân loại kiểu hình không bị nhầm. Khi hai gen liên kết, tần số giao tử không còn bằng nhau và tổng 16 không còn đúng; trường hợp đó thuộc về [liên kết gen và hoán vị gen](/blog/lien-ket-gen-va-hoan-vi-gen/).
 
 ## 2. Bảng đối chiếu tỉ lệ, cơ chế và tên gọi Việt – Anh
 
@@ -248,7 +248,7 @@ Vì $h^2$ chỉ chứa phương sai additive, mục 7 giải thích vì sao các
 
 Khi gặp một tỉ lệ F2 lạ, bạn có thể đi theo đúng thứ tự của bài: cộng tổng để biết có hai cặp gen, dò bảng ở mục 2 để biết 16 ô được gộp ra sao, vẽ con đường sinh hoá ở mục 3 để hiểu vì sao gộp như vậy, rồi chạy χ² và đối chiếu lai phân tích trước khi kết luận. Đọc tài liệu tiếng Anh thì tra tên theo tỉ lệ và cơ chế, đừng tra theo bản dịch. Còn khi gặp chữ epistasis trong một bài di truyền số lượng, hãy hỏi trước tác giả đang dùng nghĩa chức năng hay nghĩa thống kê.
 
-Toàn bộ bài này giả định các gen phân li độc lập. Bài tiếp theo, liên kết gen và hoán vị gen, xét điều gì xảy ra khi giả định đó không còn đúng.
+Toàn bộ bài này giả định các gen phân li độc lập. Bài tiếp theo, [liên kết gen và hoán vị gen](/blog/lien-ket-gen-va-hoan-vi-gen/), xét điều gì xảy ra khi giả định đó không còn đúng.
 
 ## Câu hỏi thường gặp
 

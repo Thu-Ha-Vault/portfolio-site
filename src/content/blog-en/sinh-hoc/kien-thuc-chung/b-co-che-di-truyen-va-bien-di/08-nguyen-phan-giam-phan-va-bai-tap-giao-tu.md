@@ -346,7 +346,7 @@ At $f = 0$: 9/16 and 3/8. At $f = 0.2$: 0.495 and 0.3825. As $f \to 0.5$, both c
 
 *Figure 3. Proportion of A-B-D- in F1 as a function of recombination frequency $f$; dotted lines mark 9/16 and 3/8.*
 
-See also [Gene interaction](/en/blog/tuong-tac-gen/) and Linkage and recombination.
+See also [Gene interaction](/en/blog/tuong-tac-gen/) and [Linkage and recombination](/en/blog/lien-ket-gen-va-hoan-vi-gen/).
 
 ### 5.8. From recombination frequency to map distance
 

@@ -42,7 +42,7 @@ Mendel worked with traits that were each controlled by a single factor, so his t
 
 Vietnam's national Grade 12 biology textbook, published by the Ministry of Education and Training, defines gene interaction as the mutual action of non-allelic genes during the formation of a phenotype. It stresses that genes do not act on each other directly: what interacts are their products, usually enzymes or regulatory proteins (Bộ Giáo dục và Đào tạo [Bộ GD&ĐT], n.d.-a).
 
-The standard reasoning for an unfamiliar ratio takes three steps. First, add up the numbers: 9 + 7 = 16. Second, 16 combinations equal 4 kinds of male gametes times 4 kinds of female gametes, so each F1 parent makes 4 gamete types at equal frequency. Third, only a parent heterozygous at two independently assorting genes (AaBb) makes four such gametes, so the trait is controlled by two genes. The argument holds when the two genes sit on different chromosome pairs, every genotype is equally viable, and phenotypes are scored without error. When the genes are linked, gamete frequencies are no longer equal and the sum of 16 no longer holds; that case belongs to linkage and crossing over.
+The standard reasoning for an unfamiliar ratio takes three steps. First, add up the numbers: 9 + 7 = 16. Second, 16 combinations equal 4 kinds of male gametes times 4 kinds of female gametes, so each F1 parent makes 4 gamete types at equal frequency. Third, only a parent heterozygous at two independently assorting genes (AaBb) makes four such gametes, so the trait is controlled by two genes. The argument holds when the two genes sit on different chromosome pairs, every genotype is equally viable, and phenotypes are scored without error. When the genes are linked, gamete frequencies are no longer equal and the sum of 16 no longer holds; that case belongs to [linkage and crossing over](/en/blog/lien-ket-gen-va-hoan-vi-gen/).
 
 ## 2. A map of ratios, mechanisms and Vietnamese–English names
 
@@ -249,7 +249,7 @@ Because $h^2$ contains only additive variance, section 7 explains why breeding m
 
 When you meet an unfamiliar F2 ratio, you can follow the order of this article: add up the total to confirm two gene pairs, check the table in section 2 to see how the 16 cells are pooled, sketch the biochemical pathway from section 3 to see why, then run a χ² test and compare the testcross before drawing a conclusion. When reading English-language sources, look terms up by ratio and mechanism, not by translation. And when you see the word epistasis in a quantitative genetics paper, first ask whether the authors mean the functional sense or the statistical one.
 
-This whole article assumes the genes assort independently. The next one, linkage and crossing over, looks at what happens when that assumption fails.
+This whole article assumes the genes assort independently. The next one, [linkage and crossing over](/en/blog/lien-ket-gen-va-hoan-vi-gen/), looks at what happens when that assumption fails.
 
 ## Frequently asked questions
 

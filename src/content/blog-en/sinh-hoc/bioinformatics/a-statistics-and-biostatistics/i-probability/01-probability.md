@@ -181,7 +181,7 @@ A familiar exercise: an autosomal recessive disease such as phenylketonuria (PKU
 
 Mendel's independent assortment is an independence assumption between two loci: an $AaBb$ individual produces four kinds of gametes at $1/4$ each ([Mendel's laws](/en/blog/quy-luat-mendel/)). The assumption fails when two genes lie close together on the same chromosome. In 1905, Bateson, Saunders, and Punnett crossed sweet peas (*Lathyrus odoratus*) and found that about 89% of F2 plants carried the parental combinations of traits (IGNOU, n.d.-b), whereas independent assortment gives only $9/16 + 1/16 = 62.5\%$.
 
-The corrected model is compact. An individual carrying $AB$ on one chromosome and $ab$ on its homolog produces each parental gamete type at frequency $(1 - r)/2$ and each recombinant type ($Ab$, $aB$) at frequency $r/2$, where $r$ is the recombination frequency. Independent assortment is the special case $r = 1/2$ (Linkage and crossing over).
+The corrected model is compact. An individual carrying $AB$ on one chromosome and $ab$ on its homolog produces each parental gamete type at frequency $(1 - r)/2$ and each recombinant type ($Ab$, $aB$) at frequency $r/2$, where $r$ is the recombination frequency. Independent assortment is the special case $r = 1/2$ ([Linkage and crossing over](/en/blog/lien-ket-gen-va-hoan-vi-gen/)).
 
 At the population level, **linkage disequilibrium** (LD) is the nonrandom association of alleles at different loci (Slatkin, 2008). The usual coefficient is the definition of independence written as a difference, $D = p_{AB} - p_A\,p_B$, where $p_{AB}$ is the frequency of gametes carrying both $A$ and $B$; $D = 0$ if and only if the two alleles are independent (Table 4).
 
