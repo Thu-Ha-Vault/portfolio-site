@@ -279,7 +279,7 @@ Khi có nhiều gen cùng nằm trên X, gọi G là số loại NST X khác nha
 | 4 | 14 | 14 | 5 | 5 | 26 | 26 |
 | 5 | 20 | 20 | 6 | 6 | 40 | 40 |
 
-Cùng đoạn mã kiểm tra công thức tam bội $r(r+1)(r+2)/6$ và tứ bội $r(r+1)(r+2)(r+3)/24$, cũng khớp. Phần tần số kiểu gen trong quần thể ngẫu phối dành cho Di truyền học quần thể; hoán vị gen giữa các gen trên X dành cho [Liên kết gen và hoán vị gen](/blog/lien-ket-gen-va-hoan-vi-gen/).
+Cùng đoạn mã kiểm tra công thức tam bội $r(r+1)(r+2)/6$ và tứ bội $r(r+1)(r+2)(r+3)/24$, cũng khớp. Phần tần số kiểu gen trong quần thể ngẫu phối dành cho [Di truyền học quần thể](/blog/di-truyen-hoc-quan-the/); hoán vị gen giữa các gen trên X dành cho [Liên kết gen và hoán vị gen](/blog/lien-ket-gen-va-hoan-vi-gen/).
 
 ## Kết luận
 

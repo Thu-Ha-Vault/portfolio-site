@@ -408,7 +408,7 @@ Số kiểu gen có đúng m cặp đồng hợp là $C_n^m \cdot 2^m$. Đúng v
 
 ### 7.4. Lai ngẫu nhiên các cây trội F2
 
-Cho các cây hoa tím F2 (1 *AA* : 2 *Aa*) giao phấn ngẫu nhiên: giao tử 2 *A* : 1 *a*, đời con 4 *AA* : 4 *Aa* : 1 *aa*, tức 8 tím : 1 trắng. Đây là bước đầu của di truyền học quần thể (Hardy, 1908) (→ Di truyền học quần thể).
+Cho các cây hoa tím F2 (1 *AA* : 2 *Aa*) giao phấn ngẫu nhiên: giao tử 2 *A* : 1 *a*, đời con 4 *AA* : 4 *Aa* : 1 *aa*, tức 8 tím : 1 trắng. Đây là bước đầu của di truyền học quần thể (Hardy, 1908) (→ [Di truyền học quần thể](/blog/di-truyen-hoc-quan-the/)).
 
 ### 7.5. Thể đa bội
 

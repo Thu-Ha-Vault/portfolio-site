@@ -45,7 +45,7 @@ isIndex: true
 - [13 - Di truyền ngoài nhân, môi trường và biến dị](/blog/di-truyen-ngoai-nhan-moi-truong-va-bien-di/)
 
 ### Di truyền học quần thể và người
-- 14 - Di truyền học quần thể
+- [14 - Di truyền học quần thể](/blog/di-truyen-hoc-quan-the/)
 - 15 - Di truyền học người và di truyền y học
 - 16 - Ứng dụng di truyền học vào chọn giống
 

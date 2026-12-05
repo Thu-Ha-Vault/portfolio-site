@@ -280,7 +280,7 @@ The code in the appendix enumerates every genotype for k = 1 to 5 and compares t
 | 4 | 14 | 14 | 5 | 5 | 26 | 26 |
 | 5 | 20 | 20 | 6 | 6 | 40 | 40 |
 
-The same code checks the triploid formula $r(r+1)(r+2)/6$ and the tetraploid formula $r(r+1)(r+2)(r+3)/24$, which also match. Genotype frequencies in a randomly mating population are left to Population genetics; recombination between genes on the X is left to [Linkage and recombination](/en/blog/lien-ket-gen-va-hoan-vi-gen/).
+The same code checks the triploid formula $r(r+1)(r+2)/6$ and the tetraploid formula $r(r+1)(r+2)(r+3)/24$, which also match. Genotype frequencies in a randomly mating population are left to [Population genetics](/en/blog/di-truyen-hoc-quan-the/); recombination between genes on the X is left to [Linkage and recombination](/en/blog/lien-ket-gen-va-hoan-vi-gen/).
 
 ## Conclusion
 

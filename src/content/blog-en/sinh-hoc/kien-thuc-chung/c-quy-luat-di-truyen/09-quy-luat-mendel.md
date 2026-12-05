@@ -409,7 +409,7 @@ The number of genotypes with exactly m homozygous gene pairs is $C_n^m \cdot 2^m
 
 ### 7.4. Random mating among dominant F2 plants
 
-If the purple-flowered F2 plants (1 *AA* : 2 *Aa*) mate at random, the gametes are 2 *A* : 1 *a* and the offspring are 4 *AA* : 4 *Aa* : 1 *aa*, that is 8 purple : 1 white. This is the first step into population genetics (Hardy, 1908) (→ Population genetics).
+If the purple-flowered F2 plants (1 *AA* : 2 *Aa*) mate at random, the gametes are 2 *A* : 1 *a* and the offspring are 4 *AA* : 4 *Aa* : 1 *aa*, that is 8 purple : 1 white. This is the first step into population genetics (Hardy, 1908) (→ [Population genetics](/en/blog/di-truyen-hoc-quan-the/)).
 
 ### 7.5. Polyploids
 

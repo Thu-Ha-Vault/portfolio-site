@@ -314,7 +314,7 @@ Last comes the classification of variation. Heritable variation includes recombi
 | Gene mutation, chromosomal mutation | change in genetic material | yes, if it occurs in the germ line | somatic mutations are passed on only through asexual reproduction |
 | Modification | same genotype, different environment | specific phenotype: no | reaction norm is heritable; transgenerational plasticity (section 7) |
 
-Heritable variation is the raw material for population genetics and the mechanisms of evolution; Darwin's finches are a real-world example.
+Heritable variation is the raw material for [population genetics](/en/blog/di-truyen-hoc-quan-the/) and the mechanisms of evolution; Darwin's finches are a real-world example.
 
 ## Frequently asked questions
 
