@@ -42,7 +42,7 @@ Gene regulation is how a cell decides which genes get transcribed and translated
 
 ## 1. What gene regulation is and what the lac operon contains
 
-Nearly every cell in a multicellular organism carries the same genome, yet only a small fraction of its genes are active at any given moment. Which genes are on depends on the cell type, the developmental stage, and environmental conditions. A cell can tune a gene's output at several levels: chromosome, transcription, post-transcription, translation, and post-translation. In bacteria the main level is **transcription**, meaning whether RNA polymerase starts making mRNA from a stretch of DNA at all (for a refresher, see [DNA replication, transcription, and translation](/en/blog/nhan-doi-dna-phien-ma-va-dich-ma/)).
+Nearly every cell in a multicellular organism carries the same genome, yet only a small fraction of its genes are active at any given moment. Which genes are on depends on the cell type, the developmental stage, and [environmental conditions](/en/blog/di-truyen-ngoai-nhan-moi-truong-va-bien-di/). A cell can tune a gene's output at several levels: chromosome, transcription, post-transcription, translation, and post-translation. In bacteria the main level is **transcription**, meaning whether RNA polymerase starts making mRNA from a stretch of DNA at all (for a refresher, see [DNA replication, transcription, and translation](/en/blog/nhan-doi-dna-phien-ma-va-dich-ma/)).
 
 For *E. coli*, the problem is very concrete. With no lactose around, don't waste energy making enzymes to break it down; once lactose shows up, have those enzymes fast. The solution is the **operon**: a group of adjacent structural genes controlled by a single operator and transcribed into one shared mRNA (Jacob, 1965).
 

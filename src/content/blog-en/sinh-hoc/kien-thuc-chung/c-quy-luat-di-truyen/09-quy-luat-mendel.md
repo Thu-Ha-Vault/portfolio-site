@@ -451,7 +451,7 @@ More than 160 years on, the core of Mendel's work still stands, now with cellula
 
 If you keep only one idea, keep this one: 3 : 1 is a consequence, not a law. The ratios 1 : 2 : 1, 2 : 1 and 1 : 1 all come from the same segregation, differing only in dominance, viability and how individuals are counted.
 
-"One gene controls one trait" is therefore a starting point, not a general law. The next articles in the series relax one assumption at a time: several genes controlling one trait ([Gene interaction](/en/blog/tuong-tac-gen/)), genes on the sex chromosomes ([Sex-linked inheritance](/en/blog/di-truyen-lien-ket-voi-gioi-tinh/)), genes close together on the same chromosome ([Gene linkage and crossing over](/en/blog/lien-ket-gen-va-hoan-vi-gen/)), and genes outside the nucleus or influenced by the environment (Extranuclear inheritance, environment and variation).
+"One gene controls one trait" is therefore a starting point, not a general law. The next articles in the series relax one assumption at a time: several genes controlling one trait ([Gene interaction](/en/blog/tuong-tac-gen/)), genes on the sex chromosomes ([Sex-linked inheritance](/en/blog/di-truyen-lien-ket-voi-gioi-tinh/)), genes close together on the same chromosome ([Gene linkage and crossing over](/en/blog/lien-ket-gen-va-hoan-vi-gen/)), and genes outside the nucleus or influenced by the environment ([Extranuclear inheritance, environment and variation](/en/blog/di-truyen-ngoai-nhan-moi-truong-va-bien-di/)).
 
 ```mermaid
 flowchart TB

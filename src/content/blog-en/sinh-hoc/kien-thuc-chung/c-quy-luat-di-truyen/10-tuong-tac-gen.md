@@ -163,7 +163,7 @@ This leads to the concept of heritability. Narrow-sense heritability $h^2 = V_A/
 
 Many traits have only two states yet are controlled by many genes, such as many multifactorial diseases. The threshold model treats them as a hidden continuous variable (liability) plus a threshold: cross it and the phenotype appears (Falconer & Mackay, 1996). The 15:1 ratio from section 2 is the simplest case: liability is the number of dominant alleles, and the threshold sits at 1.
 
-The assumption that "every dominant allele plays the same role" is a modeling assumption. Human skin color, a familiar additive example in the Vietnamese textbook with three genes A, B and C (Bộ GD&ĐT, n.d.-a), actually involves more than a dozen known genes with unequal effects, epistasis and pleiotropy, and many variants still undiscovered (Quillen et al., 2019). Environmental effects on phenotype are covered in more depth in extranuclear inheritance, environment and variation; the binomial distribution is covered in [Probability](/en/blog/probability-biology/).
+The assumption that "every dominant allele plays the same role" is a modeling assumption. Human skin color, a familiar additive example in the Vietnamese textbook with three genes A, B and C (Bộ GD&ĐT, n.d.-a), actually involves more than a dozen known genes with unequal effects, epistasis and pleiotropy, and many variants still undiscovered (Quillen et al., 2019). Environmental effects on phenotype are covered in more depth in [extranuclear inheritance, environment and variation](/en/blog/di-truyen-ngoai-nhan-moi-truong-va-bien-di/); the binomial distribution is covered in [Probability](/en/blog/probability-biology/).
 
 ## 6. χ² tests and simulation: how well can the ratios be told apart?
 

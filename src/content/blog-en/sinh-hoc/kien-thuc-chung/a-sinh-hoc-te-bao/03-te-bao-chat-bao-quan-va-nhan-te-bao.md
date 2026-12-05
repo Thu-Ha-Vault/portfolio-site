@@ -188,7 +188,7 @@ Because mitochondrial translation still resembles the bacterial system, some ant
 
 </div>
 
-How many DNA molecules does each mitochondrion hold? The number depends on the cell type and the measurement method. In the human cell line A2780, mtDNA copies per mitochondrion ranged from 1 to 15, with a mean of 4.6, or about 500 copies per cell (Satoh & Kuroiwa, 1991). STED super-resolution microscopy showed that mtDNA is packed into nucleoids of fairly uniform size, about 100 nm, each holding on average about 1.4 mtDNA molecules (Kukat et al., 2011). Put simply, each mitochondrion has a few copies of mtDNA, and the number varies by cell type. Because mitochondria are inherited through the mother and exist in many copies, mitochondrial inheritance doesn't follow Mendel's laws, as discussed in the article on extranuclear inheritance.
+How many DNA molecules does each mitochondrion hold? The number depends on the cell type and the measurement method. In the human cell line A2780, mtDNA copies per mitochondrion ranged from 1 to 15, with a mean of 4.6, or about 500 copies per cell (Satoh & Kuroiwa, 1991). STED super-resolution microscopy showed that mtDNA is packed into nucleoids of fairly uniform size, about 100 nm, each holding on average about 1.4 mtDNA molecules (Kukat et al., 2011). Put simply, each mitochondrion has a few copies of mtDNA, and the number varies by cell type. Because mitochondria are inherited through the mother and exist in many copies, mitochondrial inheritance doesn't follow Mendel's laws, as discussed in [the article on extranuclear inheritance](/en/blog/di-truyen-ngoai-nhan-moi-truong-va-bien-di/).
 
 ### 3.4. Cristae, ATP synthase, and chemiosmotic theory
 

@@ -41,7 +41,7 @@ isIndex: false
 
 ## 1. Điều hoà hoạt động gen là gì và operon lac gồm những gì
 
-Gần như mọi tế bào trong một cơ thể đa bào mang cùng một bộ gen, nhưng tại một thời điểm chỉ một phần nhỏ số gen hoạt động. Gen nào bật phụ thuộc loại tế bào, giai đoạn phát triển và điều kiện môi trường. Tế bào có thể điều chỉnh sản phẩm của gen ở nhiều cấp: nhiễm sắc thể, phiên mã, sau phiên mã, dịch mã và sau dịch mã. Ở vi khuẩn, cấp chủ yếu là **phiên mã**, tức RNA polymerase có bắt đầu tổng hợp mRNA từ một đoạn DNA hay không (ôn lại ở bài [nhân đôi DNA, phiên mã và dịch mã](/blog/nhan-doi-dna-phien-ma-va-dich-ma/)).
+Gần như mọi tế bào trong một cơ thể đa bào mang cùng một bộ gen, nhưng tại một thời điểm chỉ một phần nhỏ số gen hoạt động. Gen nào bật phụ thuộc loại tế bào, giai đoạn phát triển và [điều kiện môi trường](/blog/di-truyen-ngoai-nhan-moi-truong-va-bien-di/). Tế bào có thể điều chỉnh sản phẩm của gen ở nhiều cấp: nhiễm sắc thể, phiên mã, sau phiên mã, dịch mã và sau dịch mã. Ở vi khuẩn, cấp chủ yếu là **phiên mã**, tức RNA polymerase có bắt đầu tổng hợp mRNA từ một đoạn DNA hay không (ôn lại ở bài [nhân đôi DNA, phiên mã và dịch mã](/blog/nhan-doi-dna-phien-ma-va-dich-ma/)).
 
 Với *E. coli*, bài toán rất cụ thể. Không có lactose thì đừng tốn năng lượng làm enzyme phân giải nó; lactose xuất hiện thì phải có enzyme thật nhanh. Lời giải là **operon**: một nhóm gen cấu trúc nằm kề nhau, cùng chịu kiểm soát của một operator và được phiên mã thành một mRNA chung (Jacob, 1965).
 

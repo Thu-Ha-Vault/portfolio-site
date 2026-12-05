@@ -85,7 +85,7 @@ The F1 of the reciprocal cross is all red-eyed females and all white-eyed males.
 
 ### Why the results put the gene on the X
 
-Reciprocal crosses are a tool for telling hypotheses apart. For an autosomal gene, like the pea traits Mendel studied, swapping the parents' roles does not change the outcome (see [Mendel's laws](/en/blog/quy-luat-mendel/)). For a gene outside the nucleus, offspring resemble the mother regardless of the father (see Extranuclear inheritance). Morgan's results fit neither. The offspring differed depending on the direction of the cross, but not simply along the maternal line, because in the reciprocal cross the F1 females had red eyes like their father.
+Reciprocal crosses are a tool for telling hypotheses apart. For an autosomal gene, like the pea traits Mendel studied, swapping the parents' roles does not change the outcome (see [Mendel's laws](/en/blog/quy-luat-mendel/)). For a gene outside the nucleus, offspring resemble the mother regardless of the father (see [Extranuclear inheritance](/en/blog/di-truyen-ngoai-nhan-moi-truong-va-bien-di/)). Morgan's results fit neither. The offspring differed depending on the direction of the cross, but not simply along the maternal line, because in the reciprocal cross the F1 females had red eyes like their father.
 
 The only hypothesis that explains every class is that the eye-color gene lies on the X and the Y has no matching allele. A male has only one X, so he has only one allele of this gene, a state called hemizygous. A recessive allele on a male's X is always expressed, because no dominant allele masks it. A female needs two recessive alleles to have white eyes.
 

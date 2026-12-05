@@ -162,7 +162,7 @@ Từ đây sinh ra khái niệm hệ số di truyền (heritability). Hệ số 
 
 Nhiều tính trạng chỉ có hai trạng thái nhưng vẫn do nhiều gen quy định, ví dụ nhiều bệnh đa nhân tố. Mô hình ngưỡng (threshold model) coi chúng là một biến liên tục ẩn (liability) cộng với một ngưỡng: vượt ngưỡng thì biểu hiện kiểu hình (Falconer & Mackay, 1996). Tỉ lệ 15 : 1 ở mục 2 là trường hợp đơn giản nhất: liability là số alen trội, ngưỡng đặt ở 1.
 
-Giả định "mỗi alen trội có vai trò như nhau" là giả định mô hình. Màu da người, ví dụ cộng gộp quen thuộc trong SGK với ba gen A, B, C (Bộ GD&ĐT, n.d.-a), trên thực tế liên quan đến hơn một chục gen đã biết, có hiệu ứng không đều, có epistasis và pleiotropy, và còn nhiều biến thể chưa được tìm ra (Quillen et al., 2019). Ảnh hưởng của môi trường lên kiểu hình được bàn kỹ hơn trong di truyền ngoài nhân, môi trường và biến dị; phân bố nhị thức có trong [Probability](/blog/probability-biology/).
+Giả định "mỗi alen trội có vai trò như nhau" là giả định mô hình. Màu da người, ví dụ cộng gộp quen thuộc trong SGK với ba gen A, B, C (Bộ GD&ĐT, n.d.-a), trên thực tế liên quan đến hơn một chục gen đã biết, có hiệu ứng không đều, có epistasis và pleiotropy, và còn nhiều biến thể chưa được tìm ra (Quillen et al., 2019). Ảnh hưởng của môi trường lên kiểu hình được bàn kỹ hơn trong [di truyền ngoài nhân, môi trường và biến dị](/blog/di-truyen-ngoai-nhan-moi-truong-va-bien-di/); phân bố nhị thức có trong [Probability](/blog/probability-biology/).
 
 ## 6. Kiểm định χ² và mô phỏng: phân biệt các tỉ lệ đến đâu
 

@@ -84,7 +84,7 @@ F1 của phép lai nghịch là toàn bộ con cái mắt đỏ, toàn bộ con 
 
 ### Vì sao kết quả buộc phải đặt gen lên X
 
-Lai thuận nghịch là công cụ phân biệt giả thuyết. Với gen trên NST thường, như các tính trạng ở đậu Hà Lan của Mendel, đổi vai trò bố mẹ không làm thay đổi kết quả (xem [Quy luật Mendel](/blog/quy-luat-mendel/)). Với gen ngoài nhân, đời con giống mẹ bất kể bố là ai (xem Di truyền ngoài nhân). Kết quả của Morgan không khớp với cả hai: đời con khác nhau theo chiều lai, nhưng không đơn thuần theo mẹ, vì ở lai nghịch con cái F1 lại mắt đỏ như bố.
+Lai thuận nghịch là công cụ phân biệt giả thuyết. Với gen trên NST thường, như các tính trạng ở đậu Hà Lan của Mendel, đổi vai trò bố mẹ không làm thay đổi kết quả (xem [Quy luật Mendel](/blog/quy-luat-mendel/)). Với gen ngoài nhân, đời con giống mẹ bất kể bố là ai (xem [Di truyền ngoài nhân](/blog/di-truyen-ngoai-nhan-moi-truong-va-bien-di/)). Kết quả của Morgan không khớp với cả hai: đời con khác nhau theo chiều lai, nhưng không đơn thuần theo mẹ, vì ở lai nghịch con cái F1 lại mắt đỏ như bố.
 
 Giả thuyết duy nhất giải thích được mọi lớp là gen màu mắt nằm trên X, Y không mang alen tương ứng. Con đực chỉ có một X, nên chỉ có một alen của gen này: trạng thái đó gọi là bán hợp tử (hemizygous). Alen lặn trên X của con đực luôn biểu hiện, vì không có alen trội nào che. Con cái cần hai alen lặn mới mắt trắng.
 

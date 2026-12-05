@@ -186,7 +186,7 @@ Vì bộ máy dịch mã ti thể còn giống vi khuẩn, một số kháng sin
 
 </div>
 
-Vậy mỗi ti thể chứa bao nhiêu phân tử DNA? Con số phụ thuộc loại tế bào và phương pháp đo. Ở dòng tế bào người A2780, số mtDNA trong mỗi ti thể dao động từ 1 đến 15, trung bình 4,6, khoảng 500 bản mỗi tế bào (Satoh & Kuroiwa, 1991). Kính hiển vi siêu phân giải STED cho thấy mtDNA đóng gói thành nucleoid kích thước khá đồng đều khoảng 100 nm, mỗi nucleoid trung bình khoảng 1,4 phân tử mtDNA (Kukat et al., 2011). Nói gọn: mỗi ti thể có vài bản sao mtDNA, và con số đổi theo loại tế bào. Vì ti thể di truyền theo dòng mẹ và có nhiều bản sao, di truyền ti thể không theo quy luật Mendel, như trình bày ở bài di truyền ngoài nhân.
+Vậy mỗi ti thể chứa bao nhiêu phân tử DNA? Con số phụ thuộc loại tế bào và phương pháp đo. Ở dòng tế bào người A2780, số mtDNA trong mỗi ti thể dao động từ 1 đến 15, trung bình 4,6, khoảng 500 bản mỗi tế bào (Satoh & Kuroiwa, 1991). Kính hiển vi siêu phân giải STED cho thấy mtDNA đóng gói thành nucleoid kích thước khá đồng đều khoảng 100 nm, mỗi nucleoid trung bình khoảng 1,4 phân tử mtDNA (Kukat et al., 2011). Nói gọn: mỗi ti thể có vài bản sao mtDNA, và con số đổi theo loại tế bào. Vì ti thể di truyền theo dòng mẹ và có nhiều bản sao, di truyền ti thể không theo quy luật Mendel, như trình bày ở [bài di truyền ngoài nhân](/blog/di-truyen-ngoai-nhan-moi-truong-va-bien-di/).
 
 ### 3.4. Mào ti thể, ATP synthase và thuyết hoá thẩm
 
