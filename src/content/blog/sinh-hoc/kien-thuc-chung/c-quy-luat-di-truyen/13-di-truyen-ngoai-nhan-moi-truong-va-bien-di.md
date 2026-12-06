@@ -313,7 +313,7 @@ Cuối cùng là phân loại biến dị. Biến dị di truyền gồm biến 
 | Đột biến gen, đột biến NST | thay đổi vật chất di truyền | có, nếu xảy ra ở dòng tế bào sinh dục | đột biến tế bào xôma chỉ di truyền qua sinh sản vô tính |
 | Thường biến | cùng kiểu gen, khác môi trường | kiểu hình cụ thể: không | mức phản ứng di truyền; mềm dẻo xuyên thế hệ (mục 7) |
 
-Biến dị di truyền là nguyên liệu cho [di truyền học quần thể](/blog/di-truyen-hoc-quan-the/) và cơ chế tiến hoá; chim sẻ Darwin là một ví dụ thực tế.
+Biến dị di truyền là nguyên liệu cho [di truyền học quần thể](/blog/di-truyen-hoc-quan-the/) và [cơ chế tiến hoá](/blog/bang-chung-va-co-che-tien-hoa/); chim sẻ Darwin là một ví dụ thực tế.
 
 ## Câu hỏi thường gặp
 

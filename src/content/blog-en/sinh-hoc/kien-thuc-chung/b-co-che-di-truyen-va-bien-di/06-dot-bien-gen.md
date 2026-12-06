@@ -284,7 +284,7 @@ A frameshift usually changes the entire amino acid sequence downstream of the mu
 
 ### 6.6. Significance
 
-Gene mutations are the primary raw material for evolution and for breeding (Bộ GD&ĐT, n.d.). See also Evidence and mechanisms of evolution.
+Gene mutations are the primary raw material for evolution and for breeding (Bộ GD&ĐT, n.d.). See also [Evidence and mechanisms of evolution](/en/blog/bang-chung-va-co-che-tien-hoa/).
 
 ## 7. From textbook terms to clinical reports: HGVS and ACMG
 

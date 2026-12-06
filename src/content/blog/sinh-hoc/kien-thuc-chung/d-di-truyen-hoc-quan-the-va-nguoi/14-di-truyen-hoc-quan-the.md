@@ -90,7 +90,7 @@ Nếu tần số alen A ở giới đực ($p_m$) khác giới cái ($p_f$), đ�
 
 ### 2.2. Năm giả định và dấu vết khi bị vi phạm
 
-Chứng minh trên ngầm dùng nhiều giả định, thường được gom thành năm điều kiện (Hartl & Clark, 2007; Indira Gandhi National Open University [IGNOU], n.d.-a). Mỗi điều kiện bị vi phạm là một nhân tố tiến hoá, chi tiết thuộc bài cơ chế tiến hoá. Với người phân tích dữ liệu, điều cần biết là mỗi vi phạm để lại dấu vết gì.
+Chứng minh trên ngầm dùng nhiều giả định, thường được gom thành năm điều kiện (Hartl & Clark, 2007; Indira Gandhi National Open University [IGNOU], n.d.-a). Mỗi điều kiện bị vi phạm là một nhân tố tiến hoá, chi tiết thuộc bài [cơ chế tiến hoá](/blog/bang-chung-va-co-che-tien-hoa/). Với người phân tích dữ liệu, điều cần biết là mỗi vi phạm để lại dấu vết gì.
 
 | Giả định | Khi bị vi phạm | Dấu hiệu trong dữ liệu |
 |---|---|---|
@@ -347,7 +347,7 @@ Công thức trên giả định quần thể vô hạn. Mô hình Wright–Fish
 ![bv-14-di-truyen-hoc-quan-the-3](/vault-assets/bv-14-di-truyen-hoc-quan-the-3-6259caeb.webp)
 *Hình 3. Tần số alen lặn gây chết: lời giải giải tích (đen) và trung bình 400 lần mô phỏng Wright–Fisher với $N = 500$ và $N = 50$; dải màu chứa 95% số lần lặp. Dữ liệu mô phỏng.*
 
-Quần thể lớn bám sát lời giải; quần thể nhỏ dao động mạnh vì phiêu bạt chồng lên chọn lọc, đúng như bảng giả định ở mục 2.2 dự báo. Khi thêm đột biến tạo lại alen a, quần thể đạt cân bằng chọn lọc – đột biến, nội dung của bài cơ chế tiến hoá.
+Quần thể lớn bám sát lời giải; quần thể nhỏ dao động mạnh vì phiêu bạt chồng lên chọn lọc, đúng như bảng giả định ở mục 2.2 dự báo. Khi thêm đột biến tạo lại alen a, quần thể đạt cân bằng chọn lọc – đột biến, nội dung của bài [cơ chế tiến hoá](/blog/bang-chung-va-co-che-tien-hoa/).
 
 ```python
 import numpy as np

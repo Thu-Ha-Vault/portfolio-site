@@ -317,7 +317,7 @@ for name, (region, rest) in types.items():
 | Duplication, deletion | 1.50 / 0.50 in that region | Local imbalance; severity depends on segment length |
 | Balanced inversion, translocation | 1.00 | Dosage kept; reduced fertility, effects on the next generation |
 
-Aneuploidy, deletions and duplications **skew the dosage ratio**. Polyploidy multiplies every gene equally and so **keeps the ratio** (Birchler & Veitia, 2012). Balanced inversions and translocations **keep dosage** but change gene positions and linkage groups. Their consequences therefore fall on meiosis: heterozygotes produce some unbalanced gametes and have reduced fertility (Bộ GD&ĐT, n.d.). This framework also helps explain why polyploidy is used so widely in breeding and has left such a large mark on genome evolution (see evidence and mechanisms of evolution).
+Aneuploidy, deletions and duplications **skew the dosage ratio**. Polyploidy multiplies every gene equally and so **keeps the ratio** (Birchler & Veitia, 2012). Balanced inversions and translocations **keep dosage** but change gene positions and linkage groups. Their consequences therefore fall on meiosis: heterozygotes produce some unbalanced gametes and have reduced fertility (Bộ GD&ĐT, n.d.). This framework also helps explain why polyploidy is used so widely in breeding and has left such a large mark on genome evolution (see [evidence and mechanisms of evolution](/en/blog/bang-chung-va-co-che-tien-hoa/)).
 
 ## 6. Conclusion
 

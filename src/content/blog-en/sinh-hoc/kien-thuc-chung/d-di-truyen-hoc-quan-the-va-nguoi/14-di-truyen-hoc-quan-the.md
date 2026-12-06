@@ -91,7 +91,7 @@ If the frequency of A in males ($p_m$) differs from that in females ($p_f$), the
 
 ### 2.2. Five assumptions and the traces left when they fail
 
-The proof above relies on several assumptions, usually grouped into five conditions (Hartl & Clark, 2007; Indira Gandhi National Open University [IGNOU], n.d.-a). Each violated condition is an evolutionary force, covered in detail in the article on mechanisms of evolution. For anyone analyzing data, what matters is the trace each violation leaves.
+The proof above relies on several assumptions, usually grouped into five conditions (Hartl & Clark, 2007; Indira Gandhi National Open University [IGNOU], n.d.-a). Each violated condition is an evolutionary force, covered in detail in the article on [mechanisms of evolution](/en/blog/bang-chung-va-co-che-tien-hoa/). For anyone analyzing data, what matters is the trace each violation leaves.
 
 | Assumption | When violated | What shows up in the data |
 |---|---|---|
@@ -348,7 +348,7 @@ The formula above assumes an infinite population. The Wright–Fisher model adds
 ![bv-14-di-truyen-hoc-quan-the-3-en](/vault-assets/bv-14-di-truyen-hoc-quan-the-3-en-80c3067e.webp)
 *Figure 3. Frequency of a recessive lethal allele: the analytic solution (black) and the mean of 400 Wright–Fisher simulations with $N = 500$ and $N = 50$; shaded bands contain 95% of replicates. Simulated data.*
 
-The large population tracks the solution closely; the small one fluctuates widely because drift is layered on top of selection, just as the assumptions table in section 2.2 predicts. When mutation regenerates allele a, the population reaches a mutation–selection balance, the subject of the article on mechanisms of evolution.
+The large population tracks the solution closely; the small one fluctuates widely because drift is layered on top of selection, just as the assumptions table in section 2.2 predicts. When mutation regenerates allele a, the population reaches a mutation–selection balance, the subject of the article on [mechanisms of evolution](/en/blog/bang-chung-va-co-che-tien-hoa/).
 
 ```python
 import numpy as np

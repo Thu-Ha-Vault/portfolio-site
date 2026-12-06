@@ -316,7 +316,7 @@ for ten, (vung, con_lai) in dang.items():
 | Lặp đoạn, mất đoạn | 1,50 / 0,50 ở vùng đó | Mất cân bằng cục bộ; mức độ tuỳ độ dài đoạn |
 | Đảo đoạn, chuyển đoạn cân bằng | 1,00 | Liều giữ nguyên; giảm sinh sản, ảnh hưởng thế hệ sau |
 
-Lệch bội, mất đoạn và lặp đoạn làm **lệch tỉ lệ liều**. Đa bội nhân đều mọi gen nên **giữ tỉ lệ** (Birchler & Veitia, 2012). Đảo đoạn và chuyển đoạn cân bằng **giữ liều** nhưng đổi vị trí và nhóm liên kết. Hậu quả của chúng vì thế dồn vào giảm phân: thể dị hợp tạo một phần giao tử mất cân bằng và giảm khả năng sinh sản (Bộ GD&ĐT, n.d.). Khung này cũng giúp hiểu vì sao đa bội được dùng nhiều trong chọn giống và để lại dấu vết lớn trong tiến hoá genome (xem bằng chứng và cơ chế tiến hoá).
+Lệch bội, mất đoạn và lặp đoạn làm **lệch tỉ lệ liều**. Đa bội nhân đều mọi gen nên **giữ tỉ lệ** (Birchler & Veitia, 2012). Đảo đoạn và chuyển đoạn cân bằng **giữ liều** nhưng đổi vị trí và nhóm liên kết. Hậu quả của chúng vì thế dồn vào giảm phân: thể dị hợp tạo một phần giao tử mất cân bằng và giảm khả năng sinh sản (Bộ GD&ĐT, n.d.). Khung này cũng giúp hiểu vì sao đa bội được dùng nhiều trong chọn giống và để lại dấu vết lớn trong tiến hoá genome (xem [bằng chứng và cơ chế tiến hoá](/blog/bang-chung-va-co-che-tien-hoa/)).
 
 ## 6. Kết luận
 

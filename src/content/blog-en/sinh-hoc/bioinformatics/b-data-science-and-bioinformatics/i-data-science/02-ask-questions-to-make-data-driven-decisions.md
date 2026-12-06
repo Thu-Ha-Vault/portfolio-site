@@ -195,7 +195,7 @@ Put through SMART, the vague question "Does drought affect finches?" becomes:
 
 - **Specific**: *G. fortis* on Daphne Major; the trait is **beak depth**.
 - **Measurable**: beak depth (mm), comparing the means of two groups.
-- **Action-oriented / Relevant**: test a prediction of natural selection: a deeper beak helps crack the large, hard seeds left during the drought (→ Evidence and mechanisms of evolution).
+- **Action-oriented / Relevant**: test a prediction of natural selection: a deeper beak helps crack the large, hard seeds left during the drought (→ [Evidence and mechanisms of evolution](/en/blog/bang-chung-va-co-che-tien-hoa/)).
 - **Time-bound**: birds hatched in 1973–1976; the nonsurvivors died in 1977, and the survivors were alive in 1978.
 
 Now add PICO and Leek and Peng. **P** is the 100 birds in the HHMI BioInteractive educational data set, drawn from the Grants' data: 50 survivors and 50 nonsurvivors (HHMI BioInteractive, 2021). The role of **I** is filled by "survived the drought"; **C** is the nonsurvivor group; **O** is mean beak depth. This is an **inferential** question, not a **causal** one: the data show an association between a trait and survival, while the mechanism (large, hard seeds) comes from independent ecological observation.

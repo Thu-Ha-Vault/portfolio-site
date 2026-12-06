@@ -195,7 +195,7 @@ Câu hỏi mơ hồ "Hạn hán có ảnh hưởng đến chim sẻ không?" qua
 
 - **Specific**: *G. fortis* trên Daphne Major; đặc điểm là **độ sâu mỏ**.
 - **Measurable**: độ sâu mỏ (mm), so sánh trung bình hai nhóm.
-- **Action-oriented / Relevant**: kiểm tra một dự đoán của chọn lọc tự nhiên: mỏ sâu hơn giúp tách hạt to, cứng còn lại trong hạn hán (→ Bằng chứng và cơ chế tiến hoá).
+- **Action-oriented / Relevant**: kiểm tra một dự đoán của chọn lọc tự nhiên: mỏ sâu hơn giúp tách hạt to, cứng còn lại trong hạn hán (→ [Bằng chứng và cơ chế tiến hoá](/blog/bang-chung-va-co-che-tien-hoa/)).
 - **Time-bound**: chim sinh 1973–1976; nhóm không sống sót chết năm 1977, nhóm sống sót còn sống năm 1978.
 
 Áp thêm PICO và Leek và Peng: **P** là 100 con chim trong bộ dữ liệu giáo dục của HHMI BioInteractive, trích từ dữ liệu của nhà Grant, gồm 50 con sống sót và 50 con không sống sót (HHMI BioInteractive, 2021); vai trò **I** do "sống sót qua hạn hán" đảm nhận; **C** là nhóm không sống sót; **O** là độ sâu mỏ trung bình. Đây là câu hỏi **inferential**, không phải **causal**: dữ liệu cho thấy liên hệ giữa đặc điểm và sống sót, còn cơ chế (hạt to, cứng) đến từ quan sát sinh thái độc lập.

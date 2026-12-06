@@ -50,7 +50,7 @@ isIndex: true
 - [16 - Ứng dụng di truyền học vào chọn giống](/blog/ung-dung-di-truyen-hoc-vao-chon-giong/)
 
 ### Tiến hoá
-- 17 - Bằng chứng và cơ chế tiến hoá
+- [17 - Bằng chứng và cơ chế tiến hoá](/blog/bang-chung-va-co-che-tien-hoa/)
 - 18 - Sự phát sinh và phát triển của sự sống
 
 ### Sinh thái học

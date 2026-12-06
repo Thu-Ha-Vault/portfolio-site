@@ -283,7 +283,7 @@ Dịch khung thường làm thay đổi toàn bộ chuỗi amino acid phía sau 
 
 ### 6.6. Ý nghĩa
 
-Đột biến gen là nguồn nguyên liệu sơ cấp của tiến hoá và chọn giống (Bộ GD&ĐT, n.d.). Xem thêm Bằng chứng và cơ chế tiến hoá.
+Đột biến gen là nguồn nguyên liệu sơ cấp của tiến hoá và chọn giống (Bộ GD&ĐT, n.d.). Xem thêm [Bằng chứng và cơ chế tiến hoá](/blog/bang-chung-va-co-che-tien-hoa/).
 
 ## 7. Từ thuật ngữ phổ thông đến báo cáo lâm sàng: HGVS và ACMG
 
