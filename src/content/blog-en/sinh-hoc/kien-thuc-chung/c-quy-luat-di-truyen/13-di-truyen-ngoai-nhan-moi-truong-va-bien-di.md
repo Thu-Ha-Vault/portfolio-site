@@ -218,7 +218,7 @@ Phenylketonuria (PKU) is an autosomal recessive disease caused by mutations in t
 
 The disease's history begins when Følling (1934) found phenylpyruvic acid in the urine of children with intellectual disability. Almost twenty years later, Bickel, Gerrard and Hickmans (1953) reported the effect of restricting phenylalanine in the diet. Today, affected babies are identified through newborn screening, and a phenylalanine-restricted diet started early prevents most neurological complications (Blau et al., 2010). Diet has been the mainstay of treatment for more than 60 years (van Spronsen et al., 2021). About 20% of patients respond to tetrahydrobiopterin, which boosts the remaining PAH activity (Blau et al., 2010).
 
-PKU is the clearest example of the statement "phenotype results from genotype and environment": the genotype does not change, but the dietary environment decides whether the disease appears. Medical genetics is covered further in human genetics.
+PKU is the clearest example of the statement "phenotype results from genotype and environment": the genotype does not change, but the dietary environment decides whether the disease appears. Medical genetics is covered further in [human genetics](/en/blog/di-truyen-hoc-nguoi-va-di-truyen-y-hoc/).
 
 **Table 2.** Which step of the gene → trait chain the environment acts on.
 

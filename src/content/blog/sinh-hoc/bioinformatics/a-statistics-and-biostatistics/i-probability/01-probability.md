@@ -212,7 +212,7 @@ Ví dụ: trong phép lai $Aa \times Aa$, biết một người con có kiểu h
 
 $$P(\text{dị hợp} \mid \text{trội}) = \frac{1/2}{3/4} = \frac23.$$
 
-Đây là con số 2/3 ở mục 1. Bố mẹ của một bệnh nhân mắc bệnh lặn trên nhiễm sắc thể thường đều mang gen, nên anh chị em không mắc bệnh của bệnh nhân có xác suất mang gen 2/3, không phải 1/2 (Ogino & Wilson, 2004); con số 1/2 trả lời một câu hỏi khác, đặt ra trước khi biết người đó không bệnh (Di truyền học người).
+Đây là con số 2/3 ở mục 1. Bố mẹ của một bệnh nhân mắc bệnh lặn trên nhiễm sắc thể thường đều mang gen, nên anh chị em không mắc bệnh của bệnh nhân có xác suất mang gen 2/3, không phải 1/2 (Ogino & Wilson, 2004); con số 1/2 trả lời một câu hỏi khác, đặt ra trước khi biết người đó không bệnh ([Di truyền học người](/blog/di-truyen-hoc-nguoi-va-di-truyen-y-hoc/)).
 
 **Công thức xác suất đầy đủ** (law of total probability): nếu $A_1, \dots, A_k$ là một phân hoạch của $\Omega$ thì với mọi biến cố $B$ (Wasserman, 2004),
 

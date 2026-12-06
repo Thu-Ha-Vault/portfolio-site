@@ -104,7 +104,7 @@ Dòng cuối dễ gây nhầm khi phân tích dữ liệu, nên đáng xem kỹ 
 
 ### 2.3. Ứng dụng nhanh: tần số người mang gen bệnh lặn
 
-Một ứng dụng quen thuộc của HWE trong di truyền y học là ước lượng tần số người mang gen (carrier) từ tần số bệnh. Nếu bạch tạng gặp ở 1/10.000 người, thì $q^2 = 0{,}0001$, $q = 0{,}01$, và tần số dị hợp là $2pq = 2 \times 0{,}99 \times 0{,}01 = 0{,}0198$, gần 1/50: cứ một người bệnh có khoảng 200 người mang gen. Phép tính chỉ đáng tin khi các giả định ở bảng trên gần đúng, đặc biệt là ngẫu phối; chủ đề này được bàn tiếp ở bài di truyền y học.
+Một ứng dụng quen thuộc của HWE trong di truyền y học là ước lượng tần số người mang gen (carrier) từ tần số bệnh. Nếu bạch tạng gặp ở 1/10.000 người, thì $q^2 = 0{,}0001$, $q = 0{,}01$, và tần số dị hợp là $2pq = 2 \times 0{,}99 \times 0{,}01 = 0{,}0198$, gần 1/50: cứ một người bệnh có khoảng 200 người mang gen. Phép tính chỉ đáng tin khi các giả định ở bảng trên gần đúng, đặc biệt là ngẫu phối; chủ đề này được bàn tiếp ở bài [di truyền y học](/blog/di-truyen-hoc-nguoi-va-di-truyen-y-hoc/).
 
 ### 2.4. Bối cảnh: câu hỏi năm 1908
 
@@ -374,7 +374,7 @@ Cách đếm này dễ nhầm với thuật ngữ di truyền học. Luật tín
 
 Định luật Hardy–Weinberg là một mô hình không: nó cho biết quần thể sẽ trông thế nào nếu không có lực tiến hoá nào tác động, và giá trị của nó nằm ở việc đo độ lệch so với mô hình. Muốn đo đúng, bạn cần kiểm định thay cho đẳng thức $d \cdot r = (h/2)^2$: chi-square khi mẫu lớn, exact test khi có ô kỳ vọng nhỏ, kèm hiệu chỉnh khi kiểm định nhiều lần. Tự phối và cận huyết thì không đổi tần số alen mà dồn kiểu gen về phía đồng hợp, đo bằng hệ số $F$.
 
-Nếu có trong tay bảng đếm kiểu gen của một locus, bạn có thể bắt đầu ngay: tính $\hat p$ và $\hat F$, chạy `hwe_exact` ở mục 3.1, rồi xem mẫu có gộp nhiều nhóm hay suy kiểu gen từ kiểu hình không trước khi kết luận. Bài tiếp theo của series, di truyền học người và di truyền y học, dùng các công cụ này cho phả hệ và tư vấn di truyền.
+Nếu có trong tay bảng đếm kiểu gen của một locus, bạn có thể bắt đầu ngay: tính $\hat p$ và $\hat F$, chạy `hwe_exact` ở mục 3.1, rồi xem mẫu có gộp nhiều nhóm hay suy kiểu gen từ kiểu hình không trước khi kết luận. Bài tiếp theo của series, [di truyền học người và di truyền y học](/blog/di-truyen-hoc-nguoi-va-di-truyen-y-hoc/), dùng các công cụ này cho phả hệ và tư vấn di truyền.
 
 ## Câu hỏi thường gặp
 

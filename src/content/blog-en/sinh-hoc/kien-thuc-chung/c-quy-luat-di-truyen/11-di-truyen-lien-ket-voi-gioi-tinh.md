@@ -120,7 +120,7 @@ Result: n = 4,252, χ² = 129.0 with 2 degrees of freedom, and a red-to-white ra
 
 ### Crisscross inheritance in humans
 
-A son gets his X from his mother and his Y from his father, while a daughter gets one X from each parent. A recessive allele on the X therefore follows a "crisscross" path: father to daughter, mother to son. In a pedigree, an X-linked recessive disorder such as hemophilia typically shows up in a maternal grandfather, "hides" in his heterozygous daughter, who looks unaffected, and reappears in her son (IGNOU, n.d.). An affected father does not pass the disorder to his sons. Pedigrees and human genetic disease are covered in more depth in Human genetics.
+A son gets his X from his mother and his Y from his father, while a daughter gets one X from each parent. A recessive allele on the X therefore follows a "crisscross" path: father to daughter, mother to son. In a pedigree, an X-linked recessive disorder such as hemophilia typically shows up in a maternal grandfather, "hides" in his heterozygous daughter, who looks unaffected, and reappears in her son (IGNOU, n.d.). An affected father does not pass the disorder to his sons. Pedigrees and human genetic disease are covered in more depth in [Human genetics](/en/blog/di-truyen-hoc-nguoi-va-di-truyen-y-hoc/).
 
 The same logic answers the question "why are boys more prone to some disorders than girls?" A male needs to inherit only one recessive allele on his X to be affected; a female has to inherit two, one from each parent. If the frequency of the disease allele in the population is q, the frequency of affected males is roughly q and the frequency of affected females roughly $q^2$, which is far smaller when q is small.
 

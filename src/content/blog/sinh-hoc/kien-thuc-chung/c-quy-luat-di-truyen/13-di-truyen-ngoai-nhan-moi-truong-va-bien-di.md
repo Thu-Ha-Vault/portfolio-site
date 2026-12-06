@@ -217,7 +217,7 @@ Phenylketonuria (PKU) là bệnh di truyền lặn trên NST thường do đột
 
 Lịch sử bệnh bắt đầu khi Følling (1934) phát hiện phenylpyruvic acid trong nước tiểu của trẻ chậm phát triển trí tuệ. Gần hai mươi năm sau, Bickel, Gerrard và Hickmans (1953) báo cáo tác dụng của việc hạn chế phenylalanine trong khẩu phần. Ngày nay, trẻ được phát hiện qua sàng lọc sơ sinh, và chế độ ăn hạn chế phenylalanine bắt đầu sớm ngăn được phần lớn biến chứng thần kinh (Blau et al., 2010). Chế độ ăn là trụ cột điều trị suốt hơn 60 năm (van Spronsen et al., 2021). Khoảng 20% bệnh nhân đáp ứng với tetrahydrobiopterin, chất kích thích hoạt tính PAH còn lại (Blau et al., 2010).
 
-PKU là ví dụ rõ nhất cho câu "kiểu hình là kết quả của kiểu gen và môi trường": kiểu gen không đổi, nhưng môi trường dinh dưỡng quyết định có biểu hiện bệnh hay không. Phần di truyền y học được bàn tiếp trong di truyền học người.
+PKU là ví dụ rõ nhất cho câu "kiểu hình là kết quả của kiểu gen và môi trường": kiểu gen không đổi, nhưng môi trường dinh dưỡng quyết định có biểu hiện bệnh hay không. Phần di truyền y học được bàn tiếp trong [di truyền học người](/blog/di-truyen-hoc-nguoi-va-di-truyen-y-hoc/).
 
 **Bảng 2.** Môi trường tác động ở bước nào của chuỗi gene → tính trạng.
 

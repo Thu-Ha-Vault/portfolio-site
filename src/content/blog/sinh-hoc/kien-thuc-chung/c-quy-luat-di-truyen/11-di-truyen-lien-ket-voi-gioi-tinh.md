@@ -119,7 +119,7 @@ Kết quả: n = 4.252, χ² = 129,0 với 2 bậc tự do, và tỉ lệ đỏ 
 
 ### Di truyền chéo ở người
 
-Vì con trai nhận X từ mẹ và Y từ bố, còn con gái nhận một X từ bố và một X từ mẹ, alen lặn trên X đi theo đường "chéo": bố truyền cho con gái, mẹ truyền cho con trai. Trong phả hệ, một bệnh lặn liên kết X như máu khó đông thường xuất hiện ở ông ngoại, "ẩn" ở người mẹ dị hợp có kiểu hình bình thường, rồi biểu hiện lại ở cháu trai (IGNOU, n.d.). Bố bị bệnh không truyền bệnh cho con trai. Phần phả hệ và bệnh di truyền ở người được bàn kỹ trong Di truyền học người.
+Vì con trai nhận X từ mẹ và Y từ bố, còn con gái nhận một X từ bố và một X từ mẹ, alen lặn trên X đi theo đường "chéo": bố truyền cho con gái, mẹ truyền cho con trai. Trong phả hệ, một bệnh lặn liên kết X như máu khó đông thường xuất hiện ở ông ngoại, "ẩn" ở người mẹ dị hợp có kiểu hình bình thường, rồi biểu hiện lại ở cháu trai (IGNOU, n.d.). Bố bị bệnh không truyền bệnh cho con trai. Phần phả hệ và bệnh di truyền ở người được bàn kỹ trong [Di truyền học người](/blog/di-truyen-hoc-nguoi-va-di-truyen-y-hoc/).
 
 Cùng logic này trả lời câu hỏi "vì sao con trai dễ mắc một số bệnh hơn con gái". Một người nam chỉ cần nhận một alen lặn trên X là biểu hiện bệnh; một người nữ phải nhận hai alen lặn, một từ bố và một từ mẹ. Nếu tần số alen bệnh trong quần thể là q, tần số nam mắc bệnh xấp xỉ q còn tần số nữ mắc bệnh xấp xỉ $q^2$, nhỏ hơn rất nhiều khi q nhỏ.
 

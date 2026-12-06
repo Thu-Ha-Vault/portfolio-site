@@ -213,7 +213,7 @@ Example: in an $Aa \times Aa$ cross, given that a child has the dominant phenoty
 
 $$P(\text{heterozygous} \mid \text{dominant}) = \frac{1/2}{3/4} = \frac23.$$
 
-This is the 2/3 of section 1. Both parents of a patient with an autosomal recessive disease are carriers, so the patient's unaffected siblings have a carrier probability of 2/3, not 1/2 (Ogino & Wilson, 2004); the 1/2 answers a different question, asked before knowing that the sibling is unaffected (Human genetics).
+This is the 2/3 of section 1. Both parents of a patient with an autosomal recessive disease are carriers, so the patient's unaffected siblings have a carrier probability of 2/3, not 1/2 (Ogino & Wilson, 2004); the 1/2 answers a different question, asked before knowing that the sibling is unaffected ([Human genetics](/en/blog/di-truyen-hoc-nguoi-va-di-truyen-y-hoc/)).
 
 The **law of total probability**: if $A_1, \dots, A_k$ is a partition of $\Omega$, then for any event $B$ (Wasserman, 2004),
 

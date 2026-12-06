@@ -105,7 +105,7 @@ The last row is easy to get wrong in data analysis, so it is worth working throu
 
 ### 2.3. A quick application: carrier frequency for a recessive disease
 
-A familiar use of HWE in medical genetics is estimating carrier frequency from disease frequency. If albinism affects 1 in 10,000 people, then $q^2 = 0.0001$, $q = 0.01$, and the heterozygote frequency is $2pq = 2 \times 0.99 \times 0.01 = 0.0198$, close to 1 in 50: for every affected person there are about 200 carriers. The calculation is only trustworthy when the assumptions in the table above roughly hold, random mating in particular; the topic continues in the article on medical genetics.
+A familiar use of HWE in medical genetics is estimating carrier frequency from disease frequency. If albinism affects 1 in 10,000 people, then $q^2 = 0.0001$, $q = 0.01$, and the heterozygote frequency is $2pq = 2 \times 0.99 \times 0.01 = 0.0198$, close to 1 in 50: for every affected person there are about 200 carriers. The calculation is only trustworthy when the assumptions in the table above roughly hold, random mating in particular; the topic continues in the article on [medical genetics](/en/blog/di-truyen-hoc-nguoi-va-di-truyen-y-hoc/).
 
 ### 2.4. Background: the question of 1908
 
@@ -375,7 +375,7 @@ This way of counting is easy to confuse with genetic terminology. The law counts
 
 The Hardy–Weinberg law is a null model: it describes what a population would look like if no evolutionary force were acting, and its value lies in measuring departures from that model. To measure them properly, you need a test rather than the identity $d \cdot r = (h/2)^2$: chi-square for large samples, the exact test when a cell has a small expected count, plus a correction when running many tests. Selfing and inbreeding, for their part, leave allele frequencies unchanged and push genotypes toward homozygosity, as measured by the coefficient $F$.
 
-If you have genotype counts for a locus, you can start right away: compute $\hat p$ and $\hat F$, run `hwe_exact` from section 3.1, and check whether the sample pools several groups or infers genotypes from phenotypes before drawing conclusions. The next article in the series, human and medical genetics, applies these tools to pedigrees and genetic counseling.
+If you have genotype counts for a locus, you can start right away: compute $\hat p$ and $\hat F$, run `hwe_exact` from section 3.1, and check whether the sample pools several groups or infers genotypes from phenotypes before drawing conclusions. The next article in the series, [human and medical genetics](/en/blog/di-truyen-hoc-nguoi-va-di-truyen-y-hoc/), applies these tools to pedigrees and genetic counseling.
 
 ## Frequently asked questions
 

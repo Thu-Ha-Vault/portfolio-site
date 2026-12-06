@@ -309,7 +309,7 @@ Bảng 3 giúp đọc hiểu thuật ngữ, không thay cho phân loại lâm s�
 
 </div>
 
-Phần thực hành, từ dữ liệu giải trình tự đến danh sách biến thể và phân loại, thuộc chủ đề giải trình tự thế hệ mới; xem [giải trình tự thế hệ mới và genomics](/blog/giai-trinh-tu-the-he-moi-ngs-va-genomics/). Bối cảnh y học của các bệnh do đột biến gen có ở Di truyền học người và di truyền y học.
+Phần thực hành, từ dữ liệu giải trình tự đến danh sách biến thể và phân loại, thuộc chủ đề giải trình tự thế hệ mới; xem [giải trình tự thế hệ mới và genomics](/blog/giai-trinh-tu-the-he-moi-ngs-va-genomics/). Bối cảnh y học của các bệnh do đột biến gen có ở [Di truyền học người và di truyền y học](/blog/di-truyen-hoc-nguoi-va-di-truyen-y-hoc/).
 
 ## 8. Kết luận
 

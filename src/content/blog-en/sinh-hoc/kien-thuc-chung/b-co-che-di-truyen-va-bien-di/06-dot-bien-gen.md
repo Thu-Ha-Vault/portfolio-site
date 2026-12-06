@@ -310,7 +310,7 @@ Table 3 helps you read the terminology; it does not replace clinical classificat
 
 </div>
 
-The practical side, from sequencing data to a variant list and its classification, belongs to next-generation sequencing; see [next-generation sequencing and genomics](/en/blog/giai-trinh-tu-the-he-moi-ngs-va-genomics/). The medical context of diseases caused by gene mutations is covered in Human genetics and medical genetics.
+The practical side, from sequencing data to a variant list and its classification, belongs to next-generation sequencing; see [next-generation sequencing and genomics](/en/blog/giai-trinh-tu-the-he-moi-ngs-va-genomics/). The medical context of diseases caused by gene mutations is covered in [Human genetics and medical genetics](/en/blog/di-truyen-hoc-nguoi-va-di-truyen-y-hoc/).
 
 ## 8. Conclusion
 
