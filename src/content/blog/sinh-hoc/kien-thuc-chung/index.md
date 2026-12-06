@@ -51,7 +51,7 @@ isIndex: true
 
 ### Tiến hoá
 - [17 - Bằng chứng và cơ chế tiến hoá](/blog/bang-chung-va-co-che-tien-hoa/)
-- 18 - Sự phát sinh và phát triển của sự sống
+- [18 - Sự phát sinh và phát triển của sự sống](/blog/su-phat-sinh-va-phat-trien-cua-su-song/)
 
 ### Sinh thái học
 - 19 - Cá thể và quần thể sinh vật

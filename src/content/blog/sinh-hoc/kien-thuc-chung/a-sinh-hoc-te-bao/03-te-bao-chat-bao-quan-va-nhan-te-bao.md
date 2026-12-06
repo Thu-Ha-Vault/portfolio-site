@@ -215,7 +215,7 @@ flowchart TB
 
 Giả thuyết hydrogen (Martin & Müller, 1998) cho rằng quan hệ ban đầu là trao đổi chất: tế bào chủ cổ khuẩn cần hydrogen, còn vi khuẩn cộng sinh thải ra hydrogen. Câu hỏi "nhân xuất hiện trước hay ti thể đến trước" vẫn còn tranh luận (Roger et al., 2017).
 
-Lục lạp ra đời từ nội cộng sinh sơ cấp, khi một tế bào nhân thực đã có ti thể giữ lại một vi khuẩn lam. Ở nhiều nhóm tảo, lạp thể còn được truyền tiếp qua nội cộng sinh thứ cấp: một tế bào nhân thực nuốt một tảo nhân thực khác đã có lục lạp (Archibald, 2015). Bối cảnh rộng hơn về sự phát sinh sự sống có ở bài phát sinh sự sống.
+Lục lạp ra đời từ nội cộng sinh sơ cấp, khi một tế bào nhân thực đã có ti thể giữ lại một vi khuẩn lam. Ở nhiều nhóm tảo, lạp thể còn được truyền tiếp qua nội cộng sinh thứ cấp: một tế bào nhân thực nuốt một tảo nhân thực khác đã có lục lạp (Archibald, 2015). Bối cảnh rộng hơn về sự phát sinh sự sống có ở [bài phát sinh sự sống](/blog/su-phat-sinh-va-phat-trien-cua-su-song/).
 
 ## 4. Nhân tế bào: trung tâm điều khiển và cổng kiểm soát
 

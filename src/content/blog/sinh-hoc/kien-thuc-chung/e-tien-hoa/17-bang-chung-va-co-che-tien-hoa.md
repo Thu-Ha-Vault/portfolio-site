@@ -54,7 +54,7 @@ flowchart TB
     E --> H["Cách nói rút gọn dễ sai"]
 ```
 
-Nguồn trong bài là công trình kinh điển hoặc tổng quan có uy tín. Phần toán di truyền quần thể chỉ dùng mức cần thiết (p² + 2pq + q² = 1 và công thức dòng gen); phần chi tiết hơn nằm ở bài [Di truyền học quần thể](/blog/di-truyen-hoc-quan-the/). Tiến hoá lớn và niên đại địa chất để sang bài Sự phát sinh và phát triển của sự sống.
+Nguồn trong bài là công trình kinh điển hoặc tổng quan có uy tín. Phần toán di truyền quần thể chỉ dùng mức cần thiết (p² + 2pq + q² = 1 và công thức dòng gen); phần chi tiết hơn nằm ở bài [Di truyền học quần thể](/blog/di-truyen-hoc-quan-the/). Tiến hoá lớn và niên đại địa chất để sang bài [Sự phát sinh và phát triển của sự sống](/blog/su-phat-sinh-va-phat-trien-cua-su-song/).
 
 ## 2. Bằng chứng tiến hoá: từ hoá thạch đến genome
 
@@ -285,7 +285,7 @@ Khung "bốn bằng chứng – năm nhân tố – loài – ba con đường" 
 
 Giới hạn của bài cũng cần nói rõ: nguồn được chọn lọc chứ không quét hệ thống, phần toán được giữ ở mức tối thiểu, và tranh luận về đơn vị chọn lọc (gene, cá thể hay nhóm) nằm ngoài phạm vi.
 
-Bài tiếp theo của series đi sang tiến hoá lớn: sự phát sinh và phát triển của sự sống qua các đại địa chất.
+Bài tiếp theo của series đi sang tiến hoá lớn: [sự phát sinh và phát triển của sự sống](/blog/su-phat-sinh-va-phat-trien-cua-su-song/) qua các đại địa chất.
 
 ## Câu hỏi thường gặp
 

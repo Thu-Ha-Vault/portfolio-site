@@ -55,7 +55,7 @@ flowchart TB
     E --> H["Shortcut that misleads"]
 ```
 
-The sources are classic papers or well-regarded reviews. The population genetics math stays at the minimum needed (p² + 2pq + q² = 1 and the gene flow formula); the fuller treatment is in [Population genetics](/en/blog/di-truyen-hoc-quan-the/). Macroevolution and the geologic timescale belong to the next article, The origin and development of life.
+The sources are classic papers or well-regarded reviews. The population genetics math stays at the minimum needed (p² + 2pq + q² = 1 and the gene flow formula); the fuller treatment is in [Population genetics](/en/blog/di-truyen-hoc-quan-the/). Macroevolution and the geologic timescale belong to the next article, [The origin and development of life](/en/blog/su-phat-sinh-va-phat-trien-cua-su-song/).
 
 ## 2. Evidence for evolution: from fossils to genomes
 
@@ -286,7 +286,7 @@ The "four lines of evidence, five forces, species, three routes" framework is go
 
 The article's limits should be stated plainly: the sources were selected rather than systematically searched, the math was kept to a minimum, and the debate over the unit of selection (gene, individual, or group) is out of scope.
 
-The next article in the series moves on to macroevolution: the origin and development of life across the geologic eras.
+The next article in the series moves on to macroevolution: [the origin and development of life](/en/blog/su-phat-sinh-va-phat-trien-cua-su-song/) across the geologic eras.
 
 ## Frequently asked questions
 

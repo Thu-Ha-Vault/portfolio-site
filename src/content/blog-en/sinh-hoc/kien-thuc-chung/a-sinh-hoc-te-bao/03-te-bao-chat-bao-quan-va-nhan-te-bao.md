@@ -217,7 +217,7 @@ flowchart TB
 
 The hydrogen hypothesis (Martin & Müller, 1998) holds that the original relationship was metabolic: the archaeal host needed hydrogen, and the bacterial symbiont released it. Whether the nucleus came first or the mitochondrion arrived first is still debated (Roger et al., 2017).
 
-Chloroplasts arose through primary endosymbiosis, when a eukaryotic cell that already had mitochondria kept a cyanobacterium. In many algal groups, plastids were passed on again through secondary endosymbiosis: a eukaryotic cell engulfed another eukaryotic alga that already had a chloroplast (Archibald, 2015). The broader context of the origin of life is in the article on the origin of life.
+Chloroplasts arose through primary endosymbiosis, when a eukaryotic cell that already had mitochondria kept a cyanobacterium. In many algal groups, plastids were passed on again through secondary endosymbiosis: a eukaryotic cell engulfed another eukaryotic alga that already had a chloroplast (Archibald, 2015). The broader context of the origin of life is in [the article on the origin of life](/en/blog/su-phat-sinh-va-phat-trien-cua-su-song/).
 
 ## 4. The nucleus: control center and checkpoint
 
