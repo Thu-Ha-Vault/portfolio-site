@@ -357,7 +357,7 @@ Khung kiến thức nền vẫn đứng vững; ví dụ và con số thì đã 
 | Biện pháp di truyền chống AIDS | CCR5Δ32; ca ghép tế bào gốc đồng hợp Δ32 (một ca) | Samson et al. (1996); Hütter et al. (2009) |
 | Liệu pháp gen là kỹ thuật của tương lai | Đã có thử nghiệm pha 3: bổ sung gen RPE65, chỉnh sửa BCL11A (exa-cel) | Russell et al. (2017); Frangoul et al. (2024) |
 
-Khi gặp một ví dụ di truyền nghe "quá gọn", hãy hỏi nó dựa trên dữ liệu nào và đã được kiểm tra lại bằng phương pháp mới chưa. Bài tiếp theo, Ứng dụng di truyền học vào chọn giống, dùng lại hệ số di truyền và công nghệ gen trong chọn giống.
+Khi gặp một ví dụ di truyền nghe "quá gọn", hãy hỏi nó dựa trên dữ liệu nào và đã được kiểm tra lại bằng phương pháp mới chưa. Bài tiếp theo, [Ứng dụng di truyền học vào chọn giống](/blog/ung-dung-di-truyen-hoc-vao-chon-giong/), dùng lại hệ số di truyền và công nghệ gen trong chọn giống.
 
 ## Câu hỏi thường gặp
 

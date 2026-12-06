@@ -225,7 +225,7 @@ Tuy vậy, hình thành loài nhanh không có nghĩa là dòng đa bội đa d�
 
 ### 3.4. Hậu quả và vai trò
 
-Tế bào đa bội có lượng DNA tăng gấp bội nên tế bào to, cơ quan sinh dưỡng lớn, sinh trưởng và chống chịu tốt (Bộ GD&ĐT, n.d.). Theo tổng quan của Comai (2005), thể đa bội có thể ổn định đến bất ngờ, nhưng ngay sau khi hình thành, các bản gen dư thừa tương tác với nhau ở mức di truyền lẫn biểu sinh và ảnh hưởng đến kiểu hình. Đa bội phổ biến ở thực vật, hiếm ở động vật (Bộ GD&ĐT, n.d.). Phân tích genome còn cho thấy nhiều sinh vật nhân thực, kể cả người, có tổ tiên đa bội (Comai, 2005). Ứng dụng trong chọn giống được bàn thêm ở bài về chọn giống.
+Tế bào đa bội có lượng DNA tăng gấp bội nên tế bào to, cơ quan sinh dưỡng lớn, sinh trưởng và chống chịu tốt (Bộ GD&ĐT, n.d.). Theo tổng quan của Comai (2005), thể đa bội có thể ổn định đến bất ngờ, nhưng ngay sau khi hình thành, các bản gen dư thừa tương tác với nhau ở mức di truyền lẫn biểu sinh và ảnh hưởng đến kiểu hình. Đa bội phổ biến ở thực vật, hiếm ở động vật (Bộ GD&ĐT, n.d.). Phân tích genome còn cho thấy nhiều sinh vật nhân thực, kể cả người, có tổ tiên đa bội (Comai, 2005). Ứng dụng trong chọn giống được bàn thêm ở [bài về chọn giống](/blog/ung-dung-di-truyen-hoc-vao-chon-giong/).
 
 ## 4. Đột biến cấu trúc: đứt, nối và trao đổi chéo sai chỗ
 

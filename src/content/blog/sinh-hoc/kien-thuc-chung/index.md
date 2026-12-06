@@ -47,7 +47,7 @@ isIndex: true
 ### Di truyền học quần thể và người
 - [14 - Di truyền học quần thể](/blog/di-truyen-hoc-quan-the/)
 - [15 - Di truyền học người và di truyền y học](/blog/di-truyen-hoc-nguoi-va-di-truyen-y-hoc/)
-- 16 - Ứng dụng di truyền học vào chọn giống
+- [16 - Ứng dụng di truyền học vào chọn giống](/blog/ung-dung-di-truyen-hoc-vao-chon-giong/)
 
 ### Tiến hoá
 - 17 - Bằng chứng và cơ chế tiến hoá

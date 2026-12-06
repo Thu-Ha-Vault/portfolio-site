@@ -360,7 +360,7 @@ The basic framework still holds; the examples and numbers have changed. Table 2 
 | Genetic approaches against AIDS | CCR5Δ32; stem-cell transplant from a Δ32 homozygote (one case) | Samson et al. (1996); Hütter et al. (2009) |
 | Gene therapy is a technology of the future | Phase 3 trials exist: RPE65 gene addition, BCL11A editing (exa-cel) | Russell et al. (2017); Frangoul et al. (2024) |
 
-When a genetics example sounds too neat, ask what data it rests on and whether newer methods have tested it again. The next article, Applying genetics to plant and animal breeding, puts heritability and gene technology to work in breeding.
+When a genetics example sounds too neat, ask what data it rests on and whether newer methods have tested it again. The next article, [Applying genetics to plant and animal breeding](/en/blog/ung-dung-di-truyen-hoc-vao-chon-giong/), puts heritability and gene technology to work in breeding.
 
 ## Frequently asked questions
 

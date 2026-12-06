@@ -243,7 +243,7 @@ The result: when p is between about 0.23 and 0.63, $V_A$ accounts for at least h
 
 Yield, grain weight and milk production are quantitative traits controlled by many genes and strongly affected by the environment (Bộ GD&ĐT, n.d.-a). For these traits, breeders care about the response to selection: how much the offspring mean rises when parents better than the population average are chosen. The breeder's equation $R = h^2 S$ shows that the response R is proportional to the selection differential S and to narrow-sense heritability (Falconer & Mackay, 1996).
 
-Because $h^2$ contains only additive variance, section 7 explains why breeding models built on the additive component keep working even though functional epistasis is everywhere. In practice, when favorable alleles are scattered across different lines, crossing followed by several generations of selection can bring them together into combinations that no parental line had. Specific applications are covered in applying genetics to plant and animal breeding.
+Because $h^2$ contains only additive variance, section 7 explains why breeding models built on the additive component keep working even though functional epistasis is everywhere. In practice, when favorable alleles are scattered across different lines, crossing followed by several generations of selection can bring them together into combinations that no parental line had. Specific applications are covered in [applying genetics to plant and animal breeding](/en/blog/ung-dung-di-truyen-hoc-vao-chon-giong/).
 
 ## Conclusion
 

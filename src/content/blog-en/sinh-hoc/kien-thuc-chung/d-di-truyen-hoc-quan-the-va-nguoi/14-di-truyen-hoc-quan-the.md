@@ -259,7 +259,7 @@ for n in range(1, 6):
 print("Selfing formulas hold for n = 1..5")
 ```
 
-After many generations, the population consists of homozygous pure lines, which breeders exploit by producing inbred lines before crossing them for hybrid vigor (genetics in plant and animal breeding).
+After many generations, the population consists of homozygous pure lines, which breeders exploit by producing inbred lines before crossing them for hybrid vigor ([genetics in plant and animal breeding](/en/blog/ung-dung-di-truyen-hoc-vao-chon-giong/)).
 
 ### 4.2. Wright's inbreeding coefficient F
 

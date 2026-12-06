@@ -226,7 +226,7 @@ Fast speciation, however, does not mean polyploid lineages diversify faster over
 
 ### 3.4. Consequences and roles
 
-Polyploid cells carry multiplied amounts of DNA, so the cells are larger, vegetative organs are bigger, and the plants grow and tolerate stress well (Bộ GD&ĐT, n.d.). According to Comai's (2005) review, polyploids can be surprisingly stable, but right after they form, the redundant gene copies interact at both the genetic and epigenetic levels and affect the phenotype. Polyploidy is common in plants and rare in animals (Bộ GD&ĐT, n.d.). Genome analyses also show that many eukaryotes, humans included, have polyploid ancestors (Comai, 2005). Applications in breeding are covered in the article on plant and animal breeding.
+Polyploid cells carry multiplied amounts of DNA, so the cells are larger, vegetative organs are bigger, and the plants grow and tolerate stress well (Bộ GD&ĐT, n.d.). According to Comai's (2005) review, polyploids can be surprisingly stable, but right after they form, the redundant gene copies interact at both the genetic and epigenetic levels and affect the phenotype. Polyploidy is common in plants and rare in animals (Bộ GD&ĐT, n.d.). Genome analyses also show that many eukaryotes, humans included, have polyploid ancestors (Comai, 2005). Applications in breeding are covered in [the article on plant and animal breeding](/en/blog/ung-dung-di-truyen-hoc-vao-chon-giong/).
 
 ## 4. Structural mutations: breaks, rejoining and misplaced crossing over
 

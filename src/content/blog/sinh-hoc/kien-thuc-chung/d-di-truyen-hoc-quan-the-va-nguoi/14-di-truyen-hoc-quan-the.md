@@ -258,7 +258,7 @@ for n in range(1, 6):
 print("Công thức tự phối đúng với n = 1..5")
 ```
 
-Sau nhiều thế hệ, quần thể gồm các dòng thuần đồng hợp, điều nhà chọn giống tận dụng khi tạo dòng thuần trước khi lai để lấy ưu thế lai (ứng dụng di truyền học vào chọn giống).
+Sau nhiều thế hệ, quần thể gồm các dòng thuần đồng hợp, điều nhà chọn giống tận dụng khi tạo dòng thuần trước khi lai để lấy ưu thế lai ([ứng dụng di truyền học vào chọn giống](/blog/ung-dung-di-truyen-hoc-vao-chon-giong/)).
 
 ### 4.2. Hệ số cận huyết F của Wright
 

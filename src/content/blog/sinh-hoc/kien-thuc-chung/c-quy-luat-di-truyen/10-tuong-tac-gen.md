@@ -242,7 +242,7 @@ Kết quả: khi p nằm trong khoảng 0,23–0,63, $V_A$ chiếm ít nhất m�
 
 Năng suất, khối lượng hạt hay sản lượng sữa là những tính trạng số lượng do nhiều gen quy định và chịu ảnh hưởng mạnh của môi trường (Bộ GD&ĐT, n.d.-a). Với những tính trạng này, nhà chọn giống quan tâm đến đáp ứng chọn lọc: trung bình đời con tăng bao nhiêu khi chọn bố mẹ tốt hơn trung bình quần thể. Phương trình của nhà chọn giống (breeder's equation) $R = h^2 S$ cho thấy đáp ứng R tỉ lệ với vi sai chọn lọc S và hệ số di truyền nghĩa hẹp (Falconer & Mackay, 1996).
 
-Vì $h^2$ chỉ chứa phương sai additive, mục 7 giải thích vì sao các mô hình chọn giống dựa trên phần additive vẫn hiệu quả dù epistasis chức năng có mặt khắp nơi. Về mặt thực hành, khi nhiều alen có lợi nằm rải rác ở các dòng khác nhau, lai rồi chọn lọc qua nhiều thế hệ có thể gom chúng lại thành những tổ hợp mà không dòng bố mẹ nào có sẵn. Ứng dụng cụ thể có trong ứng dụng di truyền học vào chọn giống.
+Vì $h^2$ chỉ chứa phương sai additive, mục 7 giải thích vì sao các mô hình chọn giống dựa trên phần additive vẫn hiệu quả dù epistasis chức năng có mặt khắp nơi. Về mặt thực hành, khi nhiều alen có lợi nằm rải rác ở các dòng khác nhau, lai rồi chọn lọc qua nhiều thế hệ có thể gom chúng lại thành những tổ hợp mà không dòng bố mẹ nào có sẵn. Ứng dụng cụ thể có trong [ứng dụng di truyền học vào chọn giống](/blog/ung-dung-di-truyen-hoc-vao-chon-giong/).
 
 ## Kết luận
 

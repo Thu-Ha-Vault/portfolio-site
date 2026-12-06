@@ -453,7 +453,7 @@ Với ruồi giấm, giả định "f như nhau ở hai giới" là sai, nên c�
 
 ## 9. Ứng dụng, đọc thêm và kết luận
 
-Trong chọn giống, liên kết gen giúp giữ các nhóm tính trạng quý đi cùng nhau, nhưng cũng kéo theo gen bất lợi nằm gần gen mong muốn; hoán vị gen tạo ra tổ hợp mới để chọn lọc (xem Ứng dụng di truyền học vào chọn giống). SGK nêu bản đồ di truyền giúp dự đoán tần số các tổ hợp gen mới trong phép lai, có giá trị trong chọn giống và nghiên cứu khoa học (Bộ GD&ĐT, n.d.).
+Trong chọn giống, liên kết gen giúp giữ các nhóm tính trạng quý đi cùng nhau, nhưng cũng kéo theo gen bất lợi nằm gần gen mong muốn; hoán vị gen tạo ra tổ hợp mới để chọn lọc (xem [Ứng dụng di truyền học vào chọn giống](/blog/ung-dung-di-truyen-hoc-vao-chon-giong/)). SGK nêu bản đồ di truyền giúp dự đoán tần số các tổ hợp gen mới trong phép lai, có giá trị trong chọn giống và nghiên cứu khoa học (Bộ GD&ĐT, n.d.).
 
 Ở người không thể làm phép lai có kiểm soát, nên liên kết được phát hiện qua phả hệ: LOD score của Morton (1955) ra đời chính cho bài toán này, cộng dồn bằng chứng qua nhiều gia đình. Bản đồ tái tổ hợp mật độ cao của Kong et al. (2002) cho thấy phương pháp đếm tái tổ hợp đã được mở rộng tới hàng nghìn chỉ thị phân tử. Các hướng xa hơn như mất cân bằng liên kết (linkage disequilibrium) trong quần thể, lập bản đồ QTL hay GWAS đều dựa trên cùng ý tưởng: gen nằm gần nhau thì ít bị tái tổ hợp tách ra.
 

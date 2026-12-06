@@ -454,7 +454,7 @@ In *Drosophila*, the assumption of "equal f in both sexes" is false, so the $x^2
 
 ## 9. Applications, further reading, and takeaways
 
-In plant and animal breeding, linkage helps keep valuable trait combinations together, but it also drags along unfavorable genes that sit near a desired one; recombination creates new combinations to select from (see Applying genetics to breeding). The textbook notes that genetic maps help predict how often new gene combinations will appear in a cross, which is valuable for breeding and research (Bộ GD&ĐT, n.d.).
+In plant and animal breeding, linkage helps keep valuable trait combinations together, but it also drags along unfavorable genes that sit near a desired one; recombination creates new combinations to select from (see [Applying genetics to breeding](/en/blog/ung-dung-di-truyen-hoc-vao-chon-giong/)). The textbook notes that genetic maps help predict how often new gene combinations will appear in a cross, which is valuable for breeding and research (Bộ GD&ĐT, n.d.).
 
 In humans, controlled crosses are impossible, so linkage is detected through pedigrees: Morton's (1955) LOD score was developed for exactly this problem, accumulating evidence across many families. The high-resolution recombination map of Kong et al. (2002) shows how far recombination counting has been extended, to thousands of molecular markers. Further topics such as linkage disequilibrium in populations, QTL mapping, and GWAS all build on the same idea: genes that sit close together are rarely separated by recombination.
 
