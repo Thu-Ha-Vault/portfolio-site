@@ -247,7 +247,7 @@ Oxy tự do không có sẵn trong khí quyển sơ khai. Lyons, Reinhard và Pl
 
 Hệ sinh vật Ediacara (khoảng 575–542 Ma theo thang thời gian dùng năm 2005) gồm những sinh vật lớn, cấu trúc phức tạp đầu tiên, trong đó có cả động vật (Narbonne, 2005). Mốc 542 Ma là đáy Cambrian cũ; ICS v2024/12 dùng 538,8 Ma. Như vậy, động vật không xương sống đã có từ cuối đại Nguyên sinh.
 
-Oxy có ý nghĩa sinh học trực tiếp: hô hấp hiếu khí cho năng lượng nhiều hơn hẳn lên men, nên sự tăng oxy thường được xem là điều kiện cho sinh vật lớn và hoạt động mạnh. Mối liên hệ giữa oxy, chu trình vật chất và sinh quyển được bàn ở bài Hệ sinh thái và sinh quyển. Narbonne (2005) mô tả sinh vật Ediacara gồm cả nhóm thân và nhóm vương miện của động vật, tức một số dạng là tổ tiên trực tiếp, một số là nhánh bên đã tuyệt chủng.
+Oxy có ý nghĩa sinh học trực tiếp: hô hấp hiếu khí cho năng lượng nhiều hơn hẳn lên men, nên sự tăng oxy thường được xem là điều kiện cho sinh vật lớn và hoạt động mạnh. Mối liên hệ giữa oxy, chu trình vật chất và sinh quyển được bàn ở bài [Hệ sinh thái và sinh quyển](/blog/he-sinh-thai-va-sinh-quyen/). Narbonne (2005) mô tả sinh vật Ediacara gồm cả nhóm thân và nhóm vương miện của động vật, tức một số dạng là tổ tiên trực tiếp, một số là nhánh bên đã tuyệt chủng.
 
 ## 8. Đại Cổ sinh
 

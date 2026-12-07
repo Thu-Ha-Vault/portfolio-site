@@ -253,7 +253,7 @@ Measurements in the Phù Long mangrove forest on July 1, 2023, gave a pH of 5.8,
 
 ## 7. Conclusion
 
-The standard textbook concepts about communities are a good framework for learning. When you meet a claim like "this species is a keystone" or "the food web here is more complex," ask two questions: measured by which metric, and shown by which experiment? For species roles, the metric is impact relative to abundance. For food webs, it is S, L/S, or C. For succession, it is which mechanism of species replacement is at work, and the climax is only a model. The next article in the series, on energy flow and nutrient cycling, is Ecosystems and the biosphere.
+The standard textbook concepts about communities are a good framework for learning. When you meet a claim like "this species is a keystone" or "the food web here is more complex," ask two questions: measured by which metric, and shown by which experiment? For species roles, the metric is impact relative to abundance. For food webs, it is S, L/S, or C. For succession, it is which mechanism of species replacement is at work, and the climax is only a model. The next article in the series, on energy flow and nutrient cycling, is [Ecosystems and the biosphere](/en/blog/he-sinh-thai-va-sinh-quyen/).
 
 ## Frequently asked questions
 

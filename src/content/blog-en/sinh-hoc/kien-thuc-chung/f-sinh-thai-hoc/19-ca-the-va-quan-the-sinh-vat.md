@@ -228,7 +228,7 @@ The fuller statement: **a factor acts in a density-dependent way when the birth 
 
 All five short versions have a true core. What gets lost in the shortening is the condition: which organisms, which environment, which limit, what probability and what time frame. If you have plot counts from a real population, the code in the appendix gives you s²/x̄ and p in seconds; compare the result with a chart before you write a biological conclusion.
 
-This article stops at single-species populations. Competition between species, predators and prey, and succession belong to [biological communities](/en/blog/quan-xa-sinh-vat/); energy flow and nutrient cycles belong to ecosystems and the biosphere.
+This article stops at single-species populations. Competition between species, predators and prey, and succession belong to [biological communities](/en/blog/quan-xa-sinh-vat/); energy flow and nutrient cycles belong to [ecosystems and the biosphere](/en/blog/he-sinh-thai-va-sinh-quyen/).
 
 ## Appendix: code to reproduce the numbers
 

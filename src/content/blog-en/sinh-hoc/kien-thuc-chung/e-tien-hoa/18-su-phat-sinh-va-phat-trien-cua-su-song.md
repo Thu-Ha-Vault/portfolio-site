@@ -249,7 +249,7 @@ Free oxygen was not part of the early atmosphere. A review by Lyons, Reinhard an
 
 The Ediacara biota (about 575–542 Ma on the time scale used in 2005) includes the first large, structurally complex organisms, among them animals (Narbonne, 2005). The 542 Ma mark is the old base of the Cambrian; ICS v2024/12 uses 538.8 Ma. Invertebrate animals were therefore already present by the end of the Proterozoic.
 
-Oxygen has a direct biological meaning: aerobic respiration yields far more energy than fermentation, so the rise of oxygen is often seen as a precondition for large, active organisms. The links between oxygen, nutrient cycles and the biosphere are discussed in Ecosystems and the Biosphere. Narbonne (2005) describes the Ediacara biota as including both stem and crown groups of animals, meaning some forms were direct ancestors and others were side branches that died out.
+Oxygen has a direct biological meaning: aerobic respiration yields far more energy than fermentation, so the rise of oxygen is often seen as a precondition for large, active organisms. The links between oxygen, nutrient cycles and the biosphere are discussed in [Ecosystems and the Biosphere](/en/blog/he-sinh-thai-va-sinh-quyen/). Narbonne (2005) describes the Ediacara biota as including both stem and crown groups of animals, meaning some forms were direct ancestors and others were side branches that died out.
 
 ## 8. The Paleozoic era
 

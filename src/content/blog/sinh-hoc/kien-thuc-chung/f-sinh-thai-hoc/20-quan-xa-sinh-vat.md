@@ -250,7 +250,7 @@ Từ danh lục, có thể mô tả thành phần loài: chim chiếm 209/357 lo
 
 ## 7. Kết luận
 
-Các khái niệm phổ thông về quần xã là khung học tốt. Khi gặp một câu như "loài này là loài chủ chốt" hay "lưới thức ăn ở đây phức tạp hơn", hãy hỏi hai câu: đo bằng chỉ số nào, và thí nghiệm nào cho thấy. Với vai trò loài, chỉ số là tác động so với độ phong phú. Với lưới thức ăn, đó là S, L/S hay C. Với diễn thế, đó là cơ chế thay thế loài nào đang chạy, còn đỉnh cực chỉ là mô hình. Bài tiếp theo trong chuỗi, về dòng năng lượng và chu trình vật chất, là Hệ sinh thái và sinh quyển.
+Các khái niệm phổ thông về quần xã là khung học tốt. Khi gặp một câu như "loài này là loài chủ chốt" hay "lưới thức ăn ở đây phức tạp hơn", hãy hỏi hai câu: đo bằng chỉ số nào, và thí nghiệm nào cho thấy. Với vai trò loài, chỉ số là tác động so với độ phong phú. Với lưới thức ăn, đó là S, L/S hay C. Với diễn thế, đó là cơ chế thay thế loài nào đang chạy, còn đỉnh cực chỉ là mô hình. Bài tiếp theo trong chuỗi, về dòng năng lượng và chu trình vật chất, là [Hệ sinh thái và sinh quyển](/blog/he-sinh-thai-va-sinh-quyen/).
 
 ## Câu hỏi thường gặp
 

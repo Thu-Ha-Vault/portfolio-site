@@ -227,7 +227,7 @@ Phát biểu đầy đủ: **một nhân tố tác động phụ thuộc mật �
 
 Cả năm cách nói gọn đều có hạt nhân đúng; phần bị mất khi rút gọn là điều kiện: nhóm sinh vật nào, môi trường nào, giới hạn nào, xác suất và khung thời gian nào. Nếu bạn có số đếm theo ô của một quần thể thật, đoạn code ở phụ lục cho s²/x̄ và p trong vài giây; hãy so kết quả với biểu đồ trước khi viết kết luận sinh học.
 
-Bài này dừng ở quần thể đơn loài. Cạnh tranh khác loài, vật ăn thịt và con mồi, diễn thế thuộc về [Quần xã sinh vật](/blog/quan-xa-sinh-vat/); dòng năng lượng và chu trình vật chất thuộc về Hệ sinh thái và sinh quyển.
+Bài này dừng ở quần thể đơn loài. Cạnh tranh khác loài, vật ăn thịt và con mồi, diễn thế thuộc về [Quần xã sinh vật](/blog/quan-xa-sinh-vat/); dòng năng lượng và chu trình vật chất thuộc về [Hệ sinh thái và sinh quyển](/blog/he-sinh-thai-va-sinh-quyen/).
 
 ## Phụ lục: code tính lại
 
