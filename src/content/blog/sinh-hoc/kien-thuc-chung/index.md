@@ -55,7 +55,7 @@ isIndex: true
 
 ### Sinh thái học
 - [19 - Cá thể và quần thể sinh vật](/blog/ca-the-va-quan-the-sinh-vat/)
-- 20 - Quần xã sinh vật
+- [20 - Quần xã sinh vật](/blog/quan-xa-sinh-vat/)
 - 21 - Hệ sinh thái và sinh quyển
 
 ### Chuyển hoá vật chất và năng lượng

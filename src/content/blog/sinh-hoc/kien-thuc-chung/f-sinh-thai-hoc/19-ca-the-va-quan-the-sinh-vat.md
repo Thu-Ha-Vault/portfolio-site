@@ -85,7 +85,7 @@ Connell (1961) làm thí nghiệm ở Millport, đảo Cumbrae, Scotland. Trên 
 
 MacArthur (1958) nghiên cứu năm loài chim chích (warbler) cùng sống trong rừng cây lá kim ở đông bắc Bắc Mỹ và cùng ăn côn trùng. Ông chia mỗi cây thành các vùng theo độ cao và khoảng cách từ thân ra đầu cành, rồi ghi lại nơi từng loài kiếm ăn. Mỗi loài tập trung ở một phần khác nhau của tán. Cùng nơi ở nhưng khác vị trí kiếm ăn, đó là **phân hoá ổ sinh thái** (niche partitioning).
 
-Hai ổ giao nhau càng nhiều thì cạnh tranh càng mạnh, nhưng chỉ khi nguồn sống chung bị giới hạn. Quan hệ giữa các loài được bàn trong bài Quần xã sinh vật.
+Hai ổ giao nhau càng nhiều thì cạnh tranh càng mạnh, nhưng chỉ khi nguồn sống chung bị giới hạn. Quan hệ giữa các loài được bàn trong bài [Quần xã sinh vật](/blog/quan-xa-sinh-vat/).
 
 ## 4. Đặc trưng của quần thể: tuổi, mật độ và kiểu phân bố
 
@@ -227,7 +227,7 @@ Phát biểu đầy đủ: **một nhân tố tác động phụ thuộc mật �
 
 Cả năm cách nói gọn đều có hạt nhân đúng; phần bị mất khi rút gọn là điều kiện: nhóm sinh vật nào, môi trường nào, giới hạn nào, xác suất và khung thời gian nào. Nếu bạn có số đếm theo ô của một quần thể thật, đoạn code ở phụ lục cho s²/x̄ và p trong vài giây; hãy so kết quả với biểu đồ trước khi viết kết luận sinh học.
 
-Bài này dừng ở quần thể đơn loài. Cạnh tranh khác loài, vật ăn thịt và con mồi, diễn thế thuộc về Quần xã sinh vật; dòng năng lượng và chu trình vật chất thuộc về Hệ sinh thái và sinh quyển.
+Bài này dừng ở quần thể đơn loài. Cạnh tranh khác loài, vật ăn thịt và con mồi, diễn thế thuộc về [Quần xã sinh vật](/blog/quan-xa-sinh-vat/); dòng năng lượng và chu trình vật chất thuộc về Hệ sinh thái và sinh quyển.
 
 ## Phụ lục: code tính lại
 

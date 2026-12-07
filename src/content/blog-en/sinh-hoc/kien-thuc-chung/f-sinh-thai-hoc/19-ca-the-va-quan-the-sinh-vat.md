@@ -86,7 +86,7 @@ Connell (1961) ran his experiment at Millport on the Isle of Cumbrae, Scotland. 
 
 MacArthur (1958) studied five warbler species that live together in the coniferous forests of northeastern North America and all eat insects. He divided each tree into zones by height and by distance from the trunk to the branch tips, then recorded where each species fed. Each species concentrated in a different part of the canopy. Same habitat, different feeding positions: that is **niche partitioning**.
 
-The more two niches overlap, the stronger the competition, but only when the shared resource is limited. Interactions between species are covered in the article on biological communities.
+The more two niches overlap, the stronger the competition, but only when the shared resource is limited. Interactions between species are covered in the article on [biological communities](/en/blog/quan-xa-sinh-vat/).
 
 ## 4. Population characteristics: age, density and dispersion
 
@@ -228,7 +228,7 @@ The fuller statement: **a factor acts in a density-dependent way when the birth 
 
 All five short versions have a true core. What gets lost in the shortening is the condition: which organisms, which environment, which limit, what probability and what time frame. If you have plot counts from a real population, the code in the appendix gives you s²/x̄ and p in seconds; compare the result with a chart before you write a biological conclusion.
 
-This article stops at single-species populations. Competition between species, predators and prey, and succession belong to biological communities; energy flow and nutrient cycles belong to ecosystems and the biosphere.
+This article stops at single-species populations. Competition between species, predators and prey, and succession belong to [biological communities](/en/blog/quan-xa-sinh-vat/); energy flow and nutrient cycles belong to ecosystems and the biosphere.
 
 ## Appendix: code to reproduce the numbers
 
