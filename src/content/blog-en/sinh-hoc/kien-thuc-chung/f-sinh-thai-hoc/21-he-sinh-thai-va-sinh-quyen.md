@@ -272,7 +272,7 @@ Kuypers et al. (2018) describe nitrogen transformations as **a network of reacti
 
 1. **Fixation**: N₂ → NH₃/NH₄⁺.
 2. **Nitrification**: NH₄⁺ → NO₂⁻ → NO₃⁻, carried out by chemosynthetic bacteria and archaea.
-3. **Assimilation**: plants take up NH₄⁺ and NO₃⁻ to build amino acids (see Water and mineral exchange in plants).
+3. **Assimilation**: plants take up NH₄⁺ and NO₃⁻ to build amino acids (see [Water and mineral exchange in plants](/en/blog/trao-doi-nuoc-va-khoang-o-thuc-vat/)).
 4. **Ammonification**: decomposers convert organic nitrogen in dead matter and waste back to NH₄⁺.
 5. **Denitrification**: under low oxygen, NO₃⁻ is reduced to N₂O and N₂, returning nitrogen to the atmosphere.
 6. **Anammox**: NH₄⁺ reacts with NO₂⁻ to form N₂ in low-oxygen environments.
@@ -321,7 +321,7 @@ Three points to take away:
 
 Next time you meet an ecological efficiency problem, write out the three efficiencies and multiply them, and check a pyramid's units before deciding whether it is "upright" or "inverted."
 
-The next article moves from the scale of the biosphere down to a single plant: how it takes up water, NH₄⁺, and NO₃⁻, in Water and mineral exchange in plants.
+The next article moves from the scale of the biosphere down to a single plant: how it takes up water, NH₄⁺, and NO₃⁻, in [Water and mineral exchange in plants](/en/blog/trao-doi-nuoc-va-khoang-o-thuc-vat/).
 
 ## Frequently asked questions
 

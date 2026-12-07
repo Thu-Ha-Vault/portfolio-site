@@ -185,7 +185,7 @@ Năm 2000, Murata và cộng sự dựng mô hình nguyên tử của AQP1 bằn
 
 Tournaire-Roux và cộng sự (2003) nghiên cứu rễ cây bị thiếu O₂, tình trạng xảy ra khi đất ngập úng. Thiếu O₂ làm pH tế bào chất giảm, và pH thấp làm aquaporin PIP đóng lại, khiến khả năng dẫn nước của rễ giảm. Kết quả này giải thích một nghịch lý: rễ ngập trong nước lại có thể dẫn nước kém đi.
 
-Törnroth-Horsefield và cộng sự (2006) giải cấu trúc aquaporin SoPIP2;1 của rau bina ở dạng đóng (2,1 Å) và dạng mở (3,9 Å). Kênh đóng theo hai cơ chế: khi một số gốc serine bị khử phosphoryl, như trong điều kiện khô hạn, và khi một gốc histidine bị proton hoá do pH giảm, như khi ngập úng. Tổng quan của Maurel và cộng sự (2015) cho thấy aquaporin thực vật có nhiều đồng dạng và được điều hoà bởi pH, Ca²⁺, các dạng oxygen hoạt động (ROS), cùng nhiều tín hiệu khác. Các cơ chế này nối trực tiếp với trao đổi nước và khoáng ở thực vật. Kênh nước, ít nhất ở thực vật, là một cái van được điều khiển chứ không phải một lỗ luôn mở.
+Törnroth-Horsefield và cộng sự (2006) giải cấu trúc aquaporin SoPIP2;1 của rau bina ở dạng đóng (2,1 Å) và dạng mở (3,9 Å). Kênh đóng theo hai cơ chế: khi một số gốc serine bị khử phosphoryl, như trong điều kiện khô hạn, và khi một gốc histidine bị proton hoá do pH giảm, như khi ngập úng. Tổng quan của Maurel và cộng sự (2015) cho thấy aquaporin thực vật có nhiều đồng dạng và được điều hoà bởi pH, Ca²⁺, các dạng oxygen hoạt động (ROS), cùng nhiều tín hiệu khác. Các cơ chế này nối trực tiếp với [trao đổi nước và khoáng ở thực vật](/blog/trao-doi-nuoc-va-khoang-o-thuc-vat/). Kênh nước, ít nhất ở thực vật, là một cái van được điều khiển chứ không phải một lỗ luôn mở.
 
 ## 7. Vận chuyển chủ động và cái giá năng lượng
 

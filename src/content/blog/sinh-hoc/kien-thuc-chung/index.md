@@ -59,7 +59,7 @@ isIndex: true
 - [21 - Hệ sinh thái và sinh quyển](/blog/he-sinh-thai-va-sinh-quyen/)
 
 ### Chuyển hoá vật chất và năng lượng
-- 22 - Trao đổi nước và khoáng ở thực vật
+- [22 - Trao đổi nước và khoáng ở thực vật](/blog/trao-doi-nuoc-va-khoang-o-thuc-vat/)
 - 23 - Quang hợp và hô hấp ở thực vật
 - 24 - Tiêu hoá và hô hấp ở động vật
 - 25 - Tuần hoàn và cân bằng nội môi

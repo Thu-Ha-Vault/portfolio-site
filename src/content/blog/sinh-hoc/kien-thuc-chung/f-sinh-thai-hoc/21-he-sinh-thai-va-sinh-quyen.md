@@ -271,7 +271,7 @@ Kuypers et al. (2018) mô tả chuyển hoá nitrogen như **một mạng phản
 
 1. **Cố định**: N₂ → NH₃/NH₄⁺.
 2. **Nitrate hoá (nitrification)**: NH₄⁺ → NO₂⁻ → NO₃⁻, do vi khuẩn và archaea hoá tổng hợp thực hiện.
-3. **Đồng hoá**: thực vật hấp thụ NH₄⁺ và NO₃⁻ để tổng hợp amino acid (xem Trao đổi nước và khoáng ở thực vật).
+3. **Đồng hoá**: thực vật hấp thụ NH₄⁺ và NO₃⁻ để tổng hợp amino acid (xem [Trao đổi nước và khoáng ở thực vật](/blog/trao-doi-nuoc-va-khoang-o-thuc-vat/)).
 4. **Amon hoá**: sinh vật phân giải biến nitrogen hữu cơ trong xác và chất thải trở lại NH₄⁺.
 5. **Phản nitrate hoá (denitrification)**: trong điều kiện thiếu oxy, NO₃⁻ bị khử thành N₂O và N₂, trả nitrogen về khí quyển.
 6. **Anammox**: NH₄⁺ phản ứng với NO₂⁻ tạo N₂ trong môi trường thiếu oxy.
@@ -320,7 +320,7 @@ Ba ý nên mang theo:
 
 Lần tới gặp bài tập về hiệu suất sinh thái, hãy viết rõ ba hiệu suất rồi nhân, và kiểm tra đơn vị của tháp trước khi kết luận nó "đứng" hay "lộn".
 
-Bài tiếp theo chuyển từ quy mô sinh quyển xuống quy mô một cây: cây hút nước, NH₄⁺ và NO₃⁻ như thế nào, trong Trao đổi nước và khoáng ở thực vật.
+Bài tiếp theo chuyển từ quy mô sinh quyển xuống quy mô một cây: cây hút nước, NH₄⁺ và NO₃⁻ như thế nào, trong [Trao đổi nước và khoáng ở thực vật](/blog/trao-doi-nuoc-va-khoang-o-thuc-vat/).
 
 ## Câu hỏi thường gặp
 
