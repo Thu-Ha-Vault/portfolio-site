@@ -166,7 +166,7 @@ Tương quan Spearman giữa số ca tháng t và thời tiết tháng t − k (
 - Ở đồng bằng sông Cửu Long, mưa đi trước số ca khoảng **1 tháng** (An Giang ρ 0,58, Tiền Giang 0,52).
 - Ở miền Bắc và miền Trung, **nhiệt độ** đi trước 2–3 tháng (Hà Nội 0,52 ở độ trễ 2 tháng, Đà Nẵng 0,62 ở độ trễ 3 tháng).
 - TP.HCM có liên hệ yếu nhất với mưa (cao nhất 0,30), có thể vì đô thị trữ nước quanh năm.
-- Cách hiểu đúng: các tương quan này phần lớn phản ánh **chu kỳ mùa chung** của thời tiết và quần thể muỗi (→ Cá thể và quần thể sinh vật), tức là thời tiết xác nhận lịch mùa dịch.
+- Cách hiểu đúng: các tương quan này phần lớn phản ánh **chu kỳ mùa chung** của thời tiết và quần thể muỗi (→ [Cá thể và quần thể sinh vật](/blog/ca-the-va-quan-the-sinh-vat/)), tức là thời tiết xác nhận lịch mùa dịch.
 
 ![track-b-05_weather_lead](/vault-assets/track-b-05-weather-lead-638acdbf.webp)
 

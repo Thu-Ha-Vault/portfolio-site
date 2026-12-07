@@ -54,7 +54,7 @@ isIndex: true
 - [18 - Sự phát sinh và phát triển của sự sống](/blog/su-phat-sinh-va-phat-trien-cua-su-song/)
 
 ### Sinh thái học
-- 19 - Cá thể và quần thể sinh vật
+- [19 - Cá thể và quần thể sinh vật](/blog/ca-the-va-quan-the-sinh-vat/)
 - 20 - Quần xã sinh vật
 - 21 - Hệ sinh thái và sinh quyển
 
