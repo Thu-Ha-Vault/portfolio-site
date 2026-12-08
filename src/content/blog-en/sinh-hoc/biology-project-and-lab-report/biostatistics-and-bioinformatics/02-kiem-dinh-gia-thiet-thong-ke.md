@@ -146,7 +146,7 @@ When the smaller group has the larger variance, Student's test rejects falsely a
 
 **Serum protein** in the same two groups is the most instructive example. The variance is 133.2 in the patient group and 34.5 in the healthy group, a ratio of about 3.9; the F-test gives p = 0.026. If α = 0.01 is used throughout, the F-test "fails to reject" equal variances, and the two-step procedure picks Student: t = −5.35, df = 23, p = 2.0 × 10⁻⁵. Welch gives t = −4.97, df = 14.0, p = 2.1 × 10⁻⁴, with a 95% CI for the difference from −27.1 to −10.8 mg/ml. The conclusion stands, but a variance ratio near 4 with n of only 11 and 14 is exactly the kind of situation in which the simulation shows Student can go astray.
 
-**Chlorophyll a/b ratio in C3 and C4 plants** (10 and 13 species): Welch t = −4.66, df = 19.7, p = 1.6 × 10⁻⁴; 95% CI for the difference from −1.34 to −0.51. No change. The physiological background of the two groups is in the note on photosynthesis in C3 and C4 plants.
+**Chlorophyll a/b ratio in C3 and C4 plants** (10 and 13 species): Welch t = −4.66, df = 19.7, p = 1.6 × 10⁻⁴; 95% CI for the difference from −1.34 to −0.51. No change. The physiological background of the two groups is in [the note on photosynthesis in C3 and C4 plants](/en/blog/quang-hop-va-ho-hap-o-thuc-vat/).
 
 ### 3.4. When you still need a nonparametric test
 

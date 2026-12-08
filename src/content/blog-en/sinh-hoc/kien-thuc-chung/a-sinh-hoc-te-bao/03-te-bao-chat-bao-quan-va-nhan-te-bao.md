@@ -198,7 +198,7 @@ Mitchell (1961) proposed chemiosmotic theory: energy from electron transport is 
 
 Cristae increase area, but that area only helps if the inner membrane is sealed and lets almost no H⁺ through except via ATP synthase. If the membrane is punctured, the gradient collapses. The energy from the electron transport chain is then lost as heat instead of becoming ATP. What chemiosmotic theory added is this mechanism, not the area itself.
 
-The mitochondrial matrix contains the enzymes of the Krebs cycle and fatty acid β-oxidation, while fatty acid synthesis takes place mainly in the cytosol (Alberts et al., 2002). The link to photosynthesis and respiration in plants is covered in the article on photosynthesis and respiration.
+The mitochondrial matrix contains the enzymes of the Krebs cycle and fatty acid β-oxidation, while fatty acid synthesis takes place mainly in the cytosol (Alberts et al., 2002). The link to photosynthesis and respiration in plants is covered in [the article on photosynthesis and respiration](/en/blog/quang-hop-va-ho-hap-o-thuc-vat/).
 
 ### 3.5. Who was the host? The Asgard archaea
 

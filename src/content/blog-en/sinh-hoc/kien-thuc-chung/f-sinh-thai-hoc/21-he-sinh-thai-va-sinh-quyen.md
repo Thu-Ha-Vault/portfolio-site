@@ -201,7 +201,7 @@ Hatton et al. (2015) compiled data from 2260 communities, from large mammals to 
 
 ## 5. The carbon cycle in numbers
 
-The carbon cycle has five main flows. **Photosynthesis** moves CO₂ into organic matter (see Photosynthesis and respiration in plants). **Respiration** and **decomposition** return CO₂ to the environment. Some carbon is **buried** over geological time as coal, oil, natural gas, and limestone. Finally there is **atmosphere–ocean exchange**, as CO₂ dissolves into seawater and escapes again. Humans add a sixth flow: **burning fossil fuels and changing land use**, which returns carbon buried for millions of years to the atmosphere within a few centuries.
+The carbon cycle has five main flows. **Photosynthesis** moves CO₂ into organic matter (see [Photosynthesis and respiration in plants](/en/blog/quang-hop-va-ho-hap-o-thuc-vat/)). **Respiration** and **decomposition** return CO₂ to the environment. Some carbon is **buried** over geological time as coal, oil, natural gas, and limestone. Finally there is **atmosphere–ocean exchange**, as CO₂ dissolves into seawater and escapes again. Humans add a sixth flow: **burning fossil fuels and changing land use**, which returns carbon buried for millions of years to the atmosphere within a few centuries.
 
 ### The scale of global photosynthesis
 

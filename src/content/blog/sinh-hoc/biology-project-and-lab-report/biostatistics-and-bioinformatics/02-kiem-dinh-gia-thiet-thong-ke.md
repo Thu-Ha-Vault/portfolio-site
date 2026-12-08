@@ -145,7 +145,7 @@ Khi nhóm nhỏ có phương sai lớn, Student bác bỏ sai gấp ba lần m�
 
 **Protein huyết thanh** trên cùng hai nhóm là ví dụ đáng chú ý nhất. Phương sai nhóm bệnh là 133,2, nhóm khoẻ là 34,5, tỷ số khoảng 3,9; F-test cho p = 0,026. Nếu đặt α = 0,01 cho cả bài thì F-test "không bác bỏ" phương sai bằng nhau, và quy trình hai bước chọn Student: t = −5,35, df = 23, p = 2,0 × 10⁻⁵. Welch cho t = −4,97, df = 14,0, p = 2,1 × 10⁻⁴, 95% CI của chênh lệch từ −27,1 đến −10,8 mg/ml. Kết luận giữ nguyên, nhưng tỷ số phương sai gần 4 với n chỉ 11 và 14 là đúng loại tình huống mà mô phỏng cho thấy Student có thể lệch.
 
-**Tỷ lệ chlorophyll a/b ở thực vật C3 và C4** (10 và 13 loài): Welch t = −4,66, df = 19,7, p = 1,6 × 10⁻⁴; 95% CI của chênh lệch từ −1,34 đến −0,51. Không đổi. Bối cảnh sinh lý của hai nhóm có ở ghi chú về quang hợp ở thực vật C3 và C4.
+**Tỷ lệ chlorophyll a/b ở thực vật C3 và C4** (10 và 13 loài): Welch t = −4,66, df = 19,7, p = 1,6 × 10⁻⁴; 95% CI của chênh lệch từ −1,34 đến −0,51. Không đổi. Bối cảnh sinh lý của hai nhóm có ở [ghi chú về quang hợp ở thực vật C3 và C4](/blog/quang-hop-va-ho-hap-o-thuc-vat/).
 
 ### 3.4. Khi nào vẫn cần phi tham số
 

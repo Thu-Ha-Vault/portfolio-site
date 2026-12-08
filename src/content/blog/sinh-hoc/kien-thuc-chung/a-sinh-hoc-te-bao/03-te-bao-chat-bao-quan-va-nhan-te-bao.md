@@ -196,7 +196,7 @@ Mitchell (1961) đề xuất thuyết hoá thẩm (chemiosmotic theory): năng l
 
 Mào làm tăng diện tích, nhưng diện tích chỉ có ích khi màng trong kín và gần như không cho H⁺ đi qua ngoài lối ATP synthase. Nếu màng bị thủng, gradient tan biến. Năng lượng của chuỗi vận chuyển electron khi đó mất đi dưới dạng nhiệt thay vì thành ATP. Phần thuyết hoá thẩm thêm vào là cơ chế này, chứ không phải bản thân diện tích.
 
-Chất nền ti thể chứa enzyme chu trình Krebs và β-oxi hoá acid béo; còn tổng hợp acid béo chủ yếu diễn ra trong bào tương (Alberts et al., 2002). Liên hệ với quang hợp và hô hấp ở thực vật có trong bài quang hợp và hô hấp.
+Chất nền ti thể chứa enzyme chu trình Krebs và β-oxi hoá acid béo; còn tổng hợp acid béo chủ yếu diễn ra trong bào tương (Alberts et al., 2002). Liên hệ với quang hợp và hô hấp ở thực vật có trong [bài quang hợp và hô hấp](/blog/quang-hop-va-ho-hap-o-thuc-vat/).
 
 ### 3.5. Tế bào chủ là ai? Vi khuẩn cổ Asgard
 

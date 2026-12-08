@@ -200,7 +200,7 @@ Hatton et al. (2015) tổng hợp dữ liệu từ 2260 quần xã, từ thú l�
 
 ## 5. Chu trình carbon bằng số đo
 
-Chu trình carbon có năm dòng chính. **Quang hợp** đưa CO₂ vào chất hữu cơ (xem Quang hợp và hô hấp ở thực vật). **Hô hấp** và **phân giải** trả CO₂ lại môi trường. Một phần carbon bị **chôn vùi** qua thời gian địa chất thành than đá, dầu mỏ, khí đốt, đá vôi. Cuối cùng là **trao đổi khí quyển – đại dương**, khi CO₂ hoà tan vào nước biển rồi thoát ra. Con người thêm dòng thứ sáu: **đốt nhiên liệu hoá thạch và thay đổi sử dụng đất**, đưa carbon bị chôn vùi hàng triệu năm trở lại khí quyển trong vài thế kỷ.
+Chu trình carbon có năm dòng chính. **Quang hợp** đưa CO₂ vào chất hữu cơ (xem [Quang hợp và hô hấp ở thực vật](/blog/quang-hop-va-ho-hap-o-thuc-vat/)). **Hô hấp** và **phân giải** trả CO₂ lại môi trường. Một phần carbon bị **chôn vùi** qua thời gian địa chất thành than đá, dầu mỏ, khí đốt, đá vôi. Cuối cùng là **trao đổi khí quyển – đại dương**, khi CO₂ hoà tan vào nước biển rồi thoát ra. Con người thêm dòng thứ sáu: **đốt nhiên liệu hoá thạch và thay đổi sử dụng đất**, đưa carbon bị chôn vùi hàng triệu năm trở lại khí quyển trong vài thế kỷ.
 
 ### Quy mô của quang hợp toàn cầu
 
