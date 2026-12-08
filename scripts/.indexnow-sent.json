@@ -15,16 +15,21 @@
    "at": "2026-12-08T10:33:40Z",
    "status": 200,
    "urls": 10
+  },
+  {
+   "at": "2026-12-08T15:36:04Z",
+   "status": 200,
+   "urls": 10
   }
  ],
  "sent": {
   "https://thuha.ceovanta.com/": {
-   "at": "2026-12-08T10:33:40Z",
-   "hash": "b971f7a537ac4dcb"
+   "at": "2026-12-08T15:36:04Z",
+   "hash": "95a2436f1bc34579"
   },
   "https://thuha.ceovanta.com/blog/": {
-   "at": "2026-12-08T10:33:40Z",
-   "hash": "430779672ba56c49"
+   "at": "2026-12-08T15:36:04Z",
+   "hash": "4028656c1c379d18"
   },
   "https://thuha.ceovanta.com/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-08T07:11:02Z",
@@ -354,6 +359,10 @@
    "at": "2026-12-08T07:11:02Z",
    "hash": "c4854a87149afa62"
   },
+  "https://thuha.ceovanta.com/blog/tong-on-va-meo-lam-bai/": {
+   "at": "2026-12-08T15:36:04Z",
+   "hash": "64f5c85f232779d4"
+  },
   "https://thuha.ceovanta.com/blog/transcriptomics-rna-seq-va-single-cell/": {
    "at": "2026-12-08T07:11:02Z",
    "hash": "dee252e52388034b"
@@ -367,8 +376,8 @@
    "hash": "d119d821552d7874"
   },
   "https://thuha.ceovanta.com/blog/tuan-hoan-va-can-bang-noi-moi/": {
-   "at": "2026-12-08T10:33:40Z",
-   "hash": "1b8c7680d030cbbd"
+   "at": "2026-12-08T15:36:04Z",
+   "hash": "576b35b5c5939590"
   },
   "https://thuha.ceovanta.com/blog/tuong-quan-va-hoi-quy/": {
    "at": "2026-12-08T07:11:02Z",
@@ -395,8 +404,8 @@
    "hash": "fdef0d90a0c2d142"
   },
   "https://thuha.ceovanta.com/en/blog/": {
-   "at": "2026-12-08T10:33:40Z",
-   "hash": "859756b75704d59d"
+   "at": "2026-12-08T15:36:04Z",
+   "hash": "5100fc1fed1bd6cb"
   },
   "https://thuha.ceovanta.com/en/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-08T07:11:02Z",
@@ -726,6 +735,10 @@
    "at": "2026-12-08T07:11:02Z",
    "hash": "8026bec1f565b9e7"
   },
+  "https://thuha.ceovanta.com/en/blog/tong-on-va-meo-lam-bai/": {
+   "at": "2026-12-08T15:36:04Z",
+   "hash": "c1f761e5dd69c4e2"
+  },
   "https://thuha.ceovanta.com/en/blog/transcriptomics-rna-seq-va-single-cell/": {
    "at": "2026-12-08T07:11:02Z",
    "hash": "f0c2de0112c22a60"
@@ -739,8 +752,8 @@
    "hash": "8eab0ab1eb2e90d1"
   },
   "https://thuha.ceovanta.com/en/blog/tuan-hoan-va-can-bang-noi-moi/": {
-   "at": "2026-12-08T10:33:40Z",
-   "hash": "5bac4c1b7e32dd38"
+   "at": "2026-12-08T15:36:04Z",
+   "hash": "7661da71c8d95c7b"
   },
   "https://thuha.ceovanta.com/en/blog/tuong-quan-va-hoi-quy/": {
    "at": "2026-12-08T07:11:02Z",
@@ -855,8 +868,8 @@
    "hash": "7b6797785fdc90c6"
   },
   "https://thuha.ceovanta.com/topics/": {
-   "at": "2026-12-08T10:33:40Z",
-   "hash": "fa84c0df3ef28b2b"
+   "at": "2026-12-08T15:36:04Z",
+   "hash": "f7d202af0cfc1963"
   },
   "https://thuha.ceovanta.com/topics/ai-development/": {
    "at": "2026-12-08T07:11:02Z",
@@ -871,8 +884,8 @@
    "hash": "9bcf36bee0e0f273"
   },
   "https://thuha.ceovanta.com/topics/biology/": {
-   "at": "2026-12-08T10:33:40Z",
-   "hash": "f96e71800ecc74a8"
+   "at": "2026-12-08T15:36:04Z",
+   "hash": "e4455db268b6f959"
   },
   "https://thuha.ceovanta.com/topics/biostatistics-and-bioinformatics/": {
    "at": "2026-12-08T07:11:02Z",
@@ -919,8 +932,8 @@
    "hash": "71a32cc85bad26e5"
   },
   "https://thuha.ceovanta.com/topics/kien-thuc-chung/": {
-   "at": "2026-12-08T10:33:40Z",
-   "hash": "66db2974460ea6c8"
+   "at": "2026-12-08T15:36:04Z",
+   "hash": "59fa0fb87c45b098"
   },
   "https://thuha.ceovanta.com/topics/probability/": {
    "at": "2026-12-08T07:11:02Z",
