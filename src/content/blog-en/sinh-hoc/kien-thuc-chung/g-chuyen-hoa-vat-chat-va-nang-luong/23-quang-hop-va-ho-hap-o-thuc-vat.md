@@ -290,7 +290,7 @@ A table comparing the three groups is a good study tool, but its rows aren't equ
 
 Every number in a textbook comes with an assumption: 38 ATP is right if P/O is a whole number, and "harmful" is right if you count only the carbon budget. Know the assumption and you know how far the number can be trusted.
 
-To check this yourself, change the factors in the code in section 1.3 to 2.3 and 1.4 (the values Hinkle, 2005, gives for 10/3 H⁺ per ATP): the total drops below 30. The animal side is covered in the article on digestion and respiration in animals, where the c₈ ring of animal mitochondrial ATP synthase (Watt et al., 2010) applies directly.
+To check this yourself, change the factors in the code in section 1.3 to 2.3 and 1.4 (the values Hinkle, 2005, gives for 10/3 H⁺ per ATP): the total drops below 30. The animal side is covered in [the article on digestion and respiration in animals](/en/blog/tieu-hoa-va-ho-hap-o-dong-vat/), where the c₈ ring of animal mitochondrial ATP synthase (Watt et al., 2010) applies directly.
 
 ## Frequently asked questions
 

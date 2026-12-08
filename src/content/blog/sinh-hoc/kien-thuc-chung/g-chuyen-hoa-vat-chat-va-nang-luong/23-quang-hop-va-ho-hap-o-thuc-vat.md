@@ -289,7 +289,7 @@ Bảng so sánh ba nhóm là công cụ học tập tốt, nhưng các dòng kh�
 
 Mỗi con số trong giáo trình đi kèm một giả định: 38 ATP đúng nếu P/O là số nguyên, chữ "hại" đúng nếu chỉ tính cân bằng carbon. Biết giả định là gì thì biết con số đúng tới đâu.
 
-Muốn tự kiểm, hãy đổi hệ số trong code ở mục 1.3 thành 2,3 và 1,4 (giá trị Hinkle, 2005, nêu cho trường hợp 10/3 H⁺/ATP): tổng tụt xuống dưới 30. Phía động vật được bàn trong bài về tiêu hoá và hô hấp ở động vật, nơi vòng c₈ của ATP synthase ti thể động vật (Watt et al., 2010) áp dụng trực tiếp.
+Muốn tự kiểm, hãy đổi hệ số trong code ở mục 1.3 thành 2,3 và 1,4 (giá trị Hinkle, 2005, nêu cho trường hợp 10/3 H⁺/ATP): tổng tụt xuống dưới 30. Phía động vật được bàn trong [bài về tiêu hoá và hô hấp ở động vật](/blog/tieu-hoa-va-ho-hap-o-dong-vat/), nơi vòng c₈ của ATP synthase ti thể động vật (Watt et al., 2010) áp dụng trực tiếp.
 
 ## Câu hỏi thường gặp
 
