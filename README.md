@@ -126,6 +126,21 @@ Mobile PageSpeed on the home page went from 43 to the mid-90s (Lighthouse, Nov 2
 - **The header blur is desktop only**. Phones and tablets get a tinted solid bar.
 - **Mermaid loads when a diagram comes near the viewport**.
 
+## IndexNow (Bing and other IndexNow engines)
+
+- Key file: `public/1450cd14c30544bf7bd823fe4aec697e.txt` → `https://thuha.ceovanta.com/1450cd14c30544bf7bd823fe4aec697e.txt` (the key is public by design).
+- After every push that adds or changes pages, once the deploy is live (GitHub Actions green, about 2 minutes):
+
+```bash
+bash scripts/build-locked.sh build      # dist/ must match what was pushed
+python3 scripts/indexnow.py             # sends only new/changed URLs (VI + EN) from dist/sitemap-*.xml
+python3 scripts/indexnow.py --dry-run   # preview
+```
+
+- The script checks the live key file first, posts batches of at most 10,000 URLs to `https://api.indexnow.org/indexnow`
+  and records accepted URLs (with a hash of the built page) in `scripts/.indexnow-sent.json`. 200/202 = accepted;
+  on 400/403/422/429 it stops and records nothing. Google does not use IndexNow (Search Console sitemap only).
+
 ## Deploy (GitHub Pages)
 
 - Repo `Thu-Ha-Vault/portfolio-site` (organization; pushed with `scripts/push.sh` as lucynguyen777); every push to `main` runs `.github/workflows/deploy.yml` (npm ci → astro build → GitHub Pages).
