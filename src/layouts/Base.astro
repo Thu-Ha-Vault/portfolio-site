@@ -85,7 +85,7 @@ const [readVi, readEn] = ui.readingLight;
     <meta name="color-scheme" content="dark" />
     <title>{fullTitle}</title>
     <meta name="description" content={desc} />
-    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    {noindex ? <meta name="robots" content="noindex" /> : <Fragment><link rel="canonical" href={canonical} /><meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" /></Fragment>}
     {alternates && (
       <Fragment>
         <link rel="alternate" hreflang="vi" href={new URL(alternates.vi, Astro.site)} />
