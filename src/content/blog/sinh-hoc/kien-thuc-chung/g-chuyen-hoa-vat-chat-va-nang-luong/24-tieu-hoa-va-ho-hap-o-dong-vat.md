@@ -229,7 +229,7 @@ Khi cùng dòng (trái), máu lấy O₂ nhanh ở đầu vào, nhưng hai đư�
 
 "Hiệu quả" ở đây là phân áp O₂ tương đối của máu đi ra trong một mô hình có tham số giả định, không phải số đo trên cá thật; ưu thế của ngược dòng chỉ rõ khi bề mặt đủ lớn (N cao, Hình 1). Hiệu quả đo được trên cá nhám thấp hơn hiệu quả tối đa lý thuyết, và khoảng cách giữa các cơ quan thật hẹp hơn khoảng cách giữa các mô hình (Piiper & Scheid, 1975).
 
-Mang còn làm nhiều việc khác. Evans và cộng sự (2005) mô tả mang cá là nơi chính của trao đổi khí, điều hoà áp suất thẩm thấu, cân bằng acid–base và thải chất thải chứa nitrogen. Theo đúng định luật Fick, một bề mặt rộng và mỏng tốt cho O₂ thì về nguyên tắc cũng cho nước và ion đi qua dễ hơn; vì vậy thiết kế của mang là một bài toán nhiều mục tiêu chứ không chỉ tối đa hoá trao đổi khí. Nguyên lý ngược dòng còn gặp ở các hệ khác trong cơ thể, sẽ bàn trong bài về tuần hoàn và cân bằng nội môi.
+Mang còn làm nhiều việc khác. Evans và cộng sự (2005) mô tả mang cá là nơi chính của trao đổi khí, điều hoà áp suất thẩm thấu, cân bằng acid–base và thải chất thải chứa nitrogen. Theo đúng định luật Fick, một bề mặt rộng và mỏng tốt cho O₂ thì về nguyên tắc cũng cho nước và ion đi qua dễ hơn; vì vậy thiết kế của mang là một bài toán nhiều mục tiêu chứ không chỉ tối đa hoá trao đổi khí. Nguyên lý ngược dòng còn gặp ở các hệ khác trong cơ thể, sẽ bàn trong [bài về tuần hoàn và cân bằng nội môi](/blog/tuan-hoan-va-can-bang-noi-moi/).
 
 ## 7. Phổi: túi, dòng chéo và dòng khí một chiều
 
@@ -280,7 +280,7 @@ Cách khí được đưa vào phổi cũng khác nhau. Ếch dùng bơm thềm 
 
 Từ bảng này rút ra ba bài học thiết kế: (1) bề mặt tốt luôn tăng $A$ và giảm $T$, dù là nhung mao ruột, sợi mang hay mao khí của chim; (2) chênh lệch chỉ giữ được khi có dòng chảy liên tục ở **cả hai phía**; (3) dòng một chiều là bước nhảy lớn nhất, vì nó mở ra cả chuyên hoá theo đoạn lẫn ngược dòng hay dòng chéo.
 
-Trong chuỗi bài về chuyển hoá vật chất và năng lượng, bài này nằm giữa [quang hợp và hô hấp ở thực vật](/blog/quang-hop-va-ho-hap-o-thuc-vat/) (nơi O₂ được dùng) và tuần hoàn (cách O₂ và chất dinh dưỡng được mang đi).
+Trong chuỗi bài về chuyển hoá vật chất và năng lượng, bài này nằm giữa [quang hợp và hô hấp ở thực vật](/blog/quang-hop-va-ho-hap-o-thuc-vat/) (nơi O₂ được dùng) và [tuần hoàn](/blog/tuan-hoan-va-can-bang-noi-moi/) (cách O₂ và chất dinh dưỡng được mang đi).
 
 ## 9. Kết luận và câu hỏi mở
 

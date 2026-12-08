@@ -231,7 +231,7 @@ With concurrent flow (left), blood picks up O₂ quickly at the inlet, but the t
 
 "Efficiency" here means the relative O₂ partial pressure of outgoing blood in a model with assumed parameters, not a measurement on a real fish. The advantage of countercurrent flow only becomes large when the surface is big enough (high N, Figure 1). Efficiency measured in the dogfish is lower than the theoretical maximum, and the gap between real organs is narrower than the gap between models (Piiper & Scheid, 1975).
 
-Gills do much more than this. Evans and colleagues (2005) describe the fish gill as the main site of gas exchange, osmoregulation, acid–base balance and excretion of nitrogenous waste. Following Fick's law, a broad, thin surface that suits O₂ should in principle also let water and ions through more easily, so gill design is a multi-objective problem, not just a matter of maximizing gas exchange. The countercurrent principle also turns up in other systems of the body, covered in the article on circulation and homeostasis.
+Gills do much more than this. Evans and colleagues (2005) describe the fish gill as the main site of gas exchange, osmoregulation, acid–base balance and excretion of nitrogenous waste. Following Fick's law, a broad, thin surface that suits O₂ should in principle also let water and ions through more easily, so gill design is a multi-objective problem, not just a matter of maximizing gas exchange. The countercurrent principle also turns up in other systems of the body, covered in [the article on circulation and homeostasis](/en/blog/tuan-hoan-va-can-bang-noi-moi/).
 
 ## 7. Lungs: sacs, cross-current and one-way airflow
 
@@ -282,7 +282,7 @@ How air gets into the lungs varies too. Frogs use a buccal pump: they lower the 
 
 The table yields three design lessons: (1) a good surface always raises $A$ and lowers $T$, whether as intestinal villi, gill filaments or the air capillaries of birds; (2) a gradient only holds when there is continuous flow on **both sides**; (3) one-way flow is the biggest leap, because it enables both segment specialization and countercurrent or cross-current arrangements.
 
-In the series on metabolism and energy, this article sits between [photosynthesis and respiration in plants](/en/blog/quang-hop-va-ho-hap-o-thuc-vat/) (where O₂ is used) and circulation (how O₂ and nutrients are carried around the body).
+In the series on metabolism and energy, this article sits between [photosynthesis and respiration in plants](/en/blog/quang-hop-va-ho-hap-o-thuc-vat/) (where O₂ is used) and [circulation](/en/blog/tuan-hoan-va-can-bang-noi-moi/) (how O₂ and nutrients are carried around the body).
 
 ## 9. Conclusions and an open question
 
