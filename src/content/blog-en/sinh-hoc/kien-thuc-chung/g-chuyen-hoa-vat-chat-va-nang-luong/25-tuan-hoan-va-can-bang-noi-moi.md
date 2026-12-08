@@ -287,7 +287,7 @@ The criterion yields only yes/no data; counting the heart rate of each embryo fr
 
 The four-chambered heart is one solution to high metabolic demand, and it arose at least twice; a heart with shunts is another solution, and its value is still being tested experimentally. Homeostasis, too, is better learned as a control loop with a set point than as a list of hormones. When you meet a new situation, such as blood loss or a salty meal, ask three questions: which variable has shifted, which loop detects it, and which way does the response push it?
 
-This review does not go deep into electrophysiology or pathology. Read next: review and exam tips, or [water and mineral transport in plants](/en/blog/trao-doi-nuoc-va-khoang-o-thuc-vat/) to compare with a transport system that needs no heart.
+This review does not go deep into electrophysiology or pathology. Read next: [review and exam tips](/en/blog/tong-on-va-meo-lam-bai/), or [water and mineral transport in plants](/en/blog/trao-doi-nuoc-va-khoang-o-thuc-vat/) to compare with a transport system that needs no heart.
 
 ## References
 

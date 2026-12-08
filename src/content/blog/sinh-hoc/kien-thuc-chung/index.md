@@ -65,4 +65,4 @@ isIndex: true
 - [25 - Tuần hoàn và cân bằng nội môi](/blog/tuan-hoan-va-can-bang-noi-moi/)
 
 ### Tổng ôn
-- 26 - Tổng ôn và mẹo làm bài
+- [26 - Tổng ôn và mẹo làm bài](/blog/tong-on-va-meo-lam-bai/)

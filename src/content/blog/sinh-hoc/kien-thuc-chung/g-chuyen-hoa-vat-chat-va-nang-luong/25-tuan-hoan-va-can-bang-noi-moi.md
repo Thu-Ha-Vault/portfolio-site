@@ -285,7 +285,7 @@ Tiêu chí này chỉ cho dữ liệu có/không; đếm nhịp tim từ video n
 
 Tim bốn ngăn là một lời giải cho trao đổi chất cao, xuất hiện ít nhất hai lần; tim có shunt là lời giải khác, và giá trị của nó vẫn đang được thí nghiệm kiểm tra. Cân bằng nội môi cũng nên học như một vòng điều khiển có điểm đặt, không như danh sách hormone. Gặp tình huống mới như mất máu hay ăn mặn, bạn hỏi ba câu: biến số nào lệch, vòng nào phát hiện, đáp ứng kéo nó về hướng nào.
 
-Bài không đi sâu vào điện sinh lý hay bệnh học. Đọc tiếp: tổng ôn và mẹo làm bài, hoặc [trao đổi nước và khoáng ở thực vật](/blog/trao-doi-nuoc-va-khoang-o-thuc-vat/) để so với một hệ vận chuyển không cần tim.
+Bài không đi sâu vào điện sinh lý hay bệnh học. Đọc tiếp: [tổng ôn và mẹo làm bài](/blog/tong-on-va-meo-lam-bai/), hoặc [trao đổi nước và khoáng ở thực vật](/blog/trao-doi-nuoc-va-khoang-o-thuc-vat/) để so với một hệ vận chuyển không cần tim.
 
 ## Tài liệu tham khảo
 
