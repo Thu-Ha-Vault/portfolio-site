@@ -21,7 +21,7 @@ isIndex: true
 ## Bản đồ tổng quan
 - Dashboard: tiến độ, khung kiến thức ↔ note
 - Canvas: Thế giới sống
-- Mô hình tế bào tương tác: bấm vào bào quan để xem mặt cắt và chú thích
+- [Mô hình tế bào tương tác](/blog/mo-hinh-te-bao-tuong-tac/): bấm vào bào quan để xem mặt cắt và chú thích
 
 ## Map of Content
 

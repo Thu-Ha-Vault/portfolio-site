@@ -60,7 +60,7 @@ The next question is where these compartments come from. There are two routes. T
 | Endosymbiotic organelles | mitochondria, chloroplasts | double | yes, circular | yes, close to the bacterial type |
 | Membraneless structures | ribosomes, cytoskeleton, centrosome | none | no | — |
 
-If you want to see the organelles in three dimensions, open the interactive cell model and click each part as you read. The chemical makeup of these compartments (proteins, lipids, nucleic acids) is covered in [part 1 of this series](/en/blog/thanh-phan-hoa-hoc-cua-te-bao/).
+If you want to see the organelles in three dimensions, open the [interactive cell model](/en/blog/mo-hinh-te-bao-tuong-tac/) and click each part as you read. The chemical makeup of these compartments (proteins, lipids, nucleic acids) is covered in [part 1 of this series](/en/blog/thanh-phan-hoa-hoc-cua-te-bao/).
 
 ## 2. Pillar 1: the endomembrane system and the protein secretion line
 

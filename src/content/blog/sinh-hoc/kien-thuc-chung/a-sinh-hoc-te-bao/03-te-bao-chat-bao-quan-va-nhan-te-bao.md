@@ -58,7 +58,7 @@ Câu hỏi tiếp theo là các khoang ấy từ đâu ra. Có hai con đường
 | Bào quan nội cộng sinh | ti thể, lục lạp | kép | có, dạng vòng | có, gần kiểu vi khuẩn |
 | Cấu trúc không màng | ribosome, khung xương tế bào, trung thể | không | không | — |
 
-Nếu muốn nhìn các bào quan trong không gian, bạn có thể mở mô hình tế bào tương tác và bấm vào từng phần khi đọc. Thành phần hoá học của các khoang (protein, lipid, nucleic acid) đã được trình bày ở [bài 1 của series](/blog/thanh-phan-hoa-hoc-cua-te-bao/).
+Nếu muốn nhìn các bào quan trong không gian, bạn có thể mở [mô hình tế bào tương tác](/blog/mo-hinh-te-bao-tuong-tac/) và bấm vào từng phần khi đọc. Thành phần hoá học của các khoang (protein, lipid, nucleic acid) đã được trình bày ở [bài 1 của series](/blog/thanh-phan-hoa-hoc-cua-te-bao/).
 
 ## 2. Trụ cột 1: hệ thống nội màng và dây chuyền tiết protein
 
