@@ -256,7 +256,7 @@ Bảng 3 gom các quy tắc thành một trang để tra. Tỉ lệ khớp là t
 | an/en, in/ain, on, un | [ɑ̃], [ɛ̃], [ɔ̃], [ɛ̃] | temps, pain, bon, un | – | chưa đo |
 | gn, ill | [ɲ], [j] (ville, mille [l]) | montagne, fille | – | chưa đo |
 
-Bài kế tiếp, Ponctuation, nombres et dates, chuyển sang dấu câu, số và ngày tháng; các bài về liaison, élision và nguyên âm mũi sẽ quay lại Bảng 3 để đo nốt các dòng "chưa đo".
+Bài kế tiếp, [Ponctuation, nombres et dates](/blog/ponctuation-nombres-et-dates-dau-cau-so-va-ngay-thang/), chuyển sang dấu câu, số và ngày tháng; các bài về liaison, élision và nguyên âm mũi sẽ quay lại Bảng 3 để đo nốt các dòng "chưa đo".
 
 ## Tài liệu tham khảo
 

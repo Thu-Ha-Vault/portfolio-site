@@ -257,7 +257,7 @@ Table 3 collects the rules on one page for quick reference. The match rate is th
 | an/en, in/ain, on, un | [ɑ̃], [ɛ̃], [ɔ̃], [ɛ̃] | temps, pain, bon, un | – | not measured |
 | gn, ill | [ɲ], [j] (ville, mille [l]) | montagne, fille | – | not measured |
 
-The next article, Ponctuation, nombres et dates, moves on to punctuation, numbers and dates; later articles on liaison, elision and nasal vowels will come back to Table 3 to measure the rows still marked "not measured."
+The next article, [Ponctuation, nombres et dates](/en/blog/ponctuation-nombres-et-dates-dau-cau-so-va-ngay-thang/), moves on to punctuation, numbers and dates; later articles on liaison, elision and nasal vowels will come back to Table 3 to measure the rows still marked "not measured."
 
 ## References
 

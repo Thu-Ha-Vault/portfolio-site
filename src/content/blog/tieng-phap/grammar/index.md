@@ -22,7 +22,7 @@ isIndex: true
 
 ### A - Grammaire essentielle
 - [01 - Alphabet, accents et prononciation](/blog/alphabet-accents-et-prononciation-bang-chu-cai-dau-va-phat-am/)
-- 02 - Ponctuation, nombres et dates
+- [02 - Ponctuation, nombres et dates](/blog/ponctuation-nombres-et-dates-dau-cau-so-va-ngay-thang/)
 
 ### B - Danh từ, từ hạn định, trạng từ, tính từ
 - 03 - Les noms
