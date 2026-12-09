@@ -25,16 +25,21 @@
    "at": "2026-12-09T00:32:26Z",
    "status": 200,
    "urls": 10
+  },
+  {
+   "at": "2026-12-09T05:49:33Z",
+   "status": 200,
+   "urls": 8
   }
  ],
  "sent": {
   "https://thuha.ceovanta.com/": {
-   "at": "2026-12-09T00:32:26Z",
-   "hash": "78fa502d96ba6efb"
+   "at": "2026-12-09T05:49:33Z",
+   "hash": "b89c129a2e506d48"
   },
   "https://thuha.ceovanta.com/blog/": {
-   "at": "2026-12-09T00:32:26Z",
-   "hash": "3d819b226ff9fd13"
+   "at": "2026-12-09T05:49:33Z",
+   "hash": "4a3b5eb9a077bdd8"
   },
   "https://thuha.ceovanta.com/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-08T07:11:02Z",
@@ -43,6 +48,10 @@
   "https://thuha.ceovanta.com/blog/agile-project-management/": {
    "at": "2026-12-08T07:11:02Z",
    "hash": "24bcda2d30fc3f40"
+  },
+  "https://thuha.ceovanta.com/blog/alphabet-accents-et-prononciation-bang-chu-cai-dau-va-phat-am/": {
+   "at": "2026-12-09T05:49:33Z",
+   "hash": "fc8bb0ee47f9d9b1"
   },
   "https://thuha.ceovanta.com/blog/analyze-data-to-answer-questions/": {
    "at": "2026-12-08T07:11:02Z",
@@ -413,8 +422,8 @@
    "hash": "fdef0d90a0c2d142"
   },
   "https://thuha.ceovanta.com/en/blog/": {
-   "at": "2026-12-09T00:32:26Z",
-   "hash": "e87d03c2c26eea9c"
+   "at": "2026-12-09T05:49:33Z",
+   "hash": "2d959df22b671caa"
   },
   "https://thuha.ceovanta.com/en/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-08T07:11:02Z",
@@ -423,6 +432,10 @@
   "https://thuha.ceovanta.com/en/blog/agile-project-management/": {
    "at": "2026-12-08T07:11:02Z",
    "hash": "7ed7cfb50719f145"
+  },
+  "https://thuha.ceovanta.com/en/blog/alphabet-accents-et-prononciation-bang-chu-cai-dau-va-phat-am/": {
+   "at": "2026-12-09T05:49:33Z",
+   "hash": "8addd645ff437f27"
   },
   "https://thuha.ceovanta.com/en/blog/analyze-data-to-answer-questions/": {
    "at": "2026-12-08T07:11:02Z",
@@ -881,8 +894,8 @@
    "hash": "7b6797785fdc90c6"
   },
   "https://thuha.ceovanta.com/topics/": {
-   "at": "2026-12-09T00:32:26Z",
-   "hash": "1201a160c3602c00"
+   "at": "2026-12-09T05:49:33Z",
+   "hash": "9e09a350b5371850"
   },
   "https://thuha.ceovanta.com/topics/ai-development/": {
    "at": "2026-12-08T07:11:02Z",
@@ -925,16 +938,16 @@
    "hash": "31c844666ed4bfdf"
   },
   "https://thuha.ceovanta.com/topics/french/": {
-   "at": "2026-12-08T07:11:02Z",
-   "hash": "95eb10750f28aa5b"
+   "at": "2026-12-09T05:49:33Z",
+   "hash": "e5bfd0f806b596a0"
   },
   "https://thuha.ceovanta.com/topics/giao-trinh-bioinformatics/": {
    "at": "2026-12-08T07:11:02Z",
    "hash": "07efa759571acb20"
   },
   "https://thuha.ceovanta.com/topics/grammar/": {
-   "at": "2026-12-08T07:11:02Z",
-   "hash": "e831a71601299e00"
+   "at": "2026-12-09T05:49:33Z",
+   "hash": "736779e7cb2a18b5"
   },
   "https://thuha.ceovanta.com/topics/introduction-to-data-analysis/": {
    "at": "2026-12-08T07:11:02Z",
