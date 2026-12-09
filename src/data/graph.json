@@ -13,16 +13,16 @@
       "title": "Business (Kinh doanh)"
     },
     {
+      "topic": "french",
+      "notes": 4,
+      "url": "/topics/french/",
+      "title": "Tiếng Pháp (French)"
+    },
+    {
       "topic": "ai-development",
       "notes": 3,
       "url": "/topics/ai-development/",
       "title": "AI và DEV"
-    },
-    {
-      "topic": "french",
-      "notes": 3,
-      "url": "/topics/french/",
-      "title": "Tiếng Pháp (French)"
     }
   ],
   "edges": [

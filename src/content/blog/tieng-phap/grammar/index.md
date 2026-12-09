@@ -25,7 +25,7 @@ isIndex: true
 - [02 - Ponctuation, nombres et dates](/blog/ponctuation-nombres-et-dates-dau-cau-so-va-ngay-thang/)
 
 ### B - Danh từ, từ hạn định, trạng từ, tính từ
-- 03 - Les noms
+- [03 - Les noms](/blog/les-noms-danh-tu/)
 - 04 - Les déterminants
 - 05 - Les adverbes
 - 06 - Les adjectifs
