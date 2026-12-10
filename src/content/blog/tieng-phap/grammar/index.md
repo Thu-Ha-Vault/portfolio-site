@@ -31,7 +31,7 @@ isIndex: true
 - [06 - Les adjectifs](/blog/les-adjectifs-tinh-tu/)
 
 ### C - Động từ
-- 07 - Les verbes - introduction et verbes réguliers au présent
+- [07 - Les verbes - introduction et verbes réguliers au présent](/blog/les-verbes-introduction-et-verbes-reguliers-au-present-dong-tu-gioi-thieu-va-chi/)
 - 08 - Les verbes irréguliers au présent
 - 09 - Verbes pronominaux, modaux, impersonnels et infinitif
 
