@@ -27,7 +27,7 @@ isIndex: true
 ### B - Danh từ, từ hạn định, trạng từ, tính từ
 - [03 - Les noms](/blog/les-noms-danh-tu/)
 - [04 - Les déterminants](/blog/les-determinants-tu-han-dinh/)
-- 05 - Les adverbes
+- [05 - Les adverbes](/blog/les-adverbes-trang-tu/)
 - 06 - Les adjectifs
 
 ### C - Động từ

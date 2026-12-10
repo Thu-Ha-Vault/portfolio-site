@@ -139,7 +139,7 @@ The OQLF lists three cases where the article stays:
 
 The definite article is not affected: *J'aime le lait → Je n'aime pas le lait.*
 
-**After quantity expressions.** *Beaucoup de, trop de, assez de, un peu de, un kilo de, une bouteille de, un paquet de* are followed by plain *de*. *Il y a trop de sel. Je voudrais un kilo de pâtes* (Grégoire, 1998, p. 83). See also French adverbs.
+**After quantity expressions.** *Beaucoup de, trop de, assez de, un peu de, un kilo de, une bouteille de, un paquet de* are followed by plain *de*. *Il y a trop de sel. Je voudrais un kilo de pâtes* (Grégoire, 1998, p. 83). See also [French adverbs](/en/blog/les-adverbes-trang-tu/).
 
 **Before a plural adjective placed before the noun.** *Des plages magnifiques*, but *de belles plages*. The Académie française treats *de* as the standard in writing and careful speech, and adds that *des* in this position is "ni récent ni incorrect," neither new nor wrong (Académie française, 2015). Adjective placement is covered in French adjectives.
 
@@ -252,7 +252,7 @@ On the six sample rows the result is 6.2%; on the real file it is 11.7%. Two lim
 
 ## 9. Next steps and a self-check
 
-When you meet a noun, ask the two questions in Diagram 1, then check the "de" rule. What's left is a few short lists to learn over time: countries without an article, the body-part pattern, the roles of *tout*. Try the 12 items below before opening the answers. The next article in the series is French adverbs; negation is covered in depth in French negation.
+When you meet a noun, ask the two questions in Diagram 1, then check the "de" rule. What's left is a few short lists to learn over time: countries without an article, the body-part pattern, the roles of *tout*. Try the 12 items below before opening the answers. The next article in the series is [French adverbs](/en/blog/les-adverbes-trang-tu/); negation is covered in depth in French negation.
 
 <div class="callout callout-example">
 <p class="callout-title">Self-check: fill in the determiner (Ø if none is needed)</p>

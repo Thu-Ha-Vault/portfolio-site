@@ -255,7 +255,7 @@ Với tháng và năm, dùng *en*: *Je pars en juin* (Grégoire, 1998/2002), *en
 
 Với mùa, OQLF (n.d.-c) ghi: *en été, en automne, en hiver*, vì các tên mùa này bắt đầu bằng nguyên âm hoặc h câm và mùa được xem như một khoảng thời gian; còn *printemps* dùng *au printemps*, vì lý do lịch sử. *À l'automne* cũng được dùng khi mùa được nhìn như một điểm trên trục thời gian.
 
-*Hier, aujourd'hui, demain* là trạng từ chỉ thời gian.
+*Hier, aujourd'hui, demain* là [trạng từ](/blog/les-adverbes-trang-tu/) chỉ thời gian.
 
 **Bảng 5.** Mẫu viết ngày tháng
 

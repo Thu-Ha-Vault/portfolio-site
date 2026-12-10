@@ -136,7 +136,7 @@ OQLF nêu ba trường hợp vẫn giữ mạo từ:
 
 Mạo từ xác định không bị ảnh hưởng: *J'aime le lait → Je n'aime pas le lait.*
 
-**Sau cụm chỉ lượng.** *Beaucoup de, trop de, assez de, un peu de, un kilo de, une bouteille de, un paquet de*: sau chúng chỉ còn *de*. *Il y a trop de sel. Je voudrais un kilo de pâtes* (Grégoire, 1998, tr. 83). Xem thêm Les adverbes.
+**Sau cụm chỉ lượng.** *Beaucoup de, trop de, assez de, un peu de, un kilo de, une bouteille de, un paquet de*: sau chúng chỉ còn *de*. *Il y a trop de sel. Je voudrais un kilo de pâtes* (Grégoire, 1998, tr. 83). Xem thêm [Les adverbes](/blog/les-adverbes-trang-tu/).
 
 **Trước tính từ số nhiều đứng trước danh từ.** *Des plages magnifiques* nhưng *de belles plages*. Viện Hàn lâm Pháp xem *de* là chuẩn của văn viết và lời nói cẩn thận, đồng thời nói *des* ở vị trí này "ni récent ni incorrect", tức không mới mà cũng không sai (Académie française, 2015). Vị trí của tính từ được bàn ở Les adjectifs.
 
@@ -249,7 +249,7 @@ Trên sáu dòng mẫu, kết quả là 6,2%; trên file thật là 11,7%. Hai g
 
 ## 9. Học tiếp và bài tự kiểm tra
 
-Khi gặp một danh từ, hãy hỏi hai câu theo Sơ đồ 1 rồi xét quy tắc "de". Phần còn lại là vài danh sách ngắn học dần: nước không mạo từ, khuôn bộ phận cơ thể, các vai trò của *tout*. Làm 12 câu dưới đây trước khi mở đáp án. Bài tiếp theo của chuỗi là Les adverbes; câu phủ định được bàn kỹ ở La négation.
+Khi gặp một danh từ, hãy hỏi hai câu theo Sơ đồ 1 rồi xét quy tắc "de". Phần còn lại là vài danh sách ngắn học dần: nước không mạo từ, khuôn bộ phận cơ thể, các vai trò của *tout*. Làm 12 câu dưới đây trước khi mở đáp án. Bài tiếp theo của chuỗi là [Les adverbes](/blog/les-adverbes-trang-tu/); câu phủ định được bàn kỹ ở La négation.
 
 <div class="callout callout-example">
 <p class="callout-title">Tự kiểm tra: điền từ hạn định (Ø nếu không cần)</p>

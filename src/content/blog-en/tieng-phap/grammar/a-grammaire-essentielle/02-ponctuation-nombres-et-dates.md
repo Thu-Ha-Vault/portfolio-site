@@ -256,7 +256,7 @@ With months and years, use *en*: *Je pars en juin* (Grégoire, 1998/2002), *en 2
 
 For seasons, the OQLF (n.d.-c) gives *en été, en automne, en hiver*, because these season names start with a vowel or silent h and the season is seen as a stretch of time; *printemps* takes *au printemps*, for historical reasons. *À l'automne* is also used when the season is seen as a point in time.
 
-*Hier, aujourd'hui, demain* are time adverbs.
+*Hier, aujourd'hui, demain* are time [adverbs](/en/blog/les-adverbes-trang-tu/).
 
 **Table 5.** Model date formats
 
