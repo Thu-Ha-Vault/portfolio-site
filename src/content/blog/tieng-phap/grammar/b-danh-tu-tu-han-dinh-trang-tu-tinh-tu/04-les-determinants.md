@@ -138,7 +138,7 @@ Mạo từ xác định không bị ảnh hưởng: *J'aime le lait → Je n'aim
 
 **Sau cụm chỉ lượng.** *Beaucoup de, trop de, assez de, un peu de, un kilo de, une bouteille de, un paquet de*: sau chúng chỉ còn *de*. *Il y a trop de sel. Je voudrais un kilo de pâtes* (Grégoire, 1998, tr. 83). Xem thêm [Les adverbes](/blog/les-adverbes-trang-tu/).
 
-**Trước tính từ số nhiều đứng trước danh từ.** *Des plages magnifiques* nhưng *de belles plages*. Viện Hàn lâm Pháp xem *de* là chuẩn của văn viết và lời nói cẩn thận, đồng thời nói *des* ở vị trí này "ni récent ni incorrect", tức không mới mà cũng không sai (Académie française, 2015). Vị trí của tính từ được bàn ở Les adjectifs.
+**Trước tính từ số nhiều đứng trước danh từ.** *Des plages magnifiques* nhưng *de belles plages*. Viện Hàn lâm Pháp xem *de* là chuẩn của văn viết và lời nói cẩn thận, đồng thời nói *des* ở vị trí này "ni récent ni incorrect", tức không mới mà cũng không sai (Académie française, 2015). Vị trí của tính từ được bàn ở [Les adjectifs](/blog/les-adjectifs-tinh-tu/).
 
 **Bảng 3.** Quy tắc "de" và ngoại lệ
 

@@ -141,7 +141,7 @@ The definite article is not affected: *J'aime le lait → Je n'aime pas le lait.
 
 **After quantity expressions.** *Beaucoup de, trop de, assez de, un peu de, un kilo de, une bouteille de, un paquet de* are followed by plain *de*. *Il y a trop de sel. Je voudrais un kilo de pâtes* (Grégoire, 1998, p. 83). See also [French adverbs](/en/blog/les-adverbes-trang-tu/).
 
-**Before a plural adjective placed before the noun.** *Des plages magnifiques*, but *de belles plages*. The Académie française treats *de* as the standard in writing and careful speech, and adds that *des* in this position is "ni récent ni incorrect," neither new nor wrong (Académie française, 2015). Adjective placement is covered in French adjectives.
+**Before a plural adjective placed before the noun.** *Des plages magnifiques*, but *de belles plages*. The Académie française treats *de* as the standard in writing and careful speech, and adds that *des* in this position is "ni récent ni incorrect," neither new nor wrong (Académie française, 2015). Adjective placement is covered in [French adjectives](/en/blog/les-adjectifs-tinh-tu/).
 
 **Table 3.** The "de" rule and its exceptions
 

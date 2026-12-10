@@ -219,7 +219,7 @@ Three special cases:
 - *mal → plus mal*. The form *pis* is considered old or literary and is usually replaced by *plus mal*; it survives in expressions such as *tant pis* and *de mal en pis* (OQLF, n.d.-e).
 - *beaucoup → plus*. *Davantage* means the same as *plus* but only modifies verbs: *Il faut travailler davantage*, never "davantage tôt" (OQLF, n.d.-c).
 
-The superlative of an adverb uses *le* (always masculine singular) + *plus/moins* + adverb, and it has only one form (COERLL, n.d.-c): *C'est elle qui court le plus vite*. Adjectives are different: they have to agree as *le/la/les* with the noun (*la plus rapide*); see French adjectives and superlatives. The superlative forms of *bien* are *le mieux* and *le moins bien*.
+The superlative of an adverb uses *le* (always masculine singular) + *plus/moins* + adverb, and it has only one form (COERLL, n.d.-c): *C'est elle qui court le plus vite*. Adjectives are different: they have to agree as *le/la/les* with the noun (*la plus rapide*); see [French adjectives](/en/blog/les-adjectifs-tinh-tu/) and superlatives. The superlative forms of *bien* are *le mieux* and *le moins bien*.
 
 **Table 5.** Comparatives and superlatives
 
@@ -287,7 +287,7 @@ Correct the mistakes (some sentences are already correct):
 
 ## Conclusion
 
-*-ment* adverbs win on number of words, but most actual uses go to short words like *bien, déjà, souvent, beaucoup*, and those are the ones that have to land in the right slot. So learn position first and form second. A simple drill: take one short adverb, put it in all four slots (*Je mange souvent ici*, *J'ai souvent mangé ici*, *Je vais souvent manger ici*, *Je ne mange pas souvent ici*) and read the sentences out loud. The next article in the series covers French adjectives, where the *bon/bien* and *meilleur/mieux* pairs get a closer look.
+*-ment* adverbs win on number of words, but most actual uses go to short words like *bien, déjà, souvent, beaucoup*, and those are the ones that have to land in the right slot. So learn position first and form second. A simple drill: take one short adverb, put it in all four slots (*Je mange souvent ici*, *J'ai souvent mangé ici*, *Je vais souvent manger ici*, *Je ne mange pas souvent ici*) and read the sentences out loud. The next article in the series covers [French adjectives](/en/blog/les-adjectifs-tinh-tu/), where the *bon/bien* and *meilleur/mieux* pairs get a closer look.
 
 ## References
 

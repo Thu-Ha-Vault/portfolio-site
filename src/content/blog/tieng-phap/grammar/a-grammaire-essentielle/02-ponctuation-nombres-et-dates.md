@@ -228,7 +228,7 @@ for n in [71, 80, 81, 91, 101, 280]:
 
 Số thứ tự tạo bằng số đếm + *-ième*. Số tận cùng -e thì bỏ -e: *quatre → quatrième*, *onze → onzième*. Hai số đổi chính tả: *cinq → cinquième* (thêm u) và *neuf → neuvième* (f thành v). Bảng phiên âm ghi *cinquième* [sɛ̃kjɛm], *neuvième* [nœvjɛm].
 
-Số 1 là *premier* (giống đực) và *première* (giống cái), viết tắt *1er* và *1re*; số thứ tự này hợp giống như một tính từ. Các số còn lại viết tắt bằng chữ e: *2e, 3e, 20e* (OQLF, 2016). Đuôi *-ème* (*2ème*) bị khuyên tránh. *Second, seconde* viết tắt *2d, 2de*. Thế kỷ dùng số La Mã: *le XXe siècle* (Académie française, n.d.-b).
+Số 1 là *premier* (giống đực) và *première* (giống cái), viết tắt *1er* và *1re*; số thứ tự này hợp giống như một [tính từ](/blog/les-adjectifs-tinh-tu/). Các số còn lại viết tắt bằng chữ e: *2e, 3e, 20e* (OQLF, 2016). Đuôi *-ème* (*2ème*) bị khuyên tránh. *Second, seconde* viết tắt *2d, 2de*. Thế kỷ dùng số La Mã: *le XXe siècle* (Académie française, n.d.-b).
 
 *Second* không phải "cách viết khác" của *deuxième*. Theo Académie française (2022), quy tắc "hai phần tử thì dùng *second*, nhiều hơn thì *deuxième*" chưa bao giờ được dùng ổn định; khác biệt thực tế là *second* thuộc văn phong trang trọng hơn. Trong số thứ tự ghép, chỉ dùng *deuxième*: *vingt-deuxième*. Bảng phiên âm ghi *second* là [səgɔ̃]: chữ c đọc như [g].
 

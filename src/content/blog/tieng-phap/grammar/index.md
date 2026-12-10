@@ -28,7 +28,7 @@ isIndex: true
 - [03 - Les noms](/blog/les-noms-danh-tu/)
 - [04 - Les déterminants](/blog/les-determinants-tu-han-dinh/)
 - [05 - Les adverbes](/blog/les-adverbes-trang-tu/)
-- 06 - Les adjectifs
+- [06 - Les adjectifs](/blog/les-adjectifs-tinh-tu/)
 
 ### C - Động từ
 - 07 - Les verbes - introduction et verbes réguliers au présent

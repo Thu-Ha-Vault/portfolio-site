@@ -218,7 +218,7 @@ Ba trường hợp đặc biệt:
 - *mal → plus mal*. Dạng *pis* được coi là cũ hoặc văn chương và thường được thay bằng *plus mal*; nó còn trong thành ngữ như *tant pis*, *de mal en pis* (OQLF, n.d.-e).
 - *beaucoup → plus*. *Davantage* đồng nghĩa với *plus* nhưng chỉ bổ nghĩa cho động từ: *Il faut travailler davantage*, không nói "davantage tôt" (OQLF, n.d.-c).
 
-So sánh nhất của trạng từ dùng *le* (luôn ở dạng giống đực số ít) + *plus/moins* + trạng từ, và chỉ có một dạng (COERLL, n.d.-c): *C'est elle qui court le plus vite*. Tính từ thì khác, phải hợp *le/la/les* theo danh từ (*la plus rapide*); xem tính từ tiếng Pháp và so sánh nhất. Dạng so sánh nhất của *bien* là *le mieux* và *le moins bien*.
+So sánh nhất của trạng từ dùng *le* (luôn ở dạng giống đực số ít) + *plus/moins* + trạng từ, và chỉ có một dạng (COERLL, n.d.-c): *C'est elle qui court le plus vite*. Tính từ thì khác, phải hợp *le/la/les* theo danh từ (*la plus rapide*); xem [tính từ tiếng Pháp](/blog/les-adjectifs-tinh-tu/) và so sánh nhất. Dạng so sánh nhất của *bien* là *le mieux* và *le moins bien*.
 
 **Bảng 5.** So sánh hơn và so sánh nhất
 
@@ -286,7 +286,7 @@ Sửa lỗi (có câu đúng):
 
 ## Kết luận
 
-Trạng từ *-ment* nhiều về số từ, nhưng phần lớn lượt dùng thuộc về những từ ngắn như *bien, déjà, souvent, beaucoup*, và chính chúng phải đặt đúng ô. Vì vậy nên học vị trí trước, hình thái sau. Một cách luyện đơn giản: lấy một trạng từ ngắn, đặt nó vào cả bốn ô (*Je mange souvent ici*, *J'ai souvent mangé ici*, *Je vais souvent manger ici*, *Je ne mange pas souvent ici*) rồi đọc to. Bài tiếp theo trong chuỗi là tính từ tiếng Pháp, nơi cặp *bon/bien* và *meilleur/mieux* được bàn kỹ hơn.
+Trạng từ *-ment* nhiều về số từ, nhưng phần lớn lượt dùng thuộc về những từ ngắn như *bien, déjà, souvent, beaucoup*, và chính chúng phải đặt đúng ô. Vì vậy nên học vị trí trước, hình thái sau. Một cách luyện đơn giản: lấy một trạng từ ngắn, đặt nó vào cả bốn ô (*Je mange souvent ici*, *J'ai souvent mangé ici*, *Je vais souvent manger ici*, *Je ne mange pas souvent ici*) rồi đọc to. Bài tiếp theo trong chuỗi là [tính từ tiếng Pháp](/blog/les-adjectifs-tinh-tu/), nơi cặp *bon/bien* và *meilleur/mieux* được bàn kỹ hơn.
 
 ## Tài liệu tham khảo
 

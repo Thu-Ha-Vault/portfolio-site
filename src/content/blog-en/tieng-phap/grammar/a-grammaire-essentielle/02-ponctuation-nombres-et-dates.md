@@ -229,7 +229,7 @@ for n in [71, 80, 81, 91, 101, 280]:
 
 Ordinals are formed with the cardinal + *-ième*. If the number ends in -e, drop the -e: *quatre → quatrième*, *onze → onzième*. Two numbers change spelling: *cinq → cinquième* (add u) and *neuf → neuvième* (f becomes v). The pronunciation table gives *cinquième* [sɛ̃kjɛm], *neuvième* [nœvjɛm].
 
-The number 1 is *premier* (masculine) and *première* (feminine), abbreviated *1er* and *1re*; this ordinal agrees in gender like an adjective. All the others are abbreviated with an e: *2e, 3e, 20e* (OQLF, 2016). The ending *-ème* (*2ème*) is discouraged. *Second, seconde* are abbreviated *2d, 2de*. Centuries use Roman numerals: *le XXe siècle* (Académie française, n.d.-b).
+The number 1 is *premier* (masculine) and *première* (feminine), abbreviated *1er* and *1re*; this ordinal agrees in gender like an [adjective](/en/blog/les-adjectifs-tinh-tu/). All the others are abbreviated with an e: *2e, 3e, 20e* (OQLF, 2016). The ending *-ème* (*2ème*) is discouraged. *Second, seconde* are abbreviated *2d, 2de*. Centuries use Roman numerals: *le XXe siècle* (Académie française, n.d.-b).
 
 *Second* is not just "another spelling" of *deuxième*. According to the Académie française (2022), the rule "use *second* when there are two items, *deuxième* when there are more" has never been applied consistently; the real difference is that *second* is more formal. In compound ordinals, only *deuxième* is used: *vingt-deuxième*. The pronunciation table gives *second* as [səgɔ̃]: the c sounds like [g].
 
