@@ -225,7 +225,7 @@ flowchart TB
 
 **Il y a và voilà khác nhau thế nào?** *Il y a* nói một thứ tồn tại ở đâu đó; *voilà* (và *voici*) chỉ thẳng vào một thứ cho người nghe thấy, giống như "đây là", "kia là".
 
-Bài tiếp theo của series, bài 04 về từ hạn định, đi tiếp từ đây: khi đã biết giống và số của danh từ, mạo từ và từ hạn định phải hoà hợp theo; bài 06 làm tương tự với tính từ.
+Bài tiếp theo của series, [bài 04 về từ hạn định](/blog/les-determinants-tu-han-dinh/), đi tiếp từ đây: khi đã biết giống và số của danh từ, mạo từ và từ hạn định phải hoà hợp theo; bài 06 làm tương tự với tính từ.
 
 ## Tài liệu tham khảo
 

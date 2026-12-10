@@ -249,7 +249,7 @@ Tên ngày và tháng trong tiếng Pháp là danh từ chung, viết thường,
 
 Trong thư và văn bản, ngày tháng đi với mạo từ *le*: *le jeudi 11 janvier 2024* (OQLF, 2023b). Ngày mùng 1 viết *1er*, đọc *premier*: *le 1er février*. Các ngày khác dùng số đếm: *le 14 juillet*. Trên lịch hay chương trình, mạo từ bị bỏ; tên thứ đứng đầu dòng nên viết hoa: *Mercredi 1er janvier 2025*.
 
-Mạo từ trước thứ đổi nghĩa. *Lundi, je vais à Lyon* là thứ Hai tới; *Le lundi, je me lève…* nói về mọi thứ Hai (Grégoire, 1998/2002). Xem thêm phần mạo từ xác định.
+Mạo từ trước thứ đổi nghĩa. *Lundi, je vais à Lyon* là thứ Hai tới; *Le lundi, je me lève…* nói về mọi thứ Hai (Grégoire, 1998/2002). Xem thêm phần [mạo từ xác định](/blog/les-determinants-tu-han-dinh/).
 
 Với tháng và năm, dùng *en*: *Je pars en juin* (Grégoire, 1998/2002), *en 2026*. Năm có thể đọc *mille neuf cent soixante* hoặc *dix-neuf cent soixante*; Académie chấp nhận cả hai (Académie française, n.d.-b).
 

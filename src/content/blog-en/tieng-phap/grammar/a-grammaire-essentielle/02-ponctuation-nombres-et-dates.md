@@ -250,7 +250,7 @@ In French, the names of days and months are common nouns, written in lowercase a
 
 In letters and documents, dates take the article *le*: *le jeudi 11 janvier 2024* (OQLF, 2023b). The first of the month is written *1er* and read *premier*: *le 1er février*. Other days use cardinal numbers: *le 14 juillet*. On calendars and schedules, the article is dropped; the day name starts the line, so it is capitalized: *Mercredi 1er janvier 2025*.
 
-The article before a day changes the meaning. *Lundi, je vais à Lyon* means next Monday; *Le lundi, je me lève…* talks about every Monday (Grégoire, 1998/2002). See also the section on definite articles.
+The article before a day changes the meaning. *Lundi, je vais à Lyon* means next Monday; *Le lundi, je me lève…* talks about every Monday (Grégoire, 1998/2002). See also the section on [definite articles](/en/blog/les-determinants-tu-han-dinh/).
 
 With months and years, use *en*: *Je pars en juin* (Grégoire, 1998/2002), *en 2026*. A year can be read as *mille neuf cent soixante* or *dix-neuf cent soixante*; the Académie accepts both (Académie française, n.d.-b).
 

@@ -202,7 +202,7 @@ Cụm **ay** trước nguyên âm thường tách thành [e] hoặc [ɛ] cộng 
 
 ch ở đầu từ đọc [ʃ] ở 2.572 trên 3.000 mục (85,7%) và [k] ở 332 mục, như *chorale* [koʁal], *chœur*. s đứng riêng giữa hai nguyên âm đọc [z] (10.402 trên 10.764 mục), còn ss giữ [s] (5.923 trên 5.932 mục không có [z]), nên *poison* [pwazɔ̃] khác *poisson* [pwasɔ̃].
 
-h gần như không bao giờ phát ra âm: trong 3.621 mục bắt đầu bằng h, chỉ 8 mục có [h]. *héros* [eʁo], *haricot* [aʁiko], *hiver* [ivɛʁ] đều bắt đầu bằng nguyên âm. Khác biệt giữa *h muet* và *h aspiré* nằm ở việc từ đứng trước có nối âm hay lược âm không (*l'hiver* nhưng *le héros*); bảng phiên âm không đánh dấu h aspiré, nên phần này để dành cho bài Les déterminants.
+h gần như không bao giờ phát ra âm: trong 3.621 mục bắt đầu bằng h, chỉ 8 mục có [h]. *héros* [eʁo], *haricot* [aʁiko], *hiver* [ivɛʁ] đều bắt đầu bằng nguyên âm. Khác biệt giữa *h muet* và *h aspiré* nằm ở việc từ đứng trước có nối âm hay lược âm không (*l'hiver* nhưng *le héros*); bảng phiên âm không đánh dấu h aspiré, nên phần này để dành cho bài [Les déterminants](/blog/les-determinants-tu-han-dinh/).
 
 ### 6.4. Phụ âm cuối: mẹo CaReFuL được dữ liệu ủng hộ
 

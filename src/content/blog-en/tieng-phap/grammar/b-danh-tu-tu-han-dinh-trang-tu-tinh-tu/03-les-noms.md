@@ -227,7 +227,7 @@ flowchart TB
 
 **What's the difference between il y a and voilà?** *Il y a* says that something exists somewhere; *voilà* (and *voici*) points straight at something for the listener, like "here is" or "there is".
 
-The next article in the series, article 04 on determiners, picks up from here: once you know a noun's gender and number, articles and determiners have to agree with it; article 06 does the same for adjectives.
+The next article in the series, [article 04 on determiners](/en/blog/les-determinants-tu-han-dinh/), picks up from here: once you know a noun's gender and number, articles and determiners have to agree with it; article 06 does the same for adjectives.
 
 ## References
 

@@ -203,7 +203,7 @@ At the start of a word, the "soft/hard" rule for c and g is close to absolute. c
 
 Word-initial ch is read [ʃ] in 2,572 of 3,000 entries (85.7%) and [k] in 332, as in *chorale* [koʁal] and *chœur*. A single s between two vowels is read [z] (10,402 of 10,764 entries), while ss keeps [s] (5,923 of 5,932 entries have no [z]), so *poison* [pwazɔ̃] differs from *poisson* [pwasɔ̃].
 
-h is almost never pronounced: of 3,621 entries beginning with h, only 8 have [h]. *héros* [eʁo], *haricot* [aʁiko] and *hiver* [ivɛʁ] all begin with a vowel sound. The difference between *h muet* and *h aspiré* lies in whether the preceding word links or elides (*l'hiver* but *le héros*); the pronunciation table doesn't mark h aspiré, so that topic is left for the article on Les déterminants.
+h is almost never pronounced: of 3,621 entries beginning with h, only 8 have [h]. *héros* [eʁo], *haricot* [aʁiko] and *hiver* [ivɛʁ] all begin with a vowel sound. The difference between *h muet* and *h aspiré* lies in whether the preceding word links or elides (*l'hiver* but *le héros*); the pronunciation table doesn't mark h aspiré, so that topic is left for the article on [Les déterminants](/en/blog/les-determinants-tu-han-dinh/).
 
 ### 6.4. Final consonants: the data back the CaReFuL rule
 
