@@ -45,16 +45,21 @@
    "at": "2026-12-10T00:40:28Z",
    "status": 200,
    "urls": 14
+  },
+  {
+   "at": "2026-12-10T05:35:41Z",
+   "status": 200,
+   "urls": 12
   }
  ],
  "sent": {
   "https://thuha.ceovanta.com/": {
-   "at": "2026-12-10T00:40:28Z",
-   "hash": "7132e0f7d8215763"
+   "at": "2026-12-10T05:35:41Z",
+   "hash": "58f1bef39c36040e"
   },
   "https://thuha.ceovanta.com/blog/": {
-   "at": "2026-12-10T00:40:28Z",
-   "hash": "dec31639ce9b9e99"
+   "at": "2026-12-10T05:35:41Z",
+   "hash": "dfb88bc63a2d7c11"
   },
   "https://thuha.ceovanta.com/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-08T07:11:02Z",
@@ -244,9 +249,13 @@
    "at": "2026-12-08T07:11:02Z",
    "hash": "f5912d30d2d3308c"
   },
+  "https://thuha.ceovanta.com/blog/les-adverbes-trang-tu/": {
+   "at": "2026-12-10T05:35:41Z",
+   "hash": "8d1b8dfba0f5bfbb"
+  },
   "https://thuha.ceovanta.com/blog/les-determinants-tu-han-dinh/": {
-   "at": "2026-12-10T00:40:28Z",
-   "hash": "208f95370cc1725e"
+   "at": "2026-12-10T05:35:41Z",
+   "hash": "97faa895eef35ffb"
   },
   "https://thuha.ceovanta.com/blog/les-noms-danh-tu/": {
    "at": "2026-12-10T00:40:28Z",
@@ -297,8 +306,8 @@
    "hash": "34a6b3c166f51970"
   },
   "https://thuha.ceovanta.com/blog/ponctuation-nombres-et-dates-dau-cau-so-va-ngay-thang/": {
-   "at": "2026-12-10T00:40:28Z",
-   "hash": "ebc10040e7117756"
+   "at": "2026-12-10T05:35:41Z",
+   "hash": "cd72d01a617a2431"
   },
   "https://thuha.ceovanta.com/blog/prepare-data-for-exploration/": {
    "at": "2026-12-08T07:11:02Z",
@@ -449,8 +458,8 @@
    "hash": "fdef0d90a0c2d142"
   },
   "https://thuha.ceovanta.com/en/blog/": {
-   "at": "2026-12-10T00:40:28Z",
-   "hash": "db6f87748c233ecb"
+   "at": "2026-12-10T05:35:41Z",
+   "hash": "52a38081769bfd80"
   },
   "https://thuha.ceovanta.com/en/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-08T07:11:02Z",
@@ -640,9 +649,13 @@
    "at": "2026-12-08T07:11:02Z",
    "hash": "e656085fb0e22e52"
   },
+  "https://thuha.ceovanta.com/en/blog/les-adverbes-trang-tu/": {
+   "at": "2026-12-10T05:35:41Z",
+   "hash": "75e69b09e4947d05"
+  },
   "https://thuha.ceovanta.com/en/blog/les-determinants-tu-han-dinh/": {
-   "at": "2026-12-10T00:40:28Z",
-   "hash": "7a095ec762c4d046"
+   "at": "2026-12-10T05:35:41Z",
+   "hash": "577ab1e07d40e52b"
   },
   "https://thuha.ceovanta.com/en/blog/les-noms-danh-tu/": {
    "at": "2026-12-10T00:40:28Z",
@@ -693,8 +706,8 @@
    "hash": "3a57f96e48edf749"
   },
   "https://thuha.ceovanta.com/en/blog/ponctuation-nombres-et-dates-dau-cau-so-va-ngay-thang/": {
-   "at": "2026-12-10T00:40:28Z",
-   "hash": "af5c6233531a4142"
+   "at": "2026-12-10T05:35:41Z",
+   "hash": "2e3916f34c43396e"
   },
   "https://thuha.ceovanta.com/en/blog/prepare-data-for-exploration/": {
    "at": "2026-12-08T07:11:02Z",
@@ -933,8 +946,8 @@
    "hash": "7b6797785fdc90c6"
   },
   "https://thuha.ceovanta.com/topics/": {
-   "at": "2026-12-10T00:40:28Z",
-   "hash": "341ba28282af759f"
+   "at": "2026-12-10T05:35:41Z",
+   "hash": "d36d31885ecfb3df"
   },
   "https://thuha.ceovanta.com/topics/ai-development/": {
    "at": "2026-12-08T07:11:02Z",
@@ -977,16 +990,16 @@
    "hash": "31c844666ed4bfdf"
   },
   "https://thuha.ceovanta.com/topics/french/": {
-   "at": "2026-12-10T00:40:28Z",
-   "hash": "9de8ed96ab651023"
+   "at": "2026-12-10T05:35:41Z",
+   "hash": "66e4c0e4128d825f"
   },
   "https://thuha.ceovanta.com/topics/giao-trinh-bioinformatics/": {
    "at": "2026-12-08T07:11:02Z",
    "hash": "07efa759571acb20"
   },
   "https://thuha.ceovanta.com/topics/grammar/": {
-   "at": "2026-12-10T00:40:28Z",
-   "hash": "d1b8132af9f4ceff"
+   "at": "2026-12-10T05:35:41Z",
+   "hash": "032d3519e88bdd03"
   },
   "https://thuha.ceovanta.com/topics/introduction-to-data-analysis/": {
    "at": "2026-12-08T07:11:02Z",
