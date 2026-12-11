@@ -89,7 +89,7 @@ Dấu tiếng Pháp làm ba việc: ghi âm (é [e] khác è [ɛ]), phân biệt
 
 **Accent aigu** chỉ đứng trên e và ghi [e]: *café*, *été*, *école*. Đây là dấu phổ biến nhất, có trong 58.591 mục, gấp gần 11 lần è (5.349 mục), một phần vì đuôi phân từ *-é, -ée, -és, -ées* của động từ nhóm 1. Bảng không có mục nào chứa á, í hay ú, và chỉ một mục chứa ó.
 
-**Accent grave** trên e ghi [ɛ] mở: *père* [pɛʁ], *mère* [mɛʁ]. Trên a và u, nó không đổi âm mà chỉ phân biệt từ: *à* (giới từ, à) và *a* (động từ [avoir](/blog/les-verbes-irreguliers-au-present-dong-tu-bat-quy-tac-o-thi-hien-tai/)) đều đọc [a]; *où* (où) và *ou* (ou) đều đọc [u]. Chữ ù gần như chỉ phục vụ một từ: cả bảng có 3 mục chứa ù, gồm hai mục *où* và từ tiếng Ý *più*.
+**Accent grave** trên e ghi [ɛ] mở: *père* [pɛʁ], *mère* [mɛʁ]. Trên a và u, nó không đổi âm mà chỉ phân biệt từ: *à* (giới từ, à) và *a* (động từ [avoir](/blog/les-verbes-irreguliers-au-present-dong-tu-bat-quy-tac-o-thi-hien-tai/)) đều đọc [a]; *où* ([où](/blog/l-interrogation-cau-hoi/)) và *ou* (ou) đều đọc [u]. Chữ ù gần như chỉ phục vụ một từ: cả bảng có 3 mục chứa ù, gồm hai mục *où* và từ tiếng Ý *più*.
 
 **Accent circonflexe** đứng được trên cả năm nguyên âm. Theo Office québécois de la langue française (OQLF, n.d.), dấu này hay xuất hiện trên nguyên âm trước kia có chữ s theo sau, và chữ s đôi khi còn trong từ cùng họ: *forêt* / *forestier*, *hôpital* / *hospitalier*, *fête* / *festival*, *île* / *insulaire*. Circonflexe còn phân biệt từ: *du* / *dû* (phân từ của [devoir](/blog/verbes-pronominaux-modaux-impersonnels-et-infinitif-dong-tu-phan-than-khuyet-thi/)), *sur* / *sûr*, *mur* / *mûr*; *mur* và *mûr* đều đọc [myʁ]. Trên e và o, dấu thường đi kèm âm: ê đọc [ɛ] (*fête* [fɛt]), ô đọc [o] khép, nên *côte* [kot] khác *cote* [kɔt].
 

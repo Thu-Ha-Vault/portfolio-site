@@ -287,7 +287,7 @@ Ví dụ cặp: *Je connais la règle de grammaire* (biết có quy tắc ấy),
 
 *Conduire* là đại diện của các động từ *-uire*: *traduire, construire, détruire, cuire*. *Vous traduisez. Ils construisent une maison.* *Décrire* và *s'inscrire* chia như *écrire*: *nous décrivons, ils s'inscrivent*.
 
-*Dire* là "nói (điều gì)", *parler* là "nói (chuyện), nói (thứ tiếng)". Hai câu hữu ích: *Comment dit-on « merci » en vietnamien ?* và *Qu'est-ce que ça veut dire ?* (→ câu hỏi).
+*Dire* là "nói (điều gì)", *parler* là "nói (chuyện), nói (thứ tiếng)". Hai câu hữu ích: *Comment dit-on « merci » en vietnamien ?* và *Qu'est-ce que ça veut dire ?* (→ [câu hỏi](/blog/l-interrogation-cau-hoi/)).
 
 ## 11. Người học hay sai ở đâu, và tự kiểm tra
 

@@ -87,7 +87,7 @@ According to Boularès and Frérot (1997, p. 62), the mood of the subordinate cl
 
 The boundary lies between "probable" and "possible," not between "sure" and "unsure"; this is where guesses tend to go wrong. The OQLF says the same: the indicative presents an event as happening "de façon certaine ou probable" (OQLF, n.d.-a).
 
-Negation or question inversion pushes verbs of opinion to the "possible" side: *Je crois qu'il est prêt*, but *Croyez-vous qu'il soit prêt ?* and *Je ne crois pas qu'il le sache* (Boularès & Frérot, 1997, p. 56; see [negation](/en/blog/la-negation-phu-dinh/) and questions). The OQLF sorts subjunctive-triggering verbs into three groups: opinion or judgment, will, and emotion; for will, the OQLF explains that what we want "demeure de l'ordre du possible" (OQLF, n.d.-c). The second condition is **two different subjects**: *J'aimerais qu'il vienne*, but *J'aimerais venir* when the one who wants and the one who comes are the same person (Boularès & Frérot, 1997, p. 56).
+Negation or question inversion pushes verbs of opinion to the "possible" side: *Je crois qu'il est prêt*, but *Croyez-vous qu'il soit prêt ?* and *Je ne crois pas qu'il le sache* (Boularès & Frérot, 1997, p. 56; see [negation](/en/blog/la-negation-phu-dinh/) and [questions](/en/blog/l-interrogation-cau-hoi/)). The OQLF sorts subjunctive-triggering verbs into three groups: opinion or judgment, will, and emotion; for will, the OQLF explains that what we want "demeure de l'ordre du possible" (OQLF, n.d.-c). The second condition is **two different subjects**: *J'aimerais qu'il vienne*, but *J'aimerais venir* when the one who wants and the one who comes are the same person (Boularès & Frérot, 1997, p. 56).
 
 ```mermaid
 flowchart TD

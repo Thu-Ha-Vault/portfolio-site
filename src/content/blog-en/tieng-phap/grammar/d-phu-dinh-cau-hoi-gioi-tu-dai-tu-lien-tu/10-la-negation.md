@@ -276,7 +276,7 @@ The twelve items below include four on placement, four on articles, two on answe
 
 ## Conclusion
 
-Split negation into two pieces and most of the rules fall into place. Piece 2 carries the meaning, so learn it from Table 3 and the three placement rules rather than as a string of separate structures. The *ne* piece only signals register: always write it, and don't wait for it when listening. The next step is to redo the 12 items in section 11 in a few days and check them against Table 5. Negative questions and *n'est-ce pas* come up in the next article: L'interrogation.
+Split negation into two pieces and most of the rules fall into place. Piece 2 carries the meaning, so learn it from Table 3 and the three placement rules rather than as a string of separate structures. The *ne* piece only signals register: always write it, and don't wait for it when listening. The next step is to redo the 12 items in section 11 in a few days and check them against Table 5. Negative questions and *n'est-ce pas* come up in the next article: [L'interrogation](/en/blog/l-interrogation-cau-hoi/).
 
 ## Frequently asked questions
 

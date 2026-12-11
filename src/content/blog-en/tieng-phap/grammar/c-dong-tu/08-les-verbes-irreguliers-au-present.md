@@ -288,7 +288,7 @@ In the singular, these four verbs behave alike: endings *-s, -s, -t*, with a ste
 
 *Conduire* stands for the *-uire* verbs: *traduire, construire, détruire, cuire*. *Vous traduisez. Ils construisent une maison.* *Décrire* and *s'inscrire* conjugate like *écrire*: *nous décrivons, ils s'inscrivent*.
 
-*Dire* means "to say (something)," *parler* means "to talk, to speak (a language)." Two handy sentences: *Comment dit-on « merci » en vietnamien ?* and *Qu'est-ce que ça veut dire ?* (→ questions).
+*Dire* means "to say (something)," *parler* means "to talk, to speak (a language)." Two handy sentences: *Comment dit-on « merci » en vietnamien ?* and *Qu'est-ce que ça veut dire ?* (→ [questions](/en/blog/l-interrogation-cau-hoi/)).
 
 ## 11. Where learners go wrong, and a self-check
 

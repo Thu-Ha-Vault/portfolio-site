@@ -86,7 +86,7 @@ Theo Boularès và Frérot (1997, tr. 62), thức ở mệnh đề phụ do **đ
 
 Ranh giới nằm giữa "có lẽ" và "có thể", không phải giữa "chắc" và "không chắc"; đây là chỗ dễ đoán sai. OQLF nói cùng ý: indicatif trình bày sự việc như sẽ xảy ra "de façon certaine ou probable" (OQLF, n.d.-a).
 
-Phủ định hoặc đảo ngữ nghi vấn đẩy động từ ý kiến sang phía "có thể": *Je crois qu'il est prêt*, nhưng *Croyez-vous qu'il soit prêt ?* và *Je ne crois pas qu'il le sache* (Boularès & Frérot, 1997, tr. 56; xem [phủ định](/blog/la-negation-phu-dinh/) và câu hỏi). OQLF xếp động từ kéo theo subjonctif thành ba nhóm: ý kiến hoặc đánh giá, ý muốn, cảm xúc; riêng với ý muốn, OQLF giải thích điều ta muốn "demeure de l'ordre du possible" (OQLF, n.d.-c). Điều kiện thứ hai là **hai chủ ngữ khác nhau**: *J'aimerais qu'il vienne*, nhưng *J'aimerais venir* khi người muốn và người đến là một (Boularès & Frérot, 1997, tr. 56).
+Phủ định hoặc đảo ngữ nghi vấn đẩy động từ ý kiến sang phía "có thể": *Je crois qu'il est prêt*, nhưng *Croyez-vous qu'il soit prêt ?* và *Je ne crois pas qu'il le sache* (Boularès & Frérot, 1997, tr. 56; xem [phủ định](/blog/la-negation-phu-dinh/) và [câu hỏi](/blog/l-interrogation-cau-hoi/)). OQLF xếp động từ kéo theo subjonctif thành ba nhóm: ý kiến hoặc đánh giá, ý muốn, cảm xúc; riêng với ý muốn, OQLF giải thích điều ta muốn "demeure de l'ordre du possible" (OQLF, n.d.-c). Điều kiện thứ hai là **hai chủ ngữ khác nhau**: *J'aimerais qu'il vienne*, nhưng *J'aimerais venir* khi người muốn và người đến là một (Boularès & Frérot, 1997, tr. 56).
 
 ```mermaid
 flowchart TD

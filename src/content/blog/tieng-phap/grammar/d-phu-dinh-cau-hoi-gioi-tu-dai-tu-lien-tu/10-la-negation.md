@@ -275,7 +275,7 @@ Mười hai câu dưới đây gồm bốn câu về vị trí, bốn câu về 
 
 ## Kết luận
 
-Tách phủ định thành hai mảnh thì phần lớn quy tắc tự rõ ra. Mảnh 2 mang nghĩa, nên học nó bằng Bảng 3 và ba quy tắc vị trí, không học từng cấu trúc rời. Mảnh *ne* chỉ báo văn phong: viết thì luôn có, nghe thì đừng chờ nó. Việc nên làm ngay là làm lại 12 câu ở mục 11 sau vài ngày và so với Bảng 5. Câu hỏi phủ định và *n'est-ce pas* có ở bài sau: L'interrogation.
+Tách phủ định thành hai mảnh thì phần lớn quy tắc tự rõ ra. Mảnh 2 mang nghĩa, nên học nó bằng Bảng 3 và ba quy tắc vị trí, không học từng cấu trúc rời. Mảnh *ne* chỉ báo văn phong: viết thì luôn có, nghe thì đừng chờ nó. Việc nên làm ngay là làm lại 12 câu ở mục 11 sau vài ngày và so với Bảng 5. Câu hỏi phủ định và *n'est-ce pas* có ở bài sau: [L'interrogation](/blog/l-interrogation-cau-hoi/).
 
 ## Câu hỏi thường gặp
 

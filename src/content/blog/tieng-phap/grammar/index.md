@@ -37,7 +37,7 @@ isIndex: true
 
 ### D - Phủ định, câu hỏi, giới từ, đại từ, liên từ
 - [10 - La négation](/blog/la-negation-phu-dinh/)
-- 11 - L'interrogation
+- [11 - L'interrogation](/blog/l-interrogation-cau-hoi/)
 - 12 - Les prépositions
 - 13 - Les pronoms personnels, y et en
 - 14 - Pronoms indéfinis, démonstratifs, possessifs et relatifs
