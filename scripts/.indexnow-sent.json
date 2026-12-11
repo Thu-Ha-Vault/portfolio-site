@@ -75,16 +75,21 @@
    "at": "2026-12-11T10:29:02Z",
    "status": 200,
    "urls": 20
+  },
+  {
+   "at": "2026-12-11T15:33:45Z",
+   "status": 200,
+   "urls": 16
   }
  ],
  "sent": {
   "https://thuha.ceovanta.com/": {
-   "at": "2026-12-11T10:29:02Z",
-   "hash": "93a4b8edde69b160"
+   "at": "2026-12-11T15:33:45Z",
+   "hash": "0f341a665e9c4d31"
   },
   "https://thuha.ceovanta.com/blog/": {
-   "at": "2026-12-11T10:29:02Z",
-   "hash": "b2794de13c3f86a0"
+   "at": "2026-12-11T15:33:45Z",
+   "hash": "a8e8a381604d8848"
   },
   "https://thuha.ceovanta.com/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-08T07:11:02Z",
@@ -95,8 +100,8 @@
    "hash": "24bcda2d30fc3f40"
   },
   "https://thuha.ceovanta.com/blog/alphabet-accents-et-prononciation-bang-chu-cai-dau-va-phat-am/": {
-   "at": "2026-12-11T05:38:38Z",
-   "hash": "4f4c0b5474a74343"
+   "at": "2026-12-11T15:33:45Z",
+   "hash": "8627e2160d9eca83"
   },
   "https://thuha.ceovanta.com/blog/analyze-data-to-answer-questions/": {
    "at": "2026-12-08T07:11:02Z",
@@ -266,17 +271,21 @@
    "at": "2026-12-08T07:11:02Z",
    "hash": "e14abb3c9e66be64"
   },
+  "https://thuha.ceovanta.com/blog/l-interrogation-cau-hoi/": {
+   "at": "2026-12-11T15:33:45Z",
+   "hash": "3ab53ac21db50042"
+  },
   "https://thuha.ceovanta.com/blog/la-negation-phu-dinh/": {
-   "at": "2026-12-11T10:29:02Z",
-   "hash": "de82df16d2ba6063"
+   "at": "2026-12-11T15:33:45Z",
+   "hash": "ce18684bfe3c4f8a"
   },
   "https://thuha.ceovanta.com/blog/lam-quen-voi-r/": {
    "at": "2026-12-08T07:11:02Z",
    "hash": "290ebacdb78b6f1d"
   },
   "https://thuha.ceovanta.com/blog/le-subjonctif-thuc-gia-dinh/": {
-   "at": "2026-12-11T10:29:02Z",
-   "hash": "43d2ac6a7c099229"
+   "at": "2026-12-11T15:33:45Z",
+   "hash": "d58fbce8fc40da5f"
   },
   "https://thuha.ceovanta.com/blog/les-adjectifs-tinh-tu/": {
    "at": "2026-12-10T10:34:42Z",
@@ -299,8 +308,8 @@
    "hash": "b545d5ad67549f00"
   },
   "https://thuha.ceovanta.com/blog/les-verbes-irreguliers-au-present-dong-tu-bat-quy-tac-o-thi-hien-tai/": {
-   "at": "2026-12-11T10:29:02Z",
-   "hash": "1291ceac3eaf5a3d"
+   "at": "2026-12-11T15:33:45Z",
+   "hash": "3d35346ee2a120eb"
   },
   "https://thuha.ceovanta.com/blog/lien-ket-gen-va-hoan-vi-gen/": {
    "at": "2026-12-08T07:11:02Z",
@@ -503,8 +512,8 @@
    "hash": "fdef0d90a0c2d142"
   },
   "https://thuha.ceovanta.com/en/blog/": {
-   "at": "2026-12-11T10:29:02Z",
-   "hash": "3f8b720ebbe88291"
+   "at": "2026-12-11T15:33:45Z",
+   "hash": "a3718d7583ad39d3"
   },
   "https://thuha.ceovanta.com/en/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-08T07:11:02Z",
@@ -515,8 +524,8 @@
    "hash": "7ed7cfb50719f145"
   },
   "https://thuha.ceovanta.com/en/blog/alphabet-accents-et-prononciation-bang-chu-cai-dau-va-phat-am/": {
-   "at": "2026-12-11T05:38:38Z",
-   "hash": "6ad28fe2b20d2f77"
+   "at": "2026-12-11T15:33:45Z",
+   "hash": "aa32e450700ab274"
   },
   "https://thuha.ceovanta.com/en/blog/analyze-data-to-answer-questions/": {
    "at": "2026-12-08T07:11:02Z",
@@ -686,17 +695,21 @@
    "at": "2026-12-08T07:11:02Z",
    "hash": "1b70b43ca5875800"
   },
+  "https://thuha.ceovanta.com/en/blog/l-interrogation-cau-hoi/": {
+   "at": "2026-12-11T15:33:45Z",
+   "hash": "51f249b5a4849030"
+  },
   "https://thuha.ceovanta.com/en/blog/la-negation-phu-dinh/": {
-   "at": "2026-12-11T10:29:02Z",
-   "hash": "00a2987999d458e4"
+   "at": "2026-12-11T15:33:45Z",
+   "hash": "d8e4d5b5b9c99762"
   },
   "https://thuha.ceovanta.com/en/blog/lam-quen-voi-r/": {
    "at": "2026-12-08T07:11:02Z",
    "hash": "e5497200b9d5cc71"
   },
   "https://thuha.ceovanta.com/en/blog/le-subjonctif-thuc-gia-dinh/": {
-   "at": "2026-12-11T10:29:02Z",
-   "hash": "f6c5f78fac7bbd18"
+   "at": "2026-12-11T15:33:45Z",
+   "hash": "22195c8ad9f6b908"
   },
   "https://thuha.ceovanta.com/en/blog/les-adjectifs-tinh-tu/": {
    "at": "2026-12-10T10:34:42Z",
@@ -719,8 +732,8 @@
    "hash": "c4c2a85ac5c97517"
   },
   "https://thuha.ceovanta.com/en/blog/les-verbes-irreguliers-au-present-dong-tu-bat-quy-tac-o-thi-hien-tai/": {
-   "at": "2026-12-11T10:29:02Z",
-   "hash": "c9c0f9a5de9d6b10"
+   "at": "2026-12-11T15:33:45Z",
+   "hash": "5c729bcdc587fa23"
   },
   "https://thuha.ceovanta.com/en/blog/lien-ket-gen-va-hoan-vi-gen/": {
    "at": "2026-12-08T07:11:02Z",
@@ -1011,8 +1024,8 @@
    "hash": "7b6797785fdc90c6"
   },
   "https://thuha.ceovanta.com/topics/": {
-   "at": "2026-12-11T10:29:02Z",
-   "hash": "f7e78feaed1f27e8"
+   "at": "2026-12-11T15:33:45Z",
+   "hash": "948a729aa165cea8"
   },
   "https://thuha.ceovanta.com/topics/ai-development/": {
    "at": "2026-12-08T07:11:02Z",
@@ -1055,16 +1068,16 @@
    "hash": "31c844666ed4bfdf"
   },
   "https://thuha.ceovanta.com/topics/french/": {
-   "at": "2026-12-11T10:29:02Z",
-   "hash": "f09bf1454e522216"
+   "at": "2026-12-11T15:33:45Z",
+   "hash": "626c05c257e816e9"
   },
   "https://thuha.ceovanta.com/topics/giao-trinh-bioinformatics/": {
    "at": "2026-12-08T07:11:02Z",
    "hash": "07efa759571acb20"
   },
   "https://thuha.ceovanta.com/topics/grammar/": {
-   "at": "2026-12-11T10:29:02Z",
-   "hash": "5df45d17dcd375e1"
+   "at": "2026-12-11T15:33:45Z",
+   "hash": "cd4684a3b9f1469e"
   },
   "https://thuha.ceovanta.com/topics/introduction-to-data-analysis/": {
    "at": "2026-12-08T07:11:02Z",
