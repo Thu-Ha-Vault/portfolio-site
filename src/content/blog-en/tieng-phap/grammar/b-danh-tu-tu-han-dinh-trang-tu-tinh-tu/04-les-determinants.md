@@ -252,7 +252,7 @@ On the six sample rows the result is 6.2%; on the real file it is 11.7%. Two lim
 
 ## 9. Next steps and a self-check
 
-When you meet a noun, ask the two questions in Diagram 1, then check the "de" rule. What's left is a few short lists to learn over time: countries without an article, the body-part pattern, the roles of *tout*. Try the 12 items below before opening the answers. The next article in the series is [French adverbs](/en/blog/les-adverbes-trang-tu/); negation is covered in depth in French negation.
+When you meet a noun, ask the two questions in Diagram 1, then check the "de" rule. What's left is a few short lists to learn over time: countries without an article, the body-part pattern, the roles of *tout*. Try the 12 items below before opening the answers. The next article in the series is [French adverbs](/en/blog/les-adverbes-trang-tu/); negation is covered in depth in [French negation](/en/blog/la-negation-phu-dinh/).
 
 <div class="callout callout-example">
 <p class="callout-title">Self-check: fill in the determiner (Ø if none is needed)</p>

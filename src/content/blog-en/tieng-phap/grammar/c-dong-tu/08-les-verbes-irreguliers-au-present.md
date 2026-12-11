@@ -226,7 +226,7 @@ Many states that English expresses with *to be*, and Vietnamese with an adjectiv
 
 *Avoir mal à* takes the definite article and a body part: *J'ai mal au dos, mal aux dents.*
 
-**Il y a** means "there is / there are": *Il y a un café près d'ici.* In the negative, the article changes to *de/d'*: *Il n'y a pas de café* (→ negation, [articles](/en/blog/les-determinants-tu-han-dinh/)).
+**Il y a** means "there is / there are": *Il y a un café près d'ici.* In the negative, the article changes to *de/d'*: *Il n'y a pas de café* (→ [negation](/en/blog/la-negation-phu-dinh/), [articles](/en/blog/les-determinants-tu-han-dinh/)).
 
 **Faire and the weather.** The question is *Quel temps fait-il ?* You answer with impersonal *il fait*: *Il fait beau* (it's nice out), *il fait chaud, il fait froid, il fait frais, il fait mauvais* (the weather's bad). Some weather has its own verb: *il pleut* (it's raining), *il neige* (it's snowing); some uses *il y a*: *il y a du vent, il y a des nuages*.
 

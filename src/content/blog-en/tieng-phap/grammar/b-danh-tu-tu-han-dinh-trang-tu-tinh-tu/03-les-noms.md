@@ -173,7 +173,7 @@ These numbers have limits. They count word **types**, so each noun counts once w
 
 ## 7. Easily confused words: il y a, voici, voilà; temps, heure, fois
 
-**Il y a** states that something exists: *Il y a un chat dans le jardin* (There's a cat in the garden). It changes with tense (*il y avait, il y aura*), and in the negative the indefinite article becomes *de*: *il n'y a pas de chat* (see the article on negation).
+**Il y a** states that something exists: *Il y a un chat dans le jardin* (There's a cat in the garden). It changes with tense (*il y avait, il y aura*), and in the negative the indefinite article becomes *de*: *il n'y a pas de chat* (see [the article on negation](/en/blog/la-negation-phu-dinh/)).
 
 **Voici** and **voilà** point something out or introduce it. According to the Littré dictionary on CNRTL, *voici* refers to what is near or about to be said, and *voilà* to what is farther away or has just been said (CNRTL, n.d.): *Voici mon frère, et voilà ma sœur là-bas.* Littré is a 19th-century dictionary; in modern conversation *voilà* can stretch well beyond this distinction, so treat it as a rule of standard written French and pay attention to how native speakers actually talk.
 

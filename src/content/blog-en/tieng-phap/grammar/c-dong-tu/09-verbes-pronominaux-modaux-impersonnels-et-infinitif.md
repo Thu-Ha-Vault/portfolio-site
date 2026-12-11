@@ -86,7 +86,7 @@ The mismatch is in the first column: English usually drops "oneself" (*I shave*)
 
 Three practical rules:
 
-1. **Negation:** *ne* goes before the pronoun and *pas* after the verb: *Je ne me lève pas* (see the article on negation).
+1. **Negation:** *ne* goes before the pronoun and *pas* after the verb: *Je ne me lève pas* (see the article on [negation](/en/blog/la-negation-phu-dinh/)).
 2. **After a conjugated verb:** when a verb with *se* appears as an infinitive after *aimer, vouloir, aller…*, the pronoun still matches the subject: *J'aime me promener*, *Nous allons nous coucher*.
 3. **Body parts:** use the definite article: *Je me brosse les dents*, not \**je me brosse mes dents*.
 
@@ -342,7 +342,7 @@ Fill in the blanks.
 
 The seven trouble spots in this article are really seven ways French arranges the roles around a verb. The simplest way to practice: whenever you meet a new verb, write it down with its role frame and its auxiliary, for example *quitter qqn/qqch* (avoir), *apprendre qqch à qqn* (avoir), *arriver à* + place (être). After a week, redo the 12 items in section 9; for any you miss, go back to the section listed in the answer key.
 
-A limitation: no study has measured Vietnamese learners' errors with these structures specifically, so the claims about Vietnamese speakers' mistakes are observations. Existing research focuses on the tense system, which is hard because Vietnamese verbs do not conjugate (Vũ, 2021). The next article covers negation, including where *ne… pas* goes with *se* and with the infinitive.
+A limitation: no study has measured Vietnamese learners' errors with these structures specifically, so the claims about Vietnamese speakers' mistakes are observations. Existing research focuses on the tense system, which is hard because Vietnamese verbs do not conjugate (Vũ, 2021). The next article covers [negation](/en/blog/la-negation-phu-dinh/), including where *ne… pas* goes with *se* and with the infinitive.
 
 ## FAQ
 

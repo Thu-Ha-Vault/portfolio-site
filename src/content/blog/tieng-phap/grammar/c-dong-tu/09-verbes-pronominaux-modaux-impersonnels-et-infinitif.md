@@ -85,7 +85,7 @@ Chỗ lệch nằm ở cột đầu: tiếng Anh thường bỏ "oneself" (*I sh
 
 Ba quy tắc thực hành:
 
-1. **Phủ định:** *ne* đứng trước đại từ, *pas* sau động từ: *Je ne me lève pas* (xem bài phủ định).
+1. **Phủ định:** *ne* đứng trước đại từ, *pas* sau động từ: *Je ne me lève pas* (xem bài [phủ định](/blog/la-negation-phu-dinh/)).
 2. **Sau một động từ chia:** khi động từ có *se* ở dạng nguyên thể sau *aimer, vouloir, aller…*, đại từ vẫn hợp với chủ ngữ: *J'aime me promener*, *Nous allons nous coucher*.
 3. **Bộ phận cơ thể:** dùng mạo từ xác định: *Je me brosse les dents*, không nói \**je me brosse mes dents*.
 
@@ -341,7 +341,7 @@ Hàng cuối là bẫy phổ biến: tiếng Pháp không có thì tiếp diễn
 
 Bảy chỗ hay sai trong bài thực ra là bảy cách tiếng Pháp sắp xếp các vai quanh động từ. Cách luyện đơn giản nhất: mỗi khi gặp động từ mới, ghi nó kèm khung vai và trợ động từ, chẳng hạn *quitter qqn/qqch* (avoir), *apprendre qqch à qqn* (avoir), *arriver à* + nơi (être). Sau một tuần, làm lại 12 câu ở mục 9; câu nào sai thì quay về mục ghi trong đáp án.
 
-Giới hạn: chưa có nghiên cứu nào đo riêng lỗi của người học Việt Nam với các cấu trúc này, nên các nhận định về lỗi của người Việt là quan sát. Nghiên cứu hiện có tập trung vào hệ thống thì, vốn khó vì tiếng Việt không chia động từ (Vũ, 2021). Bài tiếp theo là phủ định, gồm vị trí của *ne… pas* với *se* và với nguyên thể.
+Giới hạn: chưa có nghiên cứu nào đo riêng lỗi của người học Việt Nam với các cấu trúc này, nên các nhận định về lỗi của người Việt là quan sát. Nghiên cứu hiện có tập trung vào hệ thống thì, vốn khó vì tiếng Việt không chia động từ (Vũ, 2021). Bài tiếp theo là [phủ định](/blog/la-negation-phu-dinh/), gồm vị trí của *ne… pas* với *se* và với nguyên thể.
 
 ## Câu hỏi thường gặp
 

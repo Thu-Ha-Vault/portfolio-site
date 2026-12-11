@@ -171,7 +171,7 @@ Số liệu này có giới hạn. Đây là số **dạng từ** (type), mỗi 
 
 ## 7. Những từ dễ nhầm: il y a, voici, voilà; temps, heure, fois
 
-**Il y a** khẳng định một thứ tồn tại: *Il y a un chat dans le jardin* (Có một con mèo trong vườn). Cấu trúc này chia theo thì (*il y avait, il y aura*), và ở phủ định thì mạo từ không xác định thành *de*: *il n'y a pas de chat* (xem bài về phủ định).
+**Il y a** khẳng định một thứ tồn tại: *Il y a un chat dans le jardin* (Có một con mèo trong vườn). Cấu trúc này chia theo thì (*il y avait, il y aura*), và ở phủ định thì mạo từ không xác định thành *de*: *il n'y a pas de chat* (xem [bài về phủ định](/blog/la-negation-phu-dinh/)).
 
 **Voici** và **voilà** dùng để chỉ hoặc giới thiệu. Theo từ điển Littré trên CNRTL, *voici* chỉ cái ở gần hoặc điều sắp nói, *voilà* chỉ cái xa hơn hoặc điều vừa nói (CNRTL, n.d.): *Voici mon frère, et voilà ma sœur là-bas.* Littré là từ điển thế kỷ 19; trong hội thoại hiện đại, *voilà* có thể được dùng rộng hơn sự phân biệt này, nên hãy coi đây là quy tắc của văn viết chuẩn và để ý cách người bản ngữ nói.
 

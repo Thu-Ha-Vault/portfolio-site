@@ -249,7 +249,7 @@ Trên sáu dòng mẫu, kết quả là 6,2%; trên file thật là 11,7%. Hai g
 
 ## 9. Học tiếp và bài tự kiểm tra
 
-Khi gặp một danh từ, hãy hỏi hai câu theo Sơ đồ 1 rồi xét quy tắc "de". Phần còn lại là vài danh sách ngắn học dần: nước không mạo từ, khuôn bộ phận cơ thể, các vai trò của *tout*. Làm 12 câu dưới đây trước khi mở đáp án. Bài tiếp theo của chuỗi là [Les adverbes](/blog/les-adverbes-trang-tu/); câu phủ định được bàn kỹ ở La négation.
+Khi gặp một danh từ, hãy hỏi hai câu theo Sơ đồ 1 rồi xét quy tắc "de". Phần còn lại là vài danh sách ngắn học dần: nước không mạo từ, khuôn bộ phận cơ thể, các vai trò của *tout*. Làm 12 câu dưới đây trước khi mở đáp án. Bài tiếp theo của chuỗi là [Les adverbes](/blog/les-adverbes-trang-tu/); câu phủ định được bàn kỹ ở [La négation](/blog/la-negation-phu-dinh/).
 
 <div class="callout callout-example">
 <p class="callout-title">Tự kiểm tra: điền từ hạn định (Ø nếu không cần)</p>

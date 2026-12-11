@@ -173,7 +173,7 @@ When the sentence has an infinitive, as in the futur proche *aller + infinitive*
 
 ### Slot 4: negative sentences
 
-When the verb is negated, the adverb comes after the negation word (COERLL, n.d.-a, n.d.-b): *Tu n'as pas beaucoup mangé*, *Il ne mange pas souvent*. With *toujours*, the position changes the meaning. *Pas toujours* negates the frequency ("not always"), while *toujours pas* describes a negative state that continues ("still not") (Centre national de ressources textuelles et lexicales [CNRTL], n.d.-b): *Il n'est pas toujours là* / *Il n'est toujours pas là*. See also negation.
+When the verb is negated, the adverb comes after the negation word (COERLL, n.d.-a, n.d.-b): *Tu n'as pas beaucoup mangé*, *Il ne mange pas souvent*. With *toujours*, the position changes the meaning. *Pas toujours* negates the frequency ("not always"), while *toujours pas* describes a negative state that continues ("still not") (Centre national de ressources textuelles et lexicales [CNRTL], n.d.-b): *Il n'est pas toujours là* / *Il n'est toujours pas là*. See also [negation](/en/blog/la-negation-phu-dinh/).
 
 **Table 3.** The four position slots
 

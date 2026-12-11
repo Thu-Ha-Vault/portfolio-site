@@ -172,7 +172,7 @@ Khi câu có động từ nguyên thể, như futur proche *aller + infinitif*, 
 
 ### Ô 4 – câu phủ định
 
-Khi động từ bị phủ định, trạng từ đứng sau từ phủ định (COERLL, n.d.-a, n.d.-b): *Tu n'as pas beaucoup mangé*, *Il ne mange pas souvent*. Với *toujours*, vị trí đổi nghĩa. *Pas toujours* phủ định tính thường xuyên ("không phải lúc nào cũng"), còn *toujours pas* diễn tả một trạng thái phủ định kéo dài ("vẫn chưa") (Centre national de ressources textuelles et lexicales [CNRTL], n.d.-b): *Il n'est pas toujours là* / *Il n'est toujours pas là*. Xem thêm câu phủ định.
+Khi động từ bị phủ định, trạng từ đứng sau từ phủ định (COERLL, n.d.-a, n.d.-b): *Tu n'as pas beaucoup mangé*, *Il ne mange pas souvent*. Với *toujours*, vị trí đổi nghĩa. *Pas toujours* phủ định tính thường xuyên ("không phải lúc nào cũng"), còn *toujours pas* diễn tả một trạng thái phủ định kéo dài ("vẫn chưa") (Centre national de ressources textuelles et lexicales [CNRTL], n.d.-b): *Il n'est pas toujours là* / *Il n'est toujours pas là*. Xem thêm [câu phủ định](/blog/la-negation-phu-dinh/).
 
 **Bảng 3.** Bốn ô vị trí
 

@@ -36,7 +36,7 @@ isIndex: true
 - [09 - Verbes pronominaux, modaux, impersonnels et infinitif](/blog/verbes-pronominaux-modaux-impersonnels-et-infinitif-dong-tu-phan-than-khuyet-thi/)
 
 ### D - Phủ định, câu hỏi, giới từ, đại từ, liên từ
-- 10 - La négation
+- [10 - La négation](/blog/la-negation-phu-dinh/)
 - 11 - L'interrogation
 - 12 - Les prépositions
 - 13 - Les pronoms personnels, y et en

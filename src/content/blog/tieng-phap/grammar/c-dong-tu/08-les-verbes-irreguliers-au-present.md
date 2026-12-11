@@ -225,7 +225,7 @@ Nhiều trạng thái mà tiếng Anh nói bằng *to be* và tiếng Việt nó
 
 *Avoir mal à* đi với mạo từ xác định và bộ phận cơ thể: *J'ai mal au dos, mal aux dents.*
 
-**Il y a** là "có" theo nghĩa tồn tại: *Il y a un café près d'ici.* Phủ định đổi mạo từ thành *de/d'*: *Il n'y a pas de café* (→ phủ định, [mạo từ](/blog/les-determinants-tu-han-dinh/)).
+**Il y a** là "có" theo nghĩa tồn tại: *Il y a un café près d'ici.* Phủ định đổi mạo từ thành *de/d'*: *Il n'y a pas de café* (→ [phủ định](/blog/la-negation-phu-dinh/), [mạo từ](/blog/les-determinants-tu-han-dinh/)).
 
 **Faire và thời tiết.** Câu hỏi: *Quel temps fait-il ?* Trả lời bằng *il fait* không ngôi: *Il fait beau* (trời đẹp), *il fait chaud, il fait froid, il fait frais, il fait mauvais* (trời xấu). Một số hiện tượng có động từ riêng: *il pleut* (mưa), *il neige* (tuyết rơi); một số dùng *il y a*: *il y a du vent, il y a des nuages*.
 
