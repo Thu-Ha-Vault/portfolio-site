@@ -299,7 +299,7 @@ Ten self-check sentences: put the verb in parentheses into the present tense.
 
 The French present tense is easy to speak and hard to write. In speech, every verb in this article has one to three stems, in three zones: the singular, *ils*, and *nous/vous*. In writing, a layer of spelling comes on top: silent endings, è or a double consonant inside the boot, the *-iss-* of group 2, the silent *d* of *vendre*. With a new verb, first ask how many spoken stems it has, then learn how each stem is spelled.
 
-The Lexique data adds one more point: group 1 is the largest, but group 3 is what gets used most. *Être, avoir, aller, faire* and the other irregular verbs are covered in irregular verbs in the present tense, where the stem table from section 7 still works. To place the present tense in the bigger picture, see the tense summary table and tense, aspect, mood and voice.
+The Lexique data adds one more point: group 1 is the largest, but group 3 is what gets used most. *Être, avoir, aller, faire* and the other irregular verbs are covered in [irregular verbs in the present tense](/en/blog/les-verbes-irreguliers-au-present-dong-tu-bat-quy-tac-o-thi-hien-tai/), where the stem table from section 7 still works. To place the present tense in the bigger picture, see the tense summary table and tense, aspect, mood and voice.
 
 ## FAQ
 

@@ -298,7 +298,7 @@ Mười câu tự kiểm tra, chia động từ trong ngoặc ở thì hiện t�
 
 Thì hiện tại tiếng Pháp dễ khi nói, khó khi viết. Khi nói, mọi động từ trong bài này có một đến ba gốc, nằm ở ba vùng: số ít, *ils*, và *nous/vous*. Khi viết, thêm một lớp chính tả: đuôi câm, è hoặc phụ âm đôi trong chiếc ủng, *-iss-* của nhóm 2, chữ *d* câm của *vendre*. Với một động từ mới, hãy hỏi trước nó có mấy gốc nói, rồi mới học cách viết từng gốc.
 
-Dữ liệu Lexique nhắc thêm: nhóm 1 đông nhưng nhóm 3 mới được dùng nhiều. *Être, avoir, aller, faire* và các động từ bất quy tắc khác có ở bài động từ bất quy tắc ở thì hiện tại, nơi bảng gốc từ ở mục 7 vẫn dùng được. Để đặt thì hiện tại vào bức tranh chung, xem bảng tổng hợp các thì và thì, thể, thức.
+Dữ liệu Lexique nhắc thêm: nhóm 1 đông nhưng nhóm 3 mới được dùng nhiều. *Être, avoir, aller, faire* và các động từ bất quy tắc khác có ở bài [động từ bất quy tắc ở thì hiện tại](/blog/les-verbes-irreguliers-au-present-dong-tu-bat-quy-tac-o-thi-hien-tai/), nơi bảng gốc từ ở mục 7 vẫn dùng được. Để đặt thì hiện tại vào bức tranh chung, xem bảng tổng hợp các thì và thì, thể, thức.
 
 ## Câu hỏi thường gặp
 

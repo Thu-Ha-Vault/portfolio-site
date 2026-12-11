@@ -32,7 +32,7 @@ isIndex: true
 
 ### C - Động từ
 - [07 - Les verbes - introduction et verbes réguliers au présent](/blog/les-verbes-introduction-et-verbes-reguliers-au-present-dong-tu-gioi-thieu-va-chi/)
-- 08 - Les verbes irréguliers au présent
+- [08 - Les verbes irréguliers au présent](/blog/les-verbes-irreguliers-au-present-dong-tu-bat-quy-tac-o-thi-hien-tai/)
 - 09 - Verbes pronominaux, modaux, impersonnels et infinitif
 
 ### D - Phủ định, câu hỏi, giới từ, đại từ, liên từ
