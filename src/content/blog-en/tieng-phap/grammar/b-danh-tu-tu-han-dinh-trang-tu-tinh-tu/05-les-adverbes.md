@@ -244,7 +244,7 @@ One last spelling trap: *plus tôt* (earlier) and *plutôt* (rather) sound the s
 
 See also il y a and depuis and prepositions of time.
 
-*Tôt* (early) and *tard* (late) are simple adverbs with no *-ment* ending. They refer to a point in time in general, not measured against any appointment: early in the day, in life, in a career (COERLL, n.d.-d). *Il est tard. On y va?* By contrast, *en avance* (early), *en retard* (late) and *à l'heure* (on time) are invariable phrases that are always measured against a schedule (COERLL, n.d.-d): *Il est en retard. Il n'est jamais à l'heure.* These phrases often go with *être* and with verbs of movement such as *arriver, partir, rentrer, revenir*, usually at the end of the sentence (COERLL, n.d.-d). All four of those verbs take *être* in the passé composé; see verbs that take être.
+*Tôt* (early) and *tard* (late) are simple adverbs with no *-ment* ending. They refer to a point in time in general, not measured against any appointment: early in the day, in life, in a career (COERLL, n.d.-d). *Il est tard. On y va?* By contrast, *en avance* (early), *en retard* (late) and *à l'heure* (on time) are invariable phrases that are always measured against a schedule (COERLL, n.d.-d): *Il est en retard. Il n'est jamais à l'heure.* These phrases often go with *être* and with verbs of movement such as *arriver, partir, rentrer, revenir*, usually at the end of the sentence (COERLL, n.d.-d). All four of those verbs take *être* in the passé composé; see [verbs that take être](/en/blog/verbes-pronominaux-modaux-impersonnels-et-infinitif-dong-tu-phan-than-khuyet-thi/).
 
 ## 8. Ten-sentence self-check
 

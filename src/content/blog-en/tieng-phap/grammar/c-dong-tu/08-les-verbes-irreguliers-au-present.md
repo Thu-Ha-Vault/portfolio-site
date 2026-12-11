@@ -327,7 +327,7 @@ The common mistakes below are predictions based on how the verbs are built; ther
 
 ## Conclusion
 
-French irregular verbs are few in number but make up about half of all verb uses. A sensible way to learn them: memorize *être, avoir, aller, faire* like vocabulary; for every other verb, learn the *il* and *nous* forms, then ask which side the *ils* slot goes with. The idioms with *avoir* and *faire* help the meanings stick. The next article covers *pouvoir, vouloir, devoir*, three more verbs from the top 10 (→ article 09).
+French irregular verbs are few in number but make up about half of all verb uses. A sensible way to learn them: memorize *être, avoir, aller, faire* like vocabulary; for every other verb, learn the *il* and *nous* forms, then ask which side the *ils* slot goes with. The idioms with *avoir* and *faire* help the meanings stick. The next article covers *pouvoir, vouloir, devoir*, three more verbs from the top 10 (→ [article 09](/en/blog/verbes-pronominaux-modaux-impersonnels-et-infinitif-dong-tu-phan-than-khuyet-thi/)).
 
 ## Frequently asked questions
 

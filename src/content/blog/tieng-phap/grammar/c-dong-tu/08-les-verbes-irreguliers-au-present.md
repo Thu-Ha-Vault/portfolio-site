@@ -326,7 +326,7 @@ Những lỗi dễ gặp dưới đây là dự đoán từ cấu trúc của đ
 
 ## Kết luận
 
-Động từ bất quy tắc tiếng Pháp ít về số lượng nhưng chiếm khoảng một nửa lượt dùng động từ. Cách học hợp lý: thuộc *être, avoir, aller, faire* như từ vựng; với động từ khác, học hai dạng *il* và *nous*, rồi hỏi ô *ils* đi với bên nào. Thành ngữ với *avoir* và *faire* giúp nhớ nghĩa. Bài tiếp theo bàn *pouvoir, vouloir, devoir*, ba động từ cũng nằm trong top 10 (→ bài 09).
+Động từ bất quy tắc tiếng Pháp ít về số lượng nhưng chiếm khoảng một nửa lượt dùng động từ. Cách học hợp lý: thuộc *être, avoir, aller, faire* như từ vựng; với động từ khác, học hai dạng *il* và *nous*, rồi hỏi ô *ils* đi với bên nào. Thành ngữ với *avoir* và *faire* giúp nhớ nghĩa. Bài tiếp theo bàn *pouvoir, vouloir, devoir*, ba động từ cũng nằm trong top 10 (→ [bài 09](/blog/verbes-pronominaux-modaux-impersonnels-et-infinitif-dong-tu-phan-than-khuyet-thi/)).
 
 ## Câu hỏi thường gặp
 
