@@ -270,7 +270,7 @@ Với mùa, OQLF (n.d.-c) ghi: *en été, en automne, en hiver*, vì các tên m
 
 Trước tên thành phố dùng *à*, cả khi nói ở đâu lẫn đi đâu: *J'habite à Hanoï*, *Je vais à Paris*. Tên thành phố có mạo từ *Le* thì mạo từ nhập với giới từ, như mọi danh từ giống đực khác: *au Havre*, *du Havre*, không viết *à Le Havre* (Académie française, n.d.-c).
 
-Với tên nước, OQLF (n.d.-b) nêu quy tắc: *en* trước nước giống cái và nước bắt đầu bằng nguyên âm (*en Chine, en Italie, en Iran, en Équateur*); *au* trước nước giống đực bắt đầu bằng phụ âm (*au Canada, au Mexique, au Vietnam*). Nước số nhiều dùng *aux*: *aux États-Unis*. Các động từ *habiter, vivre, naître, aller* đi với các giới từ này (xem giới từ).
+Với tên nước, OQLF (n.d.-b) nêu quy tắc: *en* trước nước giống cái và nước bắt đầu bằng nguyên âm (*en Chine, en Italie, en Iran, en Équateur*); *au* trước nước giống đực bắt đầu bằng phụ âm (*au Canada, au Mexique, au Vietnam*). Nước số nhiều dùng *aux*: *aux États-Unis*. Các động từ *habiter, vivre, naître, aller* đi với các giới từ này (xem [giới từ](/blog/les-prepositions-gioi-tu/)).
 
 ```mermaid
 flowchart TB

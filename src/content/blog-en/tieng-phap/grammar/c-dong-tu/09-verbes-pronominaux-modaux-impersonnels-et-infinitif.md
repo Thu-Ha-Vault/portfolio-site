@@ -237,7 +237,7 @@ The infinitive also has a past form, *avoir* or *être* + past participle, for a
 
 ### Verb + *à* / + *de* + infinitive
 
-Many verbs need a preposition before an infinitive, and that preposition has to be learned with the verb (see the article on prepositions).
+Many verbs need a preposition before an infinitive, and that preposition has to be learned with the verb (see the article on [prepositions](/en/blog/les-prepositions-gioi-tu/)).
 
 **Table 6.** Verbs + *à* and + *de* before an infinitive
 

@@ -76,7 +76,7 @@ Mạo từ cũng thuộc nhóm từ gặp nhiều nhất trong tiếng Pháp. H�
 
 **Tháng.** Tên tháng thường đứng không mạo từ: *en mai, mai est un mois agréable*. Trong *le mois de mai*, mạo từ thuộc về *mois*, không phải về *mai*.
 
-**Mạo từ rút gọn.** Giới từ *à* và *de* gặp *le, les* thì gộp lại: *à + le = au, à + les = aux, de + le = du, de + les = des*. *Je suis au restaurant*, *le vélo du professeur* (Grégoire, 1998, tr. 39). *La* và *l'* không gộp: *à la gare, de l'hôtel*. Phần giới từ có ở Les prépositions.
+**Mạo từ rút gọn.** Giới từ *à* và *de* gặp *le, les* thì gộp lại: *à + le = au, à + les = aux, de + le = du, de + les = des*. *Je suis au restaurant*, *le vélo du professeur* (Grégoire, 1998, tr. 39). *La* và *l'* không gộp: *à la gare, de l'hôtel*. Phần giới từ có ở [Les prépositions](/blog/les-prepositions-gioi-tu/).
 
 **Nghề nghiệp sau *être*.** *Il est architecte* không có mạo từ, trong khi tiếng Anh bắt buộc "an architect". Khi có tính từ hoặc dùng *c'est*, mạo từ trở lại: *C'est un architecte espagnol* (Grégoire, 1998, tr. 68).
 

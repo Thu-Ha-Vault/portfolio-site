@@ -271,7 +271,7 @@ For seasons, the OQLF (n.d.-c) gives *en été, en automne, en hiver*, because t
 
 Before city names, use *à* both for where you are and where you're going: *J'habite à Hanoï*, *Je vais à Paris*. If the city name contains the article *Le*, the article merges with the preposition, as with any masculine noun: *au Havre*, *du Havre*, never *à Le Havre* (Académie française, n.d.-c).
 
-For countries, the OQLF (n.d.-b) gives the rule: *en* before feminine countries and countries starting with a vowel (*en Chine, en Italie, en Iran, en Équateur*); *au* before masculine countries starting with a consonant (*au Canada, au Mexique, au Vietnam*). Plural countries take *aux*: *aux États-Unis*. The verbs *habiter, vivre, naître, aller* all go with these prepositions (see prepositions).
+For countries, the OQLF (n.d.-b) gives the rule: *en* before feminine countries and countries starting with a vowel (*en Chine, en Italie, en Iran, en Équateur*); *au* before masculine countries starting with a consonant (*au Canada, au Mexique, au Vietnam*). Plural countries take *aux*: *aux États-Unis*. The verbs *habiter, vivre, naître, aller* all go with these prepositions (see [prepositions](/en/blog/les-prepositions-gioi-tu/)).
 
 ```mermaid
 flowchart TB

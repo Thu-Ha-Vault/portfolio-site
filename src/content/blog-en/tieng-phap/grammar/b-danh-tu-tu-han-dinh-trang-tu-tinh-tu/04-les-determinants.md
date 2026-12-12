@@ -79,7 +79,7 @@ Articles are also among the most frequent words in French. Figure 1 counts ten a
 
 **Months.** Month names usually go without an article: *en mai, mai est un mois agréable*. In *le mois de mai*, the article belongs to *mois*, not to *mai*.
 
-**Contracted articles.** The prepositions *à* and *de* merge with *le* and *les*: *à + le = au, à + les = aux, de + le = du, de + les = des*. *Je suis au restaurant*, *le vélo du professeur* (Grégoire, 1998, p. 39). *La* and *l'* never merge: *à la gare, de l'hôtel*. Prepositions are covered in French prepositions.
+**Contracted articles.** The prepositions *à* and *de* merge with *le* and *les*: *à + le = au, à + les = aux, de + le = du, de + les = des*. *Je suis au restaurant*, *le vélo du professeur* (Grégoire, 1998, p. 39). *La* and *l'* never merge: *à la gare, de l'hôtel*. Prepositions are covered in [French prepositions](/en/blog/les-prepositions-gioi-tu/).
 
 **Jobs after *être*.** *Il est architecte* has no article, while English requires "an architect." The article comes back once you add an adjective or use *c'est*: *C'est un architecte espagnol* (Grégoire, 1998, p. 68).
 

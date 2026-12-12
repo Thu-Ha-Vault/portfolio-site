@@ -207,7 +207,7 @@ Mẹo nhớ dạng dài: chữ đầu (*qui / qu'*) cho biết hỏi người ha
 
 ### *Lequel*: cái nào trong số đó
 
-*Lequel, laquelle, lesquels, lesquelles* là đại từ, đứng thay cho danh từ, dùng khi chọn trong một nhóm đã biết: *J'ai deux livres. Lequel veux-tu ?* Nó hợp giống và số với danh từ được thay thế và rút gọn với *à* và *de*: *auquel, auxquels, auxquelles, duquel, desquels, desquelles*. Riêng giống cái số ít không rút gọn: *à laquelle, de laquelle*. Ví dụ: *Il y a trois réunions. À laquelle vas-tu ?* Xem thêm giới từ à, de và dạng rút gọn và lequel làm đại từ quan hệ.
+*Lequel, laquelle, lesquels, lesquelles* là đại từ, đứng thay cho danh từ, dùng khi chọn trong một nhóm đã biết: *J'ai deux livres. Lequel veux-tu ?* Nó hợp giống và số với danh từ được thay thế và rút gọn với *à* và *de*: *auquel, auxquels, auxquelles, duquel, desquels, desquelles*. Riêng giống cái số ít không rút gọn: *à laquelle, de laquelle*. Ví dụ: *Il y a trois réunions. À laquelle vas-tu ?* Xem thêm [giới từ à, de và dạng rút gọn](/blog/les-prepositions-gioi-tu/) và lequel làm đại từ quan hệ.
 
 ## 6. Người học nước ngoài hỏi thế nào, và nên học theo thứ tự nào?
 
@@ -270,7 +270,7 @@ Từ các nguồn trên có thể đề xuất một thứ tự học cho ngư�
 
 ## Kết luận
 
-Trước khi lo quy tắc, hãy chọn cách hỏi theo hoàn cảnh. Khi nói, *est-ce que* là lựa chọn an toàn. Khi viết email hay bài thi, dùng đảo ngữ rồi soát ba chỗ hay sai trong Bảng 3: *-t-*, *je* và trợ động từ. Khi nghe, chờ từ để hỏi ở cuối câu. Bài này có hai giới hạn: chưa có dữ liệu về người Việt học câu hỏi tiếng Pháp, và hệ câu hỏi thay đổi theo vùng và thời kỳ (Elsig, 2009). Bài tiếp theo là giới từ, nơi *à quoi, auquel* xuất hiện lại; câu hỏi gián tiếp thuộc bài lời nói gián tiếp.
+Trước khi lo quy tắc, hãy chọn cách hỏi theo hoàn cảnh. Khi nói, *est-ce que* là lựa chọn an toàn. Khi viết email hay bài thi, dùng đảo ngữ rồi soát ba chỗ hay sai trong Bảng 3: *-t-*, *je* và trợ động từ. Khi nghe, chờ từ để hỏi ở cuối câu. Bài này có hai giới hạn: chưa có dữ liệu về người Việt học câu hỏi tiếng Pháp, và hệ câu hỏi thay đổi theo vùng và thời kỳ (Elsig, 2009). Bài tiếp theo là [giới từ](/blog/les-prepositions-gioi-tu/), nơi *à quoi, auquel* xuất hiện lại; câu hỏi gián tiếp thuộc bài lời nói gián tiếp.
 
 ## Tài liệu tham khảo
 

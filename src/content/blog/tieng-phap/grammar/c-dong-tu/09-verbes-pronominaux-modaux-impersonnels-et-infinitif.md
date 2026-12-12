@@ -236,7 +236,7 @@ Nguyên thể có cả dạng quá khứ, *avoir* hoặc *être* + quá khứ ph
 
 ### Động từ + *à* / + *de* + nguyên thể
 
-Nhiều động từ cần giới từ trước nguyên thể, và giới từ đó phải học kèm động từ (xem bài giới từ).
+Nhiều động từ cần giới từ trước nguyên thể, và giới từ đó phải học kèm động từ (xem bài [giới từ](/blog/les-prepositions-gioi-tu/)).
 
 **Bảng 6.** Động từ + *à* và + *de* trước nguyên thể
 

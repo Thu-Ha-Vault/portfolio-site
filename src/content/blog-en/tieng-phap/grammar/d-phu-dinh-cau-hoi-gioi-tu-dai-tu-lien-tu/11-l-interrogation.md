@@ -210,7 +210,7 @@ Exclamatory *quel* expresses strong feeling and always goes with a noun, which m
 
 ### *Lequel*: which one of them
 
-*Lequel, laquelle, lesquels, lesquelles* are pronouns. They stand in for a noun when you choose from a known group: *J'ai deux livres. Lequel veux-tu ?* They agree in gender and number with the noun they replace and contract with *à* and *de*: *auquel, auxquels, auxquelles, duquel, desquels, desquelles*. The feminine singular is the exception and doesn't contract: *à laquelle, de laquelle*. Example: *Il y a trois réunions. À laquelle vas-tu ?* See also the prepositions à, de and their contractions and lequel as a relative pronoun.
+*Lequel, laquelle, lesquels, lesquelles* are pronouns. They stand in for a noun when you choose from a known group: *J'ai deux livres. Lequel veux-tu ?* They agree in gender and number with the noun they replace and contract with *à* and *de*: *auquel, auxquels, auxquelles, duquel, desquels, desquelles*. The feminine singular is the exception and doesn't contract: *à laquelle, de laquelle*. Example: *Il y a trois réunions. À laquelle vas-tu ?* See also [the prepositions à, de and their contractions](/en/blog/les-prepositions-gioi-tu/) and lequel as a relative pronoun.
 
 ## 6. How do non-native speakers ask, and in what order should you learn?
 
@@ -273,7 +273,7 @@ From these sources, one can suggest a learning order for Vietnamese speakers. Th
 
 ## Conclusion
 
-Before worrying about rules, pick the question form that fits the situation. When speaking, *est-ce que* is the safe choice. When writing an email or an exam, use inversion and then check the three common trouble spots from Table 3: *-t-*, *je*, and the auxiliary. When listening, expect the question word at the end. This article has two limits: there is no data yet on Vietnamese learners of French questions, and the question system varies by region and period (Elsig, 2009). The next article covers prepositions, where *à quoi* and *auquel* come up again; indirect questions belong to the article on reported speech.
+Before worrying about rules, pick the question form that fits the situation. When speaking, *est-ce que* is the safe choice. When writing an email or an exam, use inversion and then check the three common trouble spots from Table 3: *-t-*, *je*, and the auxiliary. When listening, expect the question word at the end. This article has two limits: there is no data yet on Vietnamese learners of French questions, and the question system varies by region and period (Elsig, 2009). The next article covers [prepositions](/en/blog/les-prepositions-gioi-tu/), where *à quoi* and *auquel* come up again; indirect questions belong to the article on reported speech.
 
 ## References
 
