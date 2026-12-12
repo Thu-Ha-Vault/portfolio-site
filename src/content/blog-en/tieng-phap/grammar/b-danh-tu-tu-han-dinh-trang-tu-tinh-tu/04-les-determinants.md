@@ -109,7 +109,7 @@ English has no partitive article. *Some* is a separate determiner and is often l
 
 There is a historical reason *du* looks exactly like *de + le*. Carlier (2007) traces the grammaticalization that turned the preposition *de* into the partitive article. Carlier (2021) compares French noun phrases with *du/des* to bare nouns in English and Spanish: where those two languages leave the slot empty, French has to fill it with an article.
 
-A noun phrase with a partitive article can be replaced by the pronoun *en*: *Tu veux du pain ? Oui, j'en veux* (see the pronouns y and en).
+A noun phrase with a partitive article can be replaced by the pronoun *en*: *Tu veux du pain ? Oui, j'en veux* (see [the pronouns y and en](/en/blog/les-pronoms-personnels-y-et-en-dai-tu-nhan-xung-y-va-en/)).
 
 ```mermaid
 flowchart TB

@@ -75,7 +75,7 @@ So với tiếng Ý, mảnh đứng sau động từ trong tiếng Pháp đượ
 
 ### Quy tắc 1: thì đơn, có đại từ thì đại từ nằm trong khung
 
-Ở thì đơn, hai mảnh bao quanh cả khối "đại từ bổ ngữ + động từ chia". Trong câu phủ định, đại từ *le, la, les, lui, y, en* không bị tách khỏi động từ: *On ne les voit guère*, *Il n'y en a plus* (Boulares & Frérot, n.d., tr. 30–31). Vị trí đại từ được bàn kỹ ở bài đại từ nhân xưng, y và en.
+Ở thì đơn, hai mảnh bao quanh cả khối "đại từ bổ ngữ + động từ chia". Trong câu phủ định, đại từ *le, la, les, lui, y, en* không bị tách khỏi động từ: *On ne les voit guère*, *Il n'y en a plus* (Boulares & Frérot, n.d., tr. 30–31). Vị trí đại từ được bàn kỹ ở bài [đại từ nhân xưng, y và en](/blog/les-pronoms-personnels-y-et-en-dai-tu-nhan-xung-y-va-en/).
 
 ### Quy tắc 2: thì ghép và *futur proche*, khung bao quanh trợ động từ
 

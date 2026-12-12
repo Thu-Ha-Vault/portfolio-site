@@ -106,7 +106,7 @@ Tiếng Anh không có mạo từ bộ phận; *some* là từ hạn định ri�
 
 Việc *du* trùng hình thức với *de + le* có lý do lịch sử: Carlier (2007) nghiên cứu quá trình ngữ pháp hoá (grammaticalization) đưa giới từ *de* thành mạo từ bộ phận. Carlier (2021) so sánh nhóm danh từ có *du/des* với danh từ trần (bare nouns) của tiếng Anh và tiếng Tây Ban Nha: chỗ hai ngôn ngữ kia để trống, tiếng Pháp phải điền mạo từ.
 
-Nhóm danh từ có mạo từ bộ phận có thể được thay bằng đại từ *en*: *Tu veux du pain ? Oui, j'en veux* (xem đại từ y và en).
+Nhóm danh từ có mạo từ bộ phận có thể được thay bằng đại từ *en*: *Tu veux du pain ? Oui, j'en veux* (xem [đại từ y và en](/blog/les-pronoms-personnels-y-et-en-dai-tu-nhan-xung-y-va-en/)).
 
 ```mermaid
 flowchart TB

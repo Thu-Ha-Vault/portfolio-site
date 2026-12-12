@@ -7,16 +7,16 @@
       "title": "Sinh học"
     },
     {
+      "topic": "french",
+      "notes": 14,
+      "url": "/topics/french/",
+      "title": "Tiếng Pháp (French)"
+    },
+    {
       "topic": "business",
       "notes": 13,
       "url": "/topics/business/",
       "title": "Business (Kinh doanh)"
-    },
-    {
-      "topic": "french",
-      "notes": 13,
-      "url": "/topics/french/",
-      "title": "Tiếng Pháp (French)"
     },
     {
       "topic": "ai-development",

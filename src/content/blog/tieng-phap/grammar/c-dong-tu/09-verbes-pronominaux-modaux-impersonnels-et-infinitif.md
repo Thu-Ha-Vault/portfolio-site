@@ -183,7 +183,7 @@ Ngoại động tính gắn với từng động từ, không suy ra được t�
 | *téléphoner **à** Marie* | call Marie | *Je lui téléphone.* |
 | *obéir **à** ses parents* | obey one's parents | *Il leur obéit.* |
 
-Tân ngữ trực tiếp thay bằng *le, la, les*, tân ngữ gián tiếp chỉ người thay bằng *lui, leur* (xem bài đại từ nhân xưng). Nhầm nhóm là nhầm luôn đại từ: \**Je la téléphone* sai vì *téléphoner* cần *à*.
+Tân ngữ trực tiếp thay bằng *le, la, les*, tân ngữ gián tiếp chỉ người thay bằng *lui, leur* (xem bài [đại từ nhân xưng](/blog/les-pronoms-personnels-y-et-en-dai-tu-nhan-xung-y-va-en/)). Nhầm nhóm là nhầm luôn đại từ: \**Je la téléphone* sai vì *téléphoner* cần *à*.
 
 ### Động từ ba vai
 

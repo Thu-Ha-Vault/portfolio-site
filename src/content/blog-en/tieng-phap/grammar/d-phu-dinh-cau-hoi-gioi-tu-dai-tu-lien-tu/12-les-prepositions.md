@@ -315,7 +315,7 @@ Table 3 pulls the main patterns together for lookup while you write; the source 
 
 ## Conclusion
 
-French prepositions don't map one-to-one onto "to, at, in, for," so learning them as patterns works more reliably than translating word by word. The part with no rule, *à* or *de* before an infinitive, has to be learned along with each verb. If your review time is limited, start with *à, de, en* and the time group, then redo the 12 items in section 8 a week later. The next article covers the pronouns *y* and *en*, which replace whole *à + noun* and *de + noun* phrases (→ Personal pronouns, y and en).
+French prepositions don't map one-to-one onto "to, at, in, for," so learning them as patterns works more reliably than translating word by word. The part with no rule, *à* or *de* before an infinitive, has to be learned along with each verb. If your review time is limited, start with *à, de, en* and the time group, then redo the 12 items in section 8 a week later. The next article covers the pronouns *y* and *en*, which replace whole *à + noun* and *de + noun* phrases (→ [Personal pronouns, y and en](/en/blog/les-pronoms-personnels-y-et-en-dai-tu-nhan-xung-y-va-en/)).
 
 ## References
 

@@ -312,7 +312,7 @@ Bảng 3 gom các khuôn chính để tra khi viết; nguồn của từng dòng
 
 ## Kết luận
 
-Giới từ tiếng Pháp không khớp một-một với "to, at, in, for", nên học theo khuôn sẽ chắc hơn dịch từng chữ. Phần không có quy luật, *à* hay *de* trước nguyên thể, thì học kèm từng động từ. Nếu thời gian ôn có hạn, ưu tiên *à, de, en* và nhóm thời gian, rồi làm lại 12 câu ở mục 8 sau một tuần. Bài tiếp theo bàn đại từ *y* và *en*, hai từ thay cho cả cụm *à + danh từ* và *de + danh từ* (→ Les pronoms personnels, y et en).
+Giới từ tiếng Pháp không khớp một-một với "to, at, in, for", nên học theo khuôn sẽ chắc hơn dịch từng chữ. Phần không có quy luật, *à* hay *de* trước nguyên thể, thì học kèm từng động từ. Nếu thời gian ôn có hạn, ưu tiên *à, de, en* và nhóm thời gian, rồi làm lại 12 câu ở mục 8 sau một tuần. Bài tiếp theo bàn đại từ *y* và *en*, hai từ thay cho cả cụm *à + danh từ* và *de + danh từ* (→ [Les pronoms personnels, y et en](/blog/les-pronoms-personnels-y-et-en-dai-tu-nhan-xung-y-va-en/)).
 
 ## Tài liệu tham khảo
 

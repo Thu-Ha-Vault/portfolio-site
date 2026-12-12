@@ -184,7 +184,7 @@ Transitivity belongs to each individual verb and cannot be predicted from meanin
 | *téléphoner **à** Marie* | call Marie | *Je lui téléphone.* |
 | *obéir **à** ses parents* | obey one's parents | *Il leur obéit.* |
 
-Direct objects are replaced by *le, la, les*; indirect objects referring to people are replaced by *lui, leur* (see the article on personal pronouns). Getting the group wrong means getting the pronoun wrong: \**Je la téléphone* is incorrect because *téléphoner* takes *à*.
+Direct objects are replaced by *le, la, les*; indirect objects referring to people are replaced by *lui, leur* (see the article on [personal pronouns](/en/blog/les-pronoms-personnels-y-et-en-dai-tu-nhan-xung-y-va-en/)). Getting the group wrong means getting the pronoun wrong: \**Je la téléphone* is incorrect because *téléphoner* takes *à*.
 
 ### Three-role verbs
 

@@ -76,7 +76,7 @@ Compared with Italian, the post-verbal piece in French has been grammaticalized 
 
 ### Rule 1: simple tenses, with any pronoun inside the frame
 
-In simple tenses, the two pieces wrap around the whole block of "object pronoun + conjugated verb." In a negative sentence, the pronouns *le, la, les, lui, y, en* stay attached to the verb: *On ne les voit guère*, *Il n'y en a plus* (Boulares & Frérot, n.d., pp. 30–31). Pronoun placement is covered in detail in the article on personal pronouns, y and en.
+In simple tenses, the two pieces wrap around the whole block of "object pronoun + conjugated verb." In a negative sentence, the pronouns *le, la, les, lui, y, en* stay attached to the verb: *On ne les voit guère*, *Il n'y en a plus* (Boulares & Frérot, n.d., pp. 30–31). Pronoun placement is covered in detail in the article on [personal pronouns, y and en](/en/blog/les-pronoms-personnels-y-et-en-dai-tu-nhan-xung-y-va-en/).
 
 ### Rule 2: compound tenses and *futur proche*, frame around the auxiliary
 
