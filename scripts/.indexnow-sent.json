@@ -85,16 +85,21 @@
    "at": "2026-12-12T00:35:19Z",
    "status": 200,
    "urls": 20
+  },
+  {
+   "at": "2026-12-12T10:30:58Z",
+   "status": 200,
+   "urls": 16
   }
  ],
  "sent": {
   "https://thuha.ceovanta.com/": {
-   "at": "2026-12-12T00:35:19Z",
-   "hash": "bf41632275121175"
+   "at": "2026-12-12T10:30:58Z",
+   "hash": "dcb5a0c771874fb5"
   },
   "https://thuha.ceovanta.com/blog/": {
-   "at": "2026-12-12T00:35:19Z",
-   "hash": "e6e5b191febd9c3b"
+   "at": "2026-12-12T10:30:58Z",
+   "hash": "08a71488f025d623"
   },
   "https://thuha.ceovanta.com/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-08T07:11:02Z",
@@ -281,8 +286,8 @@
    "hash": "ff1348808ad25f69"
   },
   "https://thuha.ceovanta.com/blog/la-negation-phu-dinh/": {
-   "at": "2026-12-11T15:33:45Z",
-   "hash": "ce18684bfe3c4f8a"
+   "at": "2026-12-12T10:30:58Z",
+   "hash": "9b1cff021f8a3272"
   },
   "https://thuha.ceovanta.com/blog/lam-quen-voi-r/": {
    "at": "2026-12-08T07:11:02Z",
@@ -301,16 +306,20 @@
    "hash": "f4b9033a7eab377a"
   },
   "https://thuha.ceovanta.com/blog/les-determinants-tu-han-dinh/": {
-   "at": "2026-12-12T00:35:19Z",
-   "hash": "f273038d202518a1"
+   "at": "2026-12-12T10:30:58Z",
+   "hash": "2df896d061ad2aae"
   },
   "https://thuha.ceovanta.com/blog/les-noms-danh-tu/": {
    "at": "2026-12-11T10:29:02Z",
    "hash": "d62169737c1d816b"
   },
   "https://thuha.ceovanta.com/blog/les-prepositions-gioi-tu/": {
-   "at": "2026-12-12T00:35:19Z",
-   "hash": "43b116cd4fd2b6c5"
+   "at": "2026-12-12T10:30:58Z",
+   "hash": "b12abdcda7874643"
+  },
+  "https://thuha.ceovanta.com/blog/les-pronoms-personnels-y-et-en-dai-tu-nhan-xung-y-va-en/": {
+   "at": "2026-12-12T10:30:58Z",
+   "hash": "3d8539ef4bf46c3f"
   },
   "https://thuha.ceovanta.com/blog/les-verbes-introduction-et-verbes-reguliers-au-present-dong-tu-gioi-thieu-va-chi/": {
    "at": "2026-12-11T00:29:23Z",
@@ -513,16 +522,16 @@
    "hash": "10dbafa36573f40e"
   },
   "https://thuha.ceovanta.com/blog/verbes-pronominaux-modaux-impersonnels-et-infinitif-dong-tu-phan-than-khuyet-thi/": {
-   "at": "2026-12-12T00:35:19Z",
-   "hash": "2546dd633012b1d1"
+   "at": "2026-12-12T10:30:58Z",
+   "hash": "2d804711ce9d05f9"
   },
   "https://thuha.ceovanta.com/blog/window-functions/": {
    "at": "2026-12-08T07:11:02Z",
    "hash": "fdef0d90a0c2d142"
   },
   "https://thuha.ceovanta.com/en/blog/": {
-   "at": "2026-12-12T00:35:19Z",
-   "hash": "7202b2b5a95328ab"
+   "at": "2026-12-12T10:30:58Z",
+   "hash": "c1a3fdc9ea19c897"
   },
   "https://thuha.ceovanta.com/en/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-08T07:11:02Z",
@@ -709,8 +718,8 @@
    "hash": "11523d5c5f4dd4e5"
   },
   "https://thuha.ceovanta.com/en/blog/la-negation-phu-dinh/": {
-   "at": "2026-12-11T15:33:45Z",
-   "hash": "d8e4d5b5b9c99762"
+   "at": "2026-12-12T10:30:58Z",
+   "hash": "6084497137f9bb6c"
   },
   "https://thuha.ceovanta.com/en/blog/lam-quen-voi-r/": {
    "at": "2026-12-08T07:11:02Z",
@@ -729,16 +738,20 @@
    "hash": "1800e036fe10f955"
   },
   "https://thuha.ceovanta.com/en/blog/les-determinants-tu-han-dinh/": {
-   "at": "2026-12-12T00:35:19Z",
-   "hash": "acdd19f897167059"
+   "at": "2026-12-12T10:30:58Z",
+   "hash": "a1fe3ae09e9ae761"
   },
   "https://thuha.ceovanta.com/en/blog/les-noms-danh-tu/": {
    "at": "2026-12-11T10:29:02Z",
    "hash": "0bc3d9568ce3fd66"
   },
   "https://thuha.ceovanta.com/en/blog/les-prepositions-gioi-tu/": {
-   "at": "2026-12-12T00:35:19Z",
-   "hash": "00ec32704cb84425"
+   "at": "2026-12-12T10:30:58Z",
+   "hash": "6cf419a54e5e8aaa"
+  },
+  "https://thuha.ceovanta.com/en/blog/les-pronoms-personnels-y-et-en-dai-tu-nhan-xung-y-va-en/": {
+   "at": "2026-12-12T10:30:58Z",
+   "hash": "4058e3ae912c1978"
   },
   "https://thuha.ceovanta.com/en/blog/les-verbes-introduction-et-verbes-reguliers-au-present-dong-tu-gioi-thieu-va-chi/": {
    "at": "2026-12-11T00:29:23Z",
@@ -941,8 +954,8 @@
    "hash": "960057eb5e3b0faa"
   },
   "https://thuha.ceovanta.com/en/blog/verbes-pronominaux-modaux-impersonnels-et-infinitif-dong-tu-phan-than-khuyet-thi/": {
-   "at": "2026-12-12T00:35:19Z",
-   "hash": "6a6e964a439e2b32"
+   "at": "2026-12-12T10:30:58Z",
+   "hash": "730d10b61edf63f6"
   },
   "https://thuha.ceovanta.com/en/blog/window-functions/": {
    "at": "2026-12-08T07:11:02Z",
@@ -1037,8 +1050,8 @@
    "hash": "7b6797785fdc90c6"
   },
   "https://thuha.ceovanta.com/topics/": {
-   "at": "2026-12-12T00:35:19Z",
-   "hash": "30c7833c1857dfbc"
+   "at": "2026-12-12T10:30:58Z",
+   "hash": "f121715bdb9e0d3e"
   },
   "https://thuha.ceovanta.com/topics/ai-development/": {
    "at": "2026-12-08T07:11:02Z",
@@ -1081,16 +1094,16 @@
    "hash": "31c844666ed4bfdf"
   },
   "https://thuha.ceovanta.com/topics/french/": {
-   "at": "2026-12-12T00:35:19Z",
-   "hash": "d6a6f3446695927c"
+   "at": "2026-12-12T10:30:58Z",
+   "hash": "b556c0a96fb3dc0b"
   },
   "https://thuha.ceovanta.com/topics/giao-trinh-bioinformatics/": {
    "at": "2026-12-08T07:11:02Z",
    "hash": "07efa759571acb20"
   },
   "https://thuha.ceovanta.com/topics/grammar/": {
-   "at": "2026-12-12T00:35:19Z",
-   "hash": "7bd48400213da99f"
+   "at": "2026-12-12T10:30:58Z",
+   "hash": "6e5518e03f1f7b26"
   },
   "https://thuha.ceovanta.com/topics/introduction-to-data-analysis/": {
    "at": "2026-12-08T07:11:02Z",
