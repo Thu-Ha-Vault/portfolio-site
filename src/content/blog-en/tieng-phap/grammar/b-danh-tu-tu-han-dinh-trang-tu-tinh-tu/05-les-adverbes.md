@@ -59,7 +59,7 @@ OQLF sorts adverbs by meaning into groups such as time, place, quantity, affirma
 | Sequence | *d'abord, puis, ensuite, enfin* | start of the sentence |
 | Sentence comment | *heureusement, malheureusement* | start of the sentence, with a comma |
 
-*Peut-être* ("maybe") is about how certain something is, so it belongs with affirmation and doubt, not with quantity. *Donc* and *alors* link a result to what came before (*Il pleut, donc je reste*), which makes them closer to logical connectors than to sequence adverbs; see the article on French conjunctions. The sequence group is close to what OQLF calls text organizers (organisateurs textuels), such as *premièrement* (OQLF, n.d.-d). You will need them a lot when writing paragraphs; see useful phrases for writing.
+*Peut-être* ("maybe") is about how certain something is, so it belongs with affirmation and doubt, not with quantity. *Donc* and *alors* link a result to what came before (*Il pleut, donc je reste*), which makes them closer to logical connectors than to sequence adverbs; see the article on [French conjunctions](/en/blog/les-conjonctions-lien-tu/). The sequence group is close to what OQLF calls text organizers (organisateurs textuels), such as *premièrement* (OQLF, n.d.-d). You will need them a lot when writing paragraphs; see useful phrases for writing.
 
 "Never changes form" has one familiar exception: *tout* used as an adverb (meaning "very, completely") becomes *toute, toutes* before a feminine adjective that starts with a consonant or an aspirated h: *Elle est toute petite* (OQLF, n.d.-g). That case is covered in the article on [determiners and tout](/en/blog/les-determinants-tu-han-dinh/).
 

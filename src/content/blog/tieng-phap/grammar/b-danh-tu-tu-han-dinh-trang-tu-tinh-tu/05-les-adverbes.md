@@ -58,7 +58,7 @@ OQLF xếp nghĩa của trạng từ thành các nhóm như thời gian, nơi ch
 | Trình tự | *d'abord, puis, ensuite, enfin* | đầu câu |
 | Bình luận cả câu | *heureusement, malheureusement* | đầu câu, có dấu phẩy |
 
-*Peut-être* ("có lẽ") nói về mức độ chắc chắn nên thuộc nhóm khẳng định và nghi ngờ, không thuộc nhóm số lượng. *Donc* và *alors* nối một kết quả với điều nói trước đó (*Il pleut, donc je reste*), nên gần với từ nối logic hơn là trạng từ trình tự; xem thêm bài liên từ tiếng Pháp. Nhóm trình tự gần với cái OQLF gọi là từ tổ chức văn bản (organisateurs textuels), như *premièrement* (OQLF, n.d.-d). Khi viết đoạn văn bạn sẽ cần chúng nhiều; xem các mẫu câu cho bài viết.
+*Peut-être* ("có lẽ") nói về mức độ chắc chắn nên thuộc nhóm khẳng định và nghi ngờ, không thuộc nhóm số lượng. *Donc* và *alors* nối một kết quả với điều nói trước đó (*Il pleut, donc je reste*), nên gần với từ nối logic hơn là trạng từ trình tự; xem thêm bài [liên từ tiếng Pháp](/blog/les-conjonctions-lien-tu/). Nhóm trình tự gần với cái OQLF gọi là từ tổ chức văn bản (organisateurs textuels), như *premièrement* (OQLF, n.d.-d). Khi viết đoạn văn bạn sẽ cần chúng nhiều; xem các mẫu câu cho bài viết.
 
 "Không biến đổi" có một ngoại lệ quen thuộc: *tout* dùng như trạng từ (nghĩa "rất, hoàn toàn") đổi thành *toute, toutes* trước tính từ giống cái bắt đầu bằng phụ âm hoặc h câm không nối: *Elle est toute petite* (OQLF, n.d.-g). Phần này đã có trong bài [từ hạn định và tout](/blog/les-determinants-tu-han-dinh/).
 

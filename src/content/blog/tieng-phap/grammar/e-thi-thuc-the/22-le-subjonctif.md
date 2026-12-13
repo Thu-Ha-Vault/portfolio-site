@@ -161,7 +161,7 @@ Bảng 4. Mười cặp indicatif / subjonctif. Ví dụ ở dòng 6, 7, 8, 10 d
 
 ## 7. Liên từ: phần tóm tắt
 
-Liên từ có bài riêng; ở đây chỉ bàn phần thuộc về subjonctif. OQLF liệt kê các liên từ luôn đi với subjonctif, trong đó có *à condition que, afin que, à moins que, avant que, de peur que, en attendant que, jusqu'à ce que, pour que, pourvu que, sans que*; *bien que* thường đi với subjonctif, còn với *quoique* và *le fait que* thì subjonctif "fréquent mais non obligatoire" (OQLF, 2025b). Bốn điểm dễ bỏ sót:
+Liên từ có [bài riêng](/blog/les-conjonctions-lien-tu/); ở đây chỉ bàn phần thuộc về subjonctif. OQLF liệt kê các liên từ luôn đi với subjonctif, trong đó có *à condition que, afin que, à moins que, avant que, de peur que, en attendant que, jusqu'à ce que, pour que, pourvu que, sans que*; *bien que* thường đi với subjonctif, còn với *quoique* và *le fait que* thì subjonctif "fréquent mais non obligatoire" (OQLF, 2025b). Bốn điểm dễ bỏ sót:
 
 - ***Sans que*** mang nghĩa phủ định; Boularès và Frérot (1997, tr. 152) xếp nó vào phần nhượng bộ: *Elles sont venues sans que je les aie invitées*.
 - ***Ne* explétif** có thể đứng sau *de crainte que, de peur que*, và cả sau *avant que, à moins que* (Boularès & Frérot, 1997, tr. 58–60): *à moins que tu (ne) viennes me chercher*. *Ne* này không phủ định động từ.

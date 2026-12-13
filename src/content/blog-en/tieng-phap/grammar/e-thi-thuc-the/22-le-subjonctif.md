@@ -162,7 +162,7 @@ In pair 6, a command in reported speech is usually turned into *dire de* + infin
 
 ## 7. Conjunctions: a summary
 
-Conjunctions have their own article; here we cover only the part that concerns the subjunctive. The OQLF lists conjunctions that always take the subjunctive, including *à condition que, afin que, à moins que, avant que, de peur que, en attendant que, jusqu'à ce que, pour que, pourvu que, sans que*; *bien que* usually takes the subjunctive, while with *quoique* and *le fait que* the subjunctive is "fréquent mais non obligatoire" (OQLF, 2025b). Four points are easy to miss:
+Conjunctions have [their own article](/en/blog/les-conjonctions-lien-tu/); here we cover only the part that concerns the subjunctive. The OQLF lists conjunctions that always take the subjunctive, including *à condition que, afin que, à moins que, avant que, de peur que, en attendant que, jusqu'à ce que, pour que, pourvu que, sans que*; *bien que* usually takes the subjunctive, while with *quoique* and *le fait que* the subjunctive is "fréquent mais non obligatoire" (OQLF, 2025b). Four points are easy to miss:
 
 - ***Sans que*** has a negative meaning; Boularès and Frérot (1997, p. 152) place it in the section on concession: *Elles sont venues sans que je les aie invitées*.
 - **Expletive *ne*** can appear after *de crainte que, de peur que*, and also after *avant que, à moins que* (Boularès & Frérot, 1997, pp. 58–60): *à moins que tu (ne) viennes me chercher*. This *ne* does not negate the verb.
