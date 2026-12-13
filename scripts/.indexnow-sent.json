@@ -95,16 +95,21 @@
    "at": "2026-12-13T00:29:12Z",
    "status": 200,
    "urls": 16
+  },
+  {
+   "at": "2026-12-13T14:54:24Z",
+   "status": 200,
+   "urls": 16
   }
  ],
  "sent": {
   "https://thuha.ceovanta.com/": {
-   "at": "2026-12-13T00:29:12Z",
-   "hash": "070a5de0fac5dc65"
+   "at": "2026-12-13T14:54:24Z",
+   "hash": "caef010b6ebbb258"
   },
   "https://thuha.ceovanta.com/blog/": {
-   "at": "2026-12-13T00:29:12Z",
-   "hash": "8f459c7cdf228114"
+   "at": "2026-12-13T14:54:24Z",
+   "hash": "0d5501d65ae4f692"
   },
   "https://thuha.ceovanta.com/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-08T07:11:02Z",
@@ -115,8 +120,8 @@
    "hash": "24bcda2d30fc3f40"
   },
   "https://thuha.ceovanta.com/blog/alphabet-accents-et-prononciation-bang-chu-cai-dau-va-phat-am/": {
-   "at": "2026-12-12T00:35:19Z",
-   "hash": "7e65271577bd6123"
+   "at": "2026-12-13T14:54:24Z",
+   "hash": "81fd1924621b66e1"
   },
   "https://thuha.ceovanta.com/blog/analyze-data-to-answer-questions/": {
    "at": "2026-12-08T07:11:02Z",
@@ -299,16 +304,20 @@
    "hash": "290ebacdb78b6f1d"
   },
   "https://thuha.ceovanta.com/blog/le-subjonctif-thuc-gia-dinh/": {
-   "at": "2026-12-13T00:29:12Z",
-   "hash": "2853c036c72b91f6"
+   "at": "2026-12-13T14:54:24Z",
+   "hash": "8f64b341ecc2b1d1"
   },
   "https://thuha.ceovanta.com/blog/les-adjectifs-tinh-tu/": {
    "at": "2026-12-10T10:34:42Z",
    "hash": "dfe1e3235e00182f"
   },
   "https://thuha.ceovanta.com/blog/les-adverbes-trang-tu/": {
-   "at": "2026-12-11T10:29:02Z",
-   "hash": "f4b9033a7eab377a"
+   "at": "2026-12-13T14:54:24Z",
+   "hash": "db65d44be11914ed"
+  },
+  "https://thuha.ceovanta.com/blog/les-conjonctions-lien-tu/": {
+   "at": "2026-12-13T14:54:24Z",
+   "hash": "6a2ecad844b0d462"
   },
   "https://thuha.ceovanta.com/blog/les-determinants-tu-han-dinh/": {
    "at": "2026-12-13T00:29:12Z",
@@ -411,8 +420,8 @@
    "hash": "2ec06569df54673a"
   },
   "https://thuha.ceovanta.com/blog/pronoms-indefinis-demonstratifs-possessifs-et-relatifs-dai-tu-bat-dinh-chi-dinh/": {
-   "at": "2026-12-13T00:29:12Z",
-   "hash": "43f4648f5ec71cba"
+   "at": "2026-12-13T14:54:24Z",
+   "hash": "767a8bf587177e90"
   },
   "https://thuha.ceovanta.com/blog/proteomics-va-cau-truc-protein/": {
    "at": "2026-12-08T07:11:02Z",
@@ -539,8 +548,8 @@
    "hash": "fdef0d90a0c2d142"
   },
   "https://thuha.ceovanta.com/en/blog/": {
-   "at": "2026-12-13T00:29:12Z",
-   "hash": "bc44941225413c00"
+   "at": "2026-12-13T14:54:24Z",
+   "hash": "c3e0fc361d8d46d4"
   },
   "https://thuha.ceovanta.com/en/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-08T07:11:02Z",
@@ -551,8 +560,8 @@
    "hash": "7ed7cfb50719f145"
   },
   "https://thuha.ceovanta.com/en/blog/alphabet-accents-et-prononciation-bang-chu-cai-dau-va-phat-am/": {
-   "at": "2026-12-12T00:35:19Z",
-   "hash": "4d5d41fd6432fb8b"
+   "at": "2026-12-13T14:54:24Z",
+   "hash": "78cba9e393707453"
   },
   "https://thuha.ceovanta.com/en/blog/analyze-data-to-answer-questions/": {
    "at": "2026-12-08T07:11:02Z",
@@ -735,16 +744,20 @@
    "hash": "e5497200b9d5cc71"
   },
   "https://thuha.ceovanta.com/en/blog/le-subjonctif-thuc-gia-dinh/": {
-   "at": "2026-12-13T00:29:12Z",
-   "hash": "7a98dc5484cfef28"
+   "at": "2026-12-13T14:54:24Z",
+   "hash": "c6d48b040c6b6514"
   },
   "https://thuha.ceovanta.com/en/blog/les-adjectifs-tinh-tu/": {
    "at": "2026-12-10T10:34:42Z",
    "hash": "7e980df5bfcdeea2"
   },
   "https://thuha.ceovanta.com/en/blog/les-adverbes-trang-tu/": {
-   "at": "2026-12-11T10:29:02Z",
-   "hash": "1800e036fe10f955"
+   "at": "2026-12-13T14:54:24Z",
+   "hash": "246264f9cf962300"
+  },
+  "https://thuha.ceovanta.com/en/blog/les-conjonctions-lien-tu/": {
+   "at": "2026-12-13T14:54:24Z",
+   "hash": "4afd04cfe4d2b869"
   },
   "https://thuha.ceovanta.com/en/blog/les-determinants-tu-han-dinh/": {
    "at": "2026-12-13T00:29:12Z",
@@ -847,8 +860,8 @@
    "hash": "309836b60bbf2634"
   },
   "https://thuha.ceovanta.com/en/blog/pronoms-indefinis-demonstratifs-possessifs-et-relatifs-dai-tu-bat-dinh-chi-dinh/": {
-   "at": "2026-12-13T00:29:12Z",
-   "hash": "285eecdc825a1517"
+   "at": "2026-12-13T14:54:24Z",
+   "hash": "ba6290c6d7fa80b4"
   },
   "https://thuha.ceovanta.com/en/blog/proteomics-va-cau-truc-protein/": {
    "at": "2026-12-08T07:11:02Z",
@@ -1063,8 +1076,8 @@
    "hash": "7b6797785fdc90c6"
   },
   "https://thuha.ceovanta.com/topics/": {
-   "at": "2026-12-13T00:29:12Z",
-   "hash": "d77e87c27ed1f5a1"
+   "at": "2026-12-13T14:54:24Z",
+   "hash": "938d86a1bf8c7ae9"
   },
   "https://thuha.ceovanta.com/topics/ai-development/": {
    "at": "2026-12-08T07:11:02Z",
@@ -1107,16 +1120,16 @@
    "hash": "31c844666ed4bfdf"
   },
   "https://thuha.ceovanta.com/topics/french/": {
-   "at": "2026-12-13T00:29:12Z",
-   "hash": "abf2278d73d74c93"
+   "at": "2026-12-13T14:54:24Z",
+   "hash": "8bdb4d9795852a62"
   },
   "https://thuha.ceovanta.com/topics/giao-trinh-bioinformatics/": {
    "at": "2026-12-08T07:11:02Z",
    "hash": "07efa759571acb20"
   },
   "https://thuha.ceovanta.com/topics/grammar/": {
-   "at": "2026-12-13T00:29:12Z",
-   "hash": "748981b9c79967d9"
+   "at": "2026-12-13T14:54:24Z",
+   "hash": "610a3b7602428e4a"
   },
   "https://thuha.ceovanta.com/topics/introduction-to-data-analysis/": {
    "at": "2026-12-08T07:11:02Z",
