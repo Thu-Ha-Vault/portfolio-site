@@ -210,7 +210,7 @@ Exclamatory *quel* expresses strong feeling and always goes with a noun, which m
 
 ### *Lequel*: which one of them
 
-*Lequel, laquelle, lesquels, lesquelles* are pronouns. They stand in for a noun when you choose from a known group: *J'ai deux livres. Lequel veux-tu ?* They agree in gender and number with the noun they replace and contract with *à* and *de*: *auquel, auxquels, auxquelles, duquel, desquels, desquelles*. The feminine singular is the exception and doesn't contract: *à laquelle, de laquelle*. Example: *Il y a trois réunions. À laquelle vas-tu ?* See also [the prepositions à, de and their contractions](/en/blog/les-prepositions-gioi-tu/) and lequel as a relative pronoun.
+*Lequel, laquelle, lesquels, lesquelles* are pronouns. They stand in for a noun when you choose from a known group: *J'ai deux livres. Lequel veux-tu ?* They agree in gender and number with the noun they replace and contract with *à* and *de*: *auquel, auxquels, auxquelles, duquel, desquels, desquelles*. The feminine singular is the exception and doesn't contract: *à laquelle, de laquelle*. Example: *Il y a trois réunions. À laquelle vas-tu ?* See also [the prepositions à, de and their contractions](/en/blog/les-prepositions-gioi-tu/) and [lequel as a relative pronoun](/en/blog/pronoms-indefinis-demonstratifs-possessifs-et-relatifs-dai-tu-bat-dinh-chi-dinh/).
 
 ## 6. How do non-native speakers ask, and in what order should you learn?
 

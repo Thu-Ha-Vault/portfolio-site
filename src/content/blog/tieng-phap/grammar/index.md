@@ -40,7 +40,7 @@ isIndex: true
 - [11 - L'interrogation](/blog/l-interrogation-cau-hoi/)
 - [12 - Les prépositions](/blog/les-prepositions-gioi-tu/)
 - [13 - Les pronoms personnels, y et en](/blog/les-pronoms-personnels-y-et-en-dai-tu-nhan-xung-y-va-en/)
-- 14 - Pronoms indéfinis, démonstratifs, possessifs et relatifs
+- [14 - Pronoms indéfinis, démonstratifs, possessifs et relatifs](/blog/pronoms-indefinis-demonstratifs-possessifs-et-relatifs-dai-tu-bat-dinh-chi-dinh/)
 - 15 - Les conjonctions
 
 ### E - Thì, thức, thể

@@ -207,7 +207,7 @@ Mẹo nhớ dạng dài: chữ đầu (*qui / qu'*) cho biết hỏi người ha
 
 ### *Lequel*: cái nào trong số đó
 
-*Lequel, laquelle, lesquels, lesquelles* là đại từ, đứng thay cho danh từ, dùng khi chọn trong một nhóm đã biết: *J'ai deux livres. Lequel veux-tu ?* Nó hợp giống và số với danh từ được thay thế và rút gọn với *à* và *de*: *auquel, auxquels, auxquelles, duquel, desquels, desquelles*. Riêng giống cái số ít không rút gọn: *à laquelle, de laquelle*. Ví dụ: *Il y a trois réunions. À laquelle vas-tu ?* Xem thêm [giới từ à, de và dạng rút gọn](/blog/les-prepositions-gioi-tu/) và lequel làm đại từ quan hệ.
+*Lequel, laquelle, lesquels, lesquelles* là đại từ, đứng thay cho danh từ, dùng khi chọn trong một nhóm đã biết: *J'ai deux livres. Lequel veux-tu ?* Nó hợp giống và số với danh từ được thay thế và rút gọn với *à* và *de*: *auquel, auxquels, auxquelles, duquel, desquels, desquelles*. Riêng giống cái số ít không rút gọn: *à laquelle, de laquelle*. Ví dụ: *Il y a trois réunions. À laquelle vas-tu ?* Xem thêm [giới từ à, de và dạng rút gọn](/blog/les-prepositions-gioi-tu/) và [lequel làm đại từ quan hệ](/blog/pronoms-indefinis-demonstratifs-possessifs-et-relatifs-dai-tu-bat-dinh-chi-dinh/).
 
 ## 6. Người học nước ngoài hỏi thế nào, và nên học theo thứ tự nào?
 

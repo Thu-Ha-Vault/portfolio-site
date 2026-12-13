@@ -323,7 +323,7 @@ Replace the italicized words with a pronoun or fill in the blank:
 
 The first two decisions (who is talking to whom, which form) are close to how Vietnamese speakers already think about forms of address. The third is where the practice goes: a five-slot template in front of the verb that flips only in the affirmative imperative. One concrete drill: copy the six correct sentences from the middle column of Table E onto cards, read them aloud each day, then turn each one into a negative, a compound tense and an imperative, until *je ne le lui ai pas* comes out like a single word.
 
-This article has two limits. There is no data yet on Vietnamese learners of French pronouns, so every statement about Vietnamese speakers is a hypothesis. The descriptions of spoken French (*on* replacing *nous*, participle agreement) rest on specific corpora (Audibert-Gibier, 1992; Coveney, 2000) and may vary by region and setting. Next in the series: indefinite, demonstrative, possessive and relative pronouns.
+This article has two limits. There is no data yet on Vietnamese learners of French pronouns, so every statement about Vietnamese speakers is a hypothesis. The descriptions of spoken French (*on* replacing *nous*, participle agreement) rest on specific corpora (Audibert-Gibier, 1992; Coveney, 2000) and may vary by region and setting. Next in the series: [indefinite, demonstrative, possessive and relative pronouns](/en/blog/pronoms-indefinis-demonstratifs-possessifs-et-relatifs-dai-tu-bat-dinh-chi-dinh/).
 
 ## References
 

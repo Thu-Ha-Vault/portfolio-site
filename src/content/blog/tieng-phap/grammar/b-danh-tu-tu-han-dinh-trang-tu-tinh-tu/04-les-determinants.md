@@ -200,7 +200,7 @@ Dễ sai nhất là *tout* trạng từ. Nó không đổi dạng, trừ khi đ�
 - *Certains, certaines* (một số): *certains étudiants*.
 - *Aucun, aucune* (không… nào) cần *ne* trước động từ và không thêm *pas*: *Nous n'avons reçu aucune confirmation* (OQLF, n.d.-a). Nó thường ở số ít.
 
-Các dạng đại từ tương ứng (*chacun, quelques-uns, certains*) nằm ở bài về đại từ không xác định, chỉ định, sở hữu.
+Các dạng đại từ tương ứng (*chacun, quelques-uns, certains*) nằm ở [bài về đại từ không xác định, chỉ định, sở hữu](/blog/pronoms-indefinis-demonstratifs-possessifs-et-relatifs-dai-tu-bat-dinh-chi-dinh/).
 
 ## 7. Vì sao người Việt hay chọn sai mạo từ?
 

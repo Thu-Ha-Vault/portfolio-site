@@ -203,7 +203,7 @@ The adverb *tout* is the easiest to get wrong. It doesn't change form, except be
 - *Certains, certaines* (some, certain): *certains étudiants*.
 - *Aucun, aucune* (no, not any) needs *ne* before the verb and takes no *pas*: *Nous n'avons reçu aucune confirmation* (OQLF, n.d.-a). It is usually singular.
 
-The matching pronouns (*chacun, quelques-uns, certains*) are covered in the article on indefinite, demonstrative and possessive pronouns.
+The matching pronouns (*chacun, quelques-uns, certains*) are covered in [the article on indefinite, demonstrative and possessive pronouns](/en/blog/pronoms-indefinis-demonstratifs-possessifs-et-relatifs-dai-tu-bat-dinh-chi-dinh/).
 
 ## 7. Why do Vietnamese speakers pick the wrong article?
 

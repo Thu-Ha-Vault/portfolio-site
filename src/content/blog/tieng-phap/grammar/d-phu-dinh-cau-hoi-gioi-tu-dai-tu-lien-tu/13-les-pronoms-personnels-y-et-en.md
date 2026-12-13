@@ -322,7 +322,7 @@ Thay phần in nghiêng bằng đại từ hoặc điền chỗ trống:
 
 Hai quyết định đầu (ai nói với ai, dạng nào) gần với cách người Việt vẫn nghĩ về xưng hô. Quyết định thứ ba mới là chỗ phải luyện: khuôn năm ô trước động từ, chỉ đảo chiều ở mệnh lệnh khẳng định. Một cách luyện cụ thể: chép sáu câu đúng ở cột giữa Bảng E lên thẻ, mỗi ngày đọc to rồi tự đổi sang phủ định, thì ghép và mệnh lệnh, đến khi *je ne le lui ai pas* bật ra như một từ.
 
-Bài có hai giới hạn. Chưa có dữ liệu về người Việt học đại từ tiếng Pháp, nên các nhận định về người Việt là giả thuyết. Mô tả văn nói (*on* thay *nous*, hợp giống phân từ) dựa trên những ngữ liệu cụ thể (Audibert-Gibier, 1992; Coveney, 2000) và có thể khác theo vùng, hoàn cảnh nói. Bài tiếp theo: đại từ bất định, chỉ định, sở hữu và quan hệ.
+Bài có hai giới hạn. Chưa có dữ liệu về người Việt học đại từ tiếng Pháp, nên các nhận định về người Việt là giả thuyết. Mô tả văn nói (*on* thay *nous*, hợp giống phân từ) dựa trên những ngữ liệu cụ thể (Audibert-Gibier, 1992; Coveney, 2000) và có thể khác theo vùng, hoàn cảnh nói. Bài tiếp theo: [đại từ bất định, chỉ định, sở hữu và quan hệ](/blog/pronoms-indefinis-demonstratifs-possessifs-et-relatifs-dai-tu-bat-dinh-chi-dinh/).
 
 ## Tài liệu tham khảo
 
