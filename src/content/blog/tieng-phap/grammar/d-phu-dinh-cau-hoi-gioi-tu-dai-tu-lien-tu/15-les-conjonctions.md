@@ -134,7 +134,7 @@ Nếu hành động trong mệnh đề phụ xong trước hành động ở fut
 
 ## 5. Liên từ kéo theo subjonctif và cách tránh
 
-Subjonctif là một thức (*mode*), không phải một thì (xem thì, thể, thức). Nguyên tắc chung với liên từ: dùng indicatif khi hành động được xem là thật (thời gian, nguyên nhân, kết quả, giả thiết với *si*), và subjonctif khi hành động chỉ được nêu như điều có thể (trước, chờ đợi, điều kiện, hạn chế, mục đích) (Boularès & Frérot, 1997, tr. 64–65).
+Subjonctif là một thức (*mode*), không phải một thì (xem [thì, thể, thức](/blog/temps-aspect-mode-et-voix-thi-the-thuc-va-dang/)). Nguyên tắc chung với liên từ: dùng indicatif khi hành động được xem là thật (thời gian, nguyên nhân, kết quả, giả thiết với *si*), và subjonctif khi hành động chỉ được nêu như điều có thể (trước, chờ đợi, điều kiện, hạn chế, mục đích) (Boularès & Frérot, 1997, tr. 64–65).
 
 Các nhóm liên từ đi với subjonctif (Boularès & Frérot, 1997, tr. 58–60; xem [subjonctif](/blog/le-subjonctif-thuc-gia-dinh/)):
 
@@ -244,7 +244,7 @@ Wetzel et al. (2020) khảo sát 151 người học tiếng Pháp nói tiếng �
 
 Khi gặp một liên từ hay từ nối mới, hãy hỏi ba câu: nó nối được gì (từ, cụm từ hay chỉ mệnh đề), nó kéo theo thức và thì nào (indicatif, subjonctif, futur sau *quand*), và nó thuộc văn nói hay văn viết.
 
-Việc làm được ngay: lập danh sách từ nối của riêng bạn. Mỗi khi gặp một từ nối dùng chưa đúng, ghi câu gốc, câu sửa và lý do (nghĩa, cấu trúc, register hay dấu câu). Sau vài tuần, danh sách này cho thấy bạn hay vấp ở loại lỗi nào. Bước tiếp theo là hệ thống thì và thức, nơi có gốc của các quy tắc chọn thức và thì sau liên từ phụ thuộc: xem thì, thể, thức.
+Việc làm được ngay: lập danh sách từ nối của riêng bạn. Mỗi khi gặp một từ nối dùng chưa đúng, ghi câu gốc, câu sửa và lý do (nghĩa, cấu trúc, register hay dấu câu). Sau vài tuần, danh sách này cho thấy bạn hay vấp ở loại lỗi nào. Bước tiếp theo là hệ thống thì và thức, nơi có gốc của các quy tắc chọn thức và thì sau liên từ phụ thuộc: xem [thì, thể, thức](/blog/temps-aspect-mode-et-voix-thi-the-thuc-va-dang/).
 
 ## Tài liệu tham khảo
 

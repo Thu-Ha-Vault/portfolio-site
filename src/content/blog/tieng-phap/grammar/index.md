@@ -44,7 +44,7 @@ isIndex: true
 - [15 - Les conjonctions](/blog/les-conjonctions-lien-tu/)
 
 ### E - Thì, thức, thể
-- 16 - Temps, aspect, mode et voix
+- [16 - Temps, aspect, mode et voix](/blog/temps-aspect-mode-et-voix-thi-the-thuc-va-dang/)
 - 17 - Présent, passé récent et passé composé
 - 18 - L'imparfait et le plus-que-parfait
 - 19 - Le passé simple et le passé antérieur

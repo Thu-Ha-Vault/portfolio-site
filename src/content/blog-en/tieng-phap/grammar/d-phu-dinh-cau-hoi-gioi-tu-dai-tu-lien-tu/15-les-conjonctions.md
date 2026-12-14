@@ -137,7 +137,7 @@ If the action in the subordinate clause finishes before the action in the future
 
 ## 5. Conjunctions that trigger the subjunctive, and how to avoid them
 
-The subjunctive is a mood (*mode*), not a tense (see tense, aspect, mood). The general rule with conjunctions: use the indicative when the action is treated as real (time, cause, result, a hypothesis with *si*), and the subjunctive when the action is presented only as possible (before, waiting, condition, restriction, purpose) (Boularès & Frérot, 1997, pp. 64–65).
+The subjunctive is a mood (*mode*), not a tense (see [tense, aspect, mood](/en/blog/temps-aspect-mode-et-voix-thi-the-thuc-va-dang/)). The general rule with conjunctions: use the indicative when the action is treated as real (time, cause, result, a hypothesis with *si*), and the subjunctive when the action is presented only as possible (before, waiting, condition, restriction, purpose) (Boularès & Frérot, 1997, pp. 64–65).
 
 Groups of conjunctions that take the subjunctive (Boularès & Frérot, 1997, pp. 58–60; see [the subjunctive](/en/blog/le-subjonctif-thuc-gia-dinh/)):
 
@@ -247,7 +247,7 @@ Fill in a suitable conjunction or connector, or conjugate the verb in parenthese
 
 When you meet a new conjunction or connector, ask three questions. What can it link: words, phrases, or only clauses? Which mood and tense does it bring with it (indicative, subjunctive, future after *quand*)? Does it belong to speech or to writing?
 
-Something you can start today: keep your own list of connectors. Each time you come across a connector used incorrectly, write down the original sentence, the corrected one and the reason (meaning, structure, register or punctuation). After a few weeks, the list shows which kind of error trips you up most. The next step is the system of tenses and moods, where the rules for choosing mood and tense after subordinating conjunctions come from: see tense, aspect, mood.
+Something you can start today: keep your own list of connectors. Each time you come across a connector used incorrectly, write down the original sentence, the corrected one and the reason (meaning, structure, register or punctuation). After a few weeks, the list shows which kind of error trips you up most. The next step is the system of tenses and moods, where the rules for choosing mood and tense after subordinating conjunctions come from: see [tense, aspect, mood](/en/blog/temps-aspect-mode-et-voix-thi-the-thuc-va-dang/).
 
 ## References
 
