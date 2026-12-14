@@ -172,7 +172,7 @@ Bốn liên từ vẫn giữ *que* + subjonctif dù hai mệnh đề cùng chủ
 
 ## 8. Subjonctif passé và quan hệ thời gian
 
-Subjonctif passé tạo giống passé composé: *avoir* hoặc *être* ở subjonctif présent cộng phân từ quá khứ (Boularès & Frérot, 1997, tr. 60; Blyth et al., n.d.), cùng quy tắc chọn trợ động từ và hợp giống số như ở bài về passé composé: *que j'aie fini, qu'elle soit partie*. Hai thì phân biệt theo quan hệ thời gian giữa hai việc:
+Subjonctif passé tạo giống passé composé: *avoir* hoặc *être* ở subjonctif présent cộng phân từ quá khứ (Boularès & Frérot, 1997, tr. 60; Blyth et al., n.d.), cùng quy tắc chọn trợ động từ và hợp giống số như ở [bài về passé composé](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/): *que j'aie fini, qu'elle soit partie*. Hai thì phân biệt theo quan hệ thời gian giữa hai việc:
 
 ```mermaid
 flowchart LR

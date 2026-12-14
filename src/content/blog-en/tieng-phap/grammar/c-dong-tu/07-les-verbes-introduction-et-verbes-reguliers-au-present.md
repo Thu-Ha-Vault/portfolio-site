@@ -62,7 +62,7 @@ For Vietnamese speakers, a 6-slot table is completely new. Vietnamese does not c
 
 **Present participle and verbal adjective.** The present participle (participe présent) ends in *-ant* and never changes: *des enfants obéissant à leurs parents*. When it works as a true adjective, it becomes a verbal adjective (adjectif verbal) and agrees in gender and number: *des soirées fatigantes*. The two are sometimes spelled differently: *fatiguant* is the participle, *fatigant* the adjective (Académie française, n.d.-a). See also the article on [French adjectives](/en/blog/les-adjectifs-tinh-tu/).
 
-**Auxiliary and modal verbs.** *Avoir* and *être* are auxiliaries (auxiliaires) that form compound tenses: *j'ai parlé, je suis parti* (see the passé composé). Modal verbs (modaux) show the speaker's attitude, here in increasing strength: *Tex peut quitter la France* (may), *Tex devrait quitter la France !* (should), *Tex doit quitter la France !* (must).
+**Auxiliary and modal verbs.** *Avoir* and *être* are auxiliaries (auxiliaires) that form compound tenses: *j'ai parlé, je suis parti* (see [the passé composé](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/)). Modal verbs (modaux) show the speaker's attitude, here in increasing strength: *Tex peut quitter la France* (may), *Tex devrait quitter la France !* (should), *Tex doit quitter la France !* (must).
 
 **Direct transitive, indirect transitive and intransitive verbs.** French grammar has three types, not two. A transitive verb (transitif) needs a direct or an indirect object (Office québécois de la langue française [OQLF], n.d.-e); an indirect object is usually linked by a preposition, most often *à* or *de* (OQLF, n.d.-c).
 

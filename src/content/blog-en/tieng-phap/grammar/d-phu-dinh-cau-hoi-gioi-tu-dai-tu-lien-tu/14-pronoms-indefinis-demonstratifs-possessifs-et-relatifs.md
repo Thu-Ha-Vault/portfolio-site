@@ -103,7 +103,7 @@ Because *qui* never changes form, learners often put the verb after it in the th
 
 ### The past participle agrees with *que*
 
-In compound tenses with *avoir*, the past participle agrees in gender and number with a direct object that comes before the verb. *que* is exactly that kind of preceding direct object, so the participle agrees with the antecedent of *que*: *les lettres que j'ai écrit**es*** (OQLF, n.d.-e). With *être*, the participle agrees with the subject as usual. This rule is reviewed in more detail in the section on the passé composé.
+In compound tenses with *avoir*, the past participle agrees in gender and number with a direct object that comes before the verb. *que* is exactly that kind of preceding direct object, so the participle agrees with the antecedent of *que*: *les lettres que j'ai écrit**es*** (OQLF, n.d.-e). With *être*, the participle agrees with the subject as usual. This rule is reviewed in more detail in the section on the [passé composé](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/).
 
 ### After a preposition, for people: *à qui, avec qui*
 

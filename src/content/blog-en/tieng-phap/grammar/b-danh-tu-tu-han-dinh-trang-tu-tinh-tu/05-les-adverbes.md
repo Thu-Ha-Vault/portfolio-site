@@ -165,7 +165,7 @@ In Pollock's (1989) analysis, the conjugated verb in French "moves up" past the 
 
 In the passé composé and other compound tenses, the conjugated part is the auxiliary *avoir* or *être*, so short, common adverbs go right after the auxiliary and before the past participle (COERLL, n.d.-b): *J'ai trop mangé*, *Il a déjà fini*, *Nous avons beaucoup travaillé*, *J'ai bien dormi*. In linguistics, Abeillé and Godard (2001) discuss a class of "lite" adverbs in French.
 
-Long *-ment* adverbs can come after the participle (COERLL, n.d.-b): *Il a parlé lentement*. Adverbs of specific time and place such as *hier, aujourd'hui, ici* belong to the group that goes at the start or end of the sentence (COERLL, n.d.-a): *Je l'ai vu hier*, *Hier, je l'ai vu*. See also how to conjugate the passé composé.
+Long *-ment* adverbs can come after the participle (COERLL, n.d.-b): *Il a parlé lentement*. Adverbs of specific time and place such as *hier, aujourd'hui, ici* belong to the group that goes at the start or end of the sentence (COERLL, n.d.-a): *Je l'ai vu hier*, *Hier, je l'ai vu*. See also how to conjugate the [passé composé](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/).
 
 ### Slot 3: futur proche and infinitives
 

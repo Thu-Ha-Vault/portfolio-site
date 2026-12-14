@@ -45,7 +45,7 @@ isIndex: true
 
 ### E - Thì, thức, thể
 - [16 - Temps, aspect, mode et voix](/blog/temps-aspect-mode-et-voix-thi-the-thuc-va-dang/)
-- 17 - Présent, passé récent et passé composé
+- [17 - Présent, passé récent et passé composé](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/)
 - 18 - L'imparfait et le plus-que-parfait
 - 19 - Le passé simple et le passé antérieur
 - 20 - Le futur proche et le futur simple

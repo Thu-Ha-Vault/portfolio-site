@@ -186,7 +186,7 @@ When the whole story is in the past, *depuis* takes the imparfait: *Il était é
 
 ### *pendant*: a closed stretch
 
-*pendant* marks a stretch of time with a beginning and an end, "throughout" that stretch (Larousse, n.d.-b). *pendant* works with any tense. What learners need to remember is that an action fully finished in the past takes *pendant* + passé composé, not *depuis*. *J'ai habité à Lyon pendant trois ans* means you no longer live there; it differs from the *depuis* sentence above in both preposition and tense (→ Present and passé composé).
+*pendant* marks a stretch of time with a beginning and an end, "throughout" that stretch (Larousse, n.d.-b). *pendant* works with any tense. What learners need to remember is that an action fully finished in the past takes *pendant* + passé composé, not *depuis*. *J'ai habité à Lyon pendant trois ans* means you no longer live there; it differs from the *depuis* sentence above in both preposition and tense (→ [Present and passé composé](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/)).
 
 ### *pour*: an intended stretch
 

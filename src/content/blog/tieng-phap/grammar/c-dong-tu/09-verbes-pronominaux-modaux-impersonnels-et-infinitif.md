@@ -64,7 +64,7 @@ Từ đó có ba câu hỏi dùng cho mọi động từ mới:
 
 Sách ngữ pháp cho người học chia động từ có đại từ thành bốn nhóm theo nghĩa (Boulares & Frérot, n.d., tr. 86–89).
 
-**Phản thân.** Chủ ngữ làm hành động lên chính bản thân: *se laver, se raser, se lever, s'habiller*. *Se* có thể là tân ngữ trực tiếp (*Elle s'est lavée*: *se* là người được tắm) hoặc gián tiếp (*Elle s'est lavé les cheveux*: thứ được gội là tóc, *se* chỉ cho biết tóc của ai) (Boulares & Frérot, n.d., tr. 88). Phân biệt này quyết định quá khứ phân từ có thêm *-e*, *-s* hay không; quy tắc đầy đủ nằm ở bài passé composé.
+**Phản thân.** Chủ ngữ làm hành động lên chính bản thân: *se laver, se raser, se lever, s'habiller*. *Se* có thể là tân ngữ trực tiếp (*Elle s'est lavée*: *se* là người được tắm) hoặc gián tiếp (*Elle s'est lavé les cheveux*: thứ được gội là tóc, *se* chỉ cho biết tóc của ai) (Boulares & Frérot, n.d., tr. 88). Phân biệt này quyết định quá khứ phân từ có thêm *-e*, *-s* hay không; quy tắc đầy đủ nằm ở bài [passé composé](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/).
 
 **Tương hỗ.** Hai người trở lên làm hành động cho nhau: *Ils s'écrivent chaque semaine* (họ viết thư cho nhau mỗi tuần). Chủ ngữ luôn chỉ từ hai người trở lên: thường là số nhiều, hoặc *on* (*On s'écrit souvent*). Về cú pháp, *se* phản thân và *se* tương hỗ được phân tích như một hiện tượng, và câu chứa chúng vẫn ngoại động về nghĩa (Labelle, 2008).
 

@@ -164,7 +164,7 @@ Theo phân tích của Pollock (1989), động từ đã chia trong tiếng Phá
 
 Trong passé composé và các thì ghép khác, phần được chia là trợ động từ *avoir* hoặc *être*, nên trạng từ ngắn, thông dụng đứng ngay sau trợ động từ, trước phân từ quá khứ (COERLL, n.d.-b): *J'ai trop mangé*, *Il a déjà fini*, *Nous avons beaucoup travaillé*, *J'ai bien dormi*. Trong ngôn ngữ học, Abeillé và Godard (2001) có bàn riêng về một lớp trạng từ "nhẹ" (lite adverbs) trong tiếng Pháp.
 
-Trạng từ dài đuôi *-ment* thì có thể đứng sau phân từ (COERLL, n.d.-b): *Il a parlé lentement*. Trạng từ chỉ ngày tháng và nơi chốn cụ thể như *hier, aujourd'hui, ici* thuộc nhóm đứng đầu hoặc cuối câu (COERLL, n.d.-a): *Je l'ai vu hier*, *Hier, je l'ai vu*. Xem thêm cách chia passé composé.
+Trạng từ dài đuôi *-ment* thì có thể đứng sau phân từ (COERLL, n.d.-b): *Il a parlé lentement*. Trạng từ chỉ ngày tháng và nơi chốn cụ thể như *hier, aujourd'hui, ici* thuộc nhóm đứng đầu hoặc cuối câu (COERLL, n.d.-a): *Je l'ai vu hier*, *Hier, je l'ai vu*. Xem thêm cách chia [passé composé](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/).
 
 ### Ô 3 – futur proche và động từ nguyên thể
 

@@ -178,7 +178,7 @@ The four verbs at the top of Figure 1 are best learned like vocabulary: memorize
 | vous | êtes /ɛt/ | avez /ave/ | allez /ale/ | faites /fɛt/ |
 | ils/elles | sont /sɔ̃/ | ont /ɔ̃/ | vont /vɔ̃/ | font /fɔ̃/ |
 
-**Être** expresses identity, profession, nationality and characteristics: *Je suis étudiante. Il est vietnamien.* To introduce someone or something, French uses *c'est* with a singular noun and *ce sont* with a plural one: *C'est mon frère. Ce sont mes parents.* *Être* is also the auxiliary for some verbs in the compound past (→ passé composé).
+**Être** expresses identity, profession, nationality and characteristics: *Je suis étudiante. Il est vietnamien.* To introduce someone or something, French uses *c'est* with a singular noun and *ce sont* with a plural one: *C'est mon frère. Ce sont mes parents.* *Être* is also the auxiliary for some verbs in the compound past (→ [passé composé](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/)).
 
 **Avoir** means "to have," and it is how you give your age: *Il a huit ans*, not *il est huit*. *Avoir* is the auxiliary for most verbs in the passé composé.
 
@@ -245,7 +245,7 @@ Many states that English expresses with *to be*, and Vietnamese with an adjectiv
 
 Same pattern: *devenir, revenir, se souvenir*, and the *tenir* family: *tenir, obtenir, appartenir, contenir, retenir*. *Il devient médecin. Je reviens demain. Ils obtiennent leur diplôme.* Lexique 3.83 gives the same set of stems: *obtenons* /ɔptənɔ̃/, *obtiennent* /ɔptjɛn/.
 
-*Venir de* + infinitive expresses something that has just happened (→ passé récent).
+*Venir de* + infinitive expresses something that has just happened (→ [passé récent](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/)).
 
 ## 8. Boire, croire, voir
 

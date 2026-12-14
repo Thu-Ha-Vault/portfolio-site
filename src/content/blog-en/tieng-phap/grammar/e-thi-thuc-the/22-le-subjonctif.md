@@ -173,7 +173,7 @@ Four conjunctions keep *que* + subjunctive even when both clauses share a subjec
 
 ## 8. The past subjunctive and time relations
 
-The past subjunctive is formed like the passé composé: *avoir* or *être* in the present subjunctive plus the past participle (Boularès & Frérot, 1997, p. 60; Blyth et al., n.d.), with the same rules for choosing the auxiliary and for agreement as in the article on the passé composé: *que j'aie fini, qu'elle soit partie*. The two tenses are distinguished by the time relation between the two events:
+The past subjunctive is formed like the passé composé: *avoir* or *être* in the present subjunctive plus the past participle (Boularès & Frérot, 1997, p. 60; Blyth et al., n.d.), with the same rules for choosing the auxiliary and for agreement as in [the article on the passé composé](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/): *que j'aie fini, qu'elle soit partie*. The two tenses are distinguished by the time relation between the two events:
 
 ```mermaid
 flowchart LR

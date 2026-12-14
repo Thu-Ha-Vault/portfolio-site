@@ -65,7 +65,7 @@ A **pronominal verb** (verbe pronominal) comes with a pronoun in the same person
 
 Learner grammars split pronominal verbs into four groups by meaning (Boulares & Frérot, n.d., pp. 86–89).
 
-**Reflexive.** The subject does the action to itself: *se laver, se raser, se lever, s'habiller*. *Se* can be the direct object (*Elle s'est lavée*: *se* is the person being washed) or the indirect object (*Elle s'est lavé les cheveux*: what gets washed is the hair, and *se* only says whose hair) (Boulares & Frérot, n.d., p. 88). This distinction decides whether the past participle adds *-e* or *-s*; the full rule is in the article on the passé composé.
+**Reflexive.** The subject does the action to itself: *se laver, se raser, se lever, s'habiller*. *Se* can be the direct object (*Elle s'est lavée*: *se* is the person being washed) or the indirect object (*Elle s'est lavé les cheveux*: what gets washed is the hair, and *se* only says whose hair) (Boulares & Frérot, n.d., p. 88). This distinction decides whether the past participle adds *-e* or *-s*; the full rule is in the article on the [passé composé](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/).
 
 **Reciprocal.** Two or more people do the action to each other: *Ils s'écrivent chaque semaine* (they write to each other every week). The subject always refers to at least two people: usually a plural, or *on* (*On s'écrit souvent*). Syntactically, reflexive *se* and reciprocal *se* are analyzed as the same phenomenon, and sentences containing them remain transitive in meaning (Labelle, 2008).
 

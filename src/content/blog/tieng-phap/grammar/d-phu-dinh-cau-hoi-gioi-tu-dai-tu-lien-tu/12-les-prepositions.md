@@ -183,7 +183,7 @@ Khi cả câu chuyện ở quá khứ, *depuis* đi với imparfait: *Il était 
 
 ### *pendant*: khoảng đã khép lại
 
-*pendant* chỉ một khoảng thời gian có đầu có cuối, "trong suốt khoảng" đó (Larousse, n.d.-b). *pendant* dùng được với mọi thì. Với người học, điểm cần nhớ là hành động đã xong hẳn trong quá khứ thì dùng *pendant* + passé composé, không dùng *depuis*. *J'ai habité à Lyon pendant trois ans* nghĩa là bây giờ không còn sống ở đó; câu này khác câu *depuis* ở trên cả về giới từ lẫn thì (→ Présent và passé composé).
+*pendant* chỉ một khoảng thời gian có đầu có cuối, "trong suốt khoảng" đó (Larousse, n.d.-b). *pendant* dùng được với mọi thì. Với người học, điểm cần nhớ là hành động đã xong hẳn trong quá khứ thì dùng *pendant* + passé composé, không dùng *depuis*. *J'ai habité à Lyon pendant trois ans* nghĩa là bây giờ không còn sống ở đó; câu này khác câu *depuis* ở trên cả về giới từ lẫn thì (→ [Présent và passé composé](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/)).
 
 ### *pour*: khoảng dự định
 

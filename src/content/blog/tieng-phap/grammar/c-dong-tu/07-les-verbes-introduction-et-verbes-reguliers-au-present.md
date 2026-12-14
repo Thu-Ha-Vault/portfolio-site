@@ -61,7 +61,7 @@ Với người Việt, bảng 6 ô là thứ hoàn toàn mới. Tiếng Việt k
 
 **Phân từ hiện tại và tính từ gốc động từ.** Phân từ hiện tại (participe présent) tận cùng bằng *-ant* và không biến đổi: *des enfants obéissant à leurs parents*. Khi dùng như tính từ thực thụ, nó thành tính từ gốc động từ (adjectif verbal) và hợp giống, số: *des soirées fatigantes*. Hai dạng đôi khi khác cả chính tả: *fatiguant* là phân từ, *fatigant* là tính từ (Académie française, n.d.-a). Xem thêm bài [tính từ tiếng Pháp](/blog/les-adjectifs-tinh-tu/).
 
-**Trợ động từ và động từ tình thái.** *Avoir* và *être* là trợ động từ (auxiliaires) tạo thì ghép: *j'ai parlé, je suis parti* (bài passé composé). Động từ tình thái (modaux) cho biết thái độ người nói, theo mức tăng dần: *Tex peut quitter la France* (có thể), *Tex devrait quitter la France !* (nên), *Tex doit quitter la France !* (phải).
+**Trợ động từ và động từ tình thái.** *Avoir* và *être* là trợ động từ (auxiliaires) tạo thì ghép: *j'ai parlé, je suis parti* (bài [passé composé](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/)). Động từ tình thái (modaux) cho biết thái độ người nói, theo mức tăng dần: *Tex peut quitter la France* (có thể), *Tex devrait quitter la France !* (nên), *Tex doit quitter la France !* (phải).
 
 **Ngoại động từ trực tiếp, gián tiếp và nội động từ.** Ngữ pháp Pháp có ba loại chứ không phải hai. Ngoại động từ (transitif) cần một bổ ngữ trực tiếp hoặc gián tiếp (Office québécois de la langue française [OQLF], n.d.-e); bổ ngữ gián tiếp thường được nối bằng giới từ, hay gặp nhất là *à* hoặc *de* (OQLF, n.d.-c).
 

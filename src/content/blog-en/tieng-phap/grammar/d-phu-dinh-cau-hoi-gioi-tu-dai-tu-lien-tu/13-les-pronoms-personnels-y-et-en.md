@@ -261,7 +261,7 @@ Table D. The affirmative imperative template compared with the ordinary one.
 
 ## 8. Past participle agreement with a preceding direct object
 
-With the auxiliary *avoir*, the past participle agrees in gender and number with a direct object that comes **before** it, and a direct object pronoun always does: *Ces lettres, je les ai écrites.* The participle doesn't agree with indirect objects, *y* or *en*: *Je leur ai parlé*. When *en* is the direct object, the participle usually stays invariable: *Des fraises ? J'en ai mangé* (OQLF, n.d.-a). With *être*, the participle agrees with the subject (*Elles sont parties*); see The passé composé and The passive voice. *Fait* followed by an infinitive is always invariable (OQLF, n.d.-b).
+With the auxiliary *avoir*, the past participle agrees in gender and number with a direct object that comes **before** it, and a direct object pronoun always does: *Ces lettres, je les ai écrites.* The participle doesn't agree with indirect objects, *y* or *en*: *Je leur ai parlé*. When *en* is the direct object, the participle usually stays invariable: *Des fraises ? J'en ai mangé* (OQLF, n.d.-a). With *être*, the participle agrees with the subject (*Elles sont parties*); see [The passé composé](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/) and The passive voice. *Fait* followed by an infinitive is always invariable (OQLF, n.d.-b).
 
 Do French speakers make the agreement when they talk? Audibert-Gibier (1992) analyzed spoken corpora (conversation, public speaking, classroom speech) and showed that, contrary to common belief, **they do**, including with *avoir* when the object comes first. The study distinguishes the rule taught in school from "spontaneous" agreement in speech.
 

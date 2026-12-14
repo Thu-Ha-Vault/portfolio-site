@@ -102,7 +102,7 @@ Câu *the first time you go* dễ bị chuyển sang *\*la première fois vous a
 
 ### Quá khứ phân từ hợp với *que*
 
-Ở thì ghép với *avoir*, quá khứ phân từ hợp giống-số với COD khi COD đứng trước động từ. *que* chính là một COD đứng trước, nên phân từ hợp với tiền ngữ của *que*: *les lettres que j'ai écrit**es*** (OQLF, n.d.-e). Với *être*, phân từ hợp với chủ ngữ như bình thường. Quy tắc này được ôn kỹ hơn trong phần về passé composé.
+Ở thì ghép với *avoir*, quá khứ phân từ hợp giống-số với COD khi COD đứng trước động từ. *que* chính là một COD đứng trước, nên phân từ hợp với tiền ngữ của *que*: *les lettres que j'ai écrit**es*** (OQLF, n.d.-e). Với *être*, phân từ hợp với chủ ngữ như bình thường. Quy tắc này được ôn kỹ hơn trong phần về [passé composé](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/).
 
 ### Sau giới từ, chỉ người: *à qui, avec qui*
 

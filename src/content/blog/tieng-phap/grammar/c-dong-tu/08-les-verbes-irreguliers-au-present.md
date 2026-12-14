@@ -177,7 +177,7 @@ Bốn động từ đứng đầu Hình 1 nên học như từ vựng: thuộc c
 | vous | êtes /ɛt/ | avez /ave/ | allez /ale/ | faites /fɛt/ |
 | ils/elles | sont /sɔ̃/ | ont /ɔ̃/ | vont /vɔ̃/ | font /fɔ̃/ |
 
-**Être** dùng để nói danh tính, nghề nghiệp, quốc tịch, tính chất: *Je suis étudiante. Il est vietnamien.* Để giới thiệu, tiếng Pháp dùng *c'est* với danh từ số ít và *ce sont* với số nhiều: *C'est mon frère. Ce sont mes parents.* *Être* còn là trợ động từ của một số động từ ở thì quá khứ kép (→ passé composé).
+**Être** dùng để nói danh tính, nghề nghiệp, quốc tịch, tính chất: *Je suis étudiante. Il est vietnamien.* Để giới thiệu, tiếng Pháp dùng *c'est* với danh từ số ít và *ce sont* với số nhiều: *C'est mon frère. Ce sont mes parents.* *Être* còn là trợ động từ của một số động từ ở thì quá khứ kép (→ [passé composé](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/)).
 
 **Avoir** là "có", và là cách nói tuổi: *Il a huit ans*, không phải *il est huit*. *Avoir* là trợ động từ của đa số động từ ở passé composé.
 
@@ -244,7 +244,7 @@ Nhiều trạng thái mà tiếng Anh nói bằng *to be* và tiếng Việt nó
 
 Cùng khuôn: *devenir, revenir, se souvenir*, và họ *tenir*: *tenir, obtenir, appartenir, contenir, retenir*. *Il devient médecin. Je reviens demain. Ils obtiennent leur diplôme.* Lexique 3.83 cho cùng bộ gốc: *obtenons* /ɔptənɔ̃/, *obtiennent* /ɔptjɛn/.
 
-*Venir de* + nguyên thể diễn tả việc vừa xảy ra (→ passé récent).
+*Venir de* + nguyên thể diễn tả việc vừa xảy ra (→ [passé récent](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/)).
 
 ## 8. Boire, croire, voir
 
