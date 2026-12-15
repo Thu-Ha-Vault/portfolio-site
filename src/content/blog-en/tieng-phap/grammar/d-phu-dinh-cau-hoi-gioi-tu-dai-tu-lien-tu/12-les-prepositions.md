@@ -182,7 +182,7 @@ English uses *for* for something still going on (*I have lived here for three ye
 
 Negative sentences are a different case. Here *depuis* measures how long something has **not** happened, and the verb is usually in a compound tense: *Je ne l'ai pas vu depuis trois ans* (I haven't seen him in three years). The TLFi gives a sentence of the same kind set in the past: *Elle n'avait pas été photographiée depuis l'âge de quatorze ans* (ATILF, n.d.).
 
-When the whole story is in the past, *depuis* takes the imparfait: *Il était éveillé depuis six heures du matin* (ATILF, n.d.). The matching form of *il y a… que* is *il y avait… que*: *Il y avait dix ans que je n'étais plus revenu* (Wiktionnaire, n.d.). The imparfait is covered in The imparfait and the plus-que-parfait.
+When the whole story is in the past, *depuis* takes the imparfait: *Il était éveillé depuis six heures du matin* (ATILF, n.d.). The matching form of *il y a… que* is *il y avait… que*: *Il y avait dix ans que je n'étais plus revenu* (Wiktionnaire, n.d.). The imparfait is covered in [The imparfait and the plus-que-parfait](/en/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/).
 
 ### *pendant*: a closed stretch
 

@@ -189,7 +189,7 @@ flowchart TB
     D -->|Không| F["Ba gốc: prendre"]
 ```
 
-Gốc *nous* còn dùng về sau: gốc thì imparfait chính là gốc ngôi thứ nhất số nhiều thì hiện tại, chỉ trừ *être* (OQLF, n.d.-b). *Nous finissons → je finissais*, *nous prenons → je prenais* (bài imparfait).
+Gốc *nous* còn dùng về sau: gốc thì imparfait chính là gốc ngôi thứ nhất số nhiều thì hiện tại, chỉ trừ *être* (OQLF, n.d.-b). *Nous finissons → je finissais*, *nous prenons → je prenais* (bài [imparfait](/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/)).
 
 ## 8. Hộp dữ liệu: -er đông nhất, nhưng động từ hay dùng là nhóm 3
 

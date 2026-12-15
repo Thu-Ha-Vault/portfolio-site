@@ -160,7 +160,7 @@ Over several centuries the passé composé has taken over much of the passé sim
 
 ### From Vietnamese "đã" to French
 
-When translating "đã + verb," ask whether the event is a completed block or background. "Hôm qua tôi đã gọi cho Lan" ("Yesterday I called Lan") is a complete event: *Hier, j'ai appelé Lan*. Background and past habits belong to the imparfait; see the article on imparfait and plus-que-parfait.
+When translating "đã + verb," ask whether the event is a completed block or background. "Hôm qua tôi đã gọi cho Lan" ("Yesterday I called Lan") is a complete event: *Hier, j'ai appelé Lan*. Background and past habits belong to the imparfait; see the article on [imparfait and plus-que-parfait](/en/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/).
 
 ## 6. Forming the passé composé
 
@@ -323,7 +323,7 @@ Conjugate the verb in parentheses or pick the correct form.
 
 The three forms here aren't three separate rules. Together they show French folding into one form the aspect distinctions that English marks on the verb (*-ing*, *have* + past participle, *do*). Before each verb, you only need two questions. Is the event finished or still in progress? And which helper word does the listener need to get it right: *en train de*, *depuis*, *déjà*, *venir de*? The rest is form, and it sticks better as a diagram than as a memorized list: *se* first, then the direct object, then the coming/going group (Figure 2); for agreement, ask where the COD is (Figure 3).
 
-One limit remains: there is no data yet on Vietnamese learners' errors with these forms, so the three errors in section 9 are observations only. The next step is to set the passé composé against the imparfait, then place everything on the timeline of the moods.
+One limit remains: there is no data yet on Vietnamese learners' errors with these forms, so the three errors in section 9 are observations only. The next step is to set the passé composé against the [imparfait](/en/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/), then place everything on the timeline of the moods.
 
 ## References
 

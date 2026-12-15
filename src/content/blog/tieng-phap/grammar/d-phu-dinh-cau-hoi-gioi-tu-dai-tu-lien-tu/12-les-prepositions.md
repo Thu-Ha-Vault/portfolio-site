@@ -179,7 +179,7 @@ Tiếng Anh dùng *for* cho cả việc còn tiếp diễn (*I have lived here f
 
 Câu phủ định là trường hợp khác. Lúc này *depuis* đo khoảng thời gian một việc **không** xảy ra, và động từ thường ở thì kép: *Je ne l'ai pas vu depuis trois ans* (ba năm nay tôi không gặp anh ấy). TLFi dẫn một câu cùng kiểu đặt ở quá khứ: *Elle n'avait pas été photographiée depuis l'âge de quatorze ans* (ATILF, n.d.).
 
-Khi cả câu chuyện ở quá khứ, *depuis* đi với imparfait: *Il était éveillé depuis six heures du matin* (ATILF, n.d.). Khuôn tương ứng của *il y a… que* là *il y avait… que*: *Il y avait dix ans que je n'étais plus revenu* (Wiktionnaire, n.d.). Thì imparfait có ở bài L'imparfait et le plus-que-parfait.
+Khi cả câu chuyện ở quá khứ, *depuis* đi với imparfait: *Il était éveillé depuis six heures du matin* (ATILF, n.d.). Khuôn tương ứng của *il y a… que* là *il y avait… que*: *Il y avait dix ans que je n'étais plus revenu* (Wiktionnaire, n.d.). Thì imparfait có ở bài [L'imparfait et le plus-que-parfait](/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/).
 
 ### *pendant*: khoảng đã khép lại
 

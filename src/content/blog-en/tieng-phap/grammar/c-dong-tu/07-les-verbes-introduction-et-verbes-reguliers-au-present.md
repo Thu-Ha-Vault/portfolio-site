@@ -190,7 +190,7 @@ flowchart TB
     D -->|No| F["Three stems: prendre"]
 ```
 
-The *nous* stem comes back later: the imperfect (imparfait) stem is the first-person plural present stem, with *être* the only exception (OQLF, n.d.-b). *Nous finissons → je finissais*, *nous prenons → je prenais* (see the imparfait).
+The *nous* stem comes back later: the imperfect (imparfait) stem is the first-person plural present stem, with *être* the only exception (OQLF, n.d.-b). *Nous finissons → je finissais*, *nous prenons → je prenais* (see [the imparfait](/en/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/)).
 
 ## 8. Data box: -er verbs are the most numerous, but the verbs you use most are group 3
 

@@ -274,7 +274,7 @@ Conjugate the verbs in parentheses. Items 10–12: make the sentence passive if 
 
 For Vietnamese learners, most errors come from the second and third questions: imparfait or passé composé, and indicatif or subjonctif after a verb of opinion. A good next exercise: take one page of a French story and sort its imparfait and passé composé verbs into two columns, "background" and "events."
 
-The next articles take each question in turn. Tense and aspect: [present, recent past and passé composé](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/), imparfait and plus-que-parfait; the future: futur proche and futur simple. Mood: the imperative, [the subjunctive](/en/blog/le-subjonctif-thuc-gia-dinh/), si clauses and the conditionnel. Voice: the passive voice.
+The next articles take each question in turn. Tense and aspect: [present, recent past and passé composé](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/), [imparfait and plus-que-parfait](/en/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/); the future: futur proche and futur simple. Mood: the imperative, [the subjunctive](/en/blog/le-subjonctif-thuc-gia-dinh/), si clauses and the conditionnel. Voice: the passive voice.
 
 ## References
 
