@@ -155,7 +155,7 @@ Giá trị thứ hai trông giống present perfect tiếng Anh (*He has eaten t
 
 ### Một chút lịch sử
 
-Passé composé đã lấn dần chỗ của passé simple qua nhiều thế kỷ nhưng chưa thay hẳn: passé simple vẫn có mặt trong văn xuôi văn chương và một phần văn báo chí (Becker, 2010). Vì vậy bạn nói và viết bằng passé composé, còn passé simple (*il partit, elle fut*) chủ yếu cần nhận ra khi đọc; xem bài passé simple. Vetters (2010) xét passé simple, passé composé và *venir de* + nguyên thể trong cùng một nghiên cứu về sự phát triển của các thì quá khứ tiếng Pháp.
+Passé composé đã lấn dần chỗ của passé simple qua nhiều thế kỷ nhưng chưa thay hẳn: passé simple vẫn có mặt trong văn xuôi văn chương và một phần văn báo chí (Becker, 2010). Vì vậy bạn nói và viết bằng passé composé, còn passé simple (*il partit, elle fut*) chủ yếu cần nhận ra khi đọc; xem bài [passé simple](/blog/le-passe-simple-et-le-passe-anterieur-qua-khu-don-va-qua-khu-truoc/). Vetters (2010) xét passé simple, passé composé và *venir de* + nguyên thể trong cùng một nghiên cứu về sự phát triển của các thì quá khứ tiếng Pháp.
 
 ### Từ "đã" sang tiếng Pháp
 

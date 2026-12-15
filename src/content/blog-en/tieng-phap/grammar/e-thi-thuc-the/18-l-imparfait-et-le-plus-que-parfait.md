@@ -269,7 +269,7 @@ The plus-que-parfait places an event before a past reference point; that point c
 *Figure 2. The passé composé used in narration and the plus-que-parfait on an E–R–S diagram. Original drawing, adapted from Reichenbach (1947).*
 
 ### Earlier habits
-After *quand, dès que, une fois que, aussitôt que*, if the main clause is in the imparfait and expresses a habit, the subordinate clause takes the plus-que-parfait: *Dès que nous étions arrivés à la mer, nous nous jetions dans l'eau* (Boularès & Frérot, 1997). If the main clause is in the passé simple, written French uses the passé antérieur (Boularès & Frérot, 1997); see the article on passé simple and passé antérieur.
+After *quand, dès que, une fois que, aussitôt que*, if the main clause is in the imparfait and expresses a habit, the subordinate clause takes the plus-que-parfait: *Dès que nous étions arrivés à la mer, nous nous jetions dans l'eau* (Boularès & Frérot, 1997). If the main clause is in the passé simple, written French uses the passé antérieur (Boularès & Frérot, 1997); see the article on [passé simple and passé antérieur](/en/blog/le-passe-simple-et-le-passe-anterieur-qua-khu-don-va-qua-khu-truoc/).
 
 ### *Déjà* is a tip, not a rule
 COERLL (n.d.-e) says the plus-que-parfait is "often, but not always" accompanied by *déjà*; the negative uses *pas encore*: *Tex n'avait pas (encore) fini son poème quand son éditeur a téléphoné*. The statement comes with no frequency data, so treat *déjà* only as a recognition cue. *Quand je suis arrivé, le film avait commencé* has no *déjà* and is still a plus-que-parfait, because the film started before the arrival.
@@ -341,7 +341,7 @@ Here is an exercise based on Hopper's (1979) foreground/background idea and Vũ'
 
 These three tenses don't split the past into three stretches of time; they answer three different questions about the same past. The forms are fairly compact. The hard part is the habit of seeing a story as background and events, and you can practice that habit in your own language before writing a single French sentence.
 
-One limitation: there is no data yet on Vietnamese learners' errors with these tenses, so every remark about Vietnamese learners here is an observation. Next up is the written narrative tense, in the article on passé simple and passé antérieur, and how tenses shift when you report what someone else said, in the article on reported speech.
+One limitation: there is no data yet on Vietnamese learners' errors with these tenses, so every remark about Vietnamese learners here is an observation. Next up is the written narrative tense, in the article on [passé simple and passé antérieur](/en/blog/le-passe-simple-et-le-passe-anterieur-qua-khu-don-va-qua-khu-truoc/), and how tenses shift when you report what someone else said, in the article on reported speech.
 
 ## References
 

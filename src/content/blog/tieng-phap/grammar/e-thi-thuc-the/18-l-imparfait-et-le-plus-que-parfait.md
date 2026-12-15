@@ -268,7 +268,7 @@ Plus-que-parfait đặt một việc trước một mốc quá khứ; mốc đó
 *Hình 2. Passé composé dùng để kể và plus-que-parfait trên sơ đồ E–R–S. Tự vẽ, phỏng theo Reichenbach (1947).*
 
 ### Thói quen xảy ra trước
-Sau *quand, dès que, une fois que, aussitôt que*, nếu mệnh đề chính ở imparfait chỉ thói quen, mệnh đề phụ dùng plus-que-parfait: *Dès que nous étions arrivés à la mer, nous nous jetions dans l'eau* (Boularès & Frérot, 1997). Nếu mệnh đề chính ở passé simple, văn viết dùng passé antérieur (Boularès & Frérot, 1997); xem bài passé simple và passé antérieur.
+Sau *quand, dès que, une fois que, aussitôt que*, nếu mệnh đề chính ở imparfait chỉ thói quen, mệnh đề phụ dùng plus-que-parfait: *Dès que nous étions arrivés à la mer, nous nous jetions dans l'eau* (Boularès & Frérot, 1997). Nếu mệnh đề chính ở passé simple, văn viết dùng passé antérieur (Boularès & Frérot, 1997); xem bài [passé simple và passé antérieur](/blog/le-passe-simple-et-le-passe-anterieur-qua-khu-don-va-qua-khu-truoc/).
 
 ### *Déjà* là mẹo, không phải quy tắc
 COERLL (n.d.-e) viết plus-que-parfait "often, but not always" đi với *déjà*; dạng phủ định dùng *pas encore*: *Tex n'avait pas (encore) fini son poème quand son éditeur a téléphoné*. Nhận định này không kèm số liệu tần suất, nên chỉ nên coi *déjà* là dấu hiệu nhận biết. Câu *Quand je suis arrivé, le film avait commencé* không có *déjà* mà vẫn là plus-que-parfait, vì phim bắt đầu trước lúc đến.
@@ -340,7 +340,7 @@ Một bài tập dựa trên ý tiền cảnh và hậu cảnh của Hopper (197
 
 Ba thì này không chia quá khứ thành ba đoạn thời gian; chúng trả lời ba câu hỏi khác nhau về cùng một quá khứ. Phần hình thái khá gọn. Cái khó là thói quen nhìn một câu chuyện thành nền và sự kiện, và bạn tập được thói quen đó ngay bằng tiếng Việt, trước khi viết câu tiếng Pháp nào.
 
-Giới hạn của bài: chưa có số liệu về lỗi của người Việt với các thì này, nên mọi nhận xét về người học Việt ở đây chỉ là quan sát. Bước tiếp theo là thì kể chuyện của văn viết trong bài passé simple và passé antérieur, và cách các thì đổi khi kể lại lời người khác trong bài lời nói được kể lại.
+Giới hạn của bài: chưa có số liệu về lỗi của người Việt với các thì này, nên mọi nhận xét về người học Việt ở đây chỉ là quan sát. Bước tiếp theo là thì kể chuyện của văn viết trong bài [passé simple và passé antérieur](/blog/le-passe-simple-et-le-passe-anterieur-qua-khu-don-va-qua-khu-truoc/), và cách các thì đổi khi kể lại lời người khác trong bài lời nói được kể lại.
 
 ## Tài liệu tham khảo
 

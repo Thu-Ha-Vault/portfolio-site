@@ -166,7 +166,7 @@ Conjunctions have [their own article](/en/blog/les-conjonctions-lien-tu/); here 
 
 - ***Sans que*** has a negative meaning; Boularès and Frérot (1997, p. 152) place it in the section on concession: *Elles sont venues sans que je les aie invitées*.
 - **Expletive *ne*** can appear after *de crainte que, de peur que*, and also after *avant que, à moins que* (Boularès & Frérot, 1997, pp. 58–60): *à moins que tu (ne) viennes me chercher*. This *ne* does not negate the verb.
-- ***Après que* + indicative.** *Après que* takes the passé antérieur or another indicative tense (*Après qu'ils furent arrivés, ils allèrent saluer ma tante*); using the subjunctive after *après que* is criticized because the clause refers to something certain (OQLF, n.d.-b; see the passé antérieur).
+- ***Après que* + indicative.** *Après que* takes the passé antérieur or another indicative tense (*Après qu'ils furent arrivés, ils allèrent saluer ma tante*); using the subjunctive after *après que* is criticized because the clause refers to something certain (OQLF, n.d.-b; see [the passé antérieur](/en/blog/le-passe-simple-et-le-passe-anterieur-qua-khu-don-va-qua-khu-truoc/)).
 - ***De sorte que*** takes the subjunctive only when it expresses purpose; when it expresses a result that has already occurred, it takes the indicative (OQLF, 2025b; pair 8).
 
 Four conjunctions keep *que* + subjunctive even when both clauses share a subject: *bien que, quoique, pourvu que, jusqu'à ce que* (*Tex veut attendre jusqu'à ce qu'il se sente prêt*; Blyth et al., n.d.). None of the four is on the list of conjunctions that must switch to the infinitive in section 9 (Boularès & Frérot, 1997, p. 76).

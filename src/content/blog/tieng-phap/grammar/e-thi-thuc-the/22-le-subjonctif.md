@@ -165,7 +165,7 @@ Liên từ có [bài riêng](/blog/les-conjonctions-lien-tu/); ở đây chỉ b
 
 - ***Sans que*** mang nghĩa phủ định; Boularès và Frérot (1997, tr. 152) xếp nó vào phần nhượng bộ: *Elles sont venues sans que je les aie invitées*.
 - ***Ne* explétif** có thể đứng sau *de crainte que, de peur que*, và cả sau *avant que, à moins que* (Boularès & Frérot, 1997, tr. 58–60): *à moins que tu (ne) viennes me chercher*. *Ne* này không phủ định động từ.
-- ***Après que* + indicatif.** *Après que* đi với passé antérieur hoặc thì khác của indicatif (*Après qu'ils furent arrivés, ils allèrent saluer ma tante*); dùng subjonctif sau *après que* bị phê phán vì mệnh đề nói về điều chắc chắn (OQLF, n.d.-b; xem passé antérieur).
+- ***Après que* + indicatif.** *Après que* đi với passé antérieur hoặc thì khác của indicatif (*Après qu'ils furent arrivés, ils allèrent saluer ma tante*); dùng subjonctif sau *après que* bị phê phán vì mệnh đề nói về điều chắc chắn (OQLF, n.d.-b; xem [passé antérieur](/blog/le-passe-simple-et-le-passe-anterieur-qua-khu-don-va-qua-khu-truoc/)).
 - ***De sorte que*** chỉ đi với subjonctif khi chỉ mục đích; khi chỉ kết quả đã xảy ra thì dùng indicatif (OQLF, 2025b; cặp 8).
 
 Bốn liên từ vẫn giữ *que* + subjonctif dù hai mệnh đề cùng chủ ngữ: *bien que, quoique, pourvu que, jusqu'à ce que* (*Tex veut attendre jusqu'à ce qu'il se sente prêt*; Blyth et al., n.d.). Cả bốn đều không nằm trong danh sách liên từ phải đổi sang nguyên thể ở mục 9 (Boularès & Frérot, 1997, tr. 76).

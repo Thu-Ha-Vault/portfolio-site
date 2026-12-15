@@ -156,7 +156,7 @@ What a learner needs to take from this is short. The passé composé is not "the
 
 ### A little history
 
-Over several centuries the passé composé has taken over much of the passé simple's territory, but not all of it: the passé simple survives in literary prose and in some journalistic writing (Becker, 2010). So you speak and write in the passé composé, while the passé simple (*il partit, elle fut*) is mainly something to recognize when reading; see the article on the passé simple. Vetters (2010) looks at the passé simple, the passé composé and *venir de* + infinitive together in one study of how French past tenses developed.
+Over several centuries the passé composé has taken over much of the passé simple's territory, but not all of it: the passé simple survives in literary prose and in some journalistic writing (Becker, 2010). So you speak and write in the passé composé, while the passé simple (*il partit, elle fut*) is mainly something to recognize when reading; see the article on the [passé simple](/en/blog/le-passe-simple-et-le-passe-anterieur-qua-khu-don-va-qua-khu-truoc/). Vetters (2010) looks at the passé simple, the passé composé and *venir de* + infinitive together in one study of how French past tenses developed.
 
 ### From Vietnamese "đã" to French
 
