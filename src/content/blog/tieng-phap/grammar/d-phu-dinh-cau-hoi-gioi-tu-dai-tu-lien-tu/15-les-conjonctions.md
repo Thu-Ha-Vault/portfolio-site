@@ -119,7 +119,7 @@ Cuối cùng, liên từ đi với mệnh đề, còn giới từ đi với danh
 
 ## 4. Thì sau liên từ thời gian: *quand, dès que, après que*
 
-Tiếng Anh nói *When I grow up*, động từ sau *when* ở hiện tại. Tiếng Pháp nói *Quand je serai grand*: khi mệnh đề chính nói về tương lai, mệnh đề sau *quand* cũng ở futur (Boularès & Frérot, 1997, tr. 48; xem futur).
+Tiếng Anh nói *When I grow up*, động từ sau *when* ở hiện tại. Tiếng Pháp nói *Quand je serai grand*: khi mệnh đề chính nói về tương lai, mệnh đề sau *quand* cũng ở futur (Boularès & Frérot, 1997, tr. 48; xem [futur](/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/)).
 
 Nếu hành động trong mệnh đề phụ xong trước hành động ở futur, dùng futur antérieur sau *quand, après que, dès que, une fois que, aussitôt que* (Boularès & Frérot, 1997, tr. 50–51): *Dès que j'aurai fini, je t'appellerai*; *Une fois que tu auras reçu le dossier, envoie-le-moi.*
 

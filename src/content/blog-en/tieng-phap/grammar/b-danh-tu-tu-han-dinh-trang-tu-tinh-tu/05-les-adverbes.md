@@ -169,7 +169,7 @@ Long *-ment* adverbs can come after the participle (COERLL, n.d.-b): *Il a parl�
 
 ### Slot 3: futur proche and infinitives
 
-When the sentence has an infinitive, as in the futur proche *aller + infinitive*, the adverb goes right before the infinitive (COERLL, n.d.-b): *Je vais immédiatement te préparer une infusion*, *Je ne vais pas bien dormir*. See the futur proche.
+When the sentence has an infinitive, as in the futur proche *aller + infinitive*, the adverb goes right before the infinitive (COERLL, n.d.-b): *Je vais immédiatement te préparer une infusion*, *Je ne vais pas bien dormir*. See [the futur proche](/en/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/).
 
 ### Slot 4: negative sentences
 

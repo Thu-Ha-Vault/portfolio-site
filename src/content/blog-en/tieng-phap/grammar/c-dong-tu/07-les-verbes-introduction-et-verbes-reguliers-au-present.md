@@ -118,7 +118,7 @@ Some -er verbs change letters in the stem. All of them follow one principle. Ins
 - **é → è**: *préférer → je préfère, nous préférons*; likewise *espérer, répéter, considérer, sécher* (OQLF, n.d.-d).
 - **Double consonant**: *appeler → j'appelle, nous appelons*; *jeter → je jette, nous jetons*.
 
-Under the Académie française's 1990 spelling reform, other -eler and -eter verbs are conjugated on the **è** pattern instead of doubling the consonant (*il ruissèle* alongside the traditional *il ruisselle*); only *appeler, jeter* and their compounds keep the double consonant (Académie française, n.d.-b; OQLF, n.d.-d). The reform also allows the future and conditional of verbs like *céder* to follow the *semer* pattern (*il cèdera*); see the article on the future tenses.
+Under the Académie française's 1990 spelling reform, other -eler and -eter verbs are conjugated on the **è** pattern instead of doubling the consonant (*il ruissèle* alongside the traditional *il ruisselle*); only *appeler, jeter* and their compounds keep the double consonant (Académie française, n.d.-b; OQLF, n.d.-d). The reform also allows the future and conditional of verbs like *céder* to follow the *semer* pattern (*il cèdera*); see the article on [the future tenses](/en/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/).
 
 Verbs with a **y** split in two. **-ayer** verbs (*payer, essayer*) have two correct conjugations: *je paie* or *je paye*, *ils paient* or *ils payent* (Académie française, n.d.-c). **-oyer, -uyer** verbs (*nettoyer, employer, essuyer*) must change *y* to *i* before a silent *e*: *je nettoie, nous nettoyons* (OQLF, n.d.-d).
 

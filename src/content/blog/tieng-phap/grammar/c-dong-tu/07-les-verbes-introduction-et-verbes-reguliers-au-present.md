@@ -117,7 +117,7 @@ Một số động từ -er đổi chữ trong gốc. Tất cả theo cùng mộ
 - **é → è**: *préférer → je préfère, nous préférons*; tương tự *espérer, répéter, considérer, sécher* (OQLF, n.d.-d).
 - **Phụ âm đôi**: *appeler → j'appelle, nous appelons*; *jeter → je jette, nous jetons*.
 
-Theo chỉnh sửa chính tả năm 1990 của Académie française, các động từ -eler và -eter khác được chia theo mẫu dùng **è** thay vì nhân đôi phụ âm (*il ruissèle* bên cạnh dạng truyền thống *il ruisselle*); chỉ *appeler, jeter* và từ ghép của chúng giữ phụ âm đôi (Académie française, n.d.-b; OQLF, n.d.-d). Chỉnh sửa này cũng cho phép viết thì tương lai và điều kiện của động từ kiểu *céder* theo mẫu *semer* (*il cèdera*), xem bài thì tương lai.
+Theo chỉnh sửa chính tả năm 1990 của Académie française, các động từ -eler và -eter khác được chia theo mẫu dùng **è** thay vì nhân đôi phụ âm (*il ruissèle* bên cạnh dạng truyền thống *il ruisselle*); chỉ *appeler, jeter* và từ ghép của chúng giữ phụ âm đôi (Académie française, n.d.-b; OQLF, n.d.-d). Chỉnh sửa này cũng cho phép viết thì tương lai và điều kiện của động từ kiểu *céder* theo mẫu *semer* (*il cèdera*), xem bài [thì tương lai](/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/).
 
 Nhóm có chữ **y** tách làm hai. Động từ **-ayer** (*payer, essayer*) có hai cách chia, cả hai đều đúng: *je paie* hoặc *je paye*, *ils paient* hoặc *ils payent* (Académie française, n.d.-c). Động từ **-oyer, -uyer** (*nettoyer, employer, essuyer*) thì bắt buộc đổi *y* thành *i* trước *e* câm: *je nettoie, nous nettoyons* (OQLF, n.d.-d).
 

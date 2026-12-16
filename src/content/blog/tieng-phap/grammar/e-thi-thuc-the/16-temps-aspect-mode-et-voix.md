@@ -130,7 +130,7 @@ Loại tình huống và thể tác động lên nhau. Đặt một động từ
 
 Tiếng Việt có "đang", "đã", "vừa", "mới", nhưng cách dịch một – một "đang = imparfait, đã = passé composé" dễ trượt: *Quand j'étais petit, je jouais au foot le dimanche* là imparfait, còn câu tiếng Việt tự nhiên ("hồi nhỏ chủ nhật nào tôi cũng đá bóng") không có "đang". Tiếng Anh gần hơn mà vẫn không trùng: *was reading* ứng với imparfait tiếp diễn, *used to play* và *would play* với imparfait thói quen, còn *simple past* có thể ứng với cả hai (*I lived in Hue* → *j'habitais* hoặc *j'ai vécu*).
 
-Cụm *être en train de, venir de, aller* + infinitif cũng diễn đạt thể, xem bài [présent, passé récent và passé composé](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/) và futur proche và futur simple.
+Cụm *être en train de, venir de, aller* + infinitif cũng diễn đạt thể, xem bài [présent, passé récent và passé composé](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/) và [futur proche và futur simple](/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/).
 
 ## 4. Người học và thể quá khứ: nghiên cứu nói gì?
 
@@ -273,7 +273,7 @@ Chia động từ trong ngoặc. Câu 10–12: chuyển sang bị động nếu 
 
 Với người Việt, lỗi hay gặp nhất nằm ở câu hỏi thứ hai và thứ ba: imparfait hay passé composé, indicatif hay subjonctif sau động từ ý kiến. Bài tập nên làm tiếp: lấy một trang truyện tiếng Pháp, xếp các động từ imparfait và passé composé vào hai cột "nền" và "sự kiện".
 
-Các bài tiếp theo đi sâu từng câu hỏi. Thì và thể: [présent, passé récent và passé composé](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/), [imparfait và plus-que-parfait](/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/); tương lai: futur proche và futur simple. Thức: impératif, [subjonctif](/blog/le-subjonctif-thuc-gia-dinh/), câu với si và conditionnel. Dạng: dạng bị động.
+Các bài tiếp theo đi sâu từng câu hỏi. Thì và thể: [présent, passé récent và passé composé](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/), [imparfait và plus-que-parfait](/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/); tương lai: [futur proche và futur simple](/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/). Thức: impératif, [subjonctif](/blog/le-subjonctif-thuc-gia-dinh/), câu với si và conditionnel. Dạng: dạng bị động.
 
 ## Tài liệu tham khảo
 

@@ -182,7 +182,7 @@ The four verbs at the top of Figure 1 are best learned like vocabulary: memorize
 
 **Avoir** means "to have," and it is how you give your age: *Il a huit ans*, not *il est huit*. *Avoir* is the auxiliary for most verbs in the passé composé.
 
-**Aller** means "to go," and it is the verb of greetings: *Ça va ? – Ça va bien.* *Aller* + infinitive forms the near future (→ futur proche).
+**Aller** means "to go," and it is the verb of greetings: *Ça va ? – Ça va bien.* *Aller* + infinitive forms the near future (→ [futur proche](/en/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/)).
 
 **Faire** means "to do, to make": *Qu'est-ce que tu fais ?* The *ai* in *faisons* is pronounced /ə/, not /ɛ/.
 

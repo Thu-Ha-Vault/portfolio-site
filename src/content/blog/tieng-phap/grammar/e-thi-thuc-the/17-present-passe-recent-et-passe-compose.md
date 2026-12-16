@@ -121,7 +121,7 @@ Trong lời nói gián tiếp ở quá khứ, *vient de* chuyển thành *venait
 
 Bỏ chữ *de* là đổi nghĩa. *Il vient manger* nghĩa là anh ấy đến (để) ăn: *venir* giữ nghĩa chuyển động. *Il vient de manger* là anh ấy vừa ăn xong. Cách chia *venir* (*je viens, nous venons, ils viennent*) có trong bài [động từ bất quy tắc ở hiện tại](/blog/les-verbes-irreguliers-au-present-dong-tu-bat-quy-tac-o-thi-hien-tai/).
 
-*Venir de* + nguyên thể đối xứng với *aller* + nguyên thể (futur proche). Một bên nhìn lùi về việc vừa xong, bên kia nhìn tới việc sắp xảy ra. Xem futur proche và futur simple.
+*Venir de* + nguyên thể đối xứng với *aller* + nguyên thể (futur proche). Một bên nhìn lùi về việc vừa xong, bên kia nhìn tới việc sắp xảy ra. Xem [futur proche và futur simple](/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/).
 
 | | Présent | Imparfait |
 | --- | --- | --- |

@@ -122,7 +122,7 @@ Finally, conjunctions go with clauses, while prepositions go with nouns: *à cau
 
 ## 4. Tense after time conjunctions: *quand, dès que, après que*
 
-In English you say *When I grow up*, with the verb after *when* in the present. French says *Quand je serai grand*: when the main clause talks about the future, the clause after *quand* is in the future too (Boularès & Frérot, 1997, p. 48; see the future tense).
+In English you say *When I grow up*, with the verb after *when* in the present. French says *Quand je serai grand*: when the main clause talks about the future, the clause after *quand* is in the future too (Boularès & Frérot, 1997, p. 48; see [the future tense](/en/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/)).
 
 If the action in the subordinate clause finishes before the action in the future, use the *futur antérieur* (future perfect) after *quand, après que, dès que, une fois que, aussitôt que* (Boularès & Frérot, 1997, pp. 50–51): *Dès que j'aurai fini, je t'appellerai*; *Une fois que tu auras reçu le dossier, envoie-le-moi.*
 

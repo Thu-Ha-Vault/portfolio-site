@@ -131,7 +131,7 @@ Situation type and aspect interact. Put a state verb in a perfective tense and t
 
 Vietnamese has "đang," "đã," "vừa" and "mới" (roughly "in progress," "already/past," "just"), but a one-to-one rule such as "đang = imparfait, đã = passé composé" breaks down quickly: *Quand j'étais petit, je jouais au foot le dimanche* is imparfait, while the natural Vietnamese sentence ("hồi nhỏ chủ nhật nào tôi cũng đá bóng," "as a kid I played soccer every Sunday") has no "đang." English is closer but still not a match: *was reading* corresponds to the progressive imparfait, *used to play* and *would play* to the habitual imparfait, and the *simple past* can correspond to either (*I lived in Hue* → *j'habitais* or *j'ai vécu*).
 
-The phrases *être en train de, venir de, aller* + infinitive also express aspect; see [present, recent past and passé composé](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/) and futur proche and futur simple.
+The phrases *être en train de, venir de, aller* + infinitive also express aspect; see [present, recent past and passé composé](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/) and [futur proche and futur simple](/en/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/).
 
 ## 4. Learners and past aspect: what does the research say?
 
@@ -274,7 +274,7 @@ Conjugate the verbs in parentheses. Items 10–12: make the sentence passive if 
 
 For Vietnamese learners, most errors come from the second and third questions: imparfait or passé composé, and indicatif or subjonctif after a verb of opinion. A good next exercise: take one page of a French story and sort its imparfait and passé composé verbs into two columns, "background" and "events."
 
-The next articles take each question in turn. Tense and aspect: [present, recent past and passé composé](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/), [imparfait and plus-que-parfait](/en/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/); the future: futur proche and futur simple. Mood: the imperative, [the subjunctive](/en/blog/le-subjonctif-thuc-gia-dinh/), si clauses and the conditionnel. Voice: the passive voice.
+The next articles take each question in turn. Tense and aspect: [present, recent past and passé composé](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/), [imparfait and plus-que-parfait](/en/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/); the future: [futur proche and futur simple](/en/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/). Mood: the imperative, [the subjunctive](/en/blog/le-subjonctif-thuc-gia-dinh/), si clauses and the conditionnel. Voice: the passive voice.
 
 ## References
 

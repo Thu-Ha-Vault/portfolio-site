@@ -168,7 +168,7 @@ Trạng từ dài đuôi *-ment* thì có thể đứng sau phân từ (COERLL, 
 
 ### Ô 3 – futur proche và động từ nguyên thể
 
-Khi câu có động từ nguyên thể, như futur proche *aller + infinitif*, trạng từ đứng ngay trước động từ nguyên thể (COERLL, n.d.-b): *Je vais immédiatement te préparer une infusion*, *Je ne vais pas bien dormir*. Xem futur proche.
+Khi câu có động từ nguyên thể, như futur proche *aller + infinitif*, trạng từ đứng ngay trước động từ nguyên thể (COERLL, n.d.-b): *Je vais immédiatement te préparer une infusion*, *Je ne vais pas bien dormir*. Xem [futur proche](/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/).
 
 ### Ô 4 – câu phủ định
 

@@ -234,7 +234,7 @@ Ba cấu trúc dưới đây ứng với những dạng tiếng Anh người h�
 
 ***Venir de* ở imparfait** tương đương *had just done*: *Tex venait de commencer un nouveau poème quand son éditeur a téléphoné* (COERLL, n.d.-e).
 
-***Aller* ở imparfait + nguyên thể** nói việc sắp xảy ra sau một mốc quá khứ: *Elle nous a dit de nous dépêcher parce que le repas allait être froid* (Boularès & Frérot, 1997). *Être sur le point de* ở imparfait cũng vậy. Thì tương lai gần có trong bài futur proche và futur simple.
+***Aller* ở imparfait + nguyên thể** nói việc sắp xảy ra sau một mốc quá khứ: *Elle nous a dit de nous dépêcher parce que le repas allait être froid* (Boularès & Frérot, 1997). *Être sur le point de* ở imparfait cũng vậy. Thì tương lai gần có trong bài [futur proche và futur simple](/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/).
 
 | Tiếng Anh | Tiếng Pháp | Tiếng Việt |
 | --- | --- | --- |

@@ -181,7 +181,7 @@ Bốn động từ đứng đầu Hình 1 nên học như từ vựng: thuộc c
 
 **Avoir** là "có", và là cách nói tuổi: *Il a huit ans*, không phải *il est huit*. *Avoir* là trợ động từ của đa số động từ ở passé composé.
 
-**Aller** là "đi", và là động từ của lời chào: *Ça va ? – Ça va bien.* *Aller* + nguyên thể tạo tương lai gần (→ futur proche).
+**Aller** là "đi", và là động từ của lời chào: *Ça va ? – Ça va bien.* *Aller* + nguyên thể tạo tương lai gần (→ [futur proche](/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/)).
 
 **Faire** là "làm": *Qu'est-ce que tu fais ?* Chữ *ai* trong *faisons* đọc /ə/, không đọc /ɛ/.
 

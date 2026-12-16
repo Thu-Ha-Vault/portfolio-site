@@ -48,7 +48,7 @@ isIndex: true
 - [17 - Présent, passé récent et passé composé](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/)
 - [18 - L'imparfait et le plus-que-parfait](/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/)
 - [19 - Le passé simple et le passé antérieur](/blog/le-passe-simple-et-le-passe-anterieur-qua-khu-don-va-qua-khu-truoc/)
-- 20 - Le futur proche et le futur simple
+- [20 - Le futur proche et le futur simple](/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/)
 - 21 - L'impératif
 - [22 - Le subjonctif](/blog/le-subjonctif-thuc-gia-dinh/)
 - 23 - Les phrases avec si et le conditionnel

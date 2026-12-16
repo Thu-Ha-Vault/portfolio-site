@@ -235,7 +235,7 @@ The three structures below match English forms that learners often mistranslate 
 
 ***Venir de* in the imparfait** is the equivalent of *had just done*: *Tex venait de commencer un nouveau poème quand son éditeur a téléphoné* (COERLL, n.d.-e).
 
-***Aller* in the imparfait + infinitive** describes something about to happen after a past point: *Elle nous a dit de nous dépêcher parce que le repas allait être froid* (Boularès & Frérot, 1997). *Être sur le point de* in the imparfait works the same way. The near future is covered in the article on futur proche and futur simple.
+***Aller* in the imparfait + infinitive** describes something about to happen after a past point: *Elle nous a dit de nous dépêcher parce que le repas allait être froid* (Boularès & Frérot, 1997). *Être sur le point de* in the imparfait works the same way. The near future is covered in the article on [futur proche and futur simple](/en/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/).
 
 | English | French | Vietnamese |
 | --- | --- | --- |

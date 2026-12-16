@@ -122,7 +122,7 @@ In reported speech in the past, *vient de* becomes *venait de*: *Il dit: « Je v
 
 Drop the *de* and the meaning changes. *Il vient manger* means he's coming (in order) to eat: *venir* keeps its sense of motion. *Il vient de manger* means he has just eaten. The conjugation of *venir* (*je viens, nous venons, ils viennent*) is in the article on [irregular verbs in the present](/en/blog/les-verbes-irreguliers-au-present-dong-tu-bat-quy-tac-o-thi-hien-tai/).
 
-*Venir de* + infinitive mirrors *aller* + infinitive (the futur proche). One looks back at something just finished; the other looks ahead to something about to happen. See futur proche and futur simple.
+*Venir de* + infinitive mirrors *aller* + infinitive (the futur proche). One looks back at something just finished; the other looks ahead to something about to happen. See [futur proche and futur simple](/en/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/).
 
 | | Présent | Imparfait |
 | --- | --- | --- |
