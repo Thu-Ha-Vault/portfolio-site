@@ -144,7 +144,7 @@ Với động từ -er, ô *ils* đọc giống số ít. Với hầu hết đ�
 
 **Kiểu *partir, sortir, dormir* (nhóm 3).** Số ít bỏ phụ âm cuối của gốc: *je pars, il part* /paʁ/, *il dort* /dɔʁ/. Số nhiều giữ lại: *nous partons, ils partent* /paʁt/, *ils dorment* /dɔʁm/. Cùng khuôn: *servir, sentir, mentir*. Đây là cách phân biệt *finir* và *partir*: *finir* thêm *-iss-* ở số nhiều, *partir* bớt phụ âm ở số ít.
 
-**Kiểu *ouvrir* (nhóm 3).** Đuôi -ir nhưng chia như -er: *j'ouvre, tu ouvres, nous ouvrons, ils ouvrent*. Cùng khuôn: *couvrir, découvrir, offrir, souffrir*. Mệnh lệnh ngôi *tu* cũng bỏ *s* như -er: *Ouvre la porte !* (bài thức mệnh lệnh).
+**Kiểu *ouvrir* (nhóm 3).** Đuôi -ir nhưng chia như -er: *j'ouvre, tu ouvres, nous ouvrons, ils ouvrent*. Cùng khuôn: *couvrir, découvrir, offrir, souffrir*. Mệnh lệnh ngôi *tu* cũng bỏ *s* như -er: *Ouvre la porte !* (bài [thức mệnh lệnh](/blog/l-imperatif-thuc-menh-lenh/)).
 
 **Kiểu *vendre* (nhóm 3).** *Je vends, il vend* /vɑ̃/; *nous vendons, ils vendent* /vɑ̃d/. Ngôi ba số ít không có đuôi; chữ *d* chỉ được đọc ở số nhiều. Cùng khuôn: *attendre, entendre, perdre, rendre, répondre (à)*.
 

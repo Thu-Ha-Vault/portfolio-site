@@ -15,7 +15,7 @@ vaultPath: >-
   personnels, y et en (EN).md
 url: /en/blog/les-pronoms-personnels-y-et-en-dai-tu-nhan-xung-y-va-en/
 topic: french
-updated: '2026-12-12'
+updated: '2026-12-16'
 date: '2026-12-12'
 status: draft
 order: 13
@@ -255,7 +255,7 @@ Table D. The affirmative imperative template compared with the ordinary one.
 
 - ***me / te* become *moi / toi*** at the end of the chain (*Donne-moi*), but shorten to ***m' / t'*** before *en* or *y*: *Donnez-m'en un kilo*, *Occupe-t'en*. Avoid *\*Donnez-moi-z-en* (OQLF, n.d.-e). The same rule gives the familiar *Va-t'en !* (go away), while reflexive verbs without *en* keep *Lève-toi, Assieds-toi*.
 - ***en* and *y* always come last**: *Offrez-leur-en*, *Faites-nous-en parvenir un exemplaire* (OQLF, n.d.-c, n.d.-e).
-- **Add an *-s***: *tu*-form imperatives that don't end in *-s* (first-group verbs, *aller*) take an *-s* right before *y* or *en*: *penses-y, donnes-en, vas-y* (OQLF, n.d.-e); without *y / en*, no *-s*: *Va ! Mange !* See also The imperative.
+- **Add an *-s***: *tu*-form imperatives that don't end in *-s* (first-group verbs, *aller*) take an *-s* right before *y* or *en*: *penses-y, donnes-en, vas-y* (OQLF, n.d.-e); without *y / en*, no *-s*: *Va ! Mange !* See also [The imperative](/en/blog/l-imperatif-thuc-menh-lenh/).
 
 **Negative imperatives go back to the ordinary template.** With *ne… pas*, pronouns return to the front of the verb, without hyphens, in the ordinary order: *Ne me le dis pas. Ne le lui offrez pas. N'en mange surtout pas !* (OQLF, n.d.-c, n.d.-e).
 

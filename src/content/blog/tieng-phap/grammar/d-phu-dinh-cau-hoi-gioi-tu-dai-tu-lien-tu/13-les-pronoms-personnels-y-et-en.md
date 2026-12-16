@@ -15,7 +15,7 @@ vaultPath: >-
   personnels, y et en.md
 url: /blog/les-pronoms-personnels-y-et-en-dai-tu-nhan-xung-y-va-en/
 topic: french
-updated: '2026-12-12'
+updated: '2026-12-16'
 date: '2026-12-12'
 status: draft
 order: 13
@@ -254,7 +254,7 @@ Bảng D. Khuôn mệnh lệnh khẳng định so với khuôn thường.
 
 - ***me / te* thành *moi / toi*** ở cuối chuỗi (*Donne-moi*), nhưng rút gọn thành ***m' / t'*** trước *en* hoặc *y*: *Donnez-m'en un kilo*, *Occupe-t'en*. Tránh dạng *\*Donnez-moi-z-en* (OQLF, n.d.-e). Cùng quy tắc này cho ra câu quen thuộc *Va-t'en !* (đi đi), còn với động từ phản thân không có *en* thì vẫn là *Lève-toi, Assieds-toi*.
 - ***en* và *y* luôn đứng cuối**: *Offrez-leur-en*, *Faites-nous-en parvenir un exemplaire* (OQLF, n.d.-c, n.d.-e).
-- **Thêm *-s***: động từ ngôi *tu* không tận cùng bằng *-s* (nhóm một, *aller*) lấy thêm *-s* ngay trước *y* hoặc *en*: *penses-y, donnes-en, vas-y* (OQLF, n.d.-e); không có *y / en* thì không thêm: *Va ! Mange !* Xem thêm L'impératif.
+- **Thêm *-s***: động từ ngôi *tu* không tận cùng bằng *-s* (nhóm một, *aller*) lấy thêm *-s* ngay trước *y* hoặc *en*: *penses-y, donnes-en, vas-y* (OQLF, n.d.-e); không có *y / en* thì không thêm: *Va ! Mange !* Xem thêm [L'impératif](/blog/l-imperatif-thuc-menh-lenh/).
 
 **Mệnh lệnh phủ định trở về khuôn thường.** Khi có *ne… pas*, đại từ lại đứng trước động từ, không gạch nối, theo đúng thứ tự câu thường: *Ne me le dis pas. Ne le lui offrez pas. N'en mange surtout pas !* (OQLF, n.d.-c, n.d.-e).
 

@@ -14,7 +14,7 @@ vaultPath: >-
   (EN).md
 url: /en/blog/quan-xa-sinh-vat/
 topic: biology
-updated: '2026-12-07'
+updated: '2026-12-16'
 date: '2026-12-07'
 status: draft
 order: 20

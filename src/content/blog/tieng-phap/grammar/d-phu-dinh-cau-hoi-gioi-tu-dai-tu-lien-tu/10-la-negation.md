@@ -87,7 +87,7 @@ Ngoại lệ là *personne, aucun, que, nulle part* và *ni…ni*. Các từ nà
 
 Khi phủ định một động từ nguyên thể, cả *ne* và *pas* đứng liền trước động từ: *ne pas aimer, ne jamais dormir, ne plus venir* (Boulares & Frérot, n.d.). Biển báo và hướng dẫn hay dùng dạng này: *Ne pas se pencher par la fenêtre* (không nhoài người ra ngoài) (Boulares & Frérot, n.d.). Câu dạng *Il m'a demandé de ne pas fumer* theo cùng quy tắc.
 
-Mệnh lệnh phủ định theo quy tắc 1, đại từ quay về trước động từ: *Ne le dis pas !* (Boulares & Frérot, n.d.). Xem thêm bài mệnh lệnh.
+Mệnh lệnh phủ định theo quy tắc 1, đại từ quay về trước động từ: *Ne le dis pas !* (Boulares & Frérot, n.d.). Xem thêm bài [mệnh lệnh](/blog/l-imperatif-thuc-menh-lenh/).
 
 **Bảng 2.** Ba quy tắc vị trí
 

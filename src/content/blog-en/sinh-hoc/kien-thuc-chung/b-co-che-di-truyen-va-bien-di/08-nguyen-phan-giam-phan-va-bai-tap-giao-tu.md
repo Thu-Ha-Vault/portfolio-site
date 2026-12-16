@@ -14,7 +14,7 @@ vaultPath: >-
   và bài tập giao tử (EN).md
 url: /en/blog/nguyen-phan-giam-phan-va-bai-tap-giao-tu/
 topic: biology
-updated: '2026-12-04'
+updated: '2026-12-16'
 date: '2026-12-04'
 status: draft
 order: 8

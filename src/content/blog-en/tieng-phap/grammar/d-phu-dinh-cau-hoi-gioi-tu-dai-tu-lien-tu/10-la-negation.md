@@ -88,7 +88,7 @@ The exceptions are *personne, aucun, que, nulle part* and *ni…ni*. These go **
 
 To negate an infinitive, put both *ne* and *pas* right before the verb: *ne pas aimer, ne jamais dormir, ne plus venir* (Boulares & Frérot, n.d.). Signs and instructions use this form a lot: *Ne pas se pencher par la fenêtre* (do not lean out of the window) (Boulares & Frérot, n.d.). A sentence like *Il m'a demandé de ne pas fumer* follows the same rule.
 
-Negative commands follow Rule 1, with the pronoun moving back before the verb: *Ne le dis pas !* (Boulares & Frérot, n.d.). See also the article on the imperative.
+Negative commands follow Rule 1, with the pronoun moving back before the verb: *Ne le dis pas !* (Boulares & Frérot, n.d.). See also the article on the [imperative](/en/blog/l-imperatif-thuc-menh-lenh/).
 
 **Table 2.** The three placement rules
 

@@ -14,7 +14,7 @@ vaultPath: >-
   (EN).md
 url: /en/blog/tong-on-va-meo-lam-bai/
 topic: biology
-updated: '2026-12-08'
+updated: '2026-12-16'
 date: '2026-12-08'
 status: draft
 order: 26

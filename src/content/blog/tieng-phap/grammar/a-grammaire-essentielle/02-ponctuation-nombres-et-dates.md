@@ -13,7 +13,7 @@ vaultPath: >-
   et dates.md
 url: /blog/ponctuation-nombres-et-dates-dau-cau-so-va-ngay-thang/
 topic: french
-updated: '2026-12-09'
+updated: '2026-12-16'
 date: '2026-12-09'
 status: draft
 order: 2

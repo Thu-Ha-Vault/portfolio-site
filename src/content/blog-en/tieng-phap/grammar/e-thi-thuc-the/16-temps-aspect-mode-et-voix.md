@@ -168,7 +168,7 @@ The subjonctif follows verbs of command, acceptance, emotion, desire and doubt: 
 
 ### The impératif has two tenses
 
-The impératif has two tenses: *présent* (simple form) and *passé* (compound form: auxiliary in the imperative + past participle) (OQLF, n.d.-b). The impératif passé requires an action to be completed before a future point: *Sois rentré dimanche*; *Ayez fini votre travail avant que la cloche sonne*. Because it presents the action as already done, it can sound more forceful than the impératif présent (OQLF, n.d.-b). Conjugation is covered in the imperative.
+The impératif has two tenses: *présent* (simple form) and *passé* (compound form: auxiliary in the imperative + past participle) (OQLF, n.d.-b). The impératif passé requires an action to be completed before a future point: *Sois rentré dimanche*; *Ayez fini votre travail avant que la cloche sonne*. Because it presents the action as already done, it can sound more forceful than the impératif présent (OQLF, n.d.-b). Conjugation is covered in [the imperative](/en/blog/l-imperatif-thuc-menh-lenh/).
 
 | Mood | Personal? | Tenses | Speaker presents the event as | Example |
 | --- | --- | --- | --- | --- |
@@ -274,7 +274,7 @@ Conjugate the verbs in parentheses. Items 10–12: make the sentence passive if 
 
 For Vietnamese learners, most errors come from the second and third questions: imparfait or passé composé, and indicatif or subjonctif after a verb of opinion. A good next exercise: take one page of a French story and sort its imparfait and passé composé verbs into two columns, "background" and "events."
 
-The next articles take each question in turn. Tense and aspect: [present, recent past and passé composé](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/), [imparfait and plus-que-parfait](/en/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/); the future: [futur proche and futur simple](/en/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/). Mood: the imperative, [the subjunctive](/en/blog/le-subjonctif-thuc-gia-dinh/), si clauses and the conditionnel. Voice: the passive voice.
+The next articles take each question in turn. Tense and aspect: [present, recent past and passé composé](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/), [imparfait and plus-que-parfait](/en/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/); the future: [futur proche and futur simple](/en/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/). Mood: [the imperative](/en/blog/l-imperatif-thuc-menh-lenh/), [the subjunctive](/en/blog/le-subjonctif-thuc-gia-dinh/), si clauses and the conditionnel. Voice: the passive voice.
 
 ## References
 

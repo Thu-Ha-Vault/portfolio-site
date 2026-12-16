@@ -145,7 +145,7 @@ With -er verbs, the *ils* form sounds like the singular. With most of the -ir an
 
 **The *partir, sortir, dormir* type (group 3).** The singular drops the last consonant of the stem: *je pars, il part* /paʁ/, *il dort* /dɔʁ/. The plural keeps it: *nous partons, ils partent* /paʁt/, *ils dorment* /dɔʁm/. Same pattern: *servir, sentir, mentir*. This is how *finir* and *partir* differ: *finir* adds *-iss-* in the plural, *partir* loses a consonant in the singular.
 
-**The *ouvrir* type (group 3).** It ends in -ir but conjugates like an -er verb: *j'ouvre, tu ouvres, nous ouvrons, ils ouvrent*. Same pattern: *couvrir, découvrir, offrir, souffrir*. The *tu* imperative also drops the *s*, as with -er verbs: *Ouvre la porte !* (see the imperative).
+**The *ouvrir* type (group 3).** It ends in -ir but conjugates like an -er verb: *j'ouvre, tu ouvres, nous ouvrons, ils ouvrent*. Same pattern: *couvrir, découvrir, offrir, souffrir*. The *tu* imperative also drops the *s*, as with -er verbs: *Ouvre la porte !* (see [the imperative](/en/blog/l-imperatif-thuc-menh-lenh/)).
 
 **The *vendre* type (group 3).** *Je vends, il vend* /vɑ̃/; *nous vendons, ils vendent* /vɑ̃d/. The third-person singular has no ending; the *d* is only pronounced in the plural. Same pattern: *attendre, entendre, perdre, rendre, répondre (à)*.
 
