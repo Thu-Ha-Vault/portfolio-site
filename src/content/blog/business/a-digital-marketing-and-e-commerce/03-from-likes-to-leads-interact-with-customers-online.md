@@ -265,7 +265,7 @@ for name, color in [("Đỏ", "#FF0000"), ("Xanh lá", "#00FF00"),
 # Đen        #000000  21.00:1  chữ thường AA: đạt  chữ lớn AA: đạt
 ```
 
-![bv-03-from-likes-to-leads-interact-with-cus-1](/vault-assets/bv-03-from-likes-to-leads-interact-with-cus-1-b131b105.webp)
+![Tỷ lệ tương phản của bốn màu sRGB thuần trên nền trắng, tính bằng công thức WCAG 2.2](/vault-assets/bv-03-from-likes-to-leads-interact-with-cus-1-b131b105.webp)
 *Hình 1. Tỷ lệ tương phản của bốn màu sRGB thuần trên nền trắng, tính bằng công thức WCAG 2.2.*
 
 Đỏ thuần trên nền trắng không đạt 4,5:1 cho chữ thường nhưng đạt 3:1 cho chữ lớn. Ngoài tương phản, các thực hành accessibility khác vẫn nên giữ: alt text cho ảnh, phụ đề cho video, hashtag viết hoa chữ cái đầu mỗi từ (#SocialMediaTips) để trình đọc màn hình đọc đúng, và dùng emoji vừa phải.
@@ -320,7 +320,7 @@ for lift in [0.10, 0.05, 0.02, 0.01]:
 # lift   1%:   15,697,759 người mỗi nhóm
 ```
 
-![bv-03-from-likes-to-leads-interact-with-cus-2](/vault-assets/bv-03-from-likes-to-leads-interact-with-cus-2-2a43029a.webp)
+![Cỡ mẫu mỗi nhóm theo mức tăng cần phát hiện, với ba giá trị hệ số biến thiên (tính toán minh hoạ, không phải dữ liệu thật)](/vault-assets/bv-03-from-likes-to-leads-interact-with-cus-2-2a43029a.webp)
 *Hình 2. Cỡ mẫu mỗi nhóm theo mức tăng cần phát hiện, với ba giá trị hệ số biến thiên (tính toán minh hoạ, không phải dữ liệu thật).*
 
 **Bảng 5.** Chỉ số theo tầng và quan hệ với kết quả kinh doanh
@@ -375,7 +375,7 @@ Về kỹ thuật, retargeting dựa trên pixel (đoạn code ghi nhận ngư�
 
 ## 11. Thảo luận: bản đồ bằng chứng cho năm trụ cột
 
-![bv-03-from-likes-to-leads-interact-with-cus-3](/vault-assets/bv-03-from-likes-to-leads-interact-with-cus-3-246690e7.webp)
+![Số nguồn hoặc khuyến nghị được bài xếp vào từng mức bằng chứng, theo năm trụ cột](/vault-assets/bv-03-from-likes-to-leads-interact-with-cus-3-246690e7.webp)
 *Hình 3. Số nguồn hoặc khuyến nghị được bài xếp vào từng mức bằng chứng, theo năm trụ cột.*
 
 Bằng chứng mạnh nhất (A–B) tập trung ở strategy, analytics và paid social: earned media tác động doanh số, owned và earned tác động khác nhau, like không tự tạo thiện cảm, giá trị của like phụ thuộc quảng cáo trả phí, retargeting phụ thuộc giai đoạn và mức cá nhân hoá, và đo quảng cáo khó hơn nhiều người nghĩ. Bằng chứng mức vừa (C–D) nằm ở engagement và listening. Bằng chứng yếu hoặc chưa có (E–F) tập trung ở planning: giờ đăng chung, rule of seven, real-time marketing.

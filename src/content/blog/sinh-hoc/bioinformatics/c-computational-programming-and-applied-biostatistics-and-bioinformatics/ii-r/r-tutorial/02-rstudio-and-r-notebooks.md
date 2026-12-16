@@ -54,7 +54,7 @@ Có một giới hạn bạn nên biết trước: notebook làm cho phân tích
 
 RStudio chia màn hình thành bốn vùng (pane). Khi chưa mở file nào, **Console** chiếm cả cột trái. Khi mở một script hay `.Rmd`, **Source editor** xuất hiện ở trên bên trái và Console xuống dưới bên trái. Cột phải gồm **Environment/History** ở trên và **Files/Plots/Packages/Help/Viewer** ở dưới (Hình 1). Bố cục này đổi được trong phần tuỳ chỉnh, nên máy của bạn có thể khác đôi chút.
 
-![bv-02-rstudio-and-r-notebooks-1](/vault-assets/bv-02-rstudio-and-r-notebooks-1-50e26b52.webp)
+![Bố cục mặc định của RStudio khi đã mở một file](/vault-assets/bv-02-rstudio-and-r-notebooks-1-50e26b52.webp)
 *Hình 1. Bố cục mặc định của RStudio khi đã mở một file. Sơ đồ vẽ lại, không phải ảnh chụp màn hình.*
 
 Console là nơi R nhận lệnh. Dấu nhắc `>` nghĩa là R đang chờ. Dấu `+` nghĩa là lệnh trước chưa hoàn chỉnh, thường do thiếu dấu ngoặc đóng hoặc dấu nháy. Gặp `+` mà không biết thiếu gì thì bấm Esc để huỷ lệnh.
@@ -253,7 +253,7 @@ tapply(d_old$chieu_cao, d_old$nhom, mean)
 
 Kết quả trên R 4.4.3: cột chiều cao giống hệt nhau, nhưng 10 trong 20 nhãn nhóm khác nhau. Với mặc định hiện tại, nhóm đối chứng (n = 9) cao trung bình 15,17 cm, nhóm xử lý (n = 11) 13,94 cm. Với cách lấy mẫu của R 3.5.0, đối chứng (n = 7) 13,90 cm, xử lý (n = 13) 14,81 cm. Chiều so sánh đảo ngược (Hình 2).
 
-![bv-02-rstudio-and-r-notebooks-2](/vault-assets/bv-02-rstudio-and-r-notebooks-2-76f00400.webp)
+![Dữ liệu mô phỏng: cùng set.seed(42), chỉ đổi thuật toán sample()](/vault-assets/bv-02-rstudio-and-r-notebooks-2-76f00400.webp)
 *Hình 2. Dữ liệu mô phỏng: cùng `set.seed(42)`, chỉ đổi thuật toán `sample()`.*
 
 Nguyên nhân nằm ở R 3.6.0. Từ phiên bản này, tham số `sample.kind` của bộ sinh số ngẫu nhiên đổi mặc định từ `"Rounding"` sang `"Rejection"`. Trang `?Random` ghi rằng cách cũ khiến `sample` không đều rõ rệt trên tập lớn và chỉ nên dùng để tái hiện kết quả cũ (R Core Team, 2025b). `rnorm()` không đổi nên cột chiều cao giữ nguyên. Đây là lỗi im lặng: không cảnh báo, không báo lỗi. Chỉ dòng `sessionInfo()` ở cuối file mới cho người đọc biết file đã chạy trên phiên bản nào.
@@ -272,7 +272,7 @@ Một biến `mpg` sót lại trong Global Environment đã che cột dữ liệ
 
 ## 8. Từ Knuth đến Quarto: lịch sử ngắn
 
-![bv-02-rstudio-and-r-notebooks-3](/vault-assets/bv-02-rstudio-and-r-notebooks-3-de106602.webp)
+![Các mốc chính từ literate programming đến Quarto](/vault-assets/bv-02-rstudio-and-r-notebooks-3-de106602.webp)
 *Hình 3. Các mốc chính từ literate programming đến Quarto.*
 
 Hệ thống WEB của Knuth (1984) dùng một file nguồn cho hai việc. "Weaving the web" tạo ra tài liệu TeX mô tả chương trình. "Tangling the web" tạo ra chương trình Pascal chạy được. Cả hai sinh từ cùng một nguồn nên tài liệu và mã luôn khớp nhau.

@@ -66,7 +66,7 @@ Dixon và Joly (1895) đề xuất nước trong mạch gỗ là một cột li�
 
 Hai lực khác nhau giữ cột nước. **Cohesion** là lực hút giữa các phân tử nước qua liên kết hydrogen, giúp cột nước chịu được sức căng lớn. **Adhesion** là lực hút giữa nước và vách mạch, giúp cột nước bám vách. Khi cột nước trong cây đứt, nguyên nhân thường không nằm ở cohesion: không khí từ mạch bên cạnh lọt qua lỗ trên màng lỗ thông giữa hai mạch, gọi là air-seeding (Tyree, 1997; Venturas et al., 2017).
 
-![bv-22-trao-oi-nuoc-va-khoang-o-thuc-vat-1](/vault-assets/bv-22-trao-oi-nuoc-va-khoang-o-thuc-vat-1-80d11ceb.webp)
+![Các mốc kiểm chứng thuyết cohesion–tension, tổng hợp từ các nguồn trích trong bài](/vault-assets/bv-22-trao-oi-nuoc-va-khoang-o-thuc-vat-1-80d11ceb.webp)
 *Hình 1. Các mốc kiểm chứng thuyết cohesion–tension, tổng hợp từ các nguồn trích trong bài.*
 
 ### 3.2. Các phép thử
@@ -89,7 +89,7 @@ for h in [1, 10, 30, 60, 100]:          # chiều cao, m
 
 Kết quả là 0,098 MPa ở 10 m và 0,981 MPa ở 100 m, khoảng 0,1 MPa cho mỗi 10 m. Đó mới là phần trọng lực; nước chảy còn gặp ma sát trong mạch, nên sức căng thực tế lớn hơn.
 
-![bv-22-trao-oi-nuoc-va-khoang-o-thuc-vat-2](/vault-assets/bv-22-trao-oi-nuoc-va-khoang-o-thuc-vat-2-5b17346a.webp)
+![(a) Phần trọng lực ρgh theo chiều cao, tính từ công thức](/vault-assets/bv-22-trao-oi-nuoc-va-khoang-o-thuc-vat-2-5b17346a.webp)
 *Hình 2. (a) Phần trọng lực ρgh theo chiều cao, tính từ công thức. (b) Áp suất nhựa xylem đo bằng buồng áp suất (Scholander et al., 1965), đổi từ atm sang MPa (1 atm = 0,101325 MPa).*
 
 ### 3.3. Tranh luận: cavitation và embolism

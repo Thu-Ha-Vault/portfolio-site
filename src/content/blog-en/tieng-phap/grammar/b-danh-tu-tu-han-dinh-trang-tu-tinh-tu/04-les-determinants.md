@@ -60,7 +60,7 @@ The OQLF also separates simple, one-word forms (*un, du, cette*) from complex, m
 
 Articles are also among the most frequent words in French. Figure 1 counts ten article forms in Lexique 3.83, a lexical database with frequencies computed from books and film subtitles (New et al., 2004). In the book corpus, *la* appears about 23,634 times per million words and *le* about 18,311 times. Adding up every row tagged as an article gives about 117,000 (11.7%) in books and 80,500 (8.1%) in subtitles.
 
-![bv-04-les-determinants-1-en](/vault-assets/bv-04-les-determinants-1-en-7f558b7e.webp)
+![Frequency of ten article forms in Lexique 3.83 (occurrences per million words)](/vault-assets/bv-04-les-determinants-1-en-7f558b7e.webp)
 *Figure 1. Frequency of ten article forms in Lexique 3.83 (occurrences per million words).* La *as a pronoun (je la vois) is not counted;* du *and* des *include the contracted forms de + le, de + les. Computed December 10, 2026.*
 
 ## 2. Question one: does the listener know which one?

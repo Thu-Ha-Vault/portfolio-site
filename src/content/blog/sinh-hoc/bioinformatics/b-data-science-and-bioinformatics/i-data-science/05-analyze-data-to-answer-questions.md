@@ -120,7 +120,7 @@ NULL           NULL      SOD2        protein-coding gene
 
 ALB, CD99 và MALAT1 khớp bình thường. SEPT2 khớp qua Ensembl ID dù symbol hiện hành đã là SEPTIN2. RP11-448G15.1 xuất hiện **hai lần**, vì Ensembl ID của nó ứng với hai mục HGNC. SOD2 có mặt ở cả hai bảng nhưng không khớp: file GTEx v8 ghi ENSG00000112096, còn HGNC hiện ghi ENSG00000291237. Hình 2 đếm số dòng mà mỗi phép ghép trả về.
 
-![bv-05-analyze-data-to-answer-questions-1](/vault-assets/bv-05-analyze-data-to-answer-questions-1-df1bd755.webp)
+![Thành phần kết quả của VLOOKUP và bốn loại JOIN trên bảng trích (giá trị thật từ GTEx v8 và HGNC)](/vault-assets/bv-05-analyze-data-to-answer-questions-1-df1bd755.webp)
 
 **Hình 2.** Thành phần kết quả của VLOOKUP và bốn loại JOIN trên bảng trích (giá trị thật từ GTEx v8 và HGNC).
 
@@ -417,7 +417,7 @@ Mỗi chênh lệch quy về một trong năm nguyên nhân:
 4. **Khớp gần đúng.** Mô phỏng quy tắc "khoá gần nhất nhỏ hơn" trên cột Ensembl ID đã sắp xếp, cả 15.221 dòng không khớp đều nhận chú giải của một gen lân cận: không còn lỗi nào để đếm, và trung bình của nhóm protein-coding tụt từ 44,90 xuống 41,62 TPM.
 5. **Tên đã đổi.** Ghép bằng symbol chỉ khớp 34.667 dòng và cho đáp số thứ ba là 47,00 TPM (mục 4.3).
 
-![bv-05-analyze-data-to-answer-questions-2](/vault-assets/bv-05-analyze-data-to-answer-questions-2-a54eb348.webp)
+![Trên: số dòng của file GTEx v8 khớp với HGNC theo ba cách chọn khoá](/vault-assets/bv-05-analyze-data-to-answer-questions-2-a54eb348.webp)
 
 **Hình 3.** Trên: số dòng của file GTEx v8 khớp với HGNC theo ba cách chọn khoá. Dưới: median TPM trung bình ở gan của nhóm protein-coding gene theo ba cách ghép; thanh "khớp gần đúng" là mô phỏng quy tắc của VLOOKUP trên cột khoá đã sắp xếp. Dữ liệu: GTEx v8 và HGNC (bản 2026-10-06).
 

@@ -190,7 +190,7 @@ Bound, Jaeger, and Baker (1993, 1995) pointed out a serious problem: when an ins
 
 Figure 1 reproduces the phenomenon with a simulation (simulated data, not the original paper's data). The true return is set at 0.10; unobserved ability biases OLS upward to about 0.23. With a strong instrument, 2SLS centers on the true value. With one weak instrument, the 2SLS distribution is very wide (about 90% of replications fall between −2.3 and 3.0). With 30 weak instruments, 29 of them pure noise, the median 2SLS estimate is 0.226, almost identical to OLS.
 
-![bv-10-causal-inference-1-en](/vault-assets/bv-10-causal-inference-1-en-c052c675.webp)
+![2,000 simulation replications, n = 2,000 each: distribution of OLS and 2SLS with a strong instrument, one weak instrument, and 30 weak instruments (simulated…](/vault-assets/bv-10-causal-inference-1-en-c052c675.webp)
 *Figure 1. 2,000 simulation replications, n = 2,000 each: distribution of OLS and 2SLS with a strong instrument, one weak instrument, and 30 weak instruments (simulated data, seed 2026).*
 
 Diagnostic practice has gone through three stages. Staiger and Stock (1997) proposed the rule of thumb F > 10 for the first stage. Stock and Yogo (2005) built critical-value tables based on the tolerable bias or test-size distortion. Andrews, Stock, and Sun (2019) reviewed modern practice and recommended weak-IV-robust inference, such as Anderson–Rubin confidence intervals, instead of screening on F alone. Lee and colleagues (2022) showed that the usual 2SLS t-test is distorted even when F exceeds 10 and proposed an adjustment based on the first-stage F (the tF procedure); applied to 61 papers published in the *American Economic Review*, for a quarter of the specifications the adjusted standard errors were at least 49% larger than conventional 2SLS standard errors at the 5% level and at least 136% larger at the 1% level.
@@ -264,7 +264,7 @@ For years, standard practice was to estimate a two-way fixed effects (TWFE) mode
 
 Figure 2 illustrates this with a simulation. Two groups of units start treatment in period 3 and period 7, and the effect grows by 0.5 each period. The true average ATT is 1.92, but static TWFE gives −0.14. Group-time estimates that use only *not-yet*-treated units as controls, in the spirit of Callaway and Sant'Anna (2021), track the true effect path closely.
 
-![bv-10-causal-inference-2-en](/vault-assets/bv-10-causal-inference-2-en-c3b8edbd.webp)
+![Simulation with 400 units, 10 periods, two groups treated in period 3 and period 7, no never-treated group (seed 7)](/vault-assets/bv-10-causal-inference-2-en-c3b8edbd.webp)
 *Figure 2. Simulation with 400 units, 10 periods, two groups treated in period 3 and period 7, no never-treated group (seed 7). Static TWFE gets the sign wrong even though every true effect is positive.*
 
 Alternative estimators are already available in software: Callaway and Sant'Anna (2021) compute group-time effects and then aggregate them; Sun and Abraham (2021) correct event studies when effects differ across groups; de Chaisemartin and D'Haultfœuille (2020) propose an estimator built on changes in treatment status. Roth and colleagues (2023) synthesize this whole literature, and Rambachan and Roth (2023) propose a sensitivity analysis for when parallel trends hold only approximately.
@@ -314,7 +314,7 @@ High-order polynomials over the full range of the data easily produce spurious j
 
 Three diagnostics should be reported: a density test of the running variable at the cutoff to detect manipulation (McCrary, 2008); continuity of predetermined covariates at the cutoff; and placebo cutoffs, where there should be no jump. On top of that, include a table or figure showing sensitivity to bandwidth, for example at half, exactly, and twice the optimal bandwidth.
 
-![bv-10-causal-inference-3-en](/vault-assets/bv-10-causal-inference-3-en-66e725a7.webp)
+![Top: a simulated sharp RD (n = 1,000, true jump = 2, seed 11) with a local linear fit using a triangular kernel](/vault-assets/bv-10-causal-inference-3-en-66e725a7.webp)
 *Figure 3. Top: a simulated sharp RD (n = 1,000, true jump = 2, seed 11) with a local linear fit using a triangular kernel. Bottom: estimates and 95% confidence intervals by bandwidth.*
 
 In Figure 3, the estimates range from 1.96 to 2.15 as the bandwidth goes from 0.25 to 2; the confidence intervals are wider at narrow bandwidths (fewer observations) and tighten at wider ones (more observations, but more risk of functional-form bias). A result that holds steady across a reasonable range of bandwidths is more credible than a single number.
@@ -355,7 +355,7 @@ Table 6 runs four methods on Stata's example dataset `cattaneo2`, an extract fro
 
 RA, IPW, and AIPW nearly coincide at about −233 g; adjusting for covariates shrinks the gap by about 40 g compared with the raw difference. PSM gives a smaller number and a standard error almost twice as large, just as the critique of one-to-one matching's inefficiency predicts. Figure 4 shows covariate balance: before adjustment, the standardized differences for marital status and mother's education reach 0.60 and 0.55; after IPW weighting, mother's education is still at 0.14, above the 0.1 threshold.
 
-![bv-10-causal-inference-4-en](/vault-assets/bv-10-causal-inference-4-en-7e34f7ff.webp)
+![Absolute standardized differences for six covariates before adjustment, after IPW weighting, and after 1:1 propensity score matching, cattaneo2 data (own…](/vault-assets/bv-10-causal-inference-4-en-7e34f7ff.webp)
 *Figure 4. Absolute standardized differences for six covariates before adjustment, after IPW weighting, and after 1:1 propensity score matching, `cattaneo2` data (own computation).*
 
 ### 7.5. Sensitivity to unobserved confounders

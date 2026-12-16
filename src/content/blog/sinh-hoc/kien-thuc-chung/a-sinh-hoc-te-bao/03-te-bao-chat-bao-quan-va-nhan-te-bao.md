@@ -172,7 +172,7 @@ Khi giải trình tự gene trở nên phổ biến, dữ liệu ủng hộ vi�
 
 Ti thể có DNA, ribosome và bộ máy dịch mã riêng. Vậy vì sao nó không sống độc lập được? Câu trả lời nằm ở số gene.
 
-![bv-03-te-bao-chat-bao-quan-va-nhan-te-bao-1](/vault-assets/bv-03-te-bao-chat-bao-quan-va-nhan-te-bao-1-15e90337.webp)
+![(a) 37 gene của DNA ti thể người theo loại sản phẩm](/vault-assets/bv-03-te-bao-chat-bao-quan-va-nhan-te-bao-1-15e90337.webp)
 *Hình 1. (a) 37 gene của DNA ti thể người theo loại sản phẩm; (b) số gene mã hoá protein ti thể nằm trong mtDNA và trong nhân, theo MitoCarta3.0 (1.136 gene, tính cả 13 gene mtDNA). Số liệu: Anderson et al. (1981); Rath et al. (2021).*
 
 MitoCarta3.0 liệt kê 1.136 gene người mã hoá protein định vị trong ti thể; khoảng 99% trong số đó nằm trong nhân (Rath et al., 2021). DNA ti thể chỉ giữ lại 13 gene protein. Trong quá trình tiến hoá, phần lớn gene của vi khuẩn tổ tiên đã mất đi hoặc chuyển sang nhân. Hệ quả là gần như mọi protein ti thể được dịch trên ribosome bào tương rồi nhập vào ti thể qua phức hệ chuyển vị màng ngoài TOM và màng trong TIM (Wiedemann & Pfanner, 2017). Kummer và Ban (2021) tóm tắt: dù có thông tin di truyền riêng, ti thể phụ thuộc nặng vào protein do nhân mã hoá, kể cả cho chính việc biểu hiện gene của nó.

@@ -192,7 +192,7 @@ ROAS biên (marginal ROAS) là doanh thu tăng thêm chia cho chi phí tăng th�
 
 Hãy nhìn hai cột ROAS. ROAS trung bình giảm chậm, từ 2,0 xuống 1,18, và luôn lớn hơn 1. Chỉ nhìn cột này, mức chi nào cũng có vẻ "có lời". ROAS biên giảm nhanh hơn nhiều, từ 2,0 xuống 0,2. Bậc từ 25.000 lên 30.000 USD có ROAS biên 0,8: 5.000 USD chi thêm chỉ mang về 4.000 USD doanh thu, kể cả khi hàng không tốn đồng giá vốn nào.
 
-![bv-06-make-the-sale-build-launch-and-manage-1](/vault-assets/bv-06-make-the-sale-build-launch-and-manage-1-717762d4.webp)
+![ROAS trung bình và ROAS biên theo mức chi quảng cáo trong bảng minh hoạ (số liệu giả định)](/vault-assets/bv-06-make-the-sale-build-launch-and-manage-1-717762d4.webp)
 *Hình 1. ROAS trung bình và ROAS biên theo mức chi quảng cáo trong bảng minh hoạ (số liệu giả định).*
 
 Nếu "lợi nhuận" chỉ là doanh thu trừ chi phí quảng cáo (cột biên gộp 100%), mức tốt nhất là 25.000 USD với 15.000 USD. Cột này ngầm giả định hàng không có giá vốn, điều không shop bán lẻ nào gặp.
@@ -304,7 +304,7 @@ for m in [1.0, 0.6, 0.5]:
 
 Kết quả: V ≈ 93.726 USD (SE 8.442) và K ≈ 36.288 USD (SE 5.714). Mức chi có ROAS biên bằng ngưỡng hoà vốn là khoảng 22.031 USD khi biên gộp 100% (SE theo delta method 1.528 USD), 8.886 USD khi biên gộp 60% (SE 352 USD) và 4.950 USD khi biên gộp 50% (SE 697 USD). Khớp dạng bão hoà mũ cho a ≈ 60.915 USD và các mức tối ưu rất gần: 22.272, 9.533 và 4.986 USD. Để kiểm tra delta method, có thể bootstrap phần dư: cộng phần dư lấy mẫu lại vào đường đã khớp, khớp lại 2.000 lần. Khoảng 95% của mức tối ưu khi biên gộp 100% là 19.631–25.219 USD với Michaelis–Menten và 20.681–24.416 USD với dạng mũ.
 
-![bv-06-make-the-sale-build-launch-and-manage-2](/vault-assets/bv-06-make-the-sale-build-launch-and-manage-2-2a0fd645.webp)
+![Đường đáp ứng Michaelis–Menten (dải 95% theo delta method) và bão hoà mũ khớp từ 9 điểm của bảng minh hoạ (số liệu giả định)](/vault-assets/bv-06-make-the-sale-build-launch-and-manage-2-2a0fd645.webp)
 *Hình 2. Đường đáp ứng Michaelis–Menten (dải 95% theo delta method) và bão hoà mũ khớp từ 9 điểm của bảng minh hoạ (số liệu giả định); hình thoi là mức chi tối ưu theo biên lợi nhuận gộp 100%, 60% và 50%. Vùng xám là vùng ngoại suy.*
 
 Đường cong đặt điểm ROAS biên = 1 ở khoảng 22.000 USD, còn lưới rời rạc của Bảng 2 chọn 25.000 USD. Hai kết quả không mâu thuẫn. Bảng chỉ có bậc 5.000 USD, và điểm ở 25.000 và 30.000 USD nằm cao hơn đường khớp; khoảng bootstrap 19.631–25.219 USD chứa cả hai giá trị. Phần đáng lo hơn là ngoại suy. Trong vùng có dữ liệu, hai dạng hàm gần như trùng nhau, nhưng tiệm cận của chúng là 93.726 so với 60.915 USD, và ở mức chi 80.000 USD hai mô hình dự báo 64.479 và 58.451 USD. Dữ liệu trong khoảng 0–40.000 USD không cho biết dạng hàm nào đúng ngoài khoảng đó, nên câu hỏi "nếu tăng gấp đôi ngân sách thì sao" là câu khó trả lời nhất. Chín điểm giả định gần như không nhiễu, nên các sai số trên chỉ minh hoạ phương pháp.

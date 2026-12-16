@@ -157,14 +157,14 @@ print(raw, bonf, bh)
 
 This run prints `487 0 0`: 487 genes have p < 0.05, and none pass Bonferroni or BH. Over 200 repetitions, the number with p < 0.05 averages 499.6 (standard deviation 22.5; minimum 447, maximum 562), in line with the expected 500 ± 21.8. After adjustment, 4.0% of repetitions had at least one discovery, under both Bonferroni and BH. Under the complete null, the FDR equals the FWER.
 
-![bv-03-toan-va-thong-ke-cho-sinh-hoc-1-en](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-1-en-feeddac9.webp)
+![Histogram of 10,000 null p-values (simulation 1, n = 3 per group, seed 2026)](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-1-en-feeddac9.webp)
 *Figure 1. Histogram of 10,000 null p-values (simulation 1, n = 3 per group, seed 2026). Each 0.05-wide bin holds about 500 genes; the red bin is the 487 genes with p < 0.05.*
 
 ### 2.6. Simulation 2: 9,000 null genes and 1,000 real ones
 
 The second simulation shifts the mean of 1,000 out of 10,000 genes by δ standard deviations in the treated group, with n ∈ {3, 6, 10} samples per group and δ ∈ {1.5, 2, 3}, and repeats each cell 100 times. Each method is scored on the number of false positives V, the realized false discovery proportion FDP = V / max(number of discoveries, 1), and power = real genes detected / 1,000.
 
-![bv-03-toan-va-thong-ke-cho-sinh-hoc-2-en](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-2-en-ee6a84a0.webp)
+![The BH procedure on a single run (n = 6, δ = 2): sorted p-values, the BH line kα/m (red) and the Bonferroni threshold α/m (blue)](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-2-en-ee6a84a0.webp)
 *Figure 2. The BH procedure on a single run (n = 6, δ = 2): sorted p-values, the BH line kα/m (red) and the Bonferroni threshold α/m (blue). BH stops at rank 328; Bonferroni keeps only 7 genes.*
 
 | n per group | Method | Discoveries | False positives V | FDP | Power |
@@ -180,7 +180,7 @@ The second simulation shifts the mean of 1,000 out of 10,000 genes by δ standar
 
 *Table 2. Averages from simulation 2 with δ = 2 (100 repetitions per cell, seed 7). With n = 3, Bonferroni averages 0.2 discoveries.*
 
-![bv-03-toan-va-thong-ke-cho-sinh-hoc-3-en](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-3-en-bd474bc5.webp)
+![Mean number of discoveries split into true (blue) and false (red), δ = 2](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-3-en-bd474bc5.webp)
 *Figure 3. Mean number of discoveries split into true (blue) and false (red), δ = 2.*
 
 Without adjustment, about 450 null genes slip into the list at every sample size, so the FDP runs from 0.31 to 0.49. Bonferroni keeps the FDP near 0, but even at n = 10 it misses 90% of the real genes. BH holds the FDP around 0.045–0.046, which is the 0.05 level times the null proportion of 0.9, and its power climbs quickly with n. At n = 3, per-gene t-tests find almost nothing after adjustment, even at δ = 3 (1.3 discoveries on average).
@@ -232,7 +232,7 @@ The same study found that the counts fit both a log-normal and a negative binomi
 
 *Table 4. Three common distributions for RNA-seq read counts (Gierliński et al., 2015; Love et al., 2014).*
 
-![bv-03-toan-va-thong-ke-cho-sinh-hoc-4-en](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-4-en-94d93acd.webp)
+![Mean and variance of 3,000 genes simulated from a negative binomial (α = 0.05, 6 replicates)](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-4-en-94d93acd.webp)
 *Figure 4. Mean and variance of 3,000 genes simulated from a negative binomial (α = 0.05, 6 replicates). From about 1/α = 20 reads upward, the variance pulls away from the Poisson line.*
 
 ### 4.3. Simulation 3: a Poisson test on negative binomial data
@@ -260,7 +260,7 @@ print("Mean var/mean:", round((x.var(1, ddof=1) / x.mean(1)).mean(), 1))
 
 The code prints `Poisson: 66.8%   t-test log: 4.8%` and a variance-to-mean ratio of 20.0, close to the expected 1 + αμ = 21. Under the null, a valid test should give p < 0.05 about 5% of the time; the Poisson test gives two-thirds.
 
-![bv-03-toan-va-thong-ke-cho-sinh-hoc-5-en](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-5-en-7f0ab8b2.webp)
+![Share of genes with p < 0.05 when a Poisson test is applied to negative binomial data with no true difference (2,000 genes per cell, 3 vs 3 samples, seed 11)](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-5-en-7f0ab8b2.webp)
 *Figure 5. Share of genes with p < 0.05 when a Poisson test is applied to negative binomial data with no true difference (2,000 genes per cell, 3 vs 3 samples, seed 11).*
 
 The false-alarm rate grows with the product αμ, because the overdispersion term αμ² relative to the Poisson term μ is exactly αμ (Love et al., 2014). At α = 0, the Poisson test gives 4.0–4.9%. At α = 0.01, a typical dispersion for the yeast data, the rate rises to 24.6% at μ = 200 and 54.6% at μ = 1,000; at α = 0.2 and μ = 1,000 it reaches 89.4%. Across the whole grid, the t-test on log counts stays between 3.8% and 5.9%. This illustrates the first ASA principle: a small p here says **the Poisson model is wrong**, not that the gene changed.
@@ -313,7 +313,7 @@ Squeezing data with thousands of dimensions into 2 inevitably distorts distances
 
 Simulation 4 creates 2,000 genes × 12 samples with two conditions and two batches: 600 genes carry a batch effect, 220 genes carry a real condition effect, and 65 genes carry both. The **balanced** design puts 3 control and 3 treated samples in each batch; the **confounded** design puts all 6 controls in batch 1 and all 6 treated samples in batch 2. Each gene is tested with linear regression on log-expression using `~ condition` and `~ batch + condition`, then BH-adjusted at 0.05.
 
-![bv-03-toan-va-thong-ke-cho-sinh-hoc-6-en](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-6-en-82356317.webp)
+![PCA of the two designs (simulation 4, seed 42)](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-6-en-82356317.webp)
 *Figure 6. PCA of the two designs (simulation 4, seed 42); color is condition, shape is batch. Balanced design: PC1 (41.1%) separates batch, PC2 (18.0%) separates condition. Confounded design: PC1 (55.2%) separates both at once.*
 
 | Design | Model | Discoveries | False positives | FDP | Power |

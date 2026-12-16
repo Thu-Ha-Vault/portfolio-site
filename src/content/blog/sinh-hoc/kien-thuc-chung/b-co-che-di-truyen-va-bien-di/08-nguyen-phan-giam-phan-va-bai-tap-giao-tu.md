@@ -45,13 +45,13 @@ Bài tập giao tử chỉ đếm ba đại lượng: số nhiễm sắc thể (
 
 ### 1.1. NST đơn, NST kép và cặp tương đồng
 
-![Hình - NST kép và cặp NST tương đồng](/vault-assets/hinh-nst-kep-va-cap-nst-tuong-dong-55a7e6a3.svg)
+![NST kép và cặp NST tương đồng](/vault-assets/hinh-nst-kep-va-cap-nst-tuong-dong-55a7e6a3.svg)
 
 Một **NST đơn** là một phân tử DNA mạch kép gắn protein, có một tâm động. Nhân đôi ở pha S xong, nó thành **NST kép** gồm hai **chromatid chị em** (sister chromatids) dính nhau ở tâm động, và vẫn tính là một NST vì chỉ có một tâm động. Tế bào lưỡng bội (2n) có $n$ **cặp tương đồng** (homologous pair), mỗi cặp một chiếc từ bố, một chiếc từ mẹ, cùng hình dạng và trình tự gen. Vị trí của gen trên NST là **locus**; hai chiếc mang cùng alen (AA, aa) thì **đồng hợp**, khác alen (Aa) thì **dị hợp**.
 
 ### 1.2. Nguyên phân
 
-![Hình - Các kì nguyên phân](/vault-assets/hinh-cac-ki-nguyen-phan-a2bc8eb5.svg)
+![Các kì nguyên phân](/vault-assets/hinh-cac-ki-nguyen-phan-a2bc8eb5.svg)
 
 Theo SGK Sinh học 10, chu kì tế bào gồm kì trung gian và quá trình nguyên phân; NST nhân đôi ở pha S của kì trung gian (Bộ Giáo dục và Đào tạo [Bộ GD&ĐT], n.d.-a). Ở tế bào động vật, trung thể cũng nhân đôi trong kì trung gian, rồi sang **kì đầu** mới tách nhau đi về hai cực, kéo theo thoi phân bào; màng nhân và nhân con biến mất. **Kì giữa**: NST kép co xoắn cực đại, xếp một hàng trên mặt phẳng xích đạo. **Kì sau**: hai chromatid chị em tách ở tâm động thành hai NST đơn, đi về hai cực. **Kì cuối**: màng nhân tái lập, tế bào chất phân chia (Bộ GD&ĐT, n.d.-a). Kết quả là hai tế bào 2n có bộ NST giống hệt nhau. Về trung thể, xem [Tế bào chất, bào quan và nhân tế bào](/blog/te-bao-chat-bao-quan-va-nhan-te-bao/).
 
@@ -189,7 +189,7 @@ print(li_thuyet.round(4))
 print(stats.chisquare(quan_sat, li_thuyet * N))
 ```
 
-![bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-1](/vault-assets/bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-1-9a4311e1.webp)
+![Tỉ lệ giao tử có m alen trội khi n = 5: cột là 200 000 giao tử mô phỏng (seed 2026), điểm đỏ là C_5^m/2^5](/vault-assets/bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-1-9a4311e1.webp)
 
 *Hình 2. Tỉ lệ giao tử có $m$ alen trội khi $n = 5$: cột là 200 000 giao tử mô phỏng (seed 2026), điểm đỏ là $C_5^m/2^5$.*
 
@@ -236,7 +236,7 @@ Mục 4 giả định mỗi gen nằm trên một cặp NST riêng. Hai gen trê
 
 ### 5.1. Mô hình bốn chromatid
 
-![Hình - Trao đổi chéo tạo giao tử hoán vị](/vault-assets/hinh-trao-doi-cheo-tao-giao-tu-hoan-vi-27bf41b0.svg)
+![Trao đổi chéo tạo giao tử hoán vị](/vault-assets/hinh-trao-doi-cheo-tao-giao-tu-hoan-vi-27bf41b0.svg)
 
 Xét một tế bào sinh tinh $\frac{AB}{ab}$. Sau pha S, cặp tương đồng có hai chromatid AB và hai chromatid ab. Không có trao đổi chéo giữa hai locus thì bốn tinh trùng là 2 AB + 2 ab, đều là **giao tử liên kết**. Có đúng một trao đổi chéo, nó nối một chromatid AB với một chromatid ab thành Ab và aB; hai chromatid còn lại giữ nguyên. Bốn tinh trùng là 1 AB : 1 ab : 1 Ab : 1 aB, mỗi loại 25%, trong đó Ab và aB là **giao tử hoán vị**.
 
@@ -333,7 +333,7 @@ $$\text{A-B-D-}_{\text{đều}} = \left[\tfrac12 + \left(\tfrac{1-f}{2}\right)^2
 
 Với $f = 0$: 9/16 và 3/8. Với $f = 0{,}2$: 0,495 và 0,3825. Khi $f \to 0{,}5$, cả hai đường gặp nhau ở $(1/2 + 1/16)\cdot 3/4 = 27/64$, tức trường hợp phân li độc lập.
 
-![bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-2](/vault-assets/bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-2-68e2b58d.webp)
+![Tỉ lệ A-B-D- ở F1 theo tần số hoán vị f](/vault-assets/bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-2-68e2b58d.webp)
 
 *Hình 3. Tỉ lệ A-B-D- ở F1 theo tần số hoán vị $f$; đường chấm là 9/16 và 3/8.*
 
@@ -380,7 +380,7 @@ for lam in (0.2, 0.5, 1, 2, 4):
 
 Với $\lambda$ từ 0,2 đến 4, tần số mô phỏng lệch khỏi đường Haldane không quá 0,003; ở $\lambda = 4$ mô phỏng cho 0,489, Haldane cho 0,491, vẫn dưới 50%.
 
-![bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-3](/vault-assets/bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-3-6b581d06.webp)
+![Tần số hoán vị theo khoảng cách bản đồ: đường Haldane, Kosambi và mô phỏng (20 000 tế bào mỗi điểm), có nhiễu nghĩa là mỗi trao đổi chéo sau lần đầu bị chặn…](/vault-assets/bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-3-6b581d06.webp)
 
 *Hình 4. Tần số hoán vị theo khoảng cách bản đồ: đường Haldane, Kosambi và mô phỏng (20 000 tế bào mỗi điểm), có nhiễu nghĩa là mỗi trao đổi chéo sau lần đầu bị chặn với xác suất 0,8.*
 
@@ -420,7 +420,7 @@ Phương pháp Monte Carlo lấy mẫu ngẫu nhiên lặp lại để ước l�
 
 Nếu đếm $X$ "thành công" trong $N$ lần thử độc lập với xác suất $p$, thì $X$ theo phân phối nhị thức, $\hat p = X/N$ có phương sai $p(1-p)/N$, nên sai số chuẩn là $\sqrt{p(1-p)/N}$ (Feller, 1968). Muốn giảm sai số 10 lần phải tăng $N$ 100 lần. Với $f \approx 0{,}15$ đo trên các cá thể con độc lập, sai số chuẩn dưới 0,001 cần $N > 0{,}15 \cdot 0{,}85 / 0{,}001^2 \approx 127\,500$. Bốn giao tử của cùng một tế bào thì không độc lập: mô phỏng theo tế bào cho $\hat f = y/(2N)$ với $y \sim B(N; 0{,}3)$, sai số chuẩn $\sqrt{0{,}3 \cdot 0{,}7/N}/2$, lớn hơn khi coi $4N$ giao tử là độc lập.
 
-![bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-4](/vault-assets/bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-4-7b46d67b.webp)
+![Ước lượng hat f theo số tế bào sinh tinh mô phỏng N (30% tế bào có một trao đổi chéo, f thật bằng 0,15](/vault-assets/bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-4-7b46d67b.webp)
 
 *Hình 5. Ước lượng $\hat f$ theo số tế bào sinh tinh mô phỏng $N$ (30% tế bào có một trao đổi chéo, $f$ thật bằng 0,15; seed 7). Dải xanh là ± 2 sai số chuẩn tính theo số tế bào.*
 

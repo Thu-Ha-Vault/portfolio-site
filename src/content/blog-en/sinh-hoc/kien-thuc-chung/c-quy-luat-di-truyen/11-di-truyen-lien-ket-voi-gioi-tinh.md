@@ -48,7 +48,7 @@ In species with sex chromosomes, the diploid set 2n consists of (n − 1) pairs 
 
 The Vietnamese grade-12 biology textbook divides the XY pair into a homologous region, where genes exist as allele pairs on both X and Y, and a non-homologous region, where genes are found only on the X or only on the Y (Bộ GD&ĐT, n.d.). Modern genetics names the two homologous stretches at the chromosome tips the pseudoautosomal regions (PAR), PAR1 and PAR2. Here X and Y pair and cross over during meiosis, so genes in the PARs are not strictly sex-linked and can "move" between X and Y (Mangs & Morris, 2007; Indira Gandhi National Open University [IGNOU], n.d.). The rest of the Y is the male-specific region of the Y (MSY), about 95% of its length. Skaletsky et al. (2003) found that the MSY contains 78 protein-coding genes, which together encode 27 distinct proteins.
 
-![bv-11-di-truyen-lien-ket-voi-gioi-tinh-1-en](/vault-assets/bv-11-di-truyen-lien-ket-voi-gioi-tinh-1-en-63e270e9.webp)
+![Regions of the human X and Y chromosomes, not to scale](/vault-assets/bv-11-di-truyen-lien-ket-voi-gioi-tinh-1-en-63e270e9.webp)
 *Figure 1. Regions of the human X and Y chromosomes, not to scale. PAR1 and PAR2 are the homologous regions; the X-specific region and the MSY are non-homologous. Drawn from the descriptions in Skaletsky et al. (2003) and Mangs and Morris (2007).*
 
 Not every species has sex chromosomes. Bees and ants determine sex by the number of chromosome sets; crocodilians and most turtles determine it by egg incubation temperature (IGNOU, n.d.). Among flowering plants, most species have bisexual flowers or carry both male and female flowers on one plant. Only about 15,600 species, or 5–6% of flowering plants, are dioecious, with separate male and female plants (Renner, 2014). A pair of sex chromosomes is shared by mammals and birds, then, but not by all living things.
@@ -115,7 +115,7 @@ print("red : white =", round((2459 + 1011) / 782, 2), ": 1")
 
 Result: n = 4,252, χ² = 129.0 with 2 degrees of freedom, and a red-to-white ratio of 4.44 : 1 rather than 3 : 1. In terms of numbers, the data depart clearly from expectation, mostly because of a shortage of white-eyed males (782 against 1,063 expected). Qualitatively, the hypothesis's most important prediction holds: not one white-eyed female among 4,252 flies. The shortfall in the mutant class is usually explained by the lower viability of mutant flies; that is a plausible explanation, not something the 1910 paper demonstrated.
 
-![bv-11-di-truyen-lien-ket-voi-gioi-tinh-2-en](/vault-assets/bv-11-di-truyen-lien-ket-voi-gioi-tinh-2-en-258d4c5c.webp)
+![Observed F2 counts (Morgan, 1910) against the 2 : 1 : 1 : 0 expectation of the X-linkage hypothesis](/vault-assets/bv-11-di-truyen-lien-ket-voi-gioi-tinh-2-en-258d4c5c.webp)
 *Figure 2. Observed F2 counts (Morgan, 1910) against the 2 : 1 : 1 : 0 expectation of the X-linkage hypothesis.*
 
 ### Crisscross inheritance in humans
@@ -176,7 +176,7 @@ Reptiles have all three types: snakes are ZW; lizards include XY, ZW and TSD spe
 
 Textbooks distinguish three response patterns. Pattern Ia: low temperatures produce males, high temperatures produce females, as in many turtles. Pattern Ib: the reverse, cool for females and warm for males. Pattern II: females at both temperature extremes, males in between (IGNOU, n.d.).
 
-![bv-11-di-truyen-lien-ket-voi-gioi-tinh-3-en](/vault-assets/bv-11-di-truyen-lien-ket-voi-gioi-tinh-3-en-b2d200e7.webp)
+![The three patterns of temperature-dependent sex determination, drawn from the description in IGNOU (n.d.)](/vault-assets/bv-11-di-truyen-lien-ket-voi-gioi-tinh-3-en-b2d200e7.webp)
 *Figure 3. The three patterns of temperature-dependent sex determination, drawn from the description in IGNOU (n.d.); the curves are schematic, not measurements from any particular species.*
 
 ### Plants: the case of wild strawberries

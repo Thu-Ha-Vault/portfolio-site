@@ -177,7 +177,7 @@ When you build a vector with `c()`, every element is coerced to a single type: `
 
 Section 3.3.1 of the *R Language Definition* states the rule in three parts (R Core Team, n.d.-b). When two vectors of different lengths meet in an element-wise operation, the shorter one is repeated up to the length of the longer one. If the longer length is not a multiple of the shorter one, R still computes the result but prints a warning. An operation involving a zero-length vector returns a zero-length result.
 
-![bv-01-lam-quen-voi-r-1-en](/vault-assets/bv-01-lam-quen-voi-r-1-en-56f4a887.webp)
+![Recycling when adding c(10, 20) to 1:6 (top) and adding 1:4 to 1:6 (bottom)](/vault-assets/bv-01-lam-quen-voi-r-1-en-56f4a887.webp)
 *Figure 1. Recycling when adding `c(10, 20)` to 1:6 (top) and adding 1:4 to 1:6 (bottom). Only the bottom case triggers a warning.*
 
 ```r
@@ -315,7 +315,7 @@ c(median = median(t), quantile(t, c(0.25, 0.75)))
 
 ### 7.2. Results
 
-![bv-01-lam-quen-voi-r-2-en](/vault-assets/bv-01-lam-quen-voi-r-2-en-9dd71359.webp)
+![Run time by n (both axes on a log scale)](/vault-assets/bv-01-lam-quen-voi-r-2-en-9dd71359.webp)
 *Figure 2. Run time by n (both axes on a log scale). Points are medians, bars are IQRs.*
 
 **Table 4.** Median run time (seconds) and how many times slower than `x * 2`

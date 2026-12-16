@@ -153,7 +153,7 @@ INSERT INTO fish VALUES
  (9, 19.9, 'III'), (10, 21.0, 'IV'), (11, 22.0, 'IV'), (12, 22.0, 'V');
 ```
 
-![bv-03-sap-xep-tim-kiem-1-en](/vault-assets/bv-03-sap-xep-tim-kiem-1-en-ee32f549.webp)
+![Lengths of 12 simulated fish, sorted in descending order](/vault-assets/bv-03-sap-xep-tim-kiem-1-en-ee32f549.webp)
 *Figure 1. Lengths of 12 simulated fish, sorted in descending order. The three 21.0 cm fish (orange) sit right on the top-5 cutoff: there is one slot left for three fish.*
 
 "The 5 longest fish" has no single answer. The first four are certain (8, 6, 11, 12), and the fifth slot goes to one of the three 21.0 cm fish. Table 4 compares the options on the same data.
@@ -237,7 +237,7 @@ With `OFFSET`, S11 slots in at the top and pushes every row down one place, so S
 
 On speed, the experiment used a simulated 1-million-row `variants` table with an integer primary key and timed fetching one 20-row page at various positions, 30 runs per point (SQLite 3.45.3 in-memory, Python 3.13.2, Intel Core i5-5350U CPU, November 23, 2026). On the first page the two methods are nearly equal (medians of 0.029 ms and 0.027 ms). When skipping 900,000 rows, `OFFSET` takes a median of 12.97 ms while keyset stays at 0.028 ms (Figure 2). `EXPLAIN QUERY PLAN` shows that keyset is a single search on the primary key, with no walk through the preceding rows.
 
-![bv-03-sap-xep-tim-kiem-2-en](/vault-assets/bv-03-sap-xep-tim-kiem-2-en-07739952.webp)
+![Time to fetch one 20-row page by page position, 1-million-row table, log-scale y-axis](/vault-assets/bv-03-sap-xep-tim-kiem-2-en-07739952.webp)
 *Figure 2. Time to fetch one 20-row page by page position, 1-million-row table, log-scale y-axis. Median of 30 runs; error bars show the interquartile range. Results from a single machine, for relative comparison only.*
 
 Absolute numbers depend on hardware and version. The shape is what holds: `OFFSET` time grows roughly linearly with the number of skipped rows, while keyset stays nearly flat when the key is indexed. Keyset has limits too: you can't jump straight to page k and have to move through pages in sequence (Winand, 2014), and it needs a unique sort key; if you sort by a column with duplicates, add the tie-breaker to both the `ORDER BY` and the `WHERE`. For genomic data the natural key is a composite coordinate. If `chrom` is a string, pairing `(chrom, start)` directly walks the pages in dictionary order, with chr10 before chr2 (Table 5 in section 7). Use the `rank` number from the lookup table in section 7 as the leading key instead: `WHERE (rank, start) > (:last_rank, :last_start)` together with `ORDER BY rank, start`. This form needs an engine that supports row-value comparison; SQLite does.

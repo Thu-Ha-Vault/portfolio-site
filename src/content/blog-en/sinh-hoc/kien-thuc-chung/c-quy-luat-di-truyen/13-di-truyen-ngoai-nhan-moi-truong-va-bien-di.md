@@ -124,7 +124,7 @@ for d, green, white, mixed in simulate():
 
 With 10 plastids per cell and a starting ratio of 5 green to 5 white, after 10 divisions 12.0% of lineages are pure green, 12.0% are pure white and 76.1% are still mixed. After 30 divisions the figures are 37.0%, 36.4% and 26.7%. The more plastids a cell has, the slower the lineages become pure (Figure 1).
 
-![bv-13-di-truyen-ngoai-nhan-moi-truong-va-bi-1-en](/vault-assets/bv-13-di-truyen-ngoai-nhan-moi-truong-va-bi-1-en-4b801d29.webp)
+![Simulated vegetative segregation: the share of cell lineages still carrying both green and white plastids falls with each division](/vault-assets/bv-13-di-truyen-ngoai-nhan-moi-truong-va-bi-1-en-4b801d29.webp)
 *Figure 1. Simulated vegetative segregation: the share of cell lineages still carrying both green and white plastids falls with each division; cells with 20 plastids sort out more slowly than cells with 10. Simulated data, not measurements from real plants.*
 
 <div class="callout callout-warning">
@@ -242,7 +242,7 @@ The concept of the *Reaktionsnorm* appeared in 1909 in Richard Woltereck's work 
 
 The textbook illustrates this with two genotypes of yarrow, *Achillea millefolium*, grown at different altitudes: plant height in each genotype changes with altitude, and the two genotypes change in different ways (Bộ GD&ĐT, n.d.). Plot phenotype against environment for each genotype and you get reaction norm lines (Figure 2).
 
-![bv-13-di-truyen-ngoai-nhan-moi-truong-va-bi-2-en](/vault-assets/bv-13-di-truyen-ngoai-nhan-moi-truong-va-bi-2-en-0a6f2b8d.webp)
+![Three shapes of reaction norm: (a) broad, (b) narrow, (c) two crossing lines (genotype × environment interaction)](/vault-assets/bv-13-di-truyen-ngoai-nhan-moi-truong-va-bi-2-en-0a6f2b8d.webp)
 *Figure 2. Three shapes of reaction norm: (a) broad, (b) narrow, (c) two crossing lines (genotype × environment interaction). Schematic illustration, not measured data.*
 
 Panel (c) deserves the closest look. When the lines of two genotypes cross, genotype A does better in environment 1 but worse in environment 3. There is no "best" genotype in general, only a best genotype for a given environment. That is genotype × environment interaction (G×E). Via and Lande (1985) used G×E itself to model the evolution of phenotypic plasticity: if genotypes differ in the slope of their reaction norm lines, that slope is a trait with genetic variation, and selection can act on it. Pigliucci (2005) observed that variation in plasticity, once treated as "noise" in evolutionary research, has become a main subject of study.

@@ -174,7 +174,7 @@ Once gene sequencing became common, the data supported a single origin for mitoc
 
 Mitochondria have their own DNA, ribosomes, and translation machinery. So why can't they live independently? The answer is in the gene count.
 
-![bv-03-te-bao-chat-bao-quan-va-nhan-te-bao-1-en](/vault-assets/bv-03-te-bao-chat-bao-quan-va-nhan-te-bao-1-en-bfed562f.webp)
+![(a) The 37 genes of human mitochondrial DNA by product type](/vault-assets/bv-03-te-bao-chat-bao-quan-va-nhan-te-bao-1-en-bfed562f.webp)
 *Figure 1. (a) The 37 genes of human mitochondrial DNA by product type; (b) the number of genes encoding mitochondrial proteins located in mtDNA and in the nucleus, according to MitoCarta3.0 (1,136 genes, including the 13 mtDNA genes). Data: Anderson et al. (1981); Rath et al. (2021).*
 
 MitoCarta3.0 lists 1,136 human genes encoding proteins that localize to mitochondria; about 99% of them are in the nucleus (Rath et al., 2021). Mitochondrial DNA kept only 13 protein-coding genes. Over the course of evolution, most genes of the ancestral bacterium were lost or moved to the nucleus. As a result, nearly every mitochondrial protein is translated on cytosolic ribosomes and then imported through the outer-membrane translocase TOM and the inner-membrane translocase TIM (Wiedemann & Pfanner, 2017). Kummer and Ban (2021) sum it up: although mitochondria carry their own genetic information, they depend heavily on nuclear-encoded proteins, even for expressing their own genes.

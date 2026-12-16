@@ -38,7 +38,7 @@ The common approach in Excel is to try several functional forms (linear, exponen
 
 The problem surfaces as soon as you ask two biological questions. What do the polynomial's coefficients, such as the intercept of 1027.5 or the linear coefficient of −153.2, mean? Nothing: they only help the curve pass through the points. And what does the model predict outside 16–32 °C? Figure 1 shows the polynomial predicting 179.7 hours at 10 °C, below the developmental threshold, and 84.6 hours at 38 °C, driven purely by the fourth-power term. The two-parameter degree-day model, by contrast, sends the time to infinity as temperature approaches the threshold, and its two parameters are the threshold temperature and the thermal constant that entomologists actually use.
 
-![bv-03-tuong-quan-va-hoi-quy-1-en](/vault-assets/bv-03-tuong-quan-va-hoi-quy-1-en-2effc3e0.webp)
+![Four models fitted to nine hatching times of fruit fly eggs, plotted over 10–38 °C](/vault-assets/bv-03-tuong-quan-va-hoi-quy-1-en-2effc3e0.webp)
 
 *Figure 1. Four models fitted to nine hatching times of fruit fly eggs, plotted over 10–38 °C. The gray band is the range covered by data. The dash-dot vertical line is the threshold d estimated by the degree-day model.*
 
@@ -157,7 +157,7 @@ Table 2 summarizes the results for the four datasets.
 
 The three age datasets give clear answers. Subcutaneous fat thickness and fat mass select degree 2: a curve that accelerates during puberty. For lean mass, degrees 3 and 1 are nearly tied (37.9 and 38.4), so a straight line with a slope of about 2.2 units per year describes the data adequately. Degree 5 has the highest R² but one of the worst AICc values. Figure 2 shows why: within the data range, degrees 2 and 5 almost coincide, but extend them just 12% beyond each end and degree 5 bends absurdly; subcutaneous fat, for example, drops abruptly after age 17.
 
-![bv-03-tuong-quan-va-hoi-quy-2-en](/vault-assets/bv-03-tuong-quan-va-hoi-quy-2-en-09a9fc0a.webp)
+![Degree-2 (blue) and degree-5 (red, dashed) polynomials for the four datasets, extended 12% beyond each end of the data range](/vault-assets/bv-03-tuong-quan-va-hoi-quy-2-en-09a9fc0a.webp)
 
 *Figure 2. Degree-2 (blue) and degree-5 (red, dashed) polynomials for the four datasets, extended 12% beyond each end of the data range.*
 
@@ -169,7 +169,7 @@ Another dataset counts the plant species flowering and fruiting each month in a 
 
 The natural functional form is harmonic regression, $Y = a + b\sin(2\pi m/12) + c\cos(2\pi m/12)$: three parameters, December automatically joins up with January, and the timing of the peak falls straight out (around early July for flowering and August for fruiting). R² is lower (0.849), but AICc is 150.4 versus 171.5 for degree 5; for fruiting species it is 123.7 versus 148.5.
 
-![bv-03-tuong-quan-va-hoi-quy-3-en](/vault-assets/bv-03-tuong-quan-va-hoi-quy-3-en-ea098f8a.webp)
+![Number of flowering species by month: 12-month harmonic regression (3 parameters) and degree-5 polynomial (6 parameters), extended to the previous December and…](/vault-assets/bv-03-tuong-quan-va-hoi-quy-3-en-ea098f8a.webp)
 
 *Figure 3. Number of flowering species by month: 12-month harmonic regression (3 parameters) and degree-5 polynomial (6 parameters), extended to the previous December and to January–February of the following year.*
 
@@ -257,7 +257,7 @@ sapply(list(linear = m_lin, degree4 = m_p4, degree_day = m_dd, exponential = m_e
 
 Hatching time falls steadily to 15.5 hours at 30 °C and then rises to 19 hours at 32 °C: the data have passed the optimum temperature. On a plot of $1/H$ against $T$ (Figure 4), the eight points from 16 to 30 °C lie almost perfectly on a straight line, while the 32 °C point drops below it.
 
-![bv-03-tuong-quan-va-hoi-quy-4-en](/vault-assets/bv-03-tuong-quan-va-hoi-quy-4-en-ad40aac2.webp)
+![Development rate 1/H versus temperature](/vault-assets/bv-03-tuong-quan-va-hoi-quy-4-en-ad40aac2.webp)
 
 *Figure 4. Development rate 1/H versus temperature. The line fitted to the eight points from 16 to 30 °C crosses the x-axis at the threshold d; the 32 °C point (red diamond) lies below the line.*
 
@@ -318,7 +318,7 @@ The log–log fit gives $a = 0.00073$, $b = 2.32$ (95% CI: 1.88–2.76), with R�
 
 The log–log residuals show a clear U shape (Figure 5, right): +0.37 for the smallest fish, about −0.35 to −0.38 at ages 3–4, and +0.27 at age 8. That is a sign of the wrong functional form. On the log scale, the two smallest fish carry about as much weight as the large fish and pull the slope down; on the original scale, the large fish dominate and the slope is close to 3.
 
-![bv-03-tuong-quan-va-hoi-quy-5-en](/vault-assets/bv-03-tuong-quan-va-hoi-quy-5-en-903a4ff2.webp)
+![Barramundi: left, the data on a log–log scale with the log–log line (b = 2.32) and the nonlinear curve (b = 3.06)](/vault-assets/bv-03-tuong-quan-va-hoi-quy-5-en-903a4ff2.webp)
 
 *Figure 5. Barramundi: left, the data on a log–log scale with the log–log line (b = 2.32) and the nonlinear curve (b = 3.06); right, the U-shaped residuals of the log–log model.*
 
@@ -391,7 +391,7 @@ print("Nonlinear: L_inf, K, t0 =", np.round(p, 3), " SE =", np.round(np.sqrt(np.
 
 A direct fit to the six points, starting from the Ford–Walford values, gives $L_\infty = 186.6$ (SE 14.8), $K = 0.152$ (SE 0.021) and $t_0 = -0.34$ (SE 0.10): almost identical to Ford–Walford, which is common with low-noise mean values (Figure 6, right).
 
-![bv-03-tuong-quan-va-hoi-quy-6-en](/vault-assets/bv-03-tuong-quan-va-hoi-quy-6-en-7268fd96.webp)
+![Left: Ford–Walford plot](/vault-assets/bv-03-tuong-quan-va-hoi-quy-6-en-7268fd96.webp)
 
 *Figure 6. Left: Ford–Walford plot; the regression line crosses y = x at L∞ ≈ 185. Right: von Bertalanffy curve from the direct fit; the gray band is the age range covered by data.*
 

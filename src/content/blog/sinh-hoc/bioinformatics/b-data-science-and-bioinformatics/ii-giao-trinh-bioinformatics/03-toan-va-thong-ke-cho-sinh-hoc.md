@@ -156,14 +156,14 @@ print(raw, bonf, bh)
 
 Lần chạy này in `487 0 0`: 487 gen có p < 0,05, không gen nào qua Bonferroni hay BH. Lặp 200 lần, số p < 0,05 trung bình 499,6 (độ lệch chuẩn 22,5; thấp nhất 447, cao nhất 562), khớp kỳ vọng 500 ± 21,8. Sau hiệu chỉnh, 4,0% số lần lặp có ít nhất một phát hiện, với cả Bonferroni lẫn BH: dưới null toàn phần, FDR bằng FWER.
 
-![bv-03-toan-va-thong-ke-cho-sinh-hoc-1](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-1-88b9ad43.webp)
+![Histogram 10.000 p-value null (mô phỏng 1, n = 3 mỗi nhóm, seed 2026)](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-1-88b9ad43.webp)
 *Hình 1. Histogram 10.000 p-value null (mô phỏng 1, n = 3 mỗi nhóm, seed 2026). Mỗi khoảng rộng 0,05 chứa khoảng 500 gen; khoảng đỏ là 487 gen có p < 0,05.*
 
 ### 2.6. Mô phỏng 2: 9.000 gen null và 1.000 gen thật
 
 Mô phỏng thứ hai cho 1.000 trong 10.000 gen dịch trung bình đi δ độ lệch chuẩn ở nhóm xử lý, với n ∈ {3, 6, 10} mẫu mỗi nhóm và δ ∈ {1,5; 2; 3}, mỗi ô lặp 100 lần. Mỗi phương pháp được chấm bằng số dương tính giả V, tỷ lệ phát hiện sai thực tế FDP = V / max(số phát hiện, 1) và power = số gen thật được phát hiện / 1.000.
 
-![bv-03-toan-va-thong-ke-cho-sinh-hoc-2](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-2-25b4a653.webp)
+![Thủ tục BH trên một lần chạy (n = 6, δ = 2): p-value đã sắp xếp, đường BH kα/m (đỏ) và ngưỡng Bonferroni α/m (xanh)](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-2-25b4a653.webp)
 *Hình 2. Thủ tục BH trên một lần chạy (n = 6, δ = 2): p-value đã sắp xếp, đường BH kα/m (đỏ) và ngưỡng Bonferroni α/m (xanh). BH dừng ở hạng 328; Bonferroni chỉ giữ 7 gen.*
 
 | n mỗi nhóm | Phương pháp | Phát hiện | Dương tính giả V | FDP | Power |
@@ -179,7 +179,7 @@ Mô phỏng thứ hai cho 1.000 trong 10.000 gen dịch trung bình đi δ độ
 
 *Bảng 2. Trung bình của mô phỏng 2 với δ = 2 (100 lần lặp mỗi ô, seed 7). Với n = 3, Bonferroni cho trung bình 0,2 phát hiện.*
 
-![bv-03-toan-va-thong-ke-cho-sinh-hoc-3](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-3-0dd2859f.webp)
+![Số phát hiện trung bình chia theo đúng (xanh) và sai (đỏ), δ = 2](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-3-0dd2859f.webp)
 *Hình 3. Số phát hiện trung bình chia theo đúng (xanh) và sai (đỏ), δ = 2.*
 
 Không hiệu chỉnh, khoảng 450 gen null lọt vào danh sách ở mọi cỡ mẫu, nên FDP từ 0,31 đến 0,49. Bonferroni giữ FDP gần 0 nhưng với n = 10 vẫn bỏ sót 90% gen thật. BH giữ FDP quanh 0,045–0,046, tức mức 0,05 nhân với tỷ lệ gen null 0,9, và power tăng nhanh theo n. Với n = 3, t-test từng gen gần như không phát hiện được gì sau hiệu chỉnh, kể cả khi δ = 3 (trung bình 1,3 phát hiện).
@@ -231,7 +231,7 @@ Nghiên cứu này cũng thấy số đếm phù hợp với cả phân phối l
 
 *Bảng 4. Ba phân phối thường gặp cho read count RNA-seq (Gierliński et al., 2015; Love et al., 2014).*
 
-![bv-03-toan-va-thong-ke-cho-sinh-hoc-4](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-4-818f4bab.webp)
+![Trung bình và phương sai của 3.000 gen mô phỏng theo nhị thức âm (α = 0,05, 6 mẫu lặp)](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-4-818f4bab.webp)
 *Hình 4. Trung bình và phương sai của 3.000 gen mô phỏng theo nhị thức âm (α = 0,05, 6 mẫu lặp). Từ khoảng 1/α = 20 read trở lên, phương sai tách khỏi đường Poisson.*
 
 ### 4.3. Mô phỏng 3: dùng kiểm định Poisson cho dữ liệu nhị thức âm
@@ -259,7 +259,7 @@ print("Var/mean trung bình:", round((x.var(1, ddof=1) / x.mean(1)).mean(), 1))
 
 Đoạn code in `Poisson: 66.8%   t-test log: 4.8%` và tỷ số phương sai/trung bình 20,0, gần kỳ vọng 1 + αμ = 21. Dưới null, kiểm định hợp lệ phải cho khoảng 5% p < 0,05; kiểm định Poisson cho hai phần ba.
 
-![bv-03-toan-va-thong-ke-cho-sinh-hoc-5](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-5-43563c5c.webp)
+![Tỷ lệ gen có p < 0,05 khi dùng kiểm định Poisson cho dữ liệu nhị thức âm không có khác biệt thật (2.000 gen mỗi ô, 3 vs 3 mẫu, seed 11)](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-5-43563c5c.webp)
 *Hình 5. Tỷ lệ gen có p < 0,05 khi dùng kiểm định Poisson cho dữ liệu nhị thức âm không có khác biệt thật (2.000 gen mỗi ô, 3 vs 3 mẫu, seed 11).*
 
 Tỷ lệ báo động giả tăng theo tích αμ, vì phần overdispersion αμ² so với phần Poisson μ đúng bằng αμ (Love et al., 2014). Với α = 0, kiểm định Poisson cho 4,0–4,9%. Với α = 0,01, mức dispersion điển hình của dữ liệu nấm men, tỷ lệ lên 24,6% ở μ = 200 và 54,6% ở μ = 1.000; với α = 0,2 và μ = 1.000 là 89,4%. Trên toàn lưới, t-test trên log counts giữ tỷ lệ trong khoảng 3,8–5,9%. Đây là minh hoạ cho nguyên tắc ASA thứ nhất: p nhỏ ở đây nói rằng **mô hình Poisson sai**, không nói gen thay đổi.
@@ -312,7 +312,7 @@ Nén dữ liệu hàng nghìn chiều xuống 2 chiều tất yếu gây méo đ
 
 Mô phỏng 4 tạo 2.000 gen × 12 mẫu, hai điều kiện, hai lô: 600 gen chịu hiệu ứng lô, 220 gen chịu hiệu ứng điều kiện thật, 65 gen chịu cả hai. Thiết kế **cân bằng** có 3 mẫu đối chứng và 3 mẫu xử lý ở mỗi lô; thiết kế **lệch** đặt 6 mẫu đối chứng ở lô 1 và 6 mẫu xử lý ở lô 2. Mỗi gen được kiểm định bằng hồi quy tuyến tính trên log-expression với `~ condition` và `~ batch + condition`, rồi hiệu chỉnh BH ở 0,05.
 
-![bv-03-toan-va-thong-ke-cho-sinh-hoc-6](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-6-9df2270b.webp)
+![PCA của hai thiết kế (mô phỏng 4, seed 42)](/vault-assets/bv-03-toan-va-thong-ke-cho-sinh-hoc-6-9df2270b.webp)
 *Hình 6. PCA của hai thiết kế (mô phỏng 4, seed 42); màu là điều kiện, hình dạng là lô. Thiết kế cân bằng: PC1 (41,1%) tách lô, PC2 (18,0%) tách điều kiện. Thiết kế lệch: PC1 (55,2%) tách cả hai cùng lúc.*
 
 | Thiết kế | Mô hình | Phát hiện | Dương tính giả | FDP | Power |

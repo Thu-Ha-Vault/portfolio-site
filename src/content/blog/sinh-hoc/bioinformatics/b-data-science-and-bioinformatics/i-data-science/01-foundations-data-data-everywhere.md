@@ -127,7 +127,7 @@ Tên bước dễ gây nhầm (Manage của Google và Manage Quality của USGS
 | Lưu trữ lâu dài, bảo tồn | — | — | — | — | Archive | Preserve | Preservation Action |
 | Huỷ | — | — | — | — | Destroy | — | (Dispose) |
 
-![bv-01-foundations-data-data-everywhere-1](/vault-assets/bv-01-foundations-data-data-everywhere-1-76a96b57.webp)
+![Bảng 1 dưới dạng heatmap](/vault-assets/bv-01-foundations-data-data-everywhere-1-76a96b57.webp)
 
 **Hình 1.** Bảng 1 dưới dạng heatmap. Ô đậm: có bước tường minh (bước chính hoặc yếu tố xuyên suốt); ô nhạt: chức năng nằm ngầm trong bước khác hoặc chỉ là hành động thỉnh thoảng; ô xám: không có. Đường đứt nét tách mô hình phân tích (trái) và vòng đời dữ liệu (phải). Nguồn: Fayyad et al. (1996a); Wild và Pfannkuch (1999); Higgins (2008); Faundeen et al. (2014); Google (n.d.); IBM (n.d.).
 

@@ -93,7 +93,7 @@ By the ranking above, pie charts (angle, area) should lose to bar charts. The ev
 
 A reasonable reading: the tasks differ. Cleveland and McGill's experiment and its replication measured comparisons between two values, and for that task position wins. When the question is "how much of the whole is this part," pies are not as bad as their reputation. Figure 2 draws the same five proportions three ways: on the pie chart it is hard to tell whether A or B is larger; on the stacked bar only segment A, which sits on the axis, can be read against a common scale; on the dot chart the ranking is obvious at a glance.
 
-![bv-06-share-data-through-the-art-of-visuali-1-en](/vault-assets/bv-06-share-data-through-the-art-of-visuali-1-en-b3e8ab18.webp)
+![The same five proportions (23, 22, 20, 18, 17%](/vault-assets/bv-06-share-data-through-the-art-of-visuali-1-en-b3e8ab18.webp)
 
 **Figure 2.** The same five proportions (23, 22, 20, 18, 17%; illustrative data) drawn as a pie chart, a stacked bar and a dot chart.
 
@@ -134,7 +134,7 @@ Concluding "so always start at zero" goes too far in the other direction. Correl
 
 Combined with section 2, this gives two cases. A bar chart encodes value as bar length measured from a baseline; truncating the axis cuts off part of that length, so the ratio between bars no longer equals the ratio between values, and the axis must start at 0. Dot plots and line charts encode with position, so the axis does not have to include zero, as long as the scale is clearly labeled and the axis range matches the size of the effect. For quantities where zero has no practical meaning, such as pH or the size of a body part, forcing the axis to zero only flattens every difference (Figure 3).
 
-![bv-06-share-data-through-the-art-of-visuali-2-en](/vault-assets/bv-06-share-data-through-the-art-of-visuali-2-en-6ba22071.webp)
+![One comparison, four ways to draw it: beak depth in 50 Geospiza fortis that did not survive and 50 that survived the 1977 drought](/vault-assets/bv-06-share-data-through-the-art-of-visuali-2-en-6ba22071.webp)
 
 **Figure 3.** One comparison, four ways to draw it: beak depth in 50 *Geospiza fortis* that did not survive and 50 that survived the 1977 drought. 95% confidence intervals from the t distribution (df = 49). Data: HHMI BioInteractive (2021), drawn from the data of P. R. Grant and B. R. Grant; analysis in section 6.1.
 
@@ -150,7 +150,7 @@ The rainbow (or jet) color map runs from blue through green and yellow to red. B
 
 The fix is a perceptually uniform color map: the same change in the data corresponds to the same perceived change along every part of the scale, and lightness increases steadily so that viewers can rank the colors (Crameri et al., 2020). Viridis and cividis belong to this group; jet's lightness, by contrast, swings sharply along the scale (Matplotlib Development Team, n.d.).
 
-![bv-06-share-data-through-the-art-of-visuali-3-en](/vault-assets/bv-06-share-data-through-the-art-of-visuali-3-en-241a91ab.webp)
+![The same 14-gene × 8-sample matrix (simulated data) with five color maps, in normal color vision and under simulated deuteranopia using the model of Machado et…](/vault-assets/bv-06-share-data-through-the-art-of-visuali-3-en-241a91ab.webp)
 
 **Figure 4.** The same 14-gene × 8-sample matrix (simulated data) with five color maps, in normal color vision and under simulated deuteranopia using the model of Machado et al. (2009). Bottom row: lightness L* along each scale.
 
@@ -190,7 +190,7 @@ With larger samples, the box plot is the next step, but it should be avoided for
 
 Principal component analysis (PCA) projects high-dimensional data onto a few axes that retain the most variance; Ringnér's (2008) primer introduces its use for gene-expression data. In RNA-seq, the PCA plot is often the first quality-control figure: do the samples separate by condition, are there outlier samples or batch effects ([Transcriptomics](/en/blog/transcriptomics-rna-seq-va-single-cell/))?
 
-![bv-06-share-data-through-the-art-of-visuali-4-en](/vault-assets/bv-06-share-data-through-the-art-of-visuali-4-en-3d1a6b66.webp)
+![Four standard charts on a simulated RNA-seq dataset (2,982 genes × 8 samples, negative binomial counts, 10% of genes assigned a true change](/vault-assets/bv-06-share-data-through-the-art-of-visuali-4-en-3d1a6b66.webp)
 
 **Figure 5.** Four standard charts on a simulated RNA-seq dataset (2,982 genes × 8 samples, negative binomial counts, 10% of genes assigned a true change; p-values from t-tests on log2 counts, Benjamini–Hochberg adjusted). The figure only illustrates encoding channels; a real analysis needs DESeq2, edgeR or limma.
 
@@ -274,7 +274,7 @@ for c, k in zip(conc, dead_96h):
 
 For small n, Brown et al. (2001) recommend the Wilson or Jeffreys interval instead of the familiar Wald interval. The result changes how the table reads: the 20% mortality in the control group (3/15) has a confidence interval of 7–45%, which overlaps the 0–20% interval of the 50 mg/L group, so you cannot say 50 mg/L is "safer" than the control, and 0/15 does not mean the true mortality is zero either. From 150 mg/L upward, the lower bound of the confidence interval is 80%, clearly separated from the low concentrations.
 
-![bv-06-share-data-through-the-art-of-visuali-5-en](/vault-assets/bv-06-share-data-through-the-art-of-visuali-5-en-7a27d932.webp)
+![One dataset on propylene glycol toxicity in zebrafish embryos (15 embryos per concentration): (a) mean mortality across the six concentrations ± SE](/vault-assets/bv-06-share-data-through-the-art-of-visuali-5-en-7a27d932.webp)
 
 **Figure 6.** One dataset on propylene glycol toxicity in zebrafish embryos (15 embryos per concentration): (a) mean mortality across the six concentrations ± SE; (b) mortality by concentration with 95% Wilson confidence intervals.
 

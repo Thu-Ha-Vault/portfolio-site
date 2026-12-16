@@ -71,7 +71,7 @@ Thì đặt sự việc lên trục thời gian so với một mốc. Ngôn ng�
 
 Reichenbach (1947) mô tả mỗi thì bằng ba điểm: S (*speech time*, lúc nói), E (*event time*, lúc sự việc xảy ra) và R (*reference time*, điểm quy chiếu, tức thời điểm câu "đứng" để nhìn sự việc). Với *plus-que-parfait*, thứ tự là E – R – S: sự việc xảy ra trước điểm quy chiếu, còn điểm quy chiếu nằm trong quá khứ. Với *futur antérieur*, thứ tự là S – E – R: sự việc xảy ra sau lúc nói nhưng trước một mốc tương lai (Hamm & Bott, 2024).
 
-![bv-16-temps-aspect-mode-et-voix-1](/vault-assets/bv-16-temps-aspect-mode-et-voix-1-c9fcec72.webp)
+![Sáu thì của indicatif theo ba điểm S, R, E (vẽ lại theo Reichenbach, 1947, và Hamm & Bott, 2024)](/vault-assets/bv-16-temps-aspect-mode-et-voix-1-c9fcec72.webp)
 *Hình 1. Sáu thì của indicatif theo ba điểm S, R, E (vẽ lại theo Reichenbach, 1947, và Hamm & Bott, 2024). Ở dòng conditionnel, E đến sau R; vị trí của E so với S không cố định.*
 
 S–R–E là công cụ minh hoạ, không phải toàn bộ lý thuyết về thì. Nó không nói gì về thể: *imparfait* và *passé simple* có cùng cấu hình E,R – S nhưng không dùng thay nhau được.
@@ -98,7 +98,7 @@ Trong tiếng Pháp, *imparfait* là thì imperfective. Nó trình bày hành đ
 
 *Passé composé* và *passé simple* là perfective: passé composé cho hành động định vị được trong quá khứ, passé simple cho hành động trong văn viết kể chuyện; ở cả hai, imparfait giữ vai mô tả (Boularès & Frérot, 1997).
 
-![bv-16-temps-aspect-mode-et-voix-2](/vault-assets/bv-16-temps-aspect-mode-et-voix-2-25137398.webp)
+![Hai cách nhìn trong câu "Je lisais quand il est arrivé": imparfait đặt "cửa sổ" bên trong việc đọc, passé composé trình bày việc đến như một khối trọn vẹn](/vault-assets/bv-16-temps-aspect-mode-et-voix-2-25137398.webp)
 *Hình 2. Hai cách nhìn trong câu "Je lisais quand il est arrivé": imparfait đặt "cửa sổ" bên trong việc đọc, passé composé trình bày việc đến như một khối trọn vẹn.*
 
 ### Nền và tiền cảnh trong kể chuyện

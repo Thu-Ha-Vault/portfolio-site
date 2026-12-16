@@ -57,7 +57,7 @@ Sách phổ thông hay viết: ôn đới chênh lệch nhiệt độ lớn nên
 
 Dữ liệu trên nhiều loài làm bức tranh cụ thể hơn. Addo-Bediako et al. (2000) tổng hợp nhiệt độ gây chết của côn trùng: giới hạn trên ít thay đổi theo địa lý, giới hạn dưới giảm dần về vĩ độ cao. Sunday et al. (2011) mở rộng ra động vật biến nhiệt (ectotherm) toàn cầu. Độ rộng chịu nhiệt nói chung tăng theo vĩ độ, nhưng lý do khác nhau tuỳ môi trường. Trên cạn, phần tăng chủ yếu đến từ giới hạn dưới hạ thấp, giới hạn trên gần như đứng yên. Ở biển, cả hai giới hạn cùng giảm về phía cực.
 
-![bv-19-ca-the-va-quan-the-sinh-vat-1](/vault-assets/bv-19-ca-the-va-quan-the-sinh-vat-1-adde317e.webp)
+![Sơ đồ định tính giới hạn nhiệt của động vật biến nhiệt trên cạn theo vĩ độ, vẽ theo mô tả của Addo-Bediako et al](/vault-assets/bv-19-ca-the-va-quan-the-sinh-vat-1-adde317e.webp)
 *Hình 1. Sơ đồ định tính giới hạn nhiệt của động vật biến nhiệt trên cạn theo vĩ độ, vẽ theo mô tả của Addo-Bediako et al. (2000) và Sunday et al. (2011); không phải dữ liệu.*
 
 Chi tiết "giới hạn trên đứng yên" kéo theo một hệ quả. Loài nhiệt đới sống ở nơi nóng quanh năm, nên chúng đã ở sát giới hạn trên hơn. Deutsch et al. (2008) dùng đường cong fitness theo nhiệt độ và dự báo khí hậu để chỉ ra côn trùng nhiệt đới sống gần nhiệt độ tối ưu, do đó dễ tổn thương khi khí hậu ấm lên.
@@ -72,7 +72,7 @@ Nơi ở (habitat) là địa điểm cư trú, như một khu rừng hay một 
 
 Hutchinson (1957) cho khái niệm ổ một hình thức hình học. Mỗi nhân tố là một trục, và giới hạn sinh thái trên mỗi trục là một đoạn. Ghép n trục lại, vùng mà mọi nhân tố cùng nằm trong giới hạn cho phép là một "siêu khối" (hypervolume) n chiều. Định nghĩa "không gian sinh thái" trong sách phổ thông chính là ý tưởng này. Hutchinson tách **ổ cơ bản** (fundamental niche), vùng loài sống được khi không bị loài khác cản trở, khỏi **ổ thực tế** (realized niche), phần loài thật sự chiếm khi có cạnh tranh và thường nhỏ hơn.
 
-![bv-19-ca-the-va-quan-the-sinh-vat-2](/vault-assets/bv-19-ca-the-va-quan-the-sinh-vat-2-973590dd.webp)
+![Ổ sinh thái trên hai trục nhiệt độ và độ ẩm (minh hoạ): ổ thực tế nằm trong ổ cơ bản, tránh vùng mà loài cạnh tranh chiếm ưu thế](/vault-assets/bv-19-ca-the-va-quan-the-sinh-vat-2-973590dd.webp)
 *Hình 2. Ổ sinh thái trên hai trục nhiệt độ và độ ẩm (minh hoạ): ổ thực tế nằm trong ổ cơ bản, tránh vùng mà loài cạnh tranh chiếm ưu thế.*
 
 Holt (2009) nối khái niệm này với động thái quần thể. Theo ông, ổ là vùng trong không gian môi trường mà ở đó quần thể tự duy trì, tức tỉ lệ sinh ít nhất bằng tỉ lệ tử mà không cần nhập cư. Ngoài ổ, quần thể vẫn có thể xuất hiện nhờ nhập cư, nhưng tự nó sẽ suy giảm. Nhờ vậy ổ đo được bằng số sinh và số tử.
@@ -126,7 +126,7 @@ Bài thực hành có 275 con mọt trong 26 cốc, trung bình thật μ ≈ 10
 
 Cả ba tỉ số đều nhỏ hơn 1: số mọt mỗi cốc ít biến động hơn mức Poisson. Trên hình 3, các cột quan sát dồn vào khoảng 9–16 con, hẹp hơn đường Poisson cùng trung bình. Dù vậy, không bộ nào đạt p < 0,05. Bộ gộp gần ngưỡng nhất (p ≈ 0,06), và chỉ hợp lệ khi hai lần lấy từ cùng 26 cốc và có thể coi là các quan sát độc lập.
 
-![bv-19-ca-the-va-quan-the-sinh-vat-3](/vault-assets/bv-19-ca-the-va-quan-the-sinh-vat-3-e28df46d.webp)
+![Số mọt mỗi cốc trong 18 lần đếm (cột xám) so với số cốc kỳ vọng nếu mọt phân bố ngẫu nhiên theo Poisson cùng trung bình 11,56 (đường đỏ)](/vault-assets/bv-19-ca-the-va-quan-the-sinh-vat-3-e28df46d.webp)
 *Hình 3. Số mọt mỗi cốc trong 18 lần đếm (cột xám) so với số cốc kỳ vọng nếu mọt phân bố ngẫu nhiên theo Poisson cùng trung bình 11,56 (đường đỏ).*
 
 Mọt trong cốc là quần thể nhân tạo. Số mọt mỗi cốc do người chia nên có thể khá đều, và "nghiêng về đồng đều" ở đây phản ánh cách chia chứ không phải hành vi lãnh thổ của mọt.
@@ -167,7 +167,7 @@ Stephens et al. (1999) phân biệt hai mức. **Hiệu ứng Allee thành phầ
 
 Cơ chế gồm khó tìm bạn tình, mất lợi ích phòng vệ hay săn mồi theo nhóm, thụ phấn kém ở thực vật mọc thưa (Courchamp et al., 2008). "Hiệu quả nhóm" trong quan hệ hỗ trợ cùng loài là mặt dương của cùng cơ chế: nhóm đủ đông thì cá thể được lợi, nhóm quá nhỏ thì mất lợi ích đó.
 
-![bv-19-ca-the-va-quan-the-sinh-vat-4](/vault-assets/bv-19-ca-the-va-quan-the-sinh-vat-4-69f0a567.webp)
+![Tốc độ tăng trưởng bình quân đầu cá thể theo N trong ba mô hình mô phỏng (K = 100): logistic giảm đều](/vault-assets/bv-19-ca-the-va-quan-the-sinh-vat-4-69f0a567.webp)
 *Hình 4. Tốc độ tăng trưởng bình quân đầu cá thể theo N trong ba mô hình mô phỏng (K = 100): logistic giảm đều; Allee yếu thấp ở N nhỏ nhưng vẫn dương; Allee mạnh âm dưới một ngưỡng (≈ 16,5 trong mô phỏng này).*
 
 Với Allee mạnh, dưới ngưỡng quần thể tự đi xuống dù nguồn sống còn dư. Ngưỡng này là dạng chính xác nhất của "kích thước tối thiểu" (con số 16,5 chỉ do tham số mô phỏng mà ra).
@@ -194,7 +194,7 @@ và đồ thị là đường cong chữ S. Pearl và Reed (1920) dùng đườn
 
 Ở nhiều loài, mật độ hôm nay chỉ ảnh hưởng tới số con sinh ra sau một khoảng trễ τ (hình 5). Với rτ = 1,2, quần thể vượt K rồi dao động tắt dần. Với rτ = 2,0, dao động kéo dài: số lượng lên gần 290 rồi tụt dưới 10.
 
-![bv-19-ca-the-va-quan-the-sinh-vat-5](/vault-assets/bv-19-ca-the-va-quan-the-sinh-vat-5-0e79e5d0.webp)
+![Mô phỏng tăng trưởng logistic không trễ và có trễ (r = 1, K = 100, N₀ = 5)](/vault-assets/bv-19-ca-the-va-quan-the-sinh-vat-5-0e79e5d0.webp)
 *Hình 5. Mô phỏng tăng trưởng logistic không trễ và có trễ (r = 1, K = 100, N₀ = 5); không phải dữ liệu của loài nào.*
 
 Hassell et al. (1976) cho thấy, tuỳ cường độ phụ thuộc mật độ, cùng một khung mô hình đơn loài có thể cho cân bằng ổn định, dao động có chu kì hoặc biến động hỗn loạn. Đó là khả năng của mô hình, chưa phải tần suất ngoài tự nhiên.

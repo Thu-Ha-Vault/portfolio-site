@@ -160,7 +160,7 @@ Nhịp tim trung bình còn cho một phép tính kiểm tra. Cung lượng tim 
 
 Giữa các loài, nhịp tim giảm khi khối lượng cơ thể tăng. Nhưng không theo tỉ lệ nghịch $f \propto 1/M$. Lindstedt và Schaeffer (2002) tổng hợp rằng các nhịp sinh học như nhịp tim, nhịp thở ở thú tỉ lệ với khoảng $M^{-1/4}$, còn cung lượng tim tỉ lệ với khoảng $M^{3/4}$.
 
-![bv-25-tuan-hoan-va-can-bang-noi-moi-1](/vault-assets/bv-25-tuan-hoan-va-can-bang-noi-moi-1-aacb68fe.webp)
+![Hai dạng hàm của nhịp tim theo khối lượng, chuẩn hoá bằng 1 tại 1 kg](/vault-assets/bv-25-tuan-hoan-va-can-bang-noi-moi-1-aacb68fe.webp)
 *Hình 1. Hai dạng hàm của nhịp tim theo khối lượng, chuẩn hoá bằng 1 tại 1 kg. Minh hoạ dạng hàm, không phải số đo.*
 
 Từ 10 g lên 10 tấn, khối lượng tăng $10^6$ lần. Nếu $f \propto 1/M$, nhịp tim sẽ giảm một triệu lần; với $M^{-1/4}$ nó chỉ giảm $10^{6/4} \approx 31,6$ lần. Hình 1 cho thấy khác biệt đó: trên thang log, hai giả định là hai đường thẳng với độ dốc −1 và −1/4. Con càng to thì tim đập càng chậm, nhưng mức giảm đi theo lũy thừa −1/4 của khối lượng, chậm hơn nhiều so với tỉ lệ nghịch.

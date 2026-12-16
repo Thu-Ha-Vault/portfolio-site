@@ -60,7 +60,7 @@ Paulien Hogeweg và Ben Hesper dùng từ "bioinformatics" từ khoảng năm 19
 
 Việc so sánh trình tự còn có trước tên gọi. Năm 1957, Francis Crick dự đoán một ngành "protein taxonomy" so sánh trình tự amino acid giữa các loài; tuy vậy lịch sử ngành thường được tính từ Eck, Dayhoff, Zuckerkandl và Pauling đầu thập niên 1960 (Cobb, 2017). Margaret Dayhoff phổ biến trình tự protein qua các bộ atlas in hằng năm (Hogeweg, 2011).
 
-![bv-01-nhap-mon-bioinformatics-1](/vault-assets/bv-01-nhap-mon-bioinformatics-1-f65bc83b.webp)
+![Các mốc của thuật ngữ "bioinformatics"](/vault-assets/bv-01-nhap-mon-bioinformatics-1-f65bc83b.webp)
 *Hình 1.* Các mốc của thuật ngữ "bioinformatics"; 196x và 198x là đầu thập niên 1960 và cuối thập niên 1980. Tự vẽ theo Hogeweg (2011), Cobb (2017), NIH (2000) và Luscombe et al. (2001).
 
 ### 1.3. Định nghĩa của Luscombe và cộng sự (2001)
@@ -218,7 +218,7 @@ Lô cân bằng    | log2_cd    | chênh lệch = -0.14 | p = 0.76
 Lô cân bằng    | hieu_chinh | chênh lệch = -0.14 | p = 0.26
 ```
 
-![bv-01-nhap-mon-bioinformatics-2](/vault-assets/bv-01-nhap-mon-bioinformatics-2-d13b1815.webp)
+![Dữ liệu mô phỏng (12 mẫu, seed = 1), tạo bằng đúng đoạn code trên: khi lô trùng nhóm, một protein không khác biệt thật vẫn cho p < 0,0001](/vault-assets/bv-01-nhap-mon-bioinformatics-2-d13b1815.webp)
 *Hình 4.* Dữ liệu mô phỏng (12 mẫu, seed = 1), tạo bằng đúng đoạn code trên: khi lô trùng nhóm, một protein không khác biệt thật vẫn cho p < 0,0001.
 
 Khi lô trùng nhóm, protein "tăng" 1,02 đơn vị log2 ở HCC với p = 4,3 × 10⁻⁵, toàn bộ do lô. Hiệu chỉnh cũng không cứu được: trừ trung bình từng lô đưa chênh lệch về đúng 0, vì nó xoá luôn mọi khác biệt giữa nhóm, kể cả khác biệt thật. Khi lô cân bằng, kết quả không có ý nghĩa thống kê, đúng với sự thật đã mô phỏng. Batch effect vì vậy được xử lý chủ yếu bằng thiết kế, nên Hasin et al. (2017) khuyên nghĩ trước cách phân tích ngay khi lên kế hoạch thu mẫu (→ [dữ liệu bẩn và cách làm sạch](/blog/process-data-from-dirty-to-clean/)).

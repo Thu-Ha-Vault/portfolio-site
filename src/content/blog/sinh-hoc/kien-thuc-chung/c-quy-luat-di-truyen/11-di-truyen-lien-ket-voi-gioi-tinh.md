@@ -47,7 +47,7 @@ NST giới tính là những NST chứa gen quy định giới tính. Chúng man
 
 SGK chia cặp XY thành vùng tương đồng, nơi gen tồn tại thành cặp alen trên cả X và Y, và vùng không tương đồng, nơi gen chỉ có trên X hoặc chỉ có trên Y (Bộ GD&ĐT, n.d.). Tài liệu di truyền học hiện đại gọi tên hai vùng tương đồng ở hai đầu NST là vùng giả NST thường (pseudoautosomal region, PAR), gồm PAR1 và PAR2. Ở đây X và Y bắt cặp và trao đổi chéo khi giảm phân, nên gen trong PAR không di truyền liên kết giới tính hoàn toàn mà có thể "chuyển" giữa X và Y (Mangs & Morris, 2007; Indira Gandhi National Open University [IGNOU], n.d.). Phần còn lại của Y là vùng đặc trưng nam (male-specific region of the Y, MSY), chiếm khoảng 95% chiều dài Y; Skaletsky và cộng sự (2003) xác định MSY chứa 78 gen mã hoá protein, mã hoá tổng cộng 27 loại protein khác nhau.
 
-![bv-11-di-truyen-lien-ket-voi-gioi-tinh-1](/vault-assets/bv-11-di-truyen-lien-ket-voi-gioi-tinh-1-7bc5cb4f.webp)
+![Sơ đồ các vùng trên NST X và Y ở người, không theo tỉ lệ](/vault-assets/bv-11-di-truyen-lien-ket-voi-gioi-tinh-1-7bc5cb4f.webp)
 *Hình 1. Sơ đồ các vùng trên NST X và Y ở người, không theo tỉ lệ. PAR1 và PAR2 là vùng tương đồng; vùng đặc trưng X và MSY là vùng không tương đồng. Vẽ theo mô tả của Skaletsky et al. (2003) và Mangs và Morris (2007).*
 
 Không phải loài nào cũng có NST giới tính. Ong và kiến xác định giới tính theo số bộ NST; cá sấu và phần lớn rùa xác định giới tính theo nhiệt độ ấp trứng (IGNOU, n.d.). Ở thực vật có hoa, đa số loài có hoa lưỡng tính hoặc cây mang cả hoa đực lẫn hoa cái; chỉ khoảng 15.600 loài, tức 5–6% số loài thực vật có hoa, là đơn tính khác gốc (dioecious), có cây đực và cây cái riêng (Renner, 2014). Vì thế, cặp NST giới tính là đặc điểm chung của thú và chim nhưng không phải của mọi sinh vật.
@@ -114,7 +114,7 @@ print("đỏ : trắng =", round((2459 + 1011) / 782, 2), ": 1")
 
 Kết quả: n = 4.252, χ² = 129,0 với 2 bậc tự do, và tỉ lệ đỏ : trắng là 4,44 : 1 chứ không phải 3 : 1. Về mặt số lượng, dữ liệu lệch rõ khỏi kỳ vọng, chủ yếu vì thiếu ruồi đực mắt trắng (782 so với 1.063 kỳ vọng). Về chất lượng, dự đoán quan trọng nhất của giả thuyết vẫn đúng: không có con cái mắt trắng nào trong 4.252 con. Thiếu hụt lớp mang đột biến thường được giải thích bằng sức sống thấp hơn của ruồi đột biến; đây là cách giải thích có thể, không phải điều đã được chứng minh trong bài báo năm 1910.
 
-![bv-11-di-truyen-lien-ket-voi-gioi-tinh-2](/vault-assets/bv-11-di-truyen-lien-ket-voi-gioi-tinh-2-ecd031e5.webp)
+![Số ruồi F2 quan sát được (Morgan, 1910) so với kỳ vọng 2 : 1 : 1 : 0 của giả thuyết gen trên X](/vault-assets/bv-11-di-truyen-lien-ket-voi-gioi-tinh-2-ecd031e5.webp)
 *Hình 2. Số ruồi F2 quan sát được (Morgan, 1910) so với kỳ vọng 2 : 1 : 1 : 0 của giả thuyết gen trên X.*
 
 ### Di truyền chéo ở người
@@ -175,7 +175,7 @@ Bò sát có cả ba kiểu: rắn theo hệ ZW; thằn lằn có loài XY, có 
 
 Giáo trình phân biệt ba kiểu đáp ứng. Kiểu Ia: nhiệt độ thấp cho con đực, nhiệt độ cao cho con cái, gặp ở nhiều loài rùa. Kiểu Ib: ngược lại, lạnh cho cái, nóng cho đực. Kiểu II: con cái ở cả hai đầu nhiệt độ, con đực ở khoảng giữa (IGNOU, n.d.).
 
-![bv-11-di-truyen-lien-ket-voi-gioi-tinh-3](/vault-assets/bv-11-di-truyen-lien-ket-voi-gioi-tinh-3-de836374.webp)
+![Ba kiểu đáp ứng giới tính theo nhiệt độ, vẽ minh hoạ theo mô tả của IGNOU (n.d.)](/vault-assets/bv-11-di-truyen-lien-ket-voi-gioi-tinh-3-de836374.webp)
 *Hình 3. Ba kiểu đáp ứng giới tính theo nhiệt độ, vẽ minh hoạ theo mô tả của IGNOU (n.d.); đường cong là sơ đồ, không phải số đo của loài cụ thể.*
 
 ### Thực vật: trường hợp dâu dại

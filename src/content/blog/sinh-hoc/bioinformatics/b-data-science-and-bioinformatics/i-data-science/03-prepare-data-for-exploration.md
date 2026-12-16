@@ -93,7 +93,7 @@ SRS n = 2,000: sai số trung bình = 0.0085
 
 Hơn 100.000 bản ghi tự chọn, với tương quan chỉ 0,006, cho sai số ngang một mẫu ngẫu nhiên 2.000 người. Hình 2 lặp lại phép so sánh ở nhiều cỡ mẫu: sai số của mẫu ngẫu nhiên giảm đều, còn sai số của mẫu tự chọn dừng quanh 1 điểm phần trăm.
 
-![bv-03-prepare-data-for-exploration-1](/vault-assets/bv-03-prepare-data-for-exploration-1-5a1a27fa.webp)
+![Sai số ước lượng tỉ lệ theo cỡ mẫu: mẫu ngẫu nhiên đơn giản so với mẫu tự chọn có thiên lệch nhẹ (dữ liệu mô phỏng, cùng mô hình với code trên)](/vault-assets/bv-03-prepare-data-for-exploration-1-5a1a27fa.webp)
 
 **Hình 2.** Sai số ước lượng tỉ lệ theo cỡ mẫu: mẫu ngẫu nhiên đơn giản so với mẫu tự chọn có thiên lệch nhẹ (dữ liệu mô phỏng, cùng mô hình với code trên).
 
@@ -244,7 +244,7 @@ gioi + ngay_sinh             10.2%
 gioi + ngay_sinh + huyen     92.7%
 ```
 
-![bv-03-prepare-data-for-exploration-2](/vault-assets/bv-03-prepare-data-for-exploration-2-d5bd3d1b.webp)
+![Tỉ lệ người có tổ hợp thuộc tính duy nhất trong quần thể mô phỏng 100.000 người (kết quả của code trên, không phải dữ liệu thật)](/vault-assets/bv-03-prepare-data-for-exploration-2-d5bd3d1b.webp)
 
 **Hình 3.** Tỉ lệ người có tổ hợp thuộc tính duy nhất trong quần thể mô phỏng 100.000 người (kết quả của code trên, không phải dữ liệu thật).
 

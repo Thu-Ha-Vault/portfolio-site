@@ -160,7 +160,7 @@ Bài tổng quan của Eddy et al. (2021) về dòng năng lượng qua hệ sin
 
 Hiệu suất chỉ tăng gấp đôi từ 5% lên 10%, nhưng năng lượng tới bậc 5 tăng gấp 16 lần. Từ 10% lên 20% lại thêm 16 lần nữa. Hình 1 vẽ cùng phép tính trên thang log.
 
-![bv-21-he-sinh-thai-va-sinh-quyen-1](/vault-assets/bv-21-he-sinh-thai-va-sinh-quyen-1-b83e160d.webp)
+![Phần năng lượng của sinh vật sản xuất tới được từng bậc với bốn mức hiệu suất cố định](/vault-assets/bv-21-he-sinh-thai-va-sinh-quyen-1-b83e160d.webp)
 *Hình 1. Phần năng lượng của sinh vật sản xuất tới được từng bậc với bốn mức hiệu suất cố định. Đây là phép tính minh hoạ, không phải số đo của một hệ cụ thể.*
 
 ### Hệ quả của việc năng lượng hao hụt nhanh
@@ -189,7 +189,7 @@ Tháp sinh thái (ecological pyramid) xếp các bậc dinh dưỡng chồng lê
 
 Gasol et al. (1997) tổng hợp dữ liệu sinh khối của sinh vật phù du biển. Ở vùng biển nghèo dinh dưỡng, sinh khối dị dưỡng (vi khuẩn, động vật nguyên sinh, động vật phù du) có thể lớn hơn sinh khối tự dưỡng, tạo tháp lộn ngược; ở vùng giàu dinh dưỡng, tháp đứng thẳng. Điều này không vi phạm quy luật năng lượng. Phytoplankton nhỏ, sinh sản nhanh và bị ăn gần như ngay khi sinh ra, nên lượng tồn tại tại một thời điểm thấp. Tổng sản lượng chúng tạo ra trong một năm vẫn lớn hơn nhu cầu của bậc trên.
 
-![bv-21-he-sinh-thai-va-sinh-quyen-2](/vault-assets/bv-21-he-sinh-thai-va-sinh-quyen-2-0a564fcd.webp)
+![Ba dạng tháp: tháp năng lượng (dòng chảy), tháp sinh khối đứng thẳng và tháp sinh khối lộn ngược kiểu biển nghèo dinh dưỡng](/vault-assets/bv-21-he-sinh-thai-va-sinh-quyen-2-0a564fcd.webp)
 *Hình 2. Ba dạng tháp: tháp năng lượng (dòng chảy), tháp sinh khối đứng thẳng và tháp sinh khối lộn ngược kiểu biển nghèo dinh dưỡng. Hình minh hoạ, không theo tỉ lệ.*
 
 ### Kích thước cơ thể và quy luật mũ 3/4
@@ -210,7 +210,7 @@ Field et al. (1998) ghép mô hình sản lượng trên cạn và dưới biể
 
 Theo chuỗi trung bình năm toàn cầu của NOAA Global Monitoring Laboratory (2026), nồng độ CO₂ là 338,91 ppm năm 1980, 422,79 ppm năm 2024 và 425,63 ppm năm 2025 (số sơ bộ, có thể được hiệu chỉnh). Báo cáo Global Carbon Budget 2025 cho số khớp với chuỗi này (422,8 ppm năm 2024; 425,6 ppm năm 2025) và cho biết mức năm 2025 cao hơn khoảng 53% so với mức tiền công nghiệp khoảng 278 ppm năm 1750 (Friedlingstein et al., 2026).
 
-![bv-21-he-sinh-thai-va-sinh-quyen-3](/vault-assets/bv-21-he-sinh-thai-va-sinh-quyen-3-2166ffb6.webp)
+![Nồng độ CO₂ trung bình năm toàn cầu 1979–2025, vẽ từ file co2_annmean_gl.txt của NOAA GML (tải ngày 7/12/2026)](/vault-assets/bv-21-he-sinh-thai-va-sinh-quyen-3-2166ffb6.webp)
 *Hình 3. Nồng độ CO₂ trung bình năm toàn cầu 1979–2025, vẽ từ file co2_annmean_gl.txt của NOAA GML (tải ngày 7/12/2026). Giá trị năm 2025 là số sơ bộ.*
 
 Bạn có thể tự tải và tính lại bằng pandas (dòng chú thích trong file bắt đầu bằng `#`):

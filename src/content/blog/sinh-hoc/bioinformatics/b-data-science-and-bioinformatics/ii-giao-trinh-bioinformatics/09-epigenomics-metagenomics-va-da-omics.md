@@ -48,7 +48,7 @@ Tích hợp đa omics (multi-omics integration) ghép epigenomics, metagenomics,
 
 **Ví dụ 1: loài "nở hoa".** Một mẫu phân có bốn loài vi khuẩn A, B, C, D, mỗi loài 100 tế bào, nên mỗi loài chiếm 25%. Một tuần sau, loài A tăng lên 1.000 tế bào, ba loài còn lại vẫn 100. Máy giải trình tự không đếm tế bào; nó trả về một số read gần như cố định cho mỗi mẫu. Trên bảng tỷ lệ, A chiếm 1.000/1.300 ≈ 76,9%, còn B, C, D cùng tụt xuống 100/1.300 ≈ 7,7%. Người đọc bảng sẽ viết "ba loài giảm hơn ba lần", trong khi số tế bào của chúng không đổi (Hình 1). Tình huống này không hề xa vời. Khi đếm tế bào song song với giải trình tự, người ta thấy tải lượng vi sinh trong phân của người khoẻ chênh nhau tới mười lần (Vandeputte et al., 2017).
 
-![bv-09-epigenomics-metagenomics-va-a-omics-1](/vault-assets/bv-09-epigenomics-metagenomics-va-a-omics-1-dc540d03.webp)
+![Ví dụ "nở hoa": chỉ taxon A tăng 10 lần, nhưng trên thang tỷ lệ B, C, D tụt từ 25% xuống 7,7%](/vault-assets/bv-09-epigenomics-metagenomics-va-a-omics-1-dc540d03.webp)
 *Hình 1. Ví dụ "nở hoa": chỉ taxon A tăng 10 lần, nhưng trên thang tỷ lệ B, C, D tụt từ 25% xuống 7,7%. Số liệu tính tay.*
 
 **Ví dụ 2: trung vị đảo chiều.** Trên dữ liệu ung thư biểu mô tế bào gan (hepatocellular carcinoma, HCC) của TCGA, trung vị sống còn toàn bộ của nhóm có đột biến TP53 là 81,7 tháng, dài hơn nhóm TP53 wild-type (58,9 tháng). Đọc vội thì dễ kết luận đột biến TP53 "có lợi". Nhưng ở các mốc 12, 24, 36 và 48 tháng, xác suất sống của nhóm đột biến đều thấp hơn (mục 6). Trung vị của nhóm đột biến rơi vào đoạn đuôi đường cong, nơi chỉ còn vài bệnh nhân được theo dõi (7 người ở mốc 60 tháng).
@@ -136,7 +136,7 @@ beta_back = 2**M / (2**M + 1)           # đổi ngược về β
 print(M.round(2), beta_back.round(2))
 ```
 
-![bv-09-epigenomics-metagenomics-va-a-omics-2](/vault-assets/bv-09-epigenomics-metagenomics-va-a-omics-2-7d0be490.webp)
+![Quan hệ giữa β và M: gần 0 và 1, một thay đổi nhỏ của β tương ứng thay đổi lớn của M](/vault-assets/bv-09-epigenomics-metagenomics-va-a-omics-2-7d0be490.webp)
 *Hình 2. Quan hệ giữa β và M: gần 0 và 1, một thay đổi nhỏ của β tương ứng thay đổi lớn của M.*
 
 **Bảng 1. Các kỹ thuật epigenomics: đo gì, so với cái gì**
@@ -212,7 +212,7 @@ $$\bar r = -\frac{1}{D-1}.$$
 
 Với 3 taxon, tương quan trung bình là −0,5 dù không có tương tác sinh học nào. Mô phỏng 1.000 mẫu lognormal (σ = 1, seed 42) cho đúng giá trị này: tương quan trên số tuyệt đối gần 0 (0,005; −0,008; 0,000), trên tỷ lệ là −0,500 với D = 3, −0,250 với D = 5 và −0,052 với D = 20 (Hình 3). Biến đổi centred log-ratio (CLR) cũng không sửa được tương quan trung bình (−0,500; −0,250; −0,053), vì CLR có tổng bằng 0 theo hàng, một ràng buộc tương tự. Lovell et al. (2015) kết luận tương quan không hợp lệ cho dữ liệu tương đối và đề xuất thay bằng proportionality, đo bằng thống kê ϕ dựa trên phương sai của log-ratio giữa hai thành phần.
 
-![bv-09-epigenomics-metagenomics-va-a-omics-3](/vault-assets/bv-09-epigenomics-metagenomics-va-a-omics-3-8aaed64d.webp)
+![Phân phối tương quan giữa các cặp taxon độc lập (dữ liệu mô phỏng)](/vault-assets/bv-09-epigenomics-metagenomics-va-a-omics-3-8aaed64d.webp)
 *Hình 3. Phân phối tương quan giữa các cặp taxon độc lập (dữ liệu mô phỏng). Đường đứt: −1/(D−1).*
 
 ```python
@@ -310,7 +310,7 @@ Trong thực hành, một trình tự câu hỏi đơn giản giúp chọn chi�
 
 Nghiên cứu `lihc_tcga_pan_can_atlas_2018` trên cBioPortal có 372 mẫu: 366 có dữ liệu đột biến, 366 có RNA-seq, 372 có methyl hoá HM450 nhưng chỉ 179 có RPPA (protein). Giao đột biến với RNA còn 361 mẫu, thêm methyl hoá vẫn 361, thêm RPPA chỉ còn 173, tức mất hơn một nửa (Hình 4). So với 361 mẫu có đủ đột biến, RNA và methyl hoá, ghép sớm cả bốn tầng buộc bỏ 188 mẫu (199 nếu tính trên 372). MOFA chấp nhận tầng thiếu nên giữ được các mẫu này trong mô hình (Argelaguet et al., 2018).
 
-![bv-09-epigenomics-metagenomics-va-a-omics-4](/vault-assets/bv-09-epigenomics-metagenomics-va-a-omics-4-3146e859.webp)
+![TCGA-LIHC: số mẫu theo tầng và phần giao (cBioPortal REST API, truy vấn 27/11/2026)](/vault-assets/bv-09-epigenomics-metagenomics-va-a-omics-4-3146e859.webp)
 *Hình 4. TCGA-LIHC: số mẫu theo tầng và phần giao (cBioPortal REST API, truy vấn 27/11/2026).*
 
 Phân tích tích hợp gốc của TCGA cho HCC giải trình tự exome 363 ca, trong đó 196 ca có thêm methyl hoá, RNA, miRNA và proteomics; phân nhóm từ 5 nền tảng ra 3 phân nhóm, một nhóm tiên lượng xấu hơn, và một chữ ký biểu hiện các gen đích của p53 tương quan với sống còn kém (Cancer Genome Atlas Research Network, 2017). Mục tiếp theo kiểm tra một phiên bản đơn giản của câu hỏi đó trên dữ liệu công khai.
@@ -352,7 +352,7 @@ Toàn bộ số liệu dưới đây được tính bằng gói Python lifelines
 
 Với OS, xác suất sống của nhóm đột biến so với WT là 0,745 và 0,866 ở 12 tháng; 0,626 và 0,732 ở 24 tháng; 0,567 và 0,653 ở 36 tháng; 0,505 và 0,590 ở 48 tháng; 0,505 và 0,500 ở 60 tháng. Số bệnh nhân còn trong tập nguy cơ ở 60 tháng là 7 và 33. Ở mốc 12 tháng hai nhóm cách nhau 12 điểm phần trăm (74,5% so với 86,6%), một khoảng cách có ý nghĩa lâm sàng. Log-rank vẫn chưa qua ngưỡng 0,05 vì nó xét cả đường cong, và hai đường hội tụ dần về sau. Trung vị thời gian theo dõi, tính bằng Kaplan–Meier đảo (reverse KM), chỉ khoảng 26,9 tháng (Hình 5), nên phần lớn thông tin nằm ở hai năm đầu và mọi nhận định về năm thứ năm trở đi dựa trên rất ít bệnh nhân.
 
-![bv-09-epigenomics-metagenomics-va-a-omics-5](/vault-assets/bv-09-epigenomics-metagenomics-va-a-omics-5-778f6c1d.webp)
+![Kaplan–Meier OS theo trạng thái TP53, kèm khoảng tin cậy 95% và số còn nguy cơ (TCGA-LIHC qua cBioPortal, tính bằng lifelines)](/vault-assets/bv-09-epigenomics-metagenomics-va-a-omics-5-778f6c1d.webp)
 *Hình 5. Kaplan–Meier OS theo trạng thái TP53, kèm khoảng tin cậy 95% và số còn nguy cơ (TCGA-LIHC qua cBioPortal, tính bằng lifelines).*
 
 Mô hình Cox OS hiệu chỉnh giai đoạn bệnh và tuổi (n = 346, 117 tử vong): TP53 đột biến HR 1,51 (1,02–2,25), p = 0,040; giai đoạn III–IV so với I–II HR 2,47 (1,70–3,58); tuổi, mỗi 10 năm, HR 1,16 (1,00–1,34).

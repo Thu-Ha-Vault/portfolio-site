@@ -197,6 +197,8 @@ A question that often gets mixed up with this one is the number of genotypes **i
 
 Two related shortcuts. "The number of linkage groups equals the number of chromosomes in a gamete ($n$)" holds for the homogametic sex. In the heterogametic XY sex, X and Y carry largely different sets of genes, so they need separate treatment when you count linkage groups (**CS**). "One AB/ab spermatocyte with a crossover between the two loci gives 4 gamete types in a 1:1:1:1 ratio" is **C**: crossing over involves two of the four chromatids, so the four sperm include two parental and two recombinant gametes.
 
+![The two ways chromosomes of an AaBb cell can line up in meiosis I, giving 2 Ab : 2 aB or 2 AB : 2 ab gametes](/vault-assets/hinh-hai-cach-sap-xep-nst-o-giam-phan-te-bao-aabb-en-1d2377b4.svg)
+
 ## 6. Mutation and variation
 
 Background: [gene mutations](/en/blog/dot-bien-gen/) and [chromosomal mutations](/en/blog/dot-bien-nhiem-sac-the/). All three shortcuts in this section get a **C**, because they follow directly from definitions.
@@ -219,7 +221,7 @@ Recessive alleles hide in heterozygotes, where they are not expressed and so esc
 
 Figure 1 simulates this with a deterministic model: a harmful dominant allele cuts reproductive success by 50% ($s = 0.5$) in both homozygotes and heterozygotes, starting at a frequency of 0.1. With no new mutation, the frequency drops to about $10^{-13}$ after 40 generations. With new mutation at $\mu = 10^{-5}$ per generation, the frequency levels off near $2 \times 10^{-5}$, exactly $\mu/s$.
 
-![bv-26-tong-on-va-meo-lam-bai-1-en](/vault-assets/bv-26-tong-on-va-meo-lam-bai-1-en-01e70593.webp)
+![Frequency of a harmful dominant allele over 40 generations, with and without recurrent mutation](/vault-assets/bv-26-tong-on-va-meo-lam-bai-1-en-01e70593.webp)
 *Figure 1. Frequency of a harmful dominant allele over 40 generations, with and without recurrent mutation. Deterministic simulation with illustrative parameters (s = 0.5; μ = 10⁻⁵; starting frequency 0.1), not real population data.*
 
 A real example is achondroplasia, a dominant condition. According to Horton et al. (2007), more than 95% of patients carry the same point mutation in the *FGFR3* gene, and more than 80% of cases are new mutations: the parents are unaffected. The condition shows up in every generation not because selection "misses" it but because mutation keeps creating new alleles. More broadly, Agrawal and Whitlock (2012) review the concept of mutation load: populations always carry many harmful alleles at low frequency, most with small effects, kept there by the balance between mutation and selection.
@@ -278,6 +280,8 @@ Background: [circulation and homeostasis](/en/blog/tuan-hoan-va-can-bang-noi-moi
 
 Shortcut for blood pressure control: blood pressure rises → pressure receptors in blood vessels → cardiovascular control center in the medulla → heart and blood vessels → the heart slows and beats less forcefully, vessels dilate → blood pressure returns to normal. **Grade: C.** This is the arterial baroreflex, a negative feedback loop reviewed long ago (Kirchheim, 1976; Benarroch, 2008). Exams like to test the order of the four links: receptor, control center, effector, response.
 
+![Negative feedback loop that keeps blood pressure stable: receptors, medulla control center, heart and blood vessels](/vault-assets/hinh-vong-dieu-hoa-nguoc-duy-tri-huyet-ap-en-d6f2aa52.svg)
+
 The shortcut "a leaky atrioventricular valve → blood flows back into the atrium → less blood enters the arteries → the heart beats faster to compensate → heart failure" is **CS**: the causal chain points the right way, but it compresses many compensatory mechanisms that play out over a long time.
 
 Respiration shortcut: in C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O, the oxygen from O₂ ends up in H₂O, not in CO₂. **Grade: C.** O₂ is the final electron acceptor of the electron transport chain and is reduced to water; the carbon in CO₂ comes from glucose through earlier reactions.
@@ -294,7 +298,7 @@ Background: [ecosystems and the biosphere](/en/blog/he-sinh-thai-va-sinh-quyen/)
 
 For mercury, Lavoie et al. (2013) compiled 69 studies covering 205 aquatic food webs and measured biomagnification with the trophic magnification slope (TMS): the regression slope of log₁₀ mercury concentration against δ¹⁵N, an isotope index that rises with trophic level. The mean TMS for methylmercury was 0.24 ± 0.08 (range 0.08–0.53), about 1.5 times that of total mercury (0.16 ± 0.11).
 
-![bv-26-tong-on-va-meo-lam-bai-2-en](/vault-assets/bv-26-tong-on-va-meo-lam-bai-2-en-7de020a8.webp)
+![Relative concentration predicted from the mean slopes in Lavoie et al](/vault-assets/bv-26-tong-on-va-meo-lam-bai-2-en-7de020a8.webp)
 *Figure 2. Relative concentration predicted from the mean slopes in Lavoie et al. (2013): with TMS = 0.24, methylmercury concentration rises about 83-fold when δ¹⁵N increases by 8‰; with the total mercury TMS of 0.16, about 19-fold. The lines illustrate the equation; they are not measured data.*
 
 The shortcut's hidden condition is that the substance must be persistent and hard to excrete. Kelly et al. (2007) showed that some moderately hydrophobic chemicals do not biomagnify in aquatic food webs but biomagnify strongly in food webs that include air-breathing animals, humans among them, because those chemicals are hard to eliminate through exhaled air. Biomagnification therefore depends on both the chemical's properties and the structure of the food web.

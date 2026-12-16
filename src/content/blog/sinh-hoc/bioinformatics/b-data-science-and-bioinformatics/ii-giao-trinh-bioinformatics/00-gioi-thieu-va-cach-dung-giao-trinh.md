@@ -189,7 +189,7 @@ Phép ánh xạ có ba giới hạn. Đây là **đánh giá của một ngườ
 
 Hai cột J3 và L3 trống hoàn toàn. Cột F3 gần như kín, đúng với một lộ trình nhắm tới việc chạy được pipeline. Hình 1 quy đổi 36 tuần sang bốn miền: số tuần của mỗi phần được chia theo trọng số ô (● = 1, ◐ = 0,5, ○ = 0) rồi cộng theo miền.
 
-![bv-00-gioi-thieu-va-cach-dung-giao-trinh-1](/vault-assets/bv-00-gioi-thieu-va-cach-dung-giao-trinh-1-ac30aa36.webp)
+![Số tuần quy đổi theo bốn miền ISCB v3, tính từ Bảng 3](/vault-assets/bv-00-gioi-thieu-va-cach-dung-giao-trinh-1-ac30aa36.webp)
 *Hình 1. Số tuần quy đổi theo bốn miền ISCB v3, tính từ Bảng 3.*
 
 Cách quy đổi này thô, vì một tuần học Git không "bằng" một tuần học DESeq2. Nhưng thứ tự lớn nhỏ thì rõ: khoảng 95% thời gian dành cho ba miền kỹ thuật, chưa tới 5% (1,7 tuần) cho ứng xử nghề nghiệp.

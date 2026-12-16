@@ -189,7 +189,7 @@ Nutman and colleagues (2016) described cone-shaped structures 1–4 cm tall in 3
 
 The debate matters because it sets the gap between when Earth had liquid water (about 4.4 billion years ago, per Wilde et al., 2001) and when there are unmistakable traces of life. If the Isua structures are biological, life was present and building structures visible to the naked eye only a few hundred million years after Earth settled down. If not, the earliest firm fossil evidence comes later. Either way, the LUCA estimate of about 4.2 billion years from Moody and colleagues (2024) still suggests that life appeared early in Earth's history.
 
-![bv-18-su-phat-sinh-va-phat-trien-cua-su-son-2-en](/vault-assets/bv-18-su-phat-sinh-va-phat-trien-cua-su-son-2-en-61eae167.webp)
+![Key Precambrian milestones on a linear scale](/vault-assets/bv-18-su-phat-sinh-va-phat-trien-cua-su-son-2-en-61eae167.webp)
 *Figure 2. Key Precambrian milestones on a linear scale. Data: ICS v2024/12 (Cohen et al., 2013), Wilde et al. (2001), Moody et al. (2024), Nutman et al. (2016), Lyons et al. (2014), Narbonne (2005).*
 
 ### 5.3. The origin of eukaryotes
@@ -222,7 +222,7 @@ How to read the chart: the base age of one period is also the top age of the per
 
 The "Tertiary" is no longer a formal unit in the ICS chart; that interval is now split into the Paleogene and Neogene. The old "Quaternary" name stays. Vietnamese sources have not settled on names for the Paleogene and Neogene, which is why the Vietnamese edition of this article keeps the ICS names. The chart also has two units that high school materials rarely mention: the Hadean, the first eon, before 4,031 Ma, and the Ediacaran, the last period of the Proterozoic, when the first large multicellular organisms appeared.
 
-![bv-18-su-phat-sinh-va-phat-trien-cua-su-son-1-en](/vault-assets/bv-18-su-phat-sinh-va-phat-trien-cua-su-son-1-en-c5014360.webp)
+![Phanerozoic periods per ICS v2024/12 and the positions of the Big Five mass extinctions](/vault-assets/bv-18-su-phat-sinh-va-phat-trien-cua-su-son-1-en-c5014360.webp)
 *Figure 1. Phanerozoic periods per ICS v2024/12 and the positions of the Big Five mass extinctions. Data: Cohen et al. (2013, v2024/12).*
 
 ```python

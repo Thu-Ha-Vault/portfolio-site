@@ -129,7 +129,7 @@ Nếu hành động trong mệnh đề phụ xong trước hành động ở fut
 
 *Après que* đi với indicatif theo chuẩn. Larousse ghi subjonctif sau *après que* rất phổ biến do loại suy với *avant que*, và khuyên tránh trong văn cẩn trọng (Larousse, n.d.). Gustafsson (2024) đặt câu hỏi liệu subjonctif sau *après que* có ít hơn người ta vẫn nghĩ; bài này không dẫn kết quả của chương đó. Trong bài thi, cứ dùng indicatif. Khi kể chuyện ở quá khứ bằng passé simple, *après que* thường đi với passé antérieur (xem [passé antérieur](/blog/le-passe-simple-et-le-passe-anterieur-qua-khu-don-va-qua-khu-truoc/)).
 
-![bv-15-les-conjonctions-1](/vault-assets/bv-15-les-conjonctions-1-975330f3.webp)
+![Thức và thì của mệnh đề sau liên từ thời gian](/vault-assets/bv-15-les-conjonctions-1-975330f3.webp)
 *Hình 2. Thức và thì của mệnh đề sau liên từ thời gian. Sơ đồ minh hoạ, không phải dữ liệu.*
 
 ## 5. Liên từ kéo theo subjonctif và cách tránh

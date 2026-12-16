@@ -227,7 +227,7 @@ Gỡ lồng tốt không có nghĩa bộ tối ưu hoá luôn chọn đúng. Lei
 
 `EXPLAIN QUERY PLAN` giải thích các con số. Trên SQLite 3.37.0 và 3.45.3, `IN` thành `LIST SUBQUERY`: danh sách con được tính một lần, rồi mỗi phần tử tra bằng khoá chính. `EXISTS` thành `CORRELATED SCALAR SUBQUERY` kèm `SCAN c`: quét toàn bảng ClinVar cho từng biến thể. SQLite 3.54.0 đổi kế hoạch của `EXISTS` thành `BLOOM FILTER ON c` và `SEARCH c EXISTS USING AUTOMATIC PARTIAL COVERING INDEX`: bộ máy tự dựng index tạm và bộ lọc Bloom, tức đã viết lại EXISTS thành join. `NOT EXISTS` và correlated scalar trên 3.54.0 vẫn là `CORRELATED SCALAR SUBQUERY`. DuckDB 2.0.1 biến `EXISTS` thành hash join kiểu `SEMI`, `NOT IN` thành hash join kiểu `MARK`, và correlated scalar thành hash join nối với kết quả hash group by, tức đã gỡ lồng.
 
-![bv-02-subquery-case-when-1](/vault-assets/bv-02-subquery-case-when-1-fe3b9f8c.webp)
+![Thời gian chạy (thang log) của năm truy vấn trên bốn bộ máy, 20 000 biến thể, không index](/vault-assets/bv-02-subquery-case-when-1-fe3b9f8c.webp)
 *Hình 3. Thời gian chạy (thang log) của năm truy vấn trên bốn bộ máy, 20 000 biến thể, không index.*
 
 Bạn có thể tự xem kế hoạch thực thi trên dữ liệu của bạn bằng cách thêm `EXPLAIN QUERY PLAN` trước câu truy vấn trong SQLite, hoặc gõ `.eqp on` trong công cụ dòng lệnh để mọi câu sau đó tự in kế hoạch; DuckDB và PostgreSQL dùng `EXPLAIN`. Ba dấu hiệu đáng chú ý trên SQLite: `CORRELATED SCALAR SUBQUERY` đi với `SCAN` nghĩa là quét lại bảng trong cho mỗi dòng ngoài; `LIST SUBQUERY` nghĩa là danh sách được tính một lần; `AUTOMATIC INDEX` nghĩa là bộ máy tự dựng index tạm vì thiếu index phù hợp, gợi ý rằng bạn nên tạo index thật.
@@ -312,7 +312,7 @@ WHERE v.af > (SELECT AVG(v2.af) FROM variant v2 WHERE v2.gene_id = v.gene_id)
    OR v.af IS NULL;
 ```
 
-![bv-02-subquery-case-when-2](/vault-assets/bv-02-subquery-case-when-2-2bfcf875.webp)
+![Trái: phân bố AF mô phỏng (thang log), đường đứt là ngưỡng 0,5% và 5%](/vault-assets/bv-02-subquery-case-when-2-2bfcf875.webp)
 *Hình 4. Trái: phân bố AF mô phỏng (thang log), đường đứt là ngưỡng 0,5% và 5%. Phải: số biến thể mỗi nhóm khi CASE có nhánh `IS NULL`.*
 
 Ngưỡng trong SQL chỉ là bước lọc. Phân loại lâm sàng theo hướng dẫn ACMG/AMP là quy trình nhiều tiêu chí; trong đó tiêu chí BA1, tần số allele trên 5% trong Exome Sequencing Project, 1000 Genomes hoặc ExAC, là bằng chứng lành tính độc lập (Richards et al., 2015).

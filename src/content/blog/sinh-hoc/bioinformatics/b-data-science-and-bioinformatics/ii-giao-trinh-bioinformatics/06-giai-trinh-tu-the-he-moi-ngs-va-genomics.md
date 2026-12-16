@@ -334,7 +334,7 @@ Cột cuối mới là cột cần đọc kỹ. Với 100 indel, khoảng tin c�
 | Case study exome DeepVariant 1.9.0 (Google, n.d.-b) | HG003, exome IDT, ~100x, benchmark v4.2.1 | DeepVariant | Recall 0,9883; precision 0,9976; F1 0,9929 | Recall 0,9743; precision 0,9924; F1 0,9833 |
 | Supernat et al. (2018) | NA12878, WGS 30x | DeepVariant / GATK / SpeedSeq | F 0,98 cả ba | F 0,94 / 0,90 / 0,84 |
 
-![bv-06-giai-trinh-tu-the-he-moi-ngs-va-genom-1](/vault-assets/bv-06-giai-trinh-tu-the-he-moi-ngs-va-genom-1-e5590c6a.webp)
+![F1 đã công bố, tách SNV và indel](/vault-assets/bv-06-giai-trinh-tu-the-he-moi-ngs-va-genom-1-e5590c6a.webp)
 *Hình 2. F1 đã công bố, tách SNV và indel. Trái: WGS 30x của NA12878 (Supernat et al., 2018). Phải: exome HG003 với DeepVariant 1.9.0 (Google, n.d.-b). Trục tung bắt đầu từ 0,80 để thấy rõ chênh lệch.*
 
 Hai giả thuyết rút ra từ tài liệu. **H1**: với SNV, F1 của ba caller gần nhau; trên WGS 30x cả ba đều đạt 0,98 (Supernat et al., 2018), và trên dữ liệu GIAB độ chính xác SNV giữa WES và WGS tương đương (Barbitoff et al., 2022). **H2**: khác biệt lớn hơn ở indel và DeepVariant dẫn đầu; trên 14 bộ WES và WGS của GIAB, DeepVariant cho kết quả tốt nhất, và indel khó gọi hơn khi dùng exome (Barbitoff et al., 2022).
@@ -343,7 +343,7 @@ Hai giả thuyết rút ra từ tài liệu. **H1**: với SNV, F1 của ba call
 
 Hình 3 cho thấy độ rộng khoảng Wilson 95% của recall giảm theo số biến thể đúng trong vùng đánh giá. Ở recall thật 0,95, khoảng rộng khoảng 0,09 với n = 100, 0,027 với n = 1.000 và 0,009 với n = 10.000.
 
-![bv-06-giai-trinh-tu-the-he-moi-ngs-va-genom-2](/vault-assets/bv-06-giai-trinh-tu-the-he-moi-ngs-va-genom-2-d79f6fef.webp)
+![Độ rộng khoảng Wilson 95% của recall theo số biến thể đúng n (tính theo công thức, không phải dữ liệu đo)](/vault-assets/bv-06-giai-trinh-tu-the-he-moi-ngs-va-genom-2-d79f6fef.webp)
 *Hình 3. Độ rộng khoảng Wilson 95% của recall theo số biến thể đúng n (tính theo công thức, không phải dữ liệu đo).*
 
 Trên một nhiễm sắc thể của một exome, số indel ít hơn SNV rất nhiều, nên recall indel luôn có khoảng tin cậy rộng. Một F1 indel ghi đến bốn chữ số thập phân mà không kèm khoảng tin cậy chỉ tạo cảm giác chính xác giả.

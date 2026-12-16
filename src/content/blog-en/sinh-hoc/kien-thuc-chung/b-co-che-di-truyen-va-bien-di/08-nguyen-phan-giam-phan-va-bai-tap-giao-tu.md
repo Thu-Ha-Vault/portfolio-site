@@ -54,13 +54,13 @@ Gamete problems count only three quantities: chromosomes, centromeres, and chrom
 
 ### 1.1. Unreplicated chromosomes, replicated chromosomes, and homologous pairs
 
-![Hình - NST kép và cặp NST tương đồng](/vault-assets/hinh-nst-kep-va-cap-nst-tuong-dong-55a7e6a3.svg)
+![Unreplicated and replicated chromosomes and a homologous pair](/vault-assets/hinh-nst-kep-va-cap-nst-tuong-dong-55a7e6a3.svg)
 
 An **unreplicated chromosome** is one double-stranded DNA molecule bound to protein, with one centromere. After replication in S phase it becomes a **replicated chromosome** made of two **sister chromatids** joined at the centromere, and it still counts as one chromosome because it has one centromere. A diploid (2n) cell has $n$ **homologous pairs**, each with one chromosome from the father and one from the mother, matching in shape and gene order. A gene's position on a chromosome is its **locus**; if both homologs carry the same allele (AA, aa) the individual is **homozygous** there, and if they carry different alleles (Aa) it is **heterozygous**.
 
 ### 1.2. Mitosis
 
-![Hình - Các kì nguyên phân](/vault-assets/hinh-cac-ki-nguyen-phan-a2bc8eb5.svg)
+![The stages of mitosis](/vault-assets/hinh-cac-ki-nguyen-phan-a2bc8eb5.svg)
 
 According to the Vietnamese Grade 10 biology textbook, the cell cycle consists of interphase and mitosis, and chromosomes replicate during the S phase of interphase (Bộ Giáo dục và Đào tạo [Bộ GD&ĐT], n.d.-a). In animal cells the centrosome also duplicates during interphase, and the two centrosomes separate toward the poles only in **prophase**, building the spindle as they go; the nuclear envelope and nucleolus disappear. **Metaphase**: replicated chromosomes reach maximum condensation and line up in a single row on the equatorial plane. **Anaphase**: sister chromatids separate at the centromere into two unreplicated chromosomes that move to opposite poles. **Telophase**: the nuclear envelope re-forms and the cytoplasm divides (Bộ GD&ĐT, n.d.-a). The result is two 2n cells with identical chromosome sets. For more on the centrosome, see [Cytoplasm, organelles, and the nucleus](/en/blog/te-bao-chat-bao-quan-va-nhan-te-bao/).
 
@@ -198,7 +198,7 @@ print(theory.round(4))
 print(stats.chisquare(observed, theory * N))
 ```
 
-![bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-1-en](/vault-assets/bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-1-en-6fea25d6.webp)
+![Proportion of gametes with m dominant alleles for n = 5: bars show 200,000 simulated gametes (seed 2026), red dots show C_5^m/2^5](/vault-assets/bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-1-en-6fea25d6.webp)
 
 *Figure 2. Proportion of gametes with $m$ dominant alleles for $n = 5$: bars show 200,000 simulated gametes (seed 2026), red dots show $C_5^m/2^5$.*
 
@@ -245,7 +245,7 @@ Section 4 assumed each gene sits on its own chromosome pair. Two genes on the sa
 
 ### 5.1. The four-chromatid model
 
-![Hình - Trao đổi chéo tạo giao tử hoán vị](/vault-assets/hinh-trao-doi-cheo-tao-giao-tu-hoan-vi-27bf41b0.svg)
+![Crossing over between homologous chromatids produces recombinant gametes](/vault-assets/hinh-trao-doi-cheo-tao-giao-tu-hoan-vi-27bf41b0.svg)
 
 Take one $\frac{AB}{ab}$ spermatocyte. After S phase, the homologous pair has two AB chromatids and two ab chromatids. With no crossover between the two loci, the four sperm are 2 AB + 2 ab, all **parental (non-recombinant) gametes**. With exactly one crossover, it joins one AB chromatid to one ab chromatid, producing Ab and aB; the other two chromatids are unchanged. The four sperm are 1 AB : 1 ab : 1 Ab : 1 aB, 25% each, and Ab and aB are the **recombinant gametes**.
 
@@ -342,7 +342,7 @@ $$\text{A-B-D-}_{\text{coupling}} = \left[\tfrac12 + \left(\tfrac{1-f}{2}\right)
 
 At $f = 0$: 9/16 and 3/8. At $f = 0.2$: 0.495 and 0.3825. As $f \to 0.5$, both curves meet at $(1/2 + 1/16)\cdot 3/4 = 27/64$, the independent-assortment case.
 
-![bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-2-en](/vault-assets/bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-2-en-269878ff.webp)
+![Proportion of A-B-D- in F1 as a function of recombination frequency f](/vault-assets/bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-2-en-269878ff.webp)
 
 *Figure 3. Proportion of A-B-D- in F1 as a function of recombination frequency $f$; dotted lines mark 9/16 and 3/8.*
 
@@ -389,7 +389,7 @@ for lam in (0.2, 0.5, 1, 2, 4):
 
 For $\lambda$ from 0.2 to 4, the simulated frequency stays within 0.003 of the Haldane curve; at $\lambda = 4$ the simulation gives 0.489 and Haldane gives 0.491, both still below 50%.
 
-![bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-3-en](/vault-assets/bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-3-en-4f6e476a.webp)
+![Recombination frequency versus map distance: Haldane and Kosambi curves and simulation (20,000 cells per point)](/vault-assets/bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-3-en-4f6e476a.webp)
 
 *Figure 4. Recombination frequency versus map distance: Haldane and Kosambi curves and simulation (20,000 cells per point); with interference, each crossover after the first is blocked with probability 0.8.*
 
@@ -429,7 +429,7 @@ The Monte Carlo method estimates a quantity through repeated random sampling (Me
 
 If you count $X$ "successes" in $N$ independent trials with probability $p$, then $X$ is binomial, $\hat p = X/N$ has variance $p(1-p)/N$, and the standard error is $\sqrt{p(1-p)/N}$ (Feller, 1968). Cutting the error by a factor of 10 takes 100 times more $N$. For $f \approx 0.15$ measured on independent offspring, a standard error below 0.001 requires $N > 0.15 \cdot 0.85 / 0.001^2 \approx 127{,}500$. The four gametes of one cell are not independent, though: simulating by cell gives $\hat f = y/(2N)$ with $y \sim B(N; 0.3)$ and a standard error of $\sqrt{0.3 \cdot 0.7/N}/2$, larger than if the $4N$ gametes were treated as independent.
 
-![bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-4-en](/vault-assets/bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-4-en-36f1c2ba.webp)
+![Estimate hat f versus the number of simulated spermatocytes N (30% of cells have one crossover, true f = 0.15](/vault-assets/bv-08-nguyen-phan-giam-phan-va-bai-tap-giao-4-en-36f1c2ba.webp)
 
 *Figure 5. Estimate $\hat f$ versus the number of simulated spermatocytes $N$ (30% of cells have one crossover, true $f$ = 0.15; seed 7). The green band is ± 2 standard errors computed per cell.*
 

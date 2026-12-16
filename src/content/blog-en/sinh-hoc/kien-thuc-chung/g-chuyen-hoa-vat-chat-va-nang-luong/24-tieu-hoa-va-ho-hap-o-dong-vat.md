@@ -109,7 +109,7 @@ for k in ["countercurrent", "cross-current", "ventilated pool", "concurrent", "i
 # infinite pool    N=1: 0.63   N=3: 0.95
 ```
 
-![bv-24-tieu-hoa-va-ho-hap-o-ong-vat-1-en](/vault-assets/bv-24-tieu-hoa-va-ho-hap-o-ong-vat-1-en-4591a3d2.webp)
+![Efficiency of five flow arrangements as a function of N, with blood flow equal to medium flow (R = 1)](/vault-assets/bv-24-tieu-hoa-va-ho-hap-o-ong-vat-1-en-4591a3d2.webp)
 *Figure 1. Efficiency of five flow arrangements as a function of N, with blood flow equal to medium flow (R = 1). Simulated from the linear model in this article, not measured.*
 
 For the same surface (same N), countercurrent comes first, cross-current second, and the ventilated pool and concurrent flow end up roughly tied at the bottom. The infinite pool "wins" only because it assumes the medium never runs low on O₂. That is a property of the environment, not of the design.
@@ -136,7 +136,7 @@ Salivary amylase is usually described as "active in the mouth, then inactivated 
 
 In a familiar biochemistry lab exercise, diluted saliva is mixed with starch in phosphate buffer at several pH values, and every few minutes a drop is placed on a porcelain spot plate with Lugol's iodine. Intact starch stains blue-black; as it is broken down, the color shifts to brown, orange, then yellow. Figure 2 shows one run at seven pH levels from 5.3 to 8.4 (full protocol: the pH, temperature and ion experiment with amylase).
 
-![bv-24-tieu-hoa-va-ho-hap-o-ong-vat-3-en](/vault-assets/bv-24-tieu-hoa-va-ho-hap-o-ong-vat-3-en-15018461.webp)
+![Lugol color over time at seven pH levels, coded on an ad hoc ordinal scale: 0 = blue-black, 1 = dark brown, 2 = brown, 3 = yellow-brown or orange, 4 = yellow](/vault-assets/bv-24-tieu-hoa-va-ho-hap-o-ong-vat-3-en-15018461.webp)
 *Figure 2. Lugol color over time at seven pH levels, coded on an ad hoc ordinal scale: 0 = blue-black, 1 = dark brown, 2 = brown, 3 = yellow-brown or orange, 4 = yellow. Blank cell: not tested at minute 13. One tube per pH.*
 
 The pH 6.8 tube changed color first (brown from minute 6) and was fully yellow by minute 17. The pH 6.2 tube was slower and only reached yellow-brown at minute 17. The 5.6 and 7.2 tubes only began to turn brown at minute 17. The three tubes at 5.3, 7.7 and 8.4 stayed blue-black. Activity peaks near neutral and drops off quickly on either side.
@@ -224,7 +224,7 @@ Dissect a carp and you will find four pairs of gills under the operculum, each w
 
 One-way flow makes the next step possible: inside the gill lamellae, blood flows opposite to the water. Piiper and Scheid (1975) classified fish gills as a countercurrent system and analyzed gas exchange data from a dogfish. Figure 3 shows what that means.
 
-![bv-24-tieu-hoa-va-ho-hap-o-ong-vat-2-en](/vault-assets/bv-24-tieu-hoa-va-ho-hap-o-ong-vat-2-en-a1c2b573.webp)
+![O₂ partial pressure of water and blood along the exchange surface for concurrent flow (left) and countercurrent flow (right)](/vault-assets/bv-24-tieu-hoa-va-ho-hap-o-ong-vat-2-en-a1c2b573.webp)
 *Figure 3. O₂ partial pressure of water and blood along the exchange surface for concurrent flow (left) and countercurrent flow (right). Simulated from the linear model, N = 3, R = 1; hypothetical values.*
 
 With concurrent flow (left), blood picks up O₂ quickly at the inlet, but the two curves soon run parallel. The back half of the surface is nearly useless, and blood cannot rise above the partial pressure of the outgoing water (50%). With countercurrent flow (right), blood about to leave the gill meets water that has just come in. At every point the blood meets water with a partial pressure higher by a nearly constant margin, so the whole length does work and the outgoing blood reaches 75%.

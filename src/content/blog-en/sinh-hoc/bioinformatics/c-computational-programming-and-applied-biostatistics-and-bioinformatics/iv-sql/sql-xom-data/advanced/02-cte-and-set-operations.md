@@ -216,7 +216,7 @@ FROM (SELECT id FROM a UNION SELECT id FROM b);
 
 ### 4.3. Results
 
-![bv-02-cte-set-operations-1-en](/vault-assets/bv-02-cte-set-operations-1-en-817cbd54.webp)
+![Median run time of UNION and UNION ALL by total row count and overlap, log–log axes](/vault-assets/bv-02-cte-set-operations-1-en-817cbd54.webp)
 *Figure 1. Median run time of UNION and UNION ALL by total row count and overlap, log–log axes. Simulated data, SQLite 3.45.3, one personal computer.*
 
 **Table 2.** Median time (ms) and rows returned

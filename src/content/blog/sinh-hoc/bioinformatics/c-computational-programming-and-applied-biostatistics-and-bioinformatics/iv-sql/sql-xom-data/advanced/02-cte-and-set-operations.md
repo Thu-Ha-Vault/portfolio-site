@@ -213,7 +213,7 @@ FROM (SELECT id FROM a UNION SELECT id FROM b);
 
 ### 4.3. Kết quả
 
-![bv-02-cte-set-operations-1](/vault-assets/bv-02-cte-set-operations-1-ea7d14df.webp)
+![Thời gian chạy (trung vị) của UNION và UNION ALL theo tổng số dòng và tỷ lệ trùng, trục log–log](/vault-assets/bv-02-cte-set-operations-1-ea7d14df.webp)
 *Hình 1. Thời gian chạy (trung vị) của UNION và UNION ALL theo tổng số dòng và tỷ lệ trùng, trục log–log. Dữ liệu mô phỏng, SQLite 3.45.3, một máy cá nhân.*
 
 **Bảng 2.** Thời gian trung vị (ms) và số dòng trả về

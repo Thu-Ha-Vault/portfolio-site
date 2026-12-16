@@ -77,7 +77,7 @@ Xét một tế bào sinh giao tử 2n và chỉ để ý một cặp NST tươn
 
 **Rối loạn giảm phân II.** Giảm phân I bình thường; sau đó ở một trong hai tế bào, hai chromatid chị em không tách nhau ở tâm động. Tế bào đó cho một giao tử n+1 và một giao tử n−1, còn tế bào kia cho hai giao tử n bình thường. Kết quả: ¼ (n+1), ¼ (n−1) và ½ n.
 
-![Hình - Rối loạn phân li NST trong giảm phân I và II](/vault-assets/hinh-roi-loan-phan-li-nst-trong-giam-phan-i-va-ii-0943e400.svg)
+![Rối loạn phân li một cặp NST ở giảm phân I (trái) và ở giảm phân II của một tế bào (phải)](/vault-assets/hinh-roi-loan-phan-li-nst-trong-giam-phan-i-va-ii-0943e400.svg)
 
 *Hình 2. Rối loạn phân li một cặp NST ở giảm phân I (trái) và ở giảm phân II của một tế bào (phải).*
 
@@ -215,7 +215,7 @@ Lúa mì làm bánh mì là ví dụ dị đa bội quen thuộc trong nông ngh
 
 Thể song nhị bội cách li sinh sản với cả hai loài bố mẹ ngay từ thế hệ đầu, nên đa bội là con đường hình thành loài nhanh. Câu hỏi là con đường này phổ biến tới mức nào.
 
-![bv-07-ot-bien-nhiem-sac-the-1](/vault-assets/bv-07-ot-bien-nhiem-sac-the-1-438f5a4f.webp)
+![Hai ước lượng tỉ lệ sự kiện hình thành loài đi kèm thay đổi bội thể](/vault-assets/bv-07-ot-bien-nhiem-sac-the-1-438f5a4f.webp)
 
 *Hình 4. Hai ước lượng tỉ lệ sự kiện hình thành loài đi kèm thay đổi bội thể. Số liệu: Otto & Whitton (2000); Wood et al. (2009).*
 
@@ -233,7 +233,7 @@ Tế bào đa bội có lượng DNA tăng gấp bội nên tế bào to, cơ qu
 
 SGK mô tả đột biến cấu trúc thực chất là sự sắp xếp lại các khối gen trên một NST hoặc giữa các NST; tác nhân gồm phóng xạ, hoá chất, virus (Bộ GD&ĐT, n.d.). Ở mức phân tử có hai nhóm cơ chế chính. Nhóm thứ nhất là **đứt gãy rồi nối lại sai**. Nhóm thứ hai là **tái tổ hợp tương đồng không alen** (non-allelic homologous recombination, NAHR): trao đổi chéo xảy ra giữa hai đoạn có trình tự gần giống nhau nhưng nằm ở vị trí khác nhau (Gu et al., 2008). Stankiewicz và Lupski (2002) chỉ ra rằng các **đoạn lặp số bản thấp** (low-copy repeats, LCR), dài khoảng 10–400 kb và giống nhau từ 97% trở lên, là chất nền cho NAHR và gây ra nhóm bệnh họ gọi là genomic disorders do liều gen bất thường.
 
-![Hình - Các dạng đột biến cấu trúc NST](/vault-assets/hinh-cac-dang-dot-bien-cau-truc-nst-453d09d9.svg)
+![Bốn dạng đột biến cấu trúc NST, minh hoạ bằng trình tự gen A–H](/vault-assets/hinh-cac-dang-dot-bien-cau-truc-nst-453d09d9.svg)
 
 *Hình 5. Bốn dạng đột biến cấu trúc NST, minh hoạ bằng trình tự gen A–H.*
 

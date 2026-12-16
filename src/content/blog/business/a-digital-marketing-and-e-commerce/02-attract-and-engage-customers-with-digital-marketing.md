@@ -93,7 +93,7 @@ print({p: round(v, 3) for p, v in pr.items()})
 # {'A': 0.373, 'B': 0.196, 'C': 0.394, 'D': 0.038}
 ```
 
-![bv-02-attract-and-engage-customers-with-dig-1](/vault-assets/bv-02-attract-and-engage-customers-with-dig-1-f62d2a34.webp)
+![PageRank qua các vòng lặp trên đồ thị bốn trang giả định (minh hoạ, tự tính)](/vault-assets/bv-02-attract-and-engage-customers-with-dig-1-f62d2a34.webp)
 *Hình 1. PageRank qua các vòng lặp trên đồ thị bốn trang giả định (minh hoạ, tự tính).*
 
 C nhận link từ ba trang nên điểm cao nhất. A chỉ nhận một link, nhưng link đó đến từ C, trang quan trọng nhất, nên A đứng thứ hai. D không được ai trỏ tới, chỉ còn phần nền $(1-d)/N$. PageRank vì thế khác với việc đếm link. Một link từ trang quan trọng nặng hơn nhiều link từ trang vô danh, và trang nào link ra càng nhiều thì mỗi link chia được càng ít điểm.
@@ -287,7 +287,7 @@ print("Tỉ lệ doanh số được quy cho quảng cáo:",
       round(df.loc[df.ads_on, "attributed"].sum() / df.loc[df.ads_on, "sales"].sum() * 100, 1), "%")  # 25.0 %
 ```
 
-![bv-02-attract-and-engage-customers-with-dig-2](/vault-assets/bv-02-attract-and-engage-customers-with-dig-2-5901ad35.webp)
+![Mô phỏng geo holdout: doanh số trung bình mỗi vùng của nhóm tắt quảng cáo và nhóm đối chứng (dữ liệu mô phỏng)](/vault-assets/bv-02-attract-and-engage-customers-with-dig-2-5901ad35.webp)
 *Hình 3. Mô phỏng geo holdout: doanh số trung bình mỗi vùng của nhóm tắt quảng cáo và nhóm đối chứng (dữ liệu mô phỏng).*
 
 Difference-in-differences ước lượng nhóm tắt quảng cáo mất khoảng 33,1 USD mỗi vùng mỗi tuần, tức khoảng 3,0% doanh số, khớp với tác động thật đã đặt trong mô phỏng. Báo cáo "quy cho quảng cáo" vẫn hiện 25%, gấp hơn tám lần. Để ý thêm: nhóm thử vốn bán ít hơn ngay từ trước khi tắt quảng cáo, nên chỉ so được mức thay đổi, không so được mức tuyệt đối.

@@ -46,7 +46,7 @@ A database is an organized collection of data that a database management system 
 
 Data lives in **tables** (called relations in theory). Each **column** (attribute) is one kind of information, such as `symbol` or `salary`; each **row** (tuple, or record) is one concrete object, such as a gene or an employee. What sets this apart from an Excel sheet is the **schema**: a declaration of column names, the **data type** of each column, the **primary key** that identifies each row, **foreign keys** that point to other tables, and **constraints** such as `NOT NULL` or `CHECK`. The schema comes before the data; every value entered must fit it.
 
-![bv-01-gioi-thieu-du-lieu-database-1-en](/vault-assets/bv-01-gioi-thieu-du-lieu-database-1-en-0e280969.webp)
+![Parts of the gene table: table name, columns, rows, primary key and the data types declared in the schema](/vault-assets/bv-01-gioi-thieu-du-lieu-database-1-en-0e280969.webp)
 *Figure 1. Parts of the `gene` table: table name, columns, rows, primary key and the data types declared in the schema. Illustrative data.*
 
 **SQL** (Structured Query Language) is a declarative language for working with relational databases: you describe the result you want, and the DBMS decides how to get it. Given an `employees` table with the columns `id`, `full_name`, `department` and `salary`, the following statement returns every employee's name and salary:
@@ -99,7 +99,7 @@ The errors did not go away. Abeysooriya and colleagues (2021) scanned PubMed Cen
 
 The nomenclature community responded in an unusual way: the 2020 HGNC guidelines for human gene nomenclature state that all symbols Excel autoconverted to dates have been changed, for example SEPT1 to SEPTIN1 and MARCH1 to MARCHF1 (Bruford et al., 2020). Abeysooriya et al. (2021) note that renaming human and mouse genes does not solve everything, because gene symbols of many other species can still be converted, and computers with other language settings can still be affected.
 
-![bv-01-gioi-thieu-du-lieu-database-2-en](/vault-assets/bv-01-gioi-thieu-du-lieu-database-2-en-8c78b1ec.webp)
+![Four milestones of the spreadsheet gene name error problem, 2004–2021](/vault-assets/bv-01-gioi-thieu-du-lieu-database-2-en-8c78b1ec.webp)
 *Figure 2. Four milestones of the spreadsheet gene name error problem, 2004–2021. Data from Zeeberg et al. (2004), Ziemann et al. (2016), Bruford et al. (2020) and Abeysooriya et al. (2021).*
 
 These figures reflect only the journals and periods that were scanned, not every field.

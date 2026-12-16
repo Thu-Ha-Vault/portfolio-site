@@ -169,7 +169,7 @@ Ngưỡng này do tác giả chọn để tạo cơ chế MNAR, không phải ng
 
 Trung bình của 2.000 giá trị `AVG` là 102,97 mg/L với MCAR (chệch +0,01; trung bình 69 giá trị còn lại mỗi lần) và 105,45 mg/L với MNAR (chệch +2,48 mg/L; trung bình 84 giá trị còn lại). Hình 2 cho thấy hai phân phối gần như tách rời.
 
-![bv-04-ham-tong-hop-aggregate-1](/vault-assets/bv-04-ham-tong-hop-aggregate-1-8ca0270c.webp)
+![Phân phối 2.000 giá trị AVG(calcium) dưới MCAR và MNAR](/vault-assets/bv-04-ham-tong-hop-aggregate-1-8ca0270c.webp)
 
 **Hình 2.** Phân phối 2.000 giá trị `AVG(calcium)` dưới MCAR và MNAR; vạch đứt là trung bình thật của 99 giá trị. Dữ liệu: số liệu luyện tập calcium huyết thanh, cơ chế thiếu mô phỏng, seed 2026.
 

@@ -86,7 +86,7 @@ Mục tiêu kết quả: "giảm thời gian phản hồi API xuống 200 ms tro
 
 Dự án là việc của nhóm, nên kết quả của Kleingeld, van Mierlo và Arends (2011) sát với thực tế hơn. Meta-analysis này cho thấy mục tiêu nhóm cụ thể và khó cho hiệu suất nhóm cao hơn hẳn mục tiêu không cụ thể (d = 0,80; k = 23 effect size); tính chung mọi loại mục tiêu nhóm, d = 0,56 (k = 49). Con số lớn nhất của meta-analysis lại thuộc về mục tiêu cá nhân trong nhóm phụ thuộc lẫn nhau: mục tiêu "egocentric" (tối đa hoá thành tích cá nhân) cho hiệu ứng âm rất lớn, d = −1,75 (k = 6), còn mục tiêu "groupcentric" (tối đa hoá đóng góp cho nhóm) cho d = 1,20 (k = 4).
 
-![bv-02-project-initiation-starting-a-success-2](/vault-assets/bv-02-project-initiation-starting-a-success-2-1f3fccbe.webp)
+![Effect size của mục tiêu theo hai meta-analysis](/vault-assets/bv-02-project-initiation-starting-a-success-2-1f3fccbe.webp)
 *Hình 2. Effect size của mục tiêu theo hai meta-analysis. Số liệu từ abstract của Wood et al. (1987) và Kleingeld et al. (2011).*
 
 Cấp nhóm khác cấp cá nhân ở một điểm: Kleingeld et al. không thấy task complexity điều tiết hiệu ứng, trong khi Wood et al. thấy rõ điều đó ở cấp cá nhân. Nhóm tác giả cũng ghi nhận rất ít nghiên cứu thực địa gần đây về mục tiêu nhóm trong tổ chức. Vì vậy suy rộng từ thí nghiệm sang mục tiêu cấp dự án là ngoại suy có lý, chưa phải kết luận chắc chắn.
@@ -183,7 +183,7 @@ Theo cách đọc của bài này, việc Google coi 0.7 là điểm tốt cho O
 
 Gary et al. (2017) làm hai thí nghiệm, giao cho người tham gia mục tiêu vừa phải hoặc stretch goal để quản lý một mô phỏng kinh doanh. So với mục tiêu vừa phải, stretch goal giúp một số ít người đạt kết quả rất cao, nhưng nhiều người bỏ stretch goal để tự đặt mục tiêu thấp hơn, hoặc chuyển sang mục tiêu "sống sót" khi đứng trước nguy cơ phá sản. Kết quả là phương sai hiệu suất cao hơn, phân phối lệch phải, và **không có tác động chính dương** lên hiệu suất. Khoảng cách lớn giữa mục tiêu và kết quả làm người tham gia chấp nhận rủi ro nhiều hơn, giảm cam kết, và cho hiệu suất điều chỉnh theo rủi ro thấp hơn.
 
-![bv-02-project-initiation-starting-a-success-1](/vault-assets/bv-02-project-initiation-starting-a-success-1-97992de3.webp)
+![Hình khái niệm với dữ liệu mô phỏng (5.000 điểm mỗi nhóm, cùng trung bình): stretch goal làm phân phối kết quả rộng hơn và lệch phải](/vault-assets/bv-02-project-initiation-starting-a-success-1-97992de3.webp)
 *Hình 3. Hình khái niệm với dữ liệu mô phỏng (5.000 điểm mỗi nhóm, cùng trung bình): stretch goal làm phân phối kết quả rộng hơn và lệch phải. Hình minh hoạ mô tả trong abstract của Gary et al. (2017), không dùng số liệu của bài báo.*
 
 Hàm ý: OKR tham vọng hợp với danh mục nhiều dự án, nơi vài thành công lớn bù cho nhiều lần trượt và chi phí trượt thấp. Với một dự án đơn lẻ, ngân sách cố định, hạn chót cứng, nên dùng OKR cam kết.

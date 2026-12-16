@@ -292,7 +292,7 @@ Với phép thử con cháu ở thí nghiệm 1, $H_0$ là tỉ lệ thuần : p
 1. **Tần số kỳ vọng đủ lớn.** Quy tắc kinh nghiệm phổ biến là mọi $E_i$ nên từ khoảng 5 trở lên; các khuyến nghị dạng này thường được truy về Cochran (1954). Ở số liệu Mendel, $E$ nhỏ nhất là 34,75, rất an toàn.
 2. **Quan sát độc lập.** Mỗi hạt phải là một lần "rút thăm" độc lập. Với hạt trên cùng một quả hay cùng một cây, giả định này có thể không hoàn toàn đúng, và đây là một giới hạn khi áp χ² lên số đếm hạt.
 
-![bv-09-quy-luat-mendel-1](/vault-assets/bv-09-quy-luat-mendel-1-faefb65f.webp)
+![Trên: phân phối χ² với 1 bậc tự do và bảy giá trị quan sát (vị trí dọc chỉ để dễ đọc nhãn), đường đứt là ngưỡng 3,84](/vault-assets/bv-09-quy-luat-mendel-1-faefb65f.webp)
 *Hình 1. Trên: phân phối χ² với 1 bậc tự do và bảy giá trị quan sát (vị trí dọc chỉ để dễ đọc nhãn), đường đứt là ngưỡng 3,84. Dưới: phân phối χ² với 7 bậc tự do; vùng tô là xác suất có tổng nhỏ hơn hoặc bằng 2,14. Tính từ số liệu Abbott & Fairbanks (2016).*
 
 ## 5. "Số liệu quá đẹp?": Fisher 1936 và các phản biện
@@ -319,7 +319,7 @@ Số liệu thực tế của thí nghiệm 3–7 cộng lại là 166 thuần :
 
 Con số 3,24 tính trên 500 cây của thí nghiệm 3–7 (Hình 2). Fisher và Hartl & Fairbanks dùng 600 cây, tính cả một lần làm lại thí nghiệm, nên ra 399 phân li : 201 thuần và χ² = 3,31. Kết luận "khớp quá tốt" ở đây còn phụ thuộc vào một giả định: mỗi cây thật sự chỉ được kiểm bằng 10 cây con. Mục 5.3 bàn đúng điểm này.
 
-![bv-09-quy-luat-mendel-3](/vault-assets/bv-09-quy-luat-mendel-3-86c7bcf3.webp)
+![Số cây phân li trên 100 cây ở thí nghiệm 3–7 của phép thử con cháu (Abbott & Fairbanks, 2016), so với kỳ vọng 2 : 1 (66,7) và kỳ vọng đã hiệu chỉnh cho phép…](/vault-assets/bv-09-quy-luat-mendel-3-86c7bcf3.webp)
 *Hình 2. Số cây phân li trên 100 cây ở thí nghiệm 3–7 của phép thử con cháu (Abbott & Fairbanks, 2016), so với kỳ vọng 2 : 1 (66,7) và kỳ vọng đã hiệu chỉnh cho phép thử 10 hạt (62,9).*
 
 ### 5.3. Các phản biện
@@ -377,7 +377,7 @@ Chuột lông vàng mang alen *A^y* là ví dụ kinh điển. Thể đồng h�
 
 Các thí nghiệm F2 của Mendel có N từ 580 đến 8 023, đủ để loại trừ các tỉ lệ khác xa như 2 : 1.
 
-![bv-09-quy-luat-mendel-2](/vault-assets/bv-09-quy-luat-mendel-2-990ac98e.webp)
+![Power của kiểm định χ² (1 df, α = 0,05, H0 là 3 : 1) theo cỡ mẫu khi tỉ lệ thật là 2 : 1, 7 : 3 hoặc 2,7 : 1](/vault-assets/bv-09-quy-luat-mendel-2-990ac98e.webp)
 *Hình 3. Power của kiểm định χ² (1 df, α = 0,05, H0 là 3 : 1) theo cỡ mẫu khi tỉ lệ thật là 2 : 1, 7 : 3 hoặc 2,7 : 1. Vùng xám là khoảng cỡ mẫu của bảy thí nghiệm F2. Tính bằng phân phối χ² không trung tâm.*
 
 ### 6.6. Lai phân tích

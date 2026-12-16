@@ -169,7 +169,7 @@ French has a fixed template in front of the verb:
 
 **SUBJECT + (ne) + [me/te/se/nous/vous] + [le/la/les] + [lui/leur] + [y] + [en] + VERB / AUXILIARY + (pas)**
 
-![bv-13-les-pronoms-personnels-y-et-en-1-en](/vault-assets/bv-13-les-pronoms-personnels-y-et-en-1-en-954c6ad4.webp)
+![Order of French object pronouns before the verb in five slots (me/te/se/nous/vous, le/la/les, lui/leur, y, en), shown in four cases](/vault-assets/bv-13-les-pronoms-personnels-y-et-en-1-en-954c6ad4.webp)
 
 Figure 2. The five-slot template and four cases (illustrative diagram).
 

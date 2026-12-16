@@ -63,7 +63,7 @@ Biến cố là tập hợp, nên phép toán trên biến cố là phép toán 
 
 Các biến cố $A_1, A_2, \dots$ là **xung khắc** (disjoint, mutually exclusive) nếu $A_i \cap A_j = \emptyset$ với mọi $i \neq j$. Một **phân hoạch** (partition) của $\Omega$, còn gọi là hệ biến cố đầy đủ, là một dãy biến cố xung khắc từng đôi và phủ kín không gian mẫu: $\bigcup_{i=1}^{\infty} A_i = \Omega$. Ba kiểu gen $AA$, $Aa$, $aa$ là một phân hoạch của không gian kiểu gen tại một locus hai allele.
 
-![bv-01-probability-1](/vault-assets/bv-01-probability-1-3d852db6.webp)
+![Hai biến cố xung khắc (trái) và hai biến cố có giao khác rỗng (phải)](/vault-assets/bv-01-probability-1-3d852db6.webp)
 
 **Hình 1.** Hai biến cố xung khắc (trái) và hai biến cố có giao khác rỗng (phải).
 
@@ -122,7 +122,7 @@ $$\binom{n}{k} = \frac{n!}{k!\,(n-k)!}, \qquad \binom{n}{0} = \binom{n}{n} = 1, 
 
 Hình 2 là không gian mẫu khi $n = 2$: tỉ lệ 9 : 3 : 3 : 1 chỉ là kết quả đếm 16 ô đồng khả năng theo màu. [Tương tác gen](/blog/tuong-tac-gen/) đổi cách gộp ô thành kiểu hình, cho các tỉ lệ như 9 : 7, nhưng không gian mẫu 16 ô giữ nguyên.
 
-![bv-01-probability-2](/vault-assets/bv-01-probability-2-7eed957b.webp)
+![Bảng Punnett của phép lai AaBb times AaBb: 16 tổ hợp giao tử đồng khả năng, tô màu theo kiểu hình](/vault-assets/bv-01-probability-2-7eed957b.webp)
 
 **Hình 2.** Bảng Punnett của phép lai $AaBb \times AaBb$: 16 tổ hợp giao tử đồng khả năng, tô màu theo kiểu hình.
 
@@ -366,7 +366,7 @@ Tỉ lệ thí nghiệm có chi2 > 3,84: 0.055
 
 Thứ nhất, tỉ lệ lặn dao động mạnh khi $N$ nhỏ (0,28 với 100 con) và tiến về 0,25 khi $N$ lớn (Hình 4): đó là diễn giải tần số, và là nội dung của luật số lớn ở bài hội tụ của biến ngẫu nhiên. Thứ hai, với $r = 0{,}5$ bốn lớp kiểu hình sát với 9/16, 3/16, 3/16, 1/16 và $D \approx 0$. Với $r = 0{,}12$, tỉ lệ kiểu cha mẹ lên 0,89 và $D \approx 0{,}19$, đúng giá trị ở Bảng 4. Chỉ thêm một tham số $r$, mô hình đã tái hiện mức lệch cỡ quan sát được ở đậu ngọt; dùng tỉ lệ 1/4 cho mỗi loại giao tử ở đây là lỗi "nhân khi không độc lập".
 
-![bv-01-probability-3](/vault-assets/bv-01-probability-3-caec6faa.webp)
+![Tỉ lệ kiểu hình lặn tích luỹ trong năm lần mô phỏng phép lai Aa times Aa, mỗi lần 100.000 con (dữ liệu mô phỏng, seed 2026)](/vault-assets/bv-01-probability-3-caec6faa.webp)
 
 **Hình 4.** Tỉ lệ kiểu hình lặn tích luỹ trong năm lần mô phỏng phép lai $Aa \times Aa$, mỗi lần 100.000 con (dữ liệu mô phỏng, seed 2026).
 
@@ -441,7 +441,7 @@ NPV mô phỏng = 0.99990, giải tích = 0.99989
 
 Mô phỏng không dùng định lý Bayes: nó gán bệnh cho 1% dân số, cho từng người một kết quả theo sensitivity và specificity, rồi đếm. Trong 59.268 người dương tính có 9.881 người bệnh, tỉ lệ 0,1667, trùng với công thức. Hình 5 vẽ công thức trên toàn dải prevalence. PPV sụt rất nhanh khi bệnh hiếm, và ở vùng đó specificity quan trọng hơn sensitivity: nâng specificity từ 0,95 lên 0,999 đưa PPV tại prevalence 1% từ 0,17 lên khoảng 0,91. NPV đi theo chiều ngược lại.
 
-![bv-01-probability-4](/vault-assets/bv-01-probability-4-a1129774.webp)
+![PPV (nét liền) và NPV (nét đứt) theo prevalence với ba cặp sensitivity, specificity](/vault-assets/bv-01-probability-4-a1129774.webp)
 
 **Hình 5.** PPV (nét liền) và NPV (nét đứt) theo prevalence với ba cặp sensitivity, specificity; điểm đánh dấu là ví dụ minh hoạ ở mục 7.2 (tính từ công thức Bayes).
 

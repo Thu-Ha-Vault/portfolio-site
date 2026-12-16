@@ -327,7 +327,7 @@ CASE đánh giá các nhánh WHEN theo thứ tự và dừng ở nhánh đúng �
 
 Ngưỡng 100 và 20 là quy ước minh hoạ, không phải ranh giới sinh học. Cách trung thực là báo cáo độ nhạy: chạy lại với vài bộ ngưỡng và xem kết luận nào còn đứng.
 
-![bv-03-ket-hop-tat-ca-ky-nang-1](/vault-assets/bv-03-ket-hop-tat-ca-ky-nang-1-af4d9c00.webp)
+![Số gene ở mỗi tầng với ba bộ ngưỡng (trục tung thang log)](/vault-assets/bv-03-ket-hop-tat-ca-ky-nang-1-af4d9c00.webp)
 
 *Hình 3. Số gene ở mỗi tầng với ba bộ ngưỡng (trục tung thang log). Dữ liệu: ClinVar 16/11/2026, GRCh38, định nghĩa hẹp.*
 

@@ -63,7 +63,7 @@ $$\mathrm{MAD} = 1.4826 \times \operatorname{median}\left(|x_i - \tilde{x}|\righ
 
 The constant 1.4826 puts the MAD on the same scale as the SD when the data are normally distributed (Bruce & Bruce, 2017). R's `mad()` function applies this constant by default (R Core Team, 2025). For the eight branches, the MAD is 148.26; without 950 it is 118.6. The MAD is not the only robust estimator of spread: Rousseeuw and Croux (1993) proposed two estimators, $S_n$ and $Q_n$, that tolerate as high a fraction of contaminated data as the MAD but are more efficient when the data are normal.
 
-![bv-05-data-exploration-using-descriptive-st-1-en](/vault-assets/bv-05-data-exploration-using-descriptive-st-1-en-0e62cd14.webp)
+![The eight branches with mean ± SD (red) and median ± MAD (blue), before and after dropping the 950 branch](/vault-assets/bv-05-data-exploration-using-descriptive-st-1-en-0e62cd14.webp)
 *Figure 1. The eight branches with mean ± SD (red) and median ± MAD (blue), before and after dropping the 950 branch. One value shifts the mean and SD much farther than the median and MAD.*
 
 ### 2.3. Breakdown point
@@ -94,7 +94,7 @@ $$|z_i| \le \frac{n-1}{\sqrt{n}}$$
 
 For n = 8 the bound is 2.47; for n = 10 it is 2.85; only from n = 11 (bound 3.02) can |z| > 3 occur at all. The farther a point lies, the more it pulls the mean toward itself and inflates the SD, so its z-score does not keep growing. Change 950 to 9,000 and that branch's z-score is only 2.47, exactly the bound. With small samples, which are common in biology experiments with 3 to 10 replicates, the |z| > 3 rule is mathematically incapable of flagging anything.
 
-![bv-05-data-exploration-using-descriptive-st-2-en](/vault-assets/bv-05-data-exploration-using-descriptive-st-2-en-af64836b.webp)
+![Largest attainable z by sample size](/vault-assets/bv-05-data-exploration-using-descriptive-st-2-en-af64836b.webp)
 *Figure 2. Largest attainable |z| by sample size. The curve crosses the threshold of 3 only from n = 11.*
 
 The second weakness is **masking**: when several outliers are present at once, they themselves distort the mean and SD, so one outlier "masks" another (Rousseeuw & Hubert, 2011). A small simulation makes this clear. Draw 30 values from a normal distribution N(0, 1) and add k values equal to 8, roughly 8 SD from the center. With k = 1, all three rules flag the point (z = 4.33). With k = 3, the SD rises to 2.58 and the z-score of each value of 8 drops to 2.85, so |z| > 3 flags nothing, while Tukey's fences and robust z > 3 flag all three. With k = 5, z falls to 2.28; |z| > 3 still flags nothing, while the other two rules flag all five points.
@@ -119,7 +119,7 @@ The variable `wt` (vehicle weight, in thousands of pounds) in R's built-in `mtca
 - |z| > 3: the largest z is 2.26, no cars.
 - Robust z > 2.5: 3 cars (2.74; 2.63; 2.51); robust z > 3: no cars.
 
-![bv-05-data-exploration-using-descriptive-st-3-en](/vault-assets/bv-05-data-exploration-using-descriptive-st-3-en-7f3c6ae4.webp)
+![The variable mtcarswt (n = 32) under six rules](/vault-assets/bv-05-data-exploration-using-descriptive-st-3-en-7f3c6ae4.webp)
 *Figure 3. The variable `mtcars$wt` (n = 32) under six rules. Red points are flagged cars.*
 
 So the two common ways of "removing outliers" in R, filtering by `quantile()` and filtering by `boxplot.stats()$out`, leave 29 and 30 cars, respectively. The code block below reproduces Figure 3.
@@ -155,7 +155,7 @@ rownames(mtcars)[f$tukey_t7]
 
 All three rules above are **symmetric**: they set thresholds at equal distances on both sides of the center. Biological data, however, are often right-skewed (hormone concentrations, cell counts, survival times). Let us simulate 2000 samples of 200 values each, from a normal distribution and from a lognormal(0, 1) distribution, and compute the proportion of points flagged (Figure 4).
 
-![bv-05-data-exploration-using-descriptive-st-4-en](/vault-assets/bv-05-data-exploration-using-descriptive-st-4-en-b0bb7477.webp)
+![Average share of points flagged across 2000 simulated samples (n = 200)](/vault-assets/bv-05-data-exploration-using-descriptive-st-4-en-b0bb7477.webp)
 *Figure 4. Average share of points flagged across 2000 simulated samples (n = 200). With lognormal data, every point comes from the same distribution, so every flag is a false flag.*
 
 On normal data, the rules flag between 0.26% (|z| > 3) and 1.41% (robust z > 2.5). On lognormal data, the numbers jump: Tukey 7.77%, |z| > 3 2.12%, robust z > 3 9.71% and robust z > 2.5 12.07%. Tukey's fences do flag more than |z| on skewed data, but nearly all of those points are a legitimate tail of the distribution, not errors. So the claim that "the IQR rule suits skewed data" needs to be read carefully: the IQR is more robust than the SD, but symmetric fences were never designed for skewed distributions.
@@ -216,7 +216,7 @@ Hyndman and Fan (1996) organized the methods in use into nine types (type 1 to 9
 
 The eight branches are exactly the "small data" case that Bruce and Bruce (2017) warn about, and here the choice of definition changes the conclusion. The upper fences differ by as much as 127.5 million VND (from 833.75 to 961.25), and the value 950 falls right between the type 8 fence (918.75) and the type 6 fence (961.25).
 
-![bv-05-data-exploration-using-descriptive-st-5-en](/vault-assets/bv-05-data-exploration-using-descriptive-st-5-en-5d8e5e8b.webp)
+![Upper fence under each of the nine types compared with the 950 branch (red line)](/vault-assets/bv-05-data-exploration-using-descriptive-st-5-en-5d8e5e8b.webp)
 *Figure 5. Upper fence under each of the nine types compared with the 950 branch (red line). Only the type 6 fence lies above 950.*
 
 ```r
@@ -275,7 +275,7 @@ Pooling all three species, the Pearson correlation between bill length and bill 
 
 In all three species, longer bills are deeper. The same goes for regression: the slope of `lm(bill_depth_mm ~ bill_length_mm)` is −0.085 mm of depth per mm of length, but once `species` is added to the model, the slope becomes +0.200.
 
-![bv-05-data-exploration-using-descriptive-st-6-en](/vault-assets/bv-05-data-exploration-using-descriptive-st-6-en-0b5ce0d9.webp)
+![Bill length and bill depth of 342 individuals](/vault-assets/bv-05-data-exploration-using-descriptive-st-6-en-0b5ce0d9.webp)
 *Figure 6. Bill length and bill depth of 342 individuals. The dashed line is the pooled regression; the solid lines are the within-species regressions.*
 
 ### 5.3. The mechanism

@@ -91,7 +91,7 @@ The most cited research on the planning fallacy consists of five experiments tes
 
 **Study 1** surveyed 37 senior psychology students at the University of Waterloo who were writing their honors theses. Each gave three predictions: a "best guess," a scenario where everything goes smoothly, and a scenario where everything goes as badly as possible. Among the 33 who submitted, the average prediction was 33.9 days and the actual time was 55.5 days; only 29.7% finished by their own predicted date. The smooth scenario averaged 27.4 days (10.8% made it). The worst-case scenario averaged 48.6 days, **still earlier than reality**, and only 48.7% finished by that date (Figure 1).
 
-![bv-03-project-planning-putting-it-all-toget-1-en](/vault-assets/bv-03-project-planning-putting-it-all-toget-1-en-bffbe50e.webp)
+![Predicted and actual thesis completion times in Study 1](/vault-assets/bv-03-project-planning-putting-it-all-toget-1-en-bffbe50e.webp)
 *Figure 1. Predicted and actual thesis completion times in Study 1. Data: Buehler et al. (1994); the actual value is based on the 33 students who submitted.*
 
 Even the "worst case" a person comes up with is built from the inside, out of their own plan. That is why it is not bad enough.
@@ -306,7 +306,7 @@ flowchart TB
   I --> J["J Flooring · 7<br/>ES 40 · EF 47"]
 ```
 
-![bv-03-project-planning-putting-it-all-toget-2-en](/vault-assets/bv-03-project-planning-putting-it-all-toget-2-en-8b8df6c5.webp)
+![ES/EF schedule for the 10 tasks](/vault-assets/bv-03-project-planning-putting-it-all-toget-2-en-8b8df6c5.webp)
 *Figure 2. ES/EF schedule for the 10 tasks. Dark bars: critical path; light hatched bars: float for D, F, and G.*
 
 ### 5.3. Three common mistakes when building the network
@@ -361,7 +361,7 @@ A home renovation project has 8 line items, a budget of 390 million VND (Vietnam
 
 </div>
 
-![bv-03-project-planning-putting-it-all-toget-3-en](/vault-assets/bv-03-project-planning-putting-it-all-toget-3-en-7550c9db.webp)
+![Actual spending versus budget by line item](/vault-assets/bv-03-project-planning-putting-it-all-toget-3-en-7550c9db.webp)
 *Figure 3. Actual spending versus budget by line item. Hypothetical numbers, for illustration.*
 
 ```python

@@ -92,7 +92,7 @@ Theo thứ tự trên, pie chart (góc, diện tích) phải thua bar chart. B�
 
 Một cách đọc hợp lý: tác vụ khác nhau. Thí nghiệm của Cleveland và McGill và bản lặp lại đo việc so sánh hai giá trị; với việc đó, vị trí thắng. Còn khi câu hỏi là "phần này chiếm bao nhiêu của tổng thể", pie không tệ như tiếng xấu của nó. Hình 2 vẽ cùng năm tỷ lệ theo ba cách: trên pie chart, khó nói A hay B lớn hơn; trên stacked bar, chỉ đoạn A nằm sát trục là đọc được trên thang chung; trên dot chart, thứ hạng hiện ra ngay.
 
-![bv-06-share-data-through-the-art-of-visuali-1](/vault-assets/bv-06-share-data-through-the-art-of-visuali-1-54530827.webp)
+![Cùng năm tỷ lệ (23, 22, 20, 18, 17%](/vault-assets/bv-06-share-data-through-the-art-of-visuali-1-54530827.webp)
 
 **Hình 2.** Cùng năm tỷ lệ (23, 22, 20, 18, 17%; số liệu minh hoạ) vẽ bằng pie chart, stacked bar và dot chart.
 
@@ -133,7 +133,7 @@ Kết luận "vậy thì luôn bắt đầu từ 0" lại đi quá xa. Chính Co
 
 Gộp với mục 2, có hai trường hợp. Bar chart mã hoá giá trị bằng chiều dài cột tính từ đường gốc; cắt trục là cắt bớt chiều dài, nên tỷ lệ giữa các cột không còn là tỷ lệ giữa các giá trị, và trục phải bắt đầu từ 0. Dot plot và line chart mã hoá bằng vị trí, nên trục không buộc phải chứa số 0, miễn là thang đo được ghi rõ và khoảng trục tương xứng với độ lớn hiệu ứng. Với đại lượng mà số 0 không có nghĩa thực tế, như pH hay kích thước một bộ phận, ép trục về 0 chỉ làm phẳng mọi khác biệt (Hình 3).
 
-![bv-06-share-data-through-the-art-of-visuali-2](/vault-assets/bv-06-share-data-through-the-art-of-visuali-2-47e01690.webp)
+![Cùng một so sánh, bốn cách vẽ: độ sâu mỏ của 50 con Geospiza fortis không sống sót và 50 con sống sót qua hạn hán 1977](/vault-assets/bv-06-share-data-through-the-art-of-visuali-2-47e01690.webp)
 
 **Hình 3.** Cùng một so sánh, bốn cách vẽ: độ sâu mỏ của 50 con *Geospiza fortis* không sống sót và 50 con sống sót qua hạn hán 1977. Khoảng tin cậy 95% theo phân phối t (df = 49). Dữ liệu: HHMI BioInteractive (2021), trích từ dữ liệu của P. R. Grant và B. R. Grant; phân tích ở mục 6.1.
 
@@ -149,7 +149,7 @@ Thang màu cầu vồng (rainbow, hay jet) đi từ xanh dương qua xanh lá, v
 
 Cách chữa là thang màu đều về cảm nhận (perceptually uniform): cùng một mức thay đổi của dữ liệu ứng với cùng một mức thay đổi cảm nhận được ở mọi đoạn của thang, và độ sáng tăng đều để người xem xếp được thứ tự các màu (Crameri et al., 2020). Viridis và cividis thuộc nhóm này; còn độ sáng của jet dao động mạnh dọc theo thang (Matplotlib Development Team, n.d.).
 
-![bv-06-share-data-through-the-art-of-visuali-3](/vault-assets/bv-06-share-data-through-the-art-of-visuali-3-31314843.webp)
+![Cùng một ma trận 14 gen × 8 mẫu (dữ liệu mô phỏng) với năm thang màu, ở thị lực màu bình thường và dưới mô phỏng deuteranopia theo mô hình của Machado et al](/vault-assets/bv-06-share-data-through-the-art-of-visuali-3-31314843.webp)
 
 **Hình 4.** Cùng một ma trận 14 gen × 8 mẫu (dữ liệu mô phỏng) với năm thang màu, ở thị lực màu bình thường và dưới mô phỏng deuteranopia theo mô hình của Machado et al. (2009). Hàng dưới: độ sáng L* dọc theo từng thang.
 
@@ -189,7 +189,7 @@ Khi mẫu lớn hơn, box plot là bước tiếp theo, nhưng nên tránh với
 
 Phân tích thành phần chính (principal component analysis, PCA) chiếu dữ liệu nhiều chiều lên vài trục giữ được nhiều phương sai nhất; bài nhập môn của Ringnér (2008) giới thiệu cách dùng nó cho dữ liệu biểu hiện gen. Trong RNA-seq, PCA plot thường là hình kiểm tra chất lượng đầu tiên: mẫu có tách theo điều kiện không, có mẫu ngoại lai hay batch effect không ([Transcriptomics](/blog/transcriptomics-rna-seq-va-single-cell/)).
 
-![bv-06-share-data-through-the-art-of-visuali-4](/vault-assets/bv-06-share-data-through-the-art-of-visuali-4-aa01a248.webp)
+![Bốn biểu đồ chuẩn trên một bộ RNA-seq mô phỏng (2.982 gen × 8 mẫu, count theo phân phối negative binomial, 10% gen được gán thay đổi thật](/vault-assets/bv-06-share-data-through-the-art-of-visuali-4-aa01a248.webp)
 
 **Hình 5.** Bốn biểu đồ chuẩn trên một bộ RNA-seq mô phỏng (2.982 gen × 8 mẫu, count theo phân phối negative binomial, 10% gen được gán thay đổi thật; p-value từ kiểm định t trên log2 count, hiệu chỉnh Benjamini–Hochberg). Hình chỉ minh hoạ kênh mã hoá; phân tích thật cần DESeq2, edgeR hoặc limma.
 
@@ -273,7 +273,7 @@ for c, k in zip(conc, dead_96h):
 
 Với n nhỏ, Brown et al. (2001) khuyên dùng khoảng Wilson hoặc Jeffreys thay cho khoảng Wald quen thuộc. Kết quả đổi cách đọc bảng số: tỷ lệ chết 20% ở nhóm đối chứng (3/15) có khoảng tin cậy 7–45%, chồng lên khoảng 0–20% của nhóm 50 mg/L, nên không thể nói 50 mg/L "an toàn hơn" đối chứng, và 0/15 cũng không có nghĩa là tỷ lệ chết thật bằng 0. Từ 150 mg/L trở lên, cận dưới của khoảng tin cậy là 80%, tách hẳn khỏi các nồng độ thấp.
 
-![bv-06-share-data-through-the-art-of-visuali-5](/vault-assets/bv-06-share-data-through-the-art-of-visuali-5-ab7b2b01.webp)
+![Cùng một bộ số liệu độc tính propylene glycol trên phôi cá ngựa vằn (15 phôi mỗi nồng độ): (a) trung bình tỷ lệ chết qua sáu nồng độ ± SE](/vault-assets/bv-06-share-data-through-the-art-of-visuali-5-ab7b2b01.webp)
 
 **Hình 6.** Cùng một bộ số liệu độc tính propylene glycol trên phôi cá ngựa vằn (15 phôi mỗi nồng độ): (a) trung bình tỷ lệ chết qua sáu nồng độ ± SE; (b) tỷ lệ chết theo nồng độ kèm khoảng tin cậy Wilson 95%.
 

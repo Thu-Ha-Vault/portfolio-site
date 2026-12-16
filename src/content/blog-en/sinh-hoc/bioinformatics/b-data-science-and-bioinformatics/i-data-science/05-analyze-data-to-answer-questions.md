@@ -121,7 +121,7 @@ NULL           NULL      SOD2        protein-coding gene
 
 ALB, CD99 and MALAT1 match normally. SEPT2 matches through its Ensembl ID even though its current symbol is SEPTIN2. RP11-448G15.1 appears **twice**, because its Ensembl ID corresponds to two HGNC entries. SOD2 is present in both tables but does not match: the GTEx v8 file records ENSG00000112096, while HGNC now records ENSG00000291237. Figure 2 counts the rows each join returns.
 
-![bv-05-analyze-data-to-answer-questions-1-en](/vault-assets/bv-05-analyze-data-to-answer-questions-1-en-00782d2a.webp)
+![Composition of the results of VLOOKUP and the four JOINs on the extract (real values from GTEx v8 and HGNC)](/vault-assets/bv-05-analyze-data-to-answer-questions-1-en-00782d2a.webp)
 
 **Figure 2.** Composition of the results of VLOOKUP and the four JOINs on the extract (real values from GTEx v8 and HGNC).
 
@@ -418,7 +418,7 @@ Every discrepancy traces back to one of five causes:
 4. **Approximate match.** Simulating the "nearest smaller key" rule on the sorted Ensembl ID column, all 15,221 unmatched rows pick up the annotation of a neighboring gene: there are no errors left to count, and the protein-coding group mean drops from 44.90 to 41.62 TPM.
 5. **Renamed genes.** Joining on symbol matches only 34,667 rows and gives a third answer, 47.00 TPM (Section 4.3).
 
-![bv-05-analyze-data-to-answer-questions-2-en](/vault-assets/bv-05-analyze-data-to-answer-questions-2-en-2f8612e8.webp)
+![Top: rows of the GTEx v8 file that match HGNC under three choices of key](/vault-assets/bv-05-analyze-data-to-answer-questions-2-en-2f8612e8.webp)
 
 **Figure 3.** Top: rows of the GTEx v8 file that match HGNC under three choices of key. Bottom: mean liver median TPM of the protein-coding gene group under three ways of joining; the "approximate match" bar simulates VLOOKUP's rule on a sorted key column. Data: GTEx v8 and HGNC (2026-10-06 release).
 

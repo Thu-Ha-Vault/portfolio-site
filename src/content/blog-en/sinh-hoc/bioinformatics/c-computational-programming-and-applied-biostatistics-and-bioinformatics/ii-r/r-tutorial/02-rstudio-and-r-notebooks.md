@@ -55,7 +55,7 @@ One limit is worth knowing up front: a notebook makes an analysis **easy to read
 
 RStudio splits the screen into four panes. With no file open, the **Console** fills the whole left column. Once you open a script or an `.Rmd`, the **Source editor** appears at the top left and the Console moves to the bottom left. The right column holds **Environment/History** on top and **Files/Plots/Packages/Help/Viewer** below (Figure 1). You can rearrange this layout in the settings, so yours may look a little different.
 
-![bv-02-rstudio-and-r-notebooks-1-en](/vault-assets/bv-02-rstudio-and-r-notebooks-1-en-e2f1aa72.webp)
+![Default RStudio layout with a file open](/vault-assets/bv-02-rstudio-and-r-notebooks-1-en-e2f1aa72.webp)
 *Figure 1. Default RStudio layout with a file open. Redrawn diagram, not a screenshot.*
 
 The Console is where R takes commands. The `>` prompt means R is waiting. A `+` means the previous command isn't finished, usually because of a missing closing bracket or quote. If you see `+` and can't tell what's missing, press Esc to cancel.
@@ -254,7 +254,7 @@ tapply(d_old$height, d_old$group, mean)
 
 Results on R 4.4.3: the height column is identical, but 10 of the 20 group labels differ. Under the current default, the control group (n = 9) averages 15.17 cm and the treatment group (n = 11) 13.94 cm. Under the R 3.5.0 sampling method, control (n = 7) averages 13.90 cm and treatment (n = 13) 14.81 cm. The direction of the comparison flips (Figure 2).
 
-![bv-02-rstudio-and-r-notebooks-2-en](/vault-assets/bv-02-rstudio-and-r-notebooks-2-en-23c62655.webp)
+![Simulated data: same set.seed(42), only the sample() algorithm changes](/vault-assets/bv-02-rstudio-and-r-notebooks-2-en-23c62655.webp)
 *Figure 2. Simulated data: same `set.seed(42)`, only the `sample()` algorithm changes.*
 
 The cause lies in R 3.6.0. Starting with that release, the `sample.kind` setting of the random number generator changed its default from `"Rounding"` to `"Rejection"`. The `?Random` page notes that the old method makes `sample` noticeably non-uniform on large populations and should only be used to reproduce old results (R Core Team, 2025b). `rnorm()` didn't change, so the height column stays the same. This is a silent failure: no warning, no error. Only the `sessionInfo()` output at the end of the file tells a reader which version the file ran on.
@@ -273,7 +273,7 @@ A leftover `mpg` variable in the Global Environment has masked the data column. 
 
 ## 8. From Knuth to Quarto: a short history
 
-![bv-02-rstudio-and-r-notebooks-3-en](/vault-assets/bv-02-rstudio-and-r-notebooks-3-en-95df6d9a.webp)
+![Key milestones from literate programming to Quarto](/vault-assets/bv-02-rstudio-and-r-notebooks-3-en-95df6d9a.webp)
 *Figure 3. Key milestones from literate programming to Quarto.*
 
 Knuth's WEB system (1984) used one source file for two jobs. "Weaving the web" produced a TeX document describing the program. "Tangling the web" produced a Pascal program that could run. Because both came from the same source, the documentation and the code always matched.

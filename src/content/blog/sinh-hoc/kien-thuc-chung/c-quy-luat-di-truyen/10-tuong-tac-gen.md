@@ -149,7 +149,7 @@ Phân bố B(2k, ½) có kỳ vọng E(m) = k và phương sai Var(m) = k/2. S�
 
 Theo định lý giới hạn trung tâm (central limit theorem), khi k lớn, B(2k, ½) xấp xỉ phân bố chuẩn N(k, k/2). Thêm nhiễu môi trường thì các lớp vốn rời rạc hoà vào nhau thành biến dị liên tục. SGK chuẩn cũng kết luận rằng khi số gen cộng gộp tăng, kiểu hình tạo thành một dãy biến dị liên tục (Bộ GD&ĐT, n.d.-a). Hình 1 cho thấy quá trình đó trên dữ liệu mô phỏng.
 
-![bv-10-tuong-tac-gen-1](/vault-assets/bv-10-tuong-tac-gen-1-8b0642dc.webp)
+![Hàng trên: phân bố số alen trội B(2k, ½) với k = 1, 2, 3, 5, 10, phủ đường chuẩn N(k, k/2)](/vault-assets/bv-10-tuong-tac-gen-1-8b0642dc.webp)
 *Hình 1. Hàng trên: phân bố số alen trội B(2k, ½) với k = 1, 2, 3, 5, 10, phủ đường chuẩn N(k, k/2). Hàng dưới: cùng phân bố cộng nhiễu môi trường có phương sai bằng phương sai di truyền (h² = 0,5), 20 000 cá thể mô phỏng mỗi panel.*
 
 ### Từ Mendel đến mô hình infinitesimal và heritability
@@ -216,7 +216,7 @@ print(ti_le_bac_bo([9, 6, 1], [9, 6, 1], n=100))   # sai lầm loại I, gần 0
 
 Ba dòng in ra lần lượt khoảng 0,83, 0,76 và 0,046. Hình 2 tổng hợp kết quả cho ba mô hình ba lớp và ba cặp mô hình.
 
-![bv-10-tuong-tac-gen-2](/vault-assets/bv-10-tuong-tac-gen-2-daf322e1.webp)
+![Trái: tỉ lệ bác bỏ ở n = 100 (10 000 mẫu mô phỏng mỗi ô, α = 0,05)](/vault-assets/bv-10-tuong-tac-gen-2-daf322e1.webp)
 *Hình 2. Trái: tỉ lệ bác bỏ ở n = 100 (10 000 mẫu mô phỏng mỗi ô, α = 0,05); đường chéo là sai lầm loại I. Phải: power theo cỡ mẫu F2 (4 000 mẫu mỗi điểm).*
 
 Kết quả mô phỏng cho thấy ba điều. Một, 9 : 6 : 1 và 9 : 3 : 4 tách nhau rất dễ: ở n = 50, power đã khoảng 0,98–0,99, vì lớp giữa của hai mô hình chênh nhau hai lần. Hai, cặp khó nhất là 12 : 3 : 1 và 9 : 6 : 1: ở n = 50 power chỉ khoảng 0,76–0,82, cần khoảng 50–60 cá thể để đạt 80 %. Ba, 9 : 7 và 3 : 1 cần khoảng 50 cá thể; 9 : 7 và 15 : 1 tách nhau ngay với vài chục cá thể.
@@ -233,7 +233,7 @@ Từ đó nảy ra một nghịch lý. Hiểu biết về con đường sinh ho�
 
 Có thể thấy nghịch lý này bằng một phép tính nhỏ. Lấy mô hình 9 : 7, trong đó chỉ A–B– có giá trị 1, còn lại là 0: đây là epistasis chức năng "tuyệt đối". Trong một quần thể ngẫu phối với tần số alen trội p ở cả hai locus, phương sai di truyền được tách thành phần additive $V_A$, trội $V_D$ và epistatic $V_I$ bằng hồi quy có trọng số theo tần số kiểu gen.
 
-![bv-10-tuong-tac-gen-3](/vault-assets/bv-10-tuong-tac-gen-3-81282102.webp)
+![Tỉ phần V_A, V_D, V_I trong phương sai di truyền của mô hình 9 : 7 theo tần số alen trội p, giả định cân bằng Hardy–Weinberg và cân bằng liên kết](/vault-assets/bv-10-tuong-tac-gen-3-81282102.webp)
 *Hình 3. Tỉ phần $V_A$, $V_D$, $V_I$ trong phương sai di truyền của mô hình 9 : 7 theo tần số alen trội p, giả định cân bằng Hardy–Weinberg và cân bằng liên kết.*
 
 Kết quả: khi p nằm trong khoảng 0,23–0,63, $V_A$ chiếm ít nhất một nửa $V_G$ dù cơ chế là epistasis tuyệt đối. Khi alen trội hiếm (p = 0,1), phần lớn phương sai là epistatic ($V_I$ ≈ 68 %); khi alen trội rất phổ biến (p = 0,9), tính trạng hoạt động gần như một tính trạng lặn và $V_D$ chiếm khoảng 81 %. Cùng một cơ chế cho ba bức tranh phương sai rất khác nhau, chỉ vì tần số alen thay đổi. Do đó không thể suy thẳng từ cơ chế ra thành phần phương sai, và cũng không thể đi ngược từ $V_I$ nhỏ để kết luận rằng các gen không tương tác.

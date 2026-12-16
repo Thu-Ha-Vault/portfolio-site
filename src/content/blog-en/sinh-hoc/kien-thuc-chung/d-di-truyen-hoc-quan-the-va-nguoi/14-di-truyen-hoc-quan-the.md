@@ -201,7 +201,7 @@ The MN blood-group locus is a good example because the two alleles, M and N, are
 - With 216 tests, about 11 samples would be rejected at 0.05 by chance alone, even if every population were in equilibrium. After Bonferroni correction ($\alpha = 0.05/216 \approx 2.3 \times 10^{-4}$), 21 samples remain under chi-square and 19 under the exact test.
 - $\hat F$ has a median of −0.003, and most samples sit close to equilibrium, but it ranges from −0.53 to +0.35.
 
-![bv-14-di-truyen-hoc-quan-the-1-en](/vault-assets/bv-14-di-truyen-hoc-quan-the-1-en-c4aa92fb.webp)
+![Each point is one MN sample on a de Finetti triangle: the distances to the three sides represent the MM, MN and NN frequencies](/vault-assets/bv-14-di-truyen-hoc-quan-the-1-en-c4aa92fb.webp)
 *Figure 1. Each point is one MN sample on a de Finetti triangle: the distances to the three sides represent the MM, MN and NN frequencies; the curve marks where populations in HW equilibrium fall. Colors follow the Bonferroni-corrected exact test. Data: Mourant et al. (1976) via the HardyWeinberg package 1.7.9.*
 
 Of the 19 samples rejected after correction, 13 show a heterozygote excess and 6 a deficit. A deficit has many biological explanations, such as inbreeding or pooled populations; a strong excess is much harder to explain biologically. The first sample in the dataset, from Russia, has 1,743 MM, 3,222 MN and 763 NN, with $\hat F = -0.16$ and $P \approx 10^{-33}$. A US sample of 90 MM, 473 MN and 56 NN has $\hat F = -0.53$: 76% of the people are heterozygous, while HWE at the sample's allele frequency predicts only about 50%. For points like these, the first hypothesis to check is a transcription error, misaligned rows or a typing error; pinning down the cause requires tracing each number back to its source.
@@ -271,7 +271,7 @@ This is the general form (Hartl & Clark, 2007; Wright, 1922). $F = 0$ recovers t
 
 Under continuous selfing from a population with $F_0 = 0$, heterozygosity halves each generation, so $1 - F_n = (1/2)^n$, that is, $F_n = 1 - (1/2)^n$: 0.5, 0.75, 0.875, 0.9375 and 0.96875 for $n = 1$ to 5. The formula $H_n = h/2^n$ above is the special case that starts from $h = 2pq$.
 
-![bv-14-di-truyen-hoc-quan-the-2-en](/vault-assets/bv-14-di-truyen-hoc-quan-the-2-en-1e6cc309.webp)
+![Continuous selfing: the heterozygote fraction (bars) halves every generation, and the inbreeding coefficient F_n (line) approaches 1](/vault-assets/bv-14-di-truyen-hoc-quan-the-2-en-1e6cc309.webp)
 *Figure 2. Continuous selfing: the heterozygote fraction (bars) halves every generation, and the inbreeding coefficient $F_n$ (line) approaches 1. Computed from the formula.*
 
 ### 4.3. Inbreeding: same direction, slower pace
@@ -345,7 +345,7 @@ The reason is that a rare allele sits almost entirely in heterozygotes. The frac
 
 The formula above assumes an infinite population. The Wright–Fisher model adds randomness: each generation, after selection, a population of $N$ individuals is formed by drawing $2N$ gametes with an a-allele frequency of $q/(1+q)$. Running 400 replicates with $q_0 = 0.5$ gives these results after 10 generations: a mean of 0.0836 with $N = 500$, close to the analytic value of 0.0833; with $N = 50$, a mean of 0.0751, and the allele already lost in 5% of replicates. After 30 generations, the allele is lost in 77.5% of replicates with $N = 50$, but only 0.75% with $N = 500$.
 
-![bv-14-di-truyen-hoc-quan-the-3-en](/vault-assets/bv-14-di-truyen-hoc-quan-the-3-en-80c3067e.webp)
+![Frequency of a recessive lethal allele: the analytic solution (black) and the mean of 400 Wright–Fisher simulations with N = 500 and N = 50](/vault-assets/bv-14-di-truyen-hoc-quan-the-3-en-80c3067e.webp)
 *Figure 3. Frequency of a recessive lethal allele: the analytic solution (black) and the mean of 400 Wright–Fisher simulations with $N = 500$ and $N = 50$; shaded bands contain 95% of replicates. Simulated data.*
 
 The large population tracks the solution closely; the small one fluctuates widely because drift is layered on top of selection, just as the assumptions table in section 2.2 predicts. When mutation regenerates allele a, the population reaches a mutation–selection balance, the subject of the article on [mechanisms of evolution](/en/blog/bang-chung-va-co-che-tien-hoa/).

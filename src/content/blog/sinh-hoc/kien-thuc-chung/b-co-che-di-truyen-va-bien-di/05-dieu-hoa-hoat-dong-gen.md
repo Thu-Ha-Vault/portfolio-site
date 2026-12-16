@@ -244,7 +244,7 @@ for n in (2, 1):
 # n = 1: bật khi u ≈ 2.00, tắt khi u ≈ 2.00
 ```
 
-![bv-05-ieu-hoa-hoat-ong-gen-1](/vault-assets/bv-05-ieu-hoa-hoat-ong-gen-1-49644326.webp)
+![Mô phỏng minh hoạ (tham số tự chọn, không phải số liệu đo)](/vault-assets/bv-05-ieu-hoa-hoat-ong-gen-1-49644326.webp)
 *Hình 1. Mô phỏng minh hoạ (tham số tự chọn, không phải số liệu đo). Trái: với n = 2, tế bào đang tắt chỉ bật khi u vượt khoảng 5,1, còn tế bào đang bật chỉ tắt khi u xuống dưới khoảng 2,0. Phải: với n = 1, cùng vòng phản hồi dương nhưng không có trễ.*
 
 Hình 1 minh hoạ ở mức trực giác hai ý của Ozbudak và cộng sự (2004): phản hồi dương có thể tạo công tắc có "trí nhớ", nhưng không phải lúc nào cũng tạo ra.

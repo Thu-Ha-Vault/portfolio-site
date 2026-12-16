@@ -92,7 +92,7 @@ Kết quả: 100 bp cho 1,2 × 10⁻⁶; 1.000 bp cho 1,2 × 10⁻⁵; 10.000 bp
 | Mỗi genome, mỗi thế hệ hữu tính | 0,1–100 | Nhân thực bậc cao | Drake et al. (1998) |
 | Mỗi genome, mỗi thế hệ | 3–4 × 10⁻³ | Vi khuẩn, phage | IGNOU (n.d.) |
 
-![bv-06-ot-bien-gen-1](/vault-assets/bv-06-ot-bien-gen-1-fd6a7366.webp)
+![Các giá trị tốc độ đột biến trên cùng một trục log₁₀](/vault-assets/bv-06-ot-bien-gen-1-fd6a7366.webp)
 *Hình 1. Các giá trị tốc độ đột biến trên cùng một trục log₁₀. Điểm hình thoi là phép tính minh hoạ với kích thước đích giả định 10³ bp.*
 
 ### 2.5. Tốc độ đột biến không cố định
@@ -268,7 +268,7 @@ Kimura (1968) đề xuất lí thuyết tiến hoá trung tính ở cấp phân 
 
 Eyre-Walker và Keightley (2007) tổng quan phân bố hiệu ứng thích nghi (distribution of fitness effects, DFE) của đột biến mới. Tỉ lệ đột biến có lợi, gần như trung tính và có hại khác nhau giữa các loài, và DFE ở DNA mã hoá khác ở DNA không mã hoá. Đột biến có lợi hiếm, còn phân bố của đột biến có hại phức tạp, có nhiều đỉnh.
 
-![bv-06-ot-bien-gen-2](/vault-assets/bv-06-ot-bien-gen-2-3d66f861.webp)
+![Sơ đồ ý niệm về DFE, vẽ từ dữ liệu mô phỏng theo mô tả định tính của Eyre-Walker và Keightley (2007)](/vault-assets/bv-06-ot-bien-gen-2-3d66f861.webp)
 *Hình 2. Sơ đồ ý niệm về DFE, vẽ từ dữ liệu mô phỏng theo mô tả định tính của Eyre-Walker và Keightley (2007); không phải số liệu đo.*
 
 Hai câu "phần nhiều trung tính ở cấp phân tử" và "thường có hại ở cấp cơ thể" vì thế không mâu thuẫn. Câu thứ nhất nói về đột biến rơi ngẫu nhiên trên toàn genome. Câu thứ hai nói về đột biến đã biểu hiện ra kiểu hình, thường nằm trong vùng chức năng.

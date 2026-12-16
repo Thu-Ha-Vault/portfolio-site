@@ -37,7 +37,7 @@ Cách làm phổ biến trên Excel là thử vài dạng hàm (tuyến tính, h
 
 Vấn đề lộ ra khi bạn hỏi hai câu sinh học. Các hệ số của đa thức, như hệ số chặn 1027,5 hay hệ số bậc nhất −153,2, có nghĩa gì? Không có nghĩa gì: chúng chỉ giúp đường cong đi qua các điểm. Và mô hình dự đoán gì ngoài khoảng 16–32 °C? Hình 1 cho thấy đa thức dự đoán 179,7 giờ ở 10 °C, dưới ngưỡng phát triển, và 84,6 giờ ở 38 °C, chỉ do số hạng bậc 4 kéo lên. Mô hình tổng nhiệt hai tham số thì cho thời gian tiến tới vô cùng khi nhiệt độ tiến về ngưỡng, và hai tham số của nó là ngưỡng nhiệt và hằng số nhiệt mà nhà côn trùng học vẫn dùng.
 
-![bv-03-tuong-quan-va-hoi-quy-1](/vault-assets/bv-03-tuong-quan-va-hoi-quy-1-e4075a27.webp)
+![Bốn mô hình khớp chín điểm thời gian nở của trứng ruồi giấm, vẽ trên khoảng 10–38 °C](/vault-assets/bv-03-tuong-quan-va-hoi-quy-1-e4075a27.webp)
 
 *Hình 1. Bốn mô hình khớp chín điểm thời gian nở của trứng ruồi giấm, vẽ trên khoảng 10–38 °C. Vùng xám là khoảng có dữ liệu. Đường dọc nét chấm gạch là ngưỡng d ước lượng của mô hình tổng nhiệt.*
 
@@ -156,7 +156,7 @@ Bảng 2 tổng hợp kết quả cho bốn bộ số liệu.
 
 Ba bộ số liệu theo tuổi cho kết luận rõ. Bề dày lớp mỡ dưới da và khối mỡ chọn bậc 2: đường cong tăng nhanh dần ở tuổi dậy thì. Khối nạc cho bậc 3 và bậc 1 gần như ngang nhau (37,9 và 38,4), nên một đường thẳng, độ dốc khoảng 2,2 đơn vị mỗi năm, mô tả đủ dữ liệu. Bậc 5 có R² cao nhất nhưng AICc thuộc nhóm kém nhất. Hình 2 cho thấy lý do: trong khoảng dữ liệu, bậc 2 và bậc 5 gần như trùng nhau, nhưng chỉ cần kéo ra 12% mỗi phía, bậc 5 đã bẻ cong vô lý, chẳng hạn lớp mỡ dưới da giảm đột ngột sau 17 tuổi.
 
-![bv-03-tuong-quan-va-hoi-quy-2](/vault-assets/bv-03-tuong-quan-va-hoi-quy-2-c1083158.webp)
+![Đa thức bậc 2 (xanh) và bậc 5 (đỏ, nét đứt) cho bốn bộ số liệu, kéo dài 12% ra mỗi phía của khoảng dữ liệu](/vault-assets/bv-03-tuong-quan-va-hoi-quy-2-c1083158.webp)
 
 *Hình 2. Đa thức bậc 2 (xanh) và bậc 5 (đỏ, nét đứt) cho bốn bộ số liệu, kéo dài 12% ra mỗi phía của khoảng dữ liệu.*
 
@@ -168,7 +168,7 @@ Một bộ số liệu khác đếm số loài thực vật ra hoa và mang qu�
 
 Dạng hàm tự nhiên là hồi quy điều hoà (*harmonic regression*) $Y = a + b\sin(2\pi m/12) + c\cos(2\pi m/12)$: ba tham số, tự nối tháng 12 với tháng 1 và cho thẳng thời điểm đỉnh (khoảng đầu tháng 7 với ra hoa, tháng 8 với mang quả). R² thấp hơn (0,849) nhưng AICc là 150,4 so với 171,5 của bậc 5; với số loài mang quả là 123,7 so với 148,5.
 
-![bv-03-tuong-quan-va-hoi-quy-3](/vault-assets/bv-03-tuong-quan-va-hoi-quy-3-1223872c.webp)
+![Số loài ra hoa theo tháng: hồi quy điều hoà chu kỳ 12 tháng (3 tham số) và đa thức bậc 5 (6 tham số), kéo dài sang tháng 12 năm trước và tháng 1–2 năm sau](/vault-assets/bv-03-tuong-quan-va-hoi-quy-3-1223872c.webp)
 
 *Hình 3. Số loài ra hoa theo tháng: hồi quy điều hoà chu kỳ 12 tháng (3 tham số) và đa thức bậc 5 (6 tham số), kéo dài sang tháng 12 năm trước và tháng 1–2 năm sau.*
 
@@ -256,7 +256,7 @@ sapply(list(tuyen_tinh = m_lin, bac4 = m_p4, tong_nhiet = m_dd, mu = m_exp), aic
 
 Thời gian nở giảm đều đến 15,5 giờ ở 30 °C rồi tăng lên 19 giờ ở 32 °C: dữ liệu đã vượt nhiệt độ tối ưu. Trên đồ thị $1/H$ theo $T$ (Hình 4), tám điểm 16–30 °C nằm gần như hoàn hảo trên một đường thẳng, còn điểm 32 °C rơi xuống dưới.
 
-![bv-03-tuong-quan-va-hoi-quy-4](/vault-assets/bv-03-tuong-quan-va-hoi-quy-4-a446aa4b.webp)
+![Tốc độ phát triển 1/H theo nhiệt độ](/vault-assets/bv-03-tuong-quan-va-hoi-quy-4-a446aa4b.webp)
 
 *Hình 4. Tốc độ phát triển 1/H theo nhiệt độ. Đường thẳng khớp tám điểm từ 16 đến 30 °C cắt trục hoành tại ngưỡng d; điểm 32 °C (hình thoi đỏ) nằm dưới đường thẳng.*
 
@@ -317,7 +317,7 @@ Log–log cho $a = 0{,}00073$, $b = 2{,}32$ (KTC 95%: 1,88–2,76), R² = 0,957 
 
 Phần dư log–log có dạng chữ U rõ (Hình 5, phải): +0,37 ở cá nhỏ nhất, khoảng −0,35 đến −0,38 ở tuổi 3–4, +0,27 ở tuổi 8. Đó là dấu hiệu sai dạng hàm. Trên thang log, hai con cá nhỏ nhất có trọng số tương đương cá lớn và kéo độ dốc xuống; trên thang gốc, cá lớn chi phối và độ dốc gần 3.
 
-![bv-03-tuong-quan-va-hoi-quy-5](/vault-assets/bv-03-tuong-quan-va-hoi-quy-5-3e091df2.webp)
+![Cá vược: bên trái, dữ liệu trên thang log–log với đường log–log (b = 2,32) và đường phi tuyến (b = 3,06)](/vault-assets/bv-03-tuong-quan-va-hoi-quy-5-3e091df2.webp)
 
 *Hình 5. Cá vược: bên trái, dữ liệu trên thang log–log với đường log–log (b = 2,32) và đường phi tuyến (b = 3,06); bên phải, phần dư của mô hình log–log có dạng chữ U.*
 
@@ -390,7 +390,7 @@ print("Phi tuyến: L_inf, K, t0 =", np.round(p, 3), " SE =", np.round(np.sqrt(n
 
 Khớp trực tiếp trên sáu điểm, khởi đầu từ kết quả Ford–Walford, cho $L_\infty = 186{,}6$ (SE 14,8), $K = 0{,}152$ (SE 0,021), $t_0 = -0{,}34$ (SE 0,10): gần như trùng Ford–Walford, điều thường gặp với giá trị trung bình ít nhiễu (Hình 6, phải).
 
-![bv-03-tuong-quan-va-hoi-quy-6](/vault-assets/bv-03-tuong-quan-va-hoi-quy-6-a4eebaa7.webp)
+![Bên trái: đồ thị Ford–Walford, đường hồi quy cắt đường y = x tại L∞ ≈ 185](/vault-assets/bv-03-tuong-quan-va-hoi-quy-6-a4eebaa7.webp)
 
 *Hình 6. Bên trái: đồ thị Ford–Walford, đường hồi quy cắt đường y = x tại L∞ ≈ 185. Bên phải: đường von Bertalanffy khớp trực tiếp, vùng xám là khoảng tuổi có dữ liệu.*
 

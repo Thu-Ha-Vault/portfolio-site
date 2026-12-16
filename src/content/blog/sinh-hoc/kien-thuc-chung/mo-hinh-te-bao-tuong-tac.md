@@ -160,7 +160,7 @@ Sửa nhãn là việc của chữ. Phần còn lại là chính hình vẽ: m�
 
 **Tỉ lệ.** Trên hình sơ đồ, ribosome, vi ống và ti thể thường được vẽ gần cùng cỡ để nhìn thấy. Hình 1 đặt chúng trên thang log.
 
-![bv-mo-hinh-te-bao-tuong-tac-1](/vault-assets/bv-mo-hinh-te-bao-tuong-tac-1-657415f6.webp)
+![Kích thước điển hình của một số thành phần tế bào trên thang log](/vault-assets/bv-mo-hinh-te-bao-tuong-tac-1-657415f6.webp)
 *Hình 1. Kích thước điển hình của một số thành phần tế bào trên thang log. Thanh xanh là khoảng, chấm đỏ là trung bình nhân. Số liệu: NIGMS (2021) cho tế bào, nhân, ti thể, ribosome; Choi et al. (2009) cho vi ống; Kukat et al. (2011) cho nucleoid ti thể.*
 
 Từ ribosome 20–30 nm đến tế bào đường kính trung bình khoảng 30 µm là khoảng ba bậc độ lớn. Nếu vẽ đúng tỉ lệ trên một hình rộng 600 px, tế bào chiếm cả hình thì một ribosome chỉ khoảng nửa pixel. Một mô hình tương tác có thể giải quyết bằng thanh tỉ lệ đổi theo mức phóng, hoặc một chế độ "tỉ lệ thật" riêng.

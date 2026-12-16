@@ -187,7 +187,7 @@ Bảng 3 đặt $R^2$ khi fit trên toàn bộ dữ liệu cạnh $R^2_{\text{ou
 | M7 lasso, nested | 3,70 ± 0,13 | 2,44 ± 0,05 | 0,838 | — |
 | M8 Random Forest | 3,64 ± 0,06 | 2,33 ± 0,03 | 0,843 | — |
 
-![bv-04-phan-tich-du-lieu-nha-o-boston-1](/vault-assets/bv-04-phan-tich-du-lieu-nha-o-boston-1-5d79ec0d.webp)
+![RMSE ngoài mẫu của chín mô hình](/vault-assets/bv-04-phan-tich-du-lieu-nha-o-boston-1-5d79ec0d.webp)
 
 **Hình 2.** RMSE ngoài mẫu của chín mô hình. Chấm nhỏ là từng lần lặp, chấm lớn và thanh ngang là trung bình ± độ lệch chuẩn. Màu cam đánh dấu M4, mô hình có công thức chọn tay; màu xanh lá là Random Forest.
 
@@ -240,7 +240,7 @@ print(f"RF - M4: trung bình {diff.mean():.3f}, RF tốt hơn ở {(diff < 0).me
 
 Qua 200 lần chia ngẫu nhiên 80:20, RMSE của M1 có trung vị 4,88 (phân vị 5–95%: 3,93–5,79), của M4 là 3,80 (2,98–4,72), của Random Forest là 3,73 (2,64–5,00) (Hình 3). Mỗi khoảng rộng gần 2 nghìn USD, gấp nhiều lần chênh lệch giữa các mô hình tốt nhất.
 
-![bv-04-phan-tich-du-lieu-nha-o-boston-2](/vault-assets/bv-04-phan-tich-du-lieu-nha-o-boston-2-88375a03.webp)
+![RMSE của 200 lần chia ngẫu nhiên 80:20](/vault-assets/bv-04-phan-tich-du-lieu-nha-o-boston-2-88375a03.webp)
 
 **Hình 3.** RMSE của 200 lần chia ngẫu nhiên 80:20. Mỗi chấm là một lần chia, vạch đỏ là trung vị; đường đứt nét đánh dấu mức RMSE 2,93 để so sánh.
 
@@ -312,13 +312,13 @@ Bỏ `black` làm RMSE của M1 tăng 0,05 và không làm Random Forest kém đ
 
 Ở Hình 4A, phần dư của các khu bị chặn nằm trên một đường chéo dốc xuống, vì với $y$ = 50 cố định, phần dư bằng đúng $50 - \hat y$. Mười lăm trong 16 khu này có phần dư dương, trung bình 8,9 nghìn USD: mô hình đoán thấp có hệ thống ở phân khúc giá cao nhất. Đường trung bình trượt còn hơi cong ở hai đầu.
 
-![bv-04-phan-tich-du-lieu-nha-o-boston-3](/vault-assets/bv-04-phan-tich-du-lieu-nha-o-boston-3-6384d95e.webp)
+![Chẩn đoán phần dư của M4 (n = 506)](/vault-assets/bv-04-phan-tich-du-lieu-nha-o-boston-3-6384d95e.webp)
 
 **Hình 4.** Chẩn đoán phần dư của M4 (n = 506). A: phần dư theo giá trị dự đoán; tam giác cam là 16 khu có `medv` = 50. B: phần dư chuẩn hoá theo leverage, kèm đường Cook's distance 0,5 và 1.
 
 Ở Hình 4B, khu 372, 373 và 369 (đều có `medv` = 50) có phần dư chuẩn hoá 6,46, 6,02 và 5,66; với phân phối chuẩn, giá trị trên 4 đã rất hiếm, nên đuôi phần dư nặng hơn chuẩn rõ rệt. Khu 365 có leverage 0,23 và phần dư chuẩn hoá −4,47, cho Cook's distance 0,47, sát đường 0,5: số phòng trung bình 8,78, thuộc nhóm cao nhất, nhưng `medv` chỉ 21,9. Cả bốn khu đều có `rad` = 24, nơi các tương tác với `rad` tác động mạnh nhất. Một điểm gần ngưỡng như khu 365 đáng được kiểm tra lại và thử fit khi bỏ nó, thay vì kết luận rằng "không có điểm ảnh hưởng" (Cook, 1977).
 
-![bv-04-phan-tich-du-lieu-nha-o-boston-4](/vault-assets/bv-04-phan-tich-du-lieu-nha-o-boston-4-deaf0116.webp)
+![Partial dependence của lstat: Random Forest (đường liền) và M3 với lstat^2 (đường đứt), cả hai fit trên toàn bộ dữ liệu](/vault-assets/bv-04-phan-tich-du-lieu-nha-o-boston-4-deaf0116.webp)
 
 **Hình 5.** Partial dependence của `lstat`: Random Forest (đường liền) và M3 với $lstat^2$ (đường đứt), cả hai fit trên toàn bộ dữ liệu; chấm xám là dữ liệu.
 

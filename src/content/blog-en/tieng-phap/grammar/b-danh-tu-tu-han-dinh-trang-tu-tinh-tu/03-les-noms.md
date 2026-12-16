@@ -109,7 +109,7 @@ For nouns naming objects and concepts, gender has nothing to do with meaning: th
 
 To get numbers for each ending, this article applies the same idea to Lexique 3.83, an open French lexical database that records part of speech and gender (New et al., 2004; Open Lexicon, n.d.). Only noun lemmas with a single gender and a frequency of at least 1 per million words in books or film subtitles are included, in other words common nouns.
 
-![bv-03-les-noms-1-en](/vault-assets/bv-03-les-noms-1-en-e3b66275.webp)
+![Share of common nouns with the gender predicted by their ending, Lexique 3.83 (own calculation](/vault-assets/bv-03-les-noms-1-en-e3b66275.webp)
 *Figure 1. Share of common nouns with the gender predicted by their ending, Lexique 3.83 (own calculation; blue = masculine endings, orange = feminine endings).*
 
 **Table 2.** Endings, predicted gender and common exceptions (Lexique 3.83, common lemmas)

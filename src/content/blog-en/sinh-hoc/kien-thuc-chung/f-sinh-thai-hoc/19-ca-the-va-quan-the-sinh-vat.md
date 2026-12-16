@@ -58,7 +58,7 @@ High school textbooks often say that temperate regions have large temperature sw
 
 Data from many species make the picture more specific. Addo-Bediako et al. (2000) compiled lethal temperatures for insects: upper limits change little with geography, while lower limits fall toward high latitudes. Sunday et al. (2011) extended the analysis to ectotherms worldwide. Thermal tolerance breadth generally increases with latitude, but the reason differs by environment. On land, most of the increase comes from lower limits dropping, while upper limits stay nearly flat. In the ocean, both limits decline toward the poles.
 
-![bv-19-ca-the-va-quan-the-sinh-vat-1-en](/vault-assets/bv-19-ca-the-va-quan-the-sinh-vat-1-en-dd069fa1.webp)
+![Qualitative schematic of thermal limits in terrestrial ectotherms across latitude, drawn from the descriptions in Addo-Bediako et al](/vault-assets/bv-19-ca-the-va-quan-the-sinh-vat-1-en-dd069fa1.webp)
 *Figure 1. Qualitative schematic of thermal limits in terrestrial ectotherms across latitude, drawn from the descriptions in Addo-Bediako et al. (2000) and Sunday et al. (2011); not data.*
 
 The flat upper limit has a consequence. Tropical species live where it is hot year-round, so they already sit closer to their upper limit. Deutsch et al. (2008) combined temperature-dependent fitness curves with climate projections to show that tropical insects live near their thermal optimum and are therefore more vulnerable to warming.
@@ -73,7 +73,7 @@ A habitat is the place where an organism lives, such as a forest or a tidal flat
 
 Hutchinson (1957) gave the niche a geometric form. Each factor is an axis, and the tolerance range on each axis is a segment. Put n axes together, and the region where every factor falls within its tolerated range is an n-dimensional "hypervolume." The textbook definition of the niche as an "ecological space" is this same idea. Hutchinson separated the **fundamental niche**, the region a species could occupy with no interference from other species, from the **realized niche**, the part it actually occupies under competition, which is usually smaller.
 
-![bv-19-ca-the-va-quan-the-sinh-vat-2-en](/vault-assets/bv-19-ca-the-va-quan-the-sinh-vat-2-en-6f21d69a.webp)
+![A niche on two axes, temperature and humidity (illustration): the realized niche sits inside the fundamental niche and avoids the zone where a competitor…](/vault-assets/bv-19-ca-the-va-quan-the-sinh-vat-2-en-6f21d69a.webp)
 *Figure 2. A niche on two axes, temperature and humidity (illustration): the realized niche sits inside the fundamental niche and avoids the zone where a competitor dominates.*
 
 Holt (2009) tied the concept to population dynamics. In his framing, the niche is the region of environmental space where a population can sustain itself, meaning births at least match deaths without immigration. Outside the niche, a population may still show up thanks to immigrants, but on its own it declines. This makes the niche measurable in births and deaths.
@@ -127,7 +127,7 @@ The exercise uses 275 weevils in 26 cups, a true mean of μ ≈ 10.57 weevils pe
 
 All three ratios are below 1: the number of weevils per cup varies less than a Poisson distribution would predict. In Figure 3, the observed bars bunch between 9 and 16 weevils, narrower than the Poisson curve with the same mean. Even so, none of the data sets reaches p < 0.05. The pooled set comes closest (p ≈ 0.06), and it is only valid if both rounds drew from the same 26 cups and can be treated as independent observations.
 
-![bv-19-ca-the-va-quan-the-sinh-vat-3-en](/vault-assets/bv-19-ca-the-va-quan-the-sinh-vat-3-en-91338bf9.webp)
+![Weevils per cup across 18 counts (gray bars) compared with the number of cups expected if weevils were placed at random, following a Poisson distribution with…](/vault-assets/bv-19-ca-the-va-quan-the-sinh-vat-3-en-91338bf9.webp)
 *Figure 3. Weevils per cup across 18 counts (gray bars) compared with the number of cups expected if weevils were placed at random, following a Poisson distribution with the same mean of 11.56 (red line).*
 
 Weevils in cups are an artificial population. People divided them up, so the counts per cup may be fairly even, and the "lean toward uniform" reflects how they were split, not territorial behavior.
@@ -168,7 +168,7 @@ Stephens et al. (1999) distinguish two levels. A **component Allee effect** is a
 
 The mechanisms include difficulty finding mates, the loss of group defense or group hunting, and poor pollination in sparse plants (Courchamp et al., 2008). The "group effect" in cooperative interactions within a species is the positive side of the same mechanism: when the group is large enough, individuals benefit, and when it is too small, they lose that benefit.
 
-![bv-19-ca-the-va-quan-the-sinh-vat-4-en](/vault-assets/bv-19-ca-the-va-quan-the-sinh-vat-4-en-914d77f2.webp)
+![Per capita growth rate versus N in three simulated models (K = 100): the logistic declines steadily](/vault-assets/bv-19-ca-the-va-quan-the-sinh-vat-4-en-914d77f2.webp)
 *Figure 4. Per capita growth rate versus N in three simulated models (K = 100): the logistic declines steadily; the weak Allee is low at small N but stays positive; the strong Allee turns negative below a threshold (≈ 16.5 in this simulation).*
 
 With a strong Allee effect, a population below the threshold shrinks on its own even when resources are plentiful. That threshold is the most precise form of a "minimum size" (the value of 16.5 comes only from the simulation parameters).
@@ -195,7 +195,7 @@ and the graph is an S-shaped curve. Pearl and Reed (1920) used the logistic curv
 
 In many species, today's density affects births only after a time lag τ (Figure 5). With rτ = 1.2, the population overshoots K and then settles in damped oscillations. With rτ = 2.0, the oscillations persist: numbers climb to nearly 290 and then fall below 10.
 
-![bv-19-ca-the-va-quan-the-sinh-vat-5-en](/vault-assets/bv-19-ca-the-va-quan-the-sinh-vat-5-en-30a16a83.webp)
+![Simulated logistic growth without and with a time lag (r = 1, K = 100, N₀ = 5)](/vault-assets/bv-19-ca-the-va-quan-the-sinh-vat-5-en-30a16a83.webp)
 *Figure 5. Simulated logistic growth without and with a time lag (r = 1, K = 100, N₀ = 5); not data from any species.*
 
 Hassell et al. (1976) showed that, depending on the strength of density dependence, the same single-species model framework can produce a stable equilibrium, regular cycles or chaotic fluctuations. That is what the models can do, not how often it happens in nature.

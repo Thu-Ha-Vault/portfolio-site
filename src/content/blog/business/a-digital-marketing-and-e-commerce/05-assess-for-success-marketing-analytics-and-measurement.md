@@ -121,7 +121,7 @@ print("Khảo sát 95%/±5%:", math.ceil(z ** 2 * 0.25 / 0.05 ** 2))
 
 Với baseline 3%, α = 0,05 hai phía và power 80%, kết quả là 207.938 người mỗi nhóm để phát hiện mức tăng tương đối 5% (3,0% lên 3,15%), 53.211 người cho 10% (lên 3,3%) và 13.914 người cho 20% (lên 3,6%). Mức tăng muốn phát hiện giảm một nửa thì cỡ mẫu tăng khoảng bốn lần. Hình 1 vẽ power theo cỡ mẫu cho ba mức MDE.
 
-![bv-05-assess-for-success-marketing-analytic-1](/vault-assets/bv-05-assess-for-success-marketing-analytic-1-6cbece1a.webp)
+![Statistical power theo số người mỗi nhóm, baseline 3%, α = 0,05 hai phía](/vault-assets/bv-05-assess-for-success-marketing-analytic-1-6cbece1a.webp)
 *Hình 1. Statistical power theo số người mỗi nhóm, baseline 3%, α = 0,05 hai phía. Đường đứt nét là mức power 80%. Tính bằng công thức xấp xỉ chuẩn.*
 
 Nhiều máy tính cỡ mẫu trên mạng giải một bài toán khác: ước lượng **một** tỉ lệ trong khảo sát với sai số cho trước, theo $n = z^2 p(1-p)/E^2$. Với độ tin cậy 95%, sai số ±5% và p = 0,5, công thức này cho 385 người; với 99% là 664 người. Con số đó đúng cho khảo sát, nhưng dùng cho A/B test conversion rate 3% thì thiếu mẫu hơn một trăm lần. Quy tắc "mẫu từ 30 trở lên là đủ" cũng không áp dụng: với tỉ lệ thấp như 3%, ba mươi người thường không có lấy một conversion (xem thêm [bài về làm sạch dữ liệu và quy tắc n ≥ 30](/blog/process-data-from-dirty-to-clean/)).
@@ -169,7 +169,7 @@ for k in (1, 5, 10, 20):                    # số lần nhìn, cách đều nha
 
 Nhìn một lần ở cuối cho 5,3% dương tính giả, gần mức danh nghĩa 5%. Nhìn 5 lần cho 14,8%, 10 lần cho 19,9%, 20 lần cho 25,2%: cứ bốn thí nghiệm vô tác dụng thì một thí nghiệm được tuyên bố thắng.
 
-![bv-05-assess-for-success-marketing-analytic-2](/vault-assets/bv-05-assess-for-success-marketing-analytic-2-af5a4038.webp)
+![Tỉ lệ dương tính giả trong 10.000 A/A test mô phỏng (conversion rate 3%, 20.000 người mỗi nhóm) khi dừng ngay lần đầu z > 1,96, theo số lần xem kết quả](/vault-assets/bv-05-assess-for-success-marketing-analytic-2-af5a4038.webp)
 *Hình 2. Tỉ lệ dương tính giả trong 10.000 A/A test mô phỏng (conversion rate 3%, 20.000 người mỗi nhóm) khi dừng ngay lần đầu |z| > 1,96, theo số lần xem kết quả.*
 
 Có hai cách xử lý. Cách đơn giản nhất là cố định cỡ mẫu trước và chỉ đọc kết quả một lần khi đủ mẫu. Cách thứ hai là dùng kiểm định tuần tự (sequential test). Johari et al. (2022) đề xuất p-value và khoảng tin cậy "luôn hợp lệ" (always-valid), cho phép theo dõi liên tục mà vẫn kiểm soát dương tính giả, và phương pháp này đã được triển khai trên nền tảng Optimizely.
@@ -242,7 +242,7 @@ tang_them = (conv[D].mean() - conv[~D].mean()) * D.sum()
 print(f"Last {last}, First {first}, Linear {linear:.0f}, Thí nghiệm {tang_them:.0f}")
 ```
 
-![bv-05-assess-for-success-marketing-analytic-3](/vault-assets/bv-05-assess-for-success-marketing-analytic-3-763990eb.webp)
+![Số conversion ghi cho display theo ba mô hình attribution so với số conversion tăng thêm đo bằng thí nghiệm](/vault-assets/bv-05-assess-for-success-marketing-analytic-3-763990eb.webp)
 *Hình 3. Số conversion ghi cho display theo ba mô hình attribution so với số conversion tăng thêm đo bằng thí nghiệm. Dữ liệu mô phỏng (200.000 người, seed 7).*
 
 Last click chỉ ghi cho display 144 conversion, vì gần như mọi đơn hàng kết thúc ở search. First click ghi 1.056, nhiều hơn mức thật, vì nó ghi cả những người đằng nào cũng tìm kiếm và mua. Linear ghi 600. Không mô hình nào đúng. Sai theo hướng nào lại tuỳ vào cấu trúc hành vi mà mô hình không nhìn thấy. So first click với last click giúp thấy display hay đứng đầu hành trình, nhưng đó vẫn là phân tích quan sát, không phải bằng chứng display gây ra đơn hàng.

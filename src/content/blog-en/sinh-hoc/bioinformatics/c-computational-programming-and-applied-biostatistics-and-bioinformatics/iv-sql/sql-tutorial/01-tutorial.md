@@ -163,7 +163,7 @@ A declarative language is only useful if it runs fast enough. In the mid-1970s, 
 
 **INGRES** came out of the University of California, Berkeley. Stonebraker and colleagues (1976) describe a multiuser relational system that offered two nonprocedural data sublanguages and ran on the UNIX operating system.
 
-![bv-01-tutorial-1-en](/vault-assets/bv-01-tutorial-1-en-9c6098fe.webp)
+![Key SQL milestones, 1970–2023](/vault-assets/bv-01-tutorial-1-en-9c6098fe.webp)
 *Figure 1. Key SQL milestones, 1970–2023. Sources: Codd (1970); Chamberlin & Boyce (1974); Astrahan et al. (1976); Stonebraker et al. (1976); ISO (1987, 2023); Eisenberg & Melton (1999); Eisenberg et al. (2004); PostgreSQL Global Development Group (n.d.-c); Kulkarni & Michels (2012); Michels et al. (2018); Eisentraut (2023). The 1986 ANSI milestone is based on secondary sources.*
 
 ## 5. Standardization: from ANSI 1986 to ISO/IEC 9075:2023

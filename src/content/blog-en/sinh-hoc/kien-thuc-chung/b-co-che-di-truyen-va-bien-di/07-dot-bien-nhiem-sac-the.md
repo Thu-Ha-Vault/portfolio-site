@@ -78,7 +78,7 @@ Take a 2n germ-line cell and follow only one homologous pair. In normal meiosis,
 
 **Nondisjunction in meiosis II.** Meiosis I is normal. Then, in one of the two cells, the sister chromatids fail to separate at the centromere. That cell yields one n+1 gamete and one n−1 gamete, while the other cell yields two normal n gametes. Result: ¼ (n+1), ¼ (n−1) and ½ n.
 
-![bv-07-ot-bien-nhiem-sac-the-2-en](/vault-assets/bv-07-ot-bien-nhiem-sac-the-2-en-b8d675a8.svg)
+![Nondisjunction of one chromosome pair in meiosis I (left) and in meiosis II in one cell (right)](/vault-assets/bv-07-ot-bien-nhiem-sac-the-2-en-b8d675a8.svg)
 
 *Figure 2. Nondisjunction of one chromosome pair in meiosis I (left) and in meiosis II in one cell (right).*
 
@@ -216,7 +216,7 @@ Bread wheat is a familiar agricultural example of allopolyploidy: its genome is 
 
 An allotetraploid is reproductively isolated from both parent species from the very first generation, so polyploidy is a fast route to a new species. The question is how common that route is.
 
-![bv-07-ot-bien-nhiem-sac-the-1-en](/vault-assets/bv-07-ot-bien-nhiem-sac-the-1-en-a4e0e2e9.webp)
+![Two estimates of the share of speciation events that involve a change in ploidy](/vault-assets/bv-07-ot-bien-nhiem-sac-the-1-en-a4e0e2e9.webp)
 
 *Figure 4. Two estimates of the share of speciation events that involve a change in ploidy. Data: Otto & Whitton (2000); Wood et al. (2009).*
 
@@ -234,7 +234,7 @@ Polyploid cells carry multiplied amounts of DNA, so the cells are larger, vegeta
 
 The textbook describes structural mutations as, at bottom, a rearrangement of gene blocks within one chromosome or between chromosomes, caused by agents such as radiation, chemicals and viruses (Bộ GD&ĐT, n.d.). At the molecular level there are two main groups of mechanisms. The first is **breakage followed by faulty rejoining**. The second is **non-allelic homologous recombination** (NAHR): crossing over between two stretches of nearly identical sequence that sit at different positions (Gu et al., 2008). Stankiewicz and Lupski (2002) showed that **low-copy repeats** (LCRs), about 10–400 kb long and at least 97% identical, are the substrate for NAHR and cause a class of conditions they called genomic disorders, which result from abnormal gene dosage.
 
-![bv-07-ot-bien-nhiem-sac-the-3-en](/vault-assets/bv-07-ot-bien-nhiem-sac-the-3-en-208fcbb6.svg)
+![The four types of structural chromosome mutation, illustrated with the gene order A–H](/vault-assets/bv-07-ot-bien-nhiem-sac-the-3-en-208fcbb6.svg)
 
 *Figure 5. The four types of structural chromosome mutation, illustrated with the gene order A–H.*
 

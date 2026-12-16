@@ -107,7 +107,7 @@ for k in ["ngược dòng", "dòng chéo", "khoang đều", "cùng dòng", "khoa
 # khoang vô hạn  N=1: 0.63   N=3: 0.95
 ```
 
-![bv-24-tieu-hoa-va-ho-hap-o-ong-vat-1](/vault-assets/bv-24-tieu-hoa-va-ho-hap-o-ong-vat-1-83d1df6c.webp)
+![Hiệu quả của năm kiểu sắp xếp dòng chảy theo N, khi dòng máu bằng dòng môi trường (R = 1)](/vault-assets/bv-24-tieu-hoa-va-ho-hap-o-ong-vat-1-83d1df6c.webp)
 *Hình 1. Hiệu quả của năm kiểu sắp xếp dòng chảy theo N, khi dòng máu bằng dòng môi trường (R = 1). Số liệu mô phỏng từ mô hình tuyến tính trong bài, không phải đo đạc.*
 
 Với cùng bề mặt (cùng N), ngược dòng đứng đầu, dòng chéo thứ hai, khoang đều và cùng dòng xấp xỉ nhau ở cuối. Khoang vô hạn "thắng" chỉ vì giả định môi trường không bao giờ cạn O₂; đó là đặc điểm của môi trường, không phải của thiết kế.
@@ -134,7 +134,7 @@ Amylase nước bọt thường được tả là "hoạt động ở miệng r�
 
 Trong thí nghiệm thực hành Hoá sinh quen thuộc, nước bọt pha loãng được trộn với tinh bột trong đệm phosphate ở nhiều pH, rồi cứ vài phút nhỏ một giọt lên bản sứ có Lugol. Tinh bột còn nguyên cho màu xanh đen; khi bị cắt dần, màu chuyển nâu, cam, rồi vàng. Hình 2 là kết quả một lần làm với bảy mức pH từ 5,3 đến 8,4 (chi tiết quy trình: thí nghiệm pH, nhiệt độ và ion với amylase).
 
-![bv-24-tieu-hoa-va-ho-hap-o-ong-vat-3](/vault-assets/bv-24-tieu-hoa-va-ho-hap-o-ong-vat-3-b6f7d768.webp)
+![Màu Lugol theo thời gian ở bảy mức pH, mã hoá thành thang thứ bậc tự đặt: 0 = xanh đen, 1 = nâu đen, 2 = nâu, 3 = nâu vàng hoặc cam, 4 = vàng](/vault-assets/bv-24-tieu-hoa-va-ho-hap-o-ong-vat-3-b6f7d768.webp)
 *Hình 2. Màu Lugol theo thời gian ở bảy mức pH, mã hoá thành thang thứ bậc tự đặt: 0 = xanh đen, 1 = nâu đen, 2 = nâu, 3 = nâu vàng hoặc cam, 4 = vàng. Ô trống: không thử ở phút 13. Một ống cho mỗi pH.*
 
 Ống pH 6,8 đổi màu sớm nhất (nâu từ phút 6) và vàng hẳn ở phút 17. Ống pH 6,2 chậm hơn, đến phút 17 mới nâu vàng. Ống 5,6 và 7,2 chỉ bắt đầu nâu ở phút 17. Ba ống 5,3, 7,7 và 8,4 vẫn xanh đen. Hoạt tính cao nhất quanh trung tính và giảm nhanh khi lệch về hai phía.
@@ -222,7 +222,7 @@ Mổ cá chép sẽ thấy bốn đôi mang nằm dưới xương nắp mang, m�
 
 Dòng một chiều cho phép bước tiếp theo: trong các phiến mang, máu chảy ngược chiều nước. Piiper và Scheid (1975) xếp mang cá vào hệ ngược dòng và phân tích số liệu trao đổi khí của một loài cá nhám. Hình 3 cho thấy điều đó có nghĩa gì.
 
-![bv-24-tieu-hoa-va-ho-hap-o-ong-vat-2](/vault-assets/bv-24-tieu-hoa-va-ho-hap-o-ong-vat-2-409c43ec.webp)
+![Phân áp O₂ của nước và máu dọc bề mặt trao đổi khi chảy cùng chiều (trái) và ngược chiều (phải)](/vault-assets/bv-24-tieu-hoa-va-ho-hap-o-ong-vat-2-409c43ec.webp)
 *Hình 3. Phân áp O₂ của nước và máu dọc bề mặt trao đổi khi chảy cùng chiều (trái) và ngược chiều (phải). Mô phỏng từ mô hình tuyến tính, N = 3, R = 1; số liệu giả định.*
 
 Khi cùng dòng (trái), máu lấy O₂ nhanh ở đầu vào, nhưng hai đường sớm chạy song song: nửa sau bề mặt gần như vô dụng, và máu không vượt được phân áp của nước đi ra (50%). Khi ngược dòng (phải), máu sắp rời mang gặp nước vừa vào; ở mọi điểm máu gặp nước có phân áp cao hơn một khoảng gần như không đổi, nên cả chiều dài đều làm việc và máu đi ra đạt 75%.

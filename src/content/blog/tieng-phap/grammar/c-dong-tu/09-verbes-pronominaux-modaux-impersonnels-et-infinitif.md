@@ -97,7 +97,7 @@ Ba động từ khuyết thiếu (verbes modaux) này chia theo khuôn "chiếc 
 
 Trong cơ sở dữ liệu từ vựng Lexique 3.83, tính trên kho phụ đề phim, *pouvoir* có 5.524 lượt trên một triệu từ, *vouloir* 5.249 và *devoir* 3.233, đứng thứ 6, 7 và 10 trong các động từ; *falloir* có 1.654 lượt, đứng thứ 16 (New et al., 2004; Open Lexicon, n.d.).
 
-![bv-09-verbes-pronominaux-modaux-impersonnel-1](/vault-assets/bv-09-verbes-pronominaux-modaux-impersonnel-1-d547396d.webp)
+![Tần suất 20 động từ đầu bảng trong Lexique 3.83 (cột freqlemfilms2, lượt trên một triệu từ phụ đề phim)](/vault-assets/bv-09-verbes-pronominaux-modaux-impersonnel-1-d547396d.webp)
 *Hình 1. Tần suất 20 động từ đầu bảng trong Lexique 3.83 (cột freqlemfilms2, lượt trên một triệu từ phụ đề phim). Màu đỏ: các động từ bàn trong bài. Dữ liệu: Open Lexicon (n.d.).*
 
 Sau *vouloir, pouvoir, devoir*, cũng như *savoir* và *falloir*, nguyên thể theo ngay, không giới từ: *Je veux partir*, *Il faut partir* (Boulares & Frérot, n.d., tr. 76–77). Tiếng Anh nói *want to leave*, tiếng Pháp không có "to".
@@ -193,7 +193,7 @@ Nhiều động từ có cả tân ngữ trực tiếp lẫn gián tiếp: *donn
 
 Phần lớn động từ dùng *avoir* ở passé composé. Một nhóm nhỏ nội động từ dùng *être*, thường được nhớ bằng hình ngôi nhà "la maison d'être".
 
-![bv-09-verbes-pronominaux-modaux-impersonnel-2](/vault-assets/bv-09-verbes-pronominaux-modaux-impersonnel-2-05ca0d74.webp)
+![Ngôi nhà être: các động từ chuyển động và thay đổi trạng thái gắn với vị trí trong nhà](/vault-assets/bv-09-verbes-pronominaux-modaux-impersonnel-2-05ca0d74.webp)
 *Hình 2. Ngôi nhà être: các động từ chuyển động và thay đổi trạng thái gắn với vị trí trong nhà. Hình vẽ lại để minh hoạ.*
 
 Mười sáu động từ trong hình là *naître, mourir, devenir, tomber, monter, descendre, rester, arriver, entrer, aller, sortir, partir, venir, rentrer, retourner, passer*, cộng với từ phái sinh như *revenir, redescendre*. Có một lời giải thích dễ nhớ hơn học thuộc.
@@ -202,7 +202,7 @@ Mười sáu động từ trong hình là *naître, mourir, devenir, tomber, mon
 
 Sorace (2000) sắp xếp nội động từ thành một thang bảy bậc, gọi là thang chọn trợ động từ (auxiliary selection hierarchy). Đầu trên là động từ thay đổi vị trí, chọn BE ổn định nhất; đầu dưới là quá trình có chủ ý không kèm chuyển động, chọn HAVE ổn định nhất; các bậc giữa dao động, tuỳ ngôn ngữ. Động từ ở đầu BE là phần lõi phi đối cách, chỉ một thay đổi có điểm kết thúc (Keller & Sorace, 2003).
 
-![bv-09-verbes-pronominaux-modaux-impersonnel-3](/vault-assets/bv-09-verbes-pronominaux-modaux-impersonnel-3-626750fd.webp)
+![Thang chọn trợ động từ, phỏng theo Sorace (2000)](/vault-assets/bv-09-verbes-pronominaux-modaux-impersonnel-3-626750fd.webp)
 *Hình 3. Thang chọn trợ động từ, phỏng theo Sorace (2000). Ví dụ tiếng Pháp chỉ để minh hoạ, không lấy từ Sorace (2000).*
 
 Ở tiếng Pháp, *être* ổn định ở bậc thay đổi vị trí: *arriver, partir, tomber*. Ở bậc thay đổi trạng thái thì chỉ một số động từ dùng *être* (*naître, mourir, devenir*), còn nhiều động từ khác dùng *avoir*: *Il a grandi*, *Elle a vieilli*. Còn *marcher, courir, nager* là động từ chuyển động nhưng dùng *avoir* (*J'ai couru*): chúng là hoạt động có chủ ý, không có điểm đích. *Arriver* dùng *être* (*Je suis arrivé*) vì nó chỉ một thay đổi vị trí có điểm kết thúc. Câu cần hỏi: chủ ngữ *làm* hay *trải qua*?

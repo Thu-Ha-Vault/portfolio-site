@@ -125,12 +125,12 @@ Whether "most French adverbs end in *-ment*" is true depends on how you count. L
 
 Counted by **distinct words** (types), 1,272 adverbs, or 69.2%, end in *-ment*. Counted by **occurrences** (tokens), that group makes up only 8.7% of adverb uses in books and 5.1% in film subtitles (Figure 1). Lexique also tags *ne, n', pas* as adverbs. Remove those three negation words and *comment* (which ends in *-ment* but isn't built from an adjective), and the shares rise to 12.6% and 7.2%, still a minority.
 
-![bv-05-les-adverbes-1-en](/vault-assets/bv-05-les-adverbes-1-en-ef07d388.webp)
+![Share of adverbs ending in -ment in Lexique 3.83, by type and by token](/vault-assets/bv-05-les-adverbes-1-en-ef07d388.webp)
 *Figure 1. Share of adverbs ending in -ment in Lexique 3.83, by type and by token. Data: Open Lexicon (n.d.), downloaded December 10, 2026.*
 
 Figure 2 shows why: among the 30 most frequent adverbs in books (*ne, n', pas* excluded), only *seulement* ends in *-ment*, and it comes last at about 398 occurrences per million words. At the top are *plus* (about 5,015) and *bien* (about 2,535).
 
-![bv-05-les-adverbes-2-en](/vault-assets/bv-05-les-adverbes-2-en-41dff3ba.webp)
+![The 30 most frequent adverbs in the Lexique 3.83 book corpus, not counting ne, n', pas](/vault-assets/bv-05-les-adverbes-2-en-41dff3ba.webp)
 *Figure 2. The 30 most frequent adverbs in the Lexique 3.83 book corpus, not counting ne, n', pas. Orange: ends in -ment.*
 
 Code to recompute the numbers from `Lexique383.tsv`:

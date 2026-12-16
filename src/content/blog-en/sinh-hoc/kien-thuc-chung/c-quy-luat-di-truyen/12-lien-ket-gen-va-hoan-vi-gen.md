@@ -226,7 +226,7 @@ print("simulated A-B-:", round(np.mean([s["A-B-"] for s in sims]), 4),
 
 For (AB/ab, f = 0.3) × (Ab/aB, f = 0.1), the expected ratio is 0.5175 : 0.2325 : 0.2325 : 0.0175. The mean of 10 simulation runs (seeds 1–10, 200,000 offspring each) gives A-B- = 0.5174, with a standard deviation across runs of 0.0014. The counterexample scenario, AB/ab (f = 0) × Ab/aB (f = 0.25), averages 0.5625 : 0.1872 : 0.1877 : 0.0626, matching 9 : 3 : 3 : 1 within Monte Carlo error.
 
-![bv-12-lien-ket-gen-va-hoan-vi-gen-2-en](/vault-assets/bv-12-lien-ket-gen-va-hoan-vi-gen-2-en-3e3148a5.webp)
+![Theorem 1 predictions versus simulation for 40 crosses with randomly chosen phases and f values (2,000 offspring per cross, seed 2026)](/vault-assets/bv-12-lien-ket-gen-va-hoan-vi-gen-2-en-3e3148a5.webp)
 *Figure 1. Theorem 1 predictions versus simulation for 40 crosses with randomly chosen phases and f values (2,000 offspring per cross, seed 2026). The points cluster around the diagonal; the scatter is sampling error.*
 
 Simulation also answers a practical question: how many offspring do you need before an observed ratio means something? Repeating the counterexample scenario 2,000 times with 50 offspring each, 95% of the observed aabb values fall between 0 and 0.14, even though the true value is 0.0625. With 1,000 offspring, that range narrows to 0.047–0.078. For a 50-offspring testcross with f around 0.25, the SE of $\hat f$ is about $\sqrt{0.25 \times 0.75/50} \approx 0.061$, so the confidence interval spans roughly ±0.12: a 50-offspring experiment cannot tell f = 20% from f = 30%.
@@ -285,7 +285,7 @@ R = 206 + 185 = 391 and N = 2,300, so $\hat f$ = 0.170 and SE ≈ 0.0078.
 
 **LOD score.** The LOD score (logarithm of the odds) compares the likelihood at $\hat f$ with the likelihood under no linkage (f = 0.5): LOD = log₁₀[L($\hat f$)/L(0.5)] ≈ 237. Morton (1955) proposed a threshold of LOD ≥ 3, a likelihood ratio of 1,000 : 1, as the standard for declaring linkage in human pedigree analysis. The *Drosophila* data clear that bar by a wide margin.
 
-![bv-12-lien-ket-gen-va-hoan-vi-gen-3-en](/vault-assets/bv-12-lien-ket-gen-va-hoan-vi-gen-3-en-1ef9e883.webp)
+![Log-likelihood as a function of f (maximum subtracted)](/vault-assets/bv-12-lien-ket-gen-va-hoan-vi-gen-3-en-1ef9e883.webp)
 *Figure 2. Log-likelihood as a function of f (maximum subtracted). The shaded band is the likelihood-based 95% confidence interval (log-likelihood within 1.92 of the maximum), about 0.155–0.186.*
 
 | Quantity | Value |
@@ -318,7 +318,7 @@ If you get to choose the design, choose a testcross. If all you have is an F2, u
 
 By the early 20th century, geneticists had noticed that some trait combinations traveled together more often than expected. Morgan (1911) proposed explaining this "coupling" by the physical positions of hereditary factors on chromosomes: the closer two factors sit, the less often they get separated. A year later, Morgan (1912) reported complete linkage of genes on chromosome 2 in male *Drosophila*.
 
-![bv-12-lien-ket-gen-va-hoan-vi-gen-1-en](/vault-assets/bv-12-lien-ket-gen-va-hoan-vi-gen-1-en-aa2569b5.webp)
+![Key milestones in linkage theory and genetic mapping cited in this guide](/vault-assets/bv-12-lien-ket-gen-va-hoan-vi-gen-1-en-aa2569b5.webp)
 *Figure 3. Key milestones in linkage theory and genetic mapping cited in this guide.*
 
 The classic experiment as presented in the textbook has two testcrosses. Crossing F1 males (gray body, long wings) with black-bodied, vestigial-winged females gives 1 gray, long : 1 black, vestigial, which is complete linkage. Crossing F1 females with black-bodied, vestigial-winged males gives the four classes in Table 2 (Bộ GD&ĐT, n.d.). The difference between the two crosses is no accident: male *Drosophila* have no crossing over (Section 8).
@@ -405,7 +405,7 @@ $$d = \tfrac14 \ln\frac{1 + 2r}{1 - 2r}, \qquad r = \tfrac12 \tanh(2d).$$
 
 *Table 5. Converting recombination frequency r to map distance with the two functions.*
 
-![bv-12-lien-ket-gen-va-hoan-vi-gen-4-en](/vault-assets/bv-12-lien-ket-gen-va-hoan-vi-gen-4-en-977c6ded.webp)
+![Recombination frequency r as a function of map distance d](/vault-assets/bv-12-lien-ket-gen-va-hoan-vi-gen-4-en-977c6ded.webp)
 *Figure 4. Recombination frequency r as a function of map distance d. The dotted line r = d matches the two curves only near the origin; both functions level off at 0.5.*
 
 Below roughly r = 10%, both functions give d ≈ r, so the "1% recombination = 1 cM" rule is a good approximation for short distances. At r = 17% (the *Drosophila* data), Haldane gives 20.8 cM and Kosambi gives 17.7 cM. From r = 30% up, the gap gets large, and directly measured recombination frequency is always **smaller** than the true distance because it misses even numbers of crossovers.

@@ -161,7 +161,7 @@ You can check the third point with simple arithmetic. If level 1 has 1,000,000 k
 
 Doubling the efficiency from 5% to 10% multiplies the energy reaching level 5 by 16. Going from 10% to 20% multiplies it by 16 again. Figure 1 plots the same calculation on a log scale.
 
-![bv-21-he-sinh-thai-va-sinh-quyen-1-en](/vault-assets/bv-21-he-sinh-thai-va-sinh-quyen-1-en-00475845.webp)
+![Share of producer energy reaching each level at four fixed efficiencies](/vault-assets/bv-21-he-sinh-thai-va-sinh-quyen-1-en-00475845.webp)
 *Figure 1. Share of producer energy reaching each level at four fixed efficiencies. This is an illustrative calculation, not measurements from a specific system.*
 
 ### Consequences of rapid energy loss
@@ -190,7 +190,7 @@ The idea of a "pyramid of numbers" was introduced by Elton (1927) in describing 
 
 Gasol et al. (1997) compiled biomass data on marine plankton. In nutrient-poor waters, heterotrophic biomass (bacteria, protists, zooplankton) can exceed autotrophic biomass, producing an inverted pyramid; in nutrient-rich waters, the pyramid stands upright. This does not violate the rules of energy flow. Phytoplankton are small, reproduce quickly, and are eaten almost as soon as they are produced, so their standing stock at any moment is low. The total they produce over a year is still larger than what the level above needs.
 
-![bv-21-he-sinh-thai-va-sinh-quyen-2-en](/vault-assets/bv-21-he-sinh-thai-va-sinh-quyen-2-en-bc943e57.webp)
+![Three pyramid shapes: an energy pyramid (a flow), an upright biomass pyramid, and an inverted biomass pyramid typical of nutrient-poor seas](/vault-assets/bv-21-he-sinh-thai-va-sinh-quyen-2-en-bc943e57.webp)
 *Figure 2. Three pyramid shapes: an energy pyramid (a flow), an upright biomass pyramid, and an inverted biomass pyramid typical of nutrient-poor seas. Illustration, not to scale.*
 
 ### Body size and the 3/4 power law
@@ -211,7 +211,7 @@ Field et al. (1998) combined terrestrial and ocean production models and estimat
 
 According to the global annual mean series from the NOAA Global Monitoring Laboratory (2026), CO₂ stood at 338.91 ppm in 1980, 422.79 ppm in 2024, and 425.63 ppm in 2025 (preliminary, subject to revision). The Global Carbon Budget 2025 report gives matching figures (422.8 ppm in 2024; 425.6 ppm in 2025) and states that the 2025 level is about 53% above the preindustrial level of about 278 ppm in 1750 (Friedlingstein et al., 2026).
 
-![bv-21-he-sinh-thai-va-sinh-quyen-3-en](/vault-assets/bv-21-he-sinh-thai-va-sinh-quyen-3-en-997ad59d.webp)
+![Global annual mean CO₂ concentration, 1979–2025, plotted from NOAA GML's co2_annmean_gl.txt file (downloaded December 7, 2026)](/vault-assets/bv-21-he-sinh-thai-va-sinh-quyen-3-en-997ad59d.webp)
 *Figure 3. Global annual mean CO₂ concentration, 1979–2025, plotted from NOAA GML's co2_annmean_gl.txt file (downloaded December 7, 2026). The 2025 value is preliminary.*
 
 You can download the data and redo the calculation with pandas (comment lines in the file start with `#`):

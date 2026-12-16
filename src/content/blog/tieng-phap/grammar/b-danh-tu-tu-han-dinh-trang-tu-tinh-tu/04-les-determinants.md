@@ -57,7 +57,7 @@ OQLF còn phân biệt dạng đơn (*un, du, cette*) với dạng phức nhiề
 
 Mạo từ cũng thuộc nhóm từ gặp nhiều nhất trong tiếng Pháp. Hình 1 đếm mười dạng mạo từ trong Lexique 3.83, cơ sở dữ liệu từ vựng có tần suất tính trên sách và phụ đề phim (New et al., 2004). Trong kho sách, *la* xuất hiện khoảng 23.634 lần trên một triệu từ, *le* khoảng 18.311 lần; cộng mọi dòng mang nhãn mạo từ được khoảng 117.000 (11,7%) trong sách và 80.500 (8,1%) trong phụ đề.
 
-![bv-04-les-determinants-1](/vault-assets/bv-04-les-determinants-1-b4a644af.webp)
+![Tần suất mười dạng mạo từ trong Lexique 3.83 (lần trên một triệu từ)](/vault-assets/bv-04-les-determinants-1-b4a644af.webp)
 *Hình 1. Tần suất mười dạng mạo từ trong Lexique 3.83 (lần trên một triệu từ).* La *đại từ (je la vois) không tính;* du, des *gộp cả dạng rút gọn de + le, de + les. Tính ngày 10/12/2026.*
 
 ## 2. Câu hỏi thứ nhất: người nghe đã biết vật nào chưa?

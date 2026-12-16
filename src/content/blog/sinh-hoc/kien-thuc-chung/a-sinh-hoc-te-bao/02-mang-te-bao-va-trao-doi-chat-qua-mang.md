@@ -51,7 +51,7 @@ Màng sinh chất gồm bốn nhóm chất (Singer & Nicolson, 1972; Alberts et 
 3. **Cholesterol** xen giữa các phân tử phospholipid ở màng tế bào động vật, ảnh hưởng độ lỏng và tính thấm.
 4. **Carbohydrate** chỉ có ở mặt ngoài, gắn với lipid thành glycolipid hoặc với protein thành glycoprotein.
 
-![bv-02-mang-te-bao-va-trao-oi-chat-qua-mang-3](/vault-assets/bv-02-mang-te-bao-va-trao-oi-chat-qua-mang-3-97dca4c4.svg)
+![Mô hình khảm động của màng sinh chất: lớp kép phospholipid, protein xuyên màng và protein bám màng, cholesterol, và carbohydrate ở mặt ngoài](/vault-assets/bv-02-mang-te-bao-va-trao-oi-chat-qua-mang-3-97dca4c4.svg)
 
 *Hình 1. Mô hình khảm động của màng sinh chất: lớp kép phospholipid, protein xuyên màng và protein bám màng, cholesterol, và carbohydrate ở mặt ngoài.*
 
@@ -107,7 +107,7 @@ Bảng trả lời câu hỏi chất đi qua bằng cách nào. Phần tiếp th
 
 ## 3. Mô hình được dựng thế nào: 1925–1972
 
-![bv-02-mang-te-bao-va-trao-oi-chat-qua-mang-1](/vault-assets/bv-02-mang-te-bao-va-trao-oi-chat-qua-mang-1-8c08b1f3.webp)
+![Các mốc nghiên cứu được nhắc trong bài, 1925–2018](/vault-assets/bv-02-mang-te-bao-va-trao-oi-chat-qua-mang-1-8c08b1f3.webp)
 
 *Hình 3. Các mốc nghiên cứu được nhắc trong bài, 1925–2018.*
 
@@ -219,7 +219,7 @@ Câu "vận chuyển chủ động tốn ATP" chỉ đúng hoàn toàn với d�
 
 Rolfe và Brown (1997) ước tính ngân sách năng lượng của động vật có vú ở trạng thái chuyển hoá chuẩn. Khoảng 90% lượng O₂ cơ thể tiêu thụ là ở ti thể; trong phần đó khoảng 80% gắn với tổng hợp ATP, phần còn lại mất do rò proton qua màng trong ti thể. Trong lượng O₂ gắn với tổng hợp ATP, Na⁺/K⁺-ATPase chiếm khoảng 19–28%, chỉ đứng sau tổng hợp protein (25–30%).
 
-![bv-02-mang-te-bao-va-trao-oi-chat-qua-mang-2](/vault-assets/bv-02-mang-te-bao-va-trao-oi-chat-qua-mang-2-c2198004.webp)
+![Phần O₂ gắn với tổng hợp ATP được dùng cho từng quá trình ở động vật có vú, trạng thái chuẩn](/vault-assets/bv-02-mang-te-bao-va-trao-oi-chat-qua-mang-2-c2198004.webp)
 
 *Hình 5. Phần O₂ gắn với tổng hợp ATP được dùng cho từng quá trình ở động vật có vú, trạng thái chuẩn. Dữ liệu: Rolfe và Brown (1997), tóm tắt; mỗi thanh là khoảng ước tính, không phải giá trị đo trên một cá thể.*
 

@@ -63,7 +63,7 @@ Năm bắt đầu viết R thường được kể trong các bài trình bày v
 
 R là **phần mềm tự do** (free software) theo giấy phép GNU General Public License, chạy trên các nền tảng UNIX (gồm Linux), Windows và macOS (R Foundation, n.d.). "Tự do" quan trọng hơn "miễn phí": GPL cho phép bất kỳ ai đọc, sửa và phân phối lại mã nguồn, nên một nhóm nhà thống kê sinh học có thể xây cả Bioconductor trên nền R mà không cần xin phép ai.
 
-![bv-01-introduction-1](/vault-assets/bv-01-introduction-1-ad238a63.webp)
+![Các mốc chính từ S đến R và Bioconductor](/vault-assets/bv-01-introduction-1-ad238a63.webp)
 
 **Hình 1.** Các mốc chính từ S đến R và Bioconductor. Nguồn: Becker et al. (1988), Ihaka và Gentleman (1996), Hornik và R Core Team (n.d.), CRAN (n.d.-a), Gentleman et al. (2004), Huber et al. (2015), Bioconductor (n.d.-a).
 
@@ -131,7 +131,7 @@ flowchart TB
 
 Ngoài package phần mềm, Bioconductor có package experiment data (bộ dữ liệu mẫu cho vignette và giảng dạy), annotation (ánh xạ giữa mã probe, mã gen, toạ độ genome) và workflow (hướng dẫn phân tích trọn vẹn).
 
-![bv-01-introduction-2](/vault-assets/bv-01-introduction-2-2ae8feca.webp)
+![Số package phần mềm Bioconductor qua 49 bản phát hành, từ bản 1.0 (01/05/2002) đến bản 3.23 (29/04/2026)](/vault-assets/bv-01-introduction-2-2ae8feca.webp)
 
 **Hình 3.** Số package phần mềm Bioconductor qua 49 bản phát hành, từ bản 1.0 (01/05/2002) đến bản 3.23 (29/04/2026). Dữ liệu: bảng release announcements của Bioconductor, truy cập ngày 19/11/2026.
 

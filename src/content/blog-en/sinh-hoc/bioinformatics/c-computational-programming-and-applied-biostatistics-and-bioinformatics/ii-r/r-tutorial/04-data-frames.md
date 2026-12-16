@@ -363,7 +363,7 @@ The original dataset may have used a different definition, this may be part of t
 
 Redoing Question 4 with the WHO cutoff: the group below 2.5 kg shrinks to 3 infants, whose mothers weighed 51.33 kg on average before pregnancy, compared with 57.97 kg for the other 39 infants; a Welch t-test gives p ≈ 0.14. The direction of the difference is unchanged, but with 3 infants nothing beyond a description is possible (Figure 2).
 
-![bv-04-data-frames-2-en](/vault-assets/bv-04-data-frames-2-en-87b81f6e.webp)
+![Mothers' pre-pregnancy weight by low-birth-weight group under two definitions: the existing low.birthweight column (left) and the WHO cutoff of below 2.5 kg…](/vault-assets/bv-04-data-frames-2-en-87b81f6e.webp)
 
 *Figure 2. Mothers' pre-pregnancy weight by low-birth-weight group under two definitions: the existing `low.birthweight` column (left) and the WHO cutoff of below 2.5 kg (right). Each dot is one infant; the box spans the interquartile range and the middle line is the median. Data: `birthweight.csv` (UC Davis Bioinformatics Core, 2022), n = 42.*
 
@@ -419,7 +419,7 @@ The idea of treating data as tables is older. Codd (1970) laid the foundation fo
 
 The structure spread to Python with the pandas DataFrame (McKinney, 2010), and in R it was refreshed with the tidyverse's tibble (Wickham et al., 2019). Figure 1 places these milestones on a timeline.
 
-![bv-04-data-frames-1-en](/vault-assets/bv-04-data-frames-1-en-36d3074e.webp)
+![Key milestones from the relational model to the modern data frame](/vault-assets/bv-04-data-frames-1-en-36d3074e.webp)
 
 *Figure 1. Key milestones from the relational model to the modern data frame. Sources: Codd (1970); Becker et al. (1988); Chambers & Hastie (1992); Ihaka & Gentleman (1996); McKinney (2010); Wickham (2014); Wickham et al. (2019).*
 

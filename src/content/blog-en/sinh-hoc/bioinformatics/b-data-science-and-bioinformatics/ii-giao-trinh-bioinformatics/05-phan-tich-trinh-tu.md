@@ -80,7 +80,7 @@ Global alignment fits when two sequences are homologous along their entire lengt
 
 Figure 1 shows the matrix $F$ for the pair GATTACA/GCATGCT with match +1, mismatch −1, gap −1. The optimal score is 0, and Biopython returns three alignments that all reach it. The practical consequence: when you test your own code against a library, compare **scores**, not alignment strings, because two correct programs can pick two different traceback paths.
 
-![bv-05-phan-tich-trinh-tu-1-en](/vault-assets/bv-05-phan-tich-trinh-tu-1-en-592110c0.webp)
+![Needleman–Wunsch matrix F for GATTACA (rows) and GCATGCT (columns)](/vault-assets/bv-05-phan-tich-trinh-tu-1-en-592110c0.webp)
 *Figure 1. Needleman–Wunsch matrix F for GATTACA (rows) and GCATGCT (columns); the red numbers are one optimal traceback path. Drawn from the code in section 2.6.*
 
 ### 2.3. Smith–Waterman: local alignment
@@ -200,7 +200,7 @@ Run on November 26, 2026 with Biopython 1.87: not a single pair differed in scor
 
 Figure 2 times random DNA pairs from 100 to 1,600 characters long. Going from 800 to 1,600, the pure-Python version goes from 0.29 s to 1.33 s, about 4.5 times longer, close to the fourfold increase that theory predicts. Biopython (with a C core) is about 130–210 times faster on the same machine, but the slope is the same: writing in a faster language does not change the order of the algorithm.
 
-![bv-05-phan-tich-trinh-tu-2-en](/vault-assets/bv-05-phan-tich-trinh-tu-2-en-2868094a.webp)
+![Time to compute the Needleman–Wunsch score versus length, log–log scale](/vault-assets/bv-05-phan-tich-trinh-tu-2-en-2868094a.webp)
 *Figure 2. Time to compute the Needleman–Wunsch score versus length, log–log scale. Measured November 26, 2026, Python 3.13, Biopython 1.87.*
 
 | | Needleman–Wunsch | Smith–Waterman | Gotoh (affine, global) |
@@ -395,7 +395,7 @@ Write your check questions down before you run anything, so you don't read the r
 
 Question 1: is the DBD more conserved than the rest of the protein? Yes, in every species: 0.88 versus 0.79 over the full length in mouse, 0.71 versus 0.57 in zebrafish. Figure 3 shows the same thing position by position. On average, a DBD residue is kept in 62% of species, compared with 39% in the transactivation domain (1–44) and 51% in the tetramerization domain (325–356). 35 of the 191 DBD positions are unchanged in all seven species. The transactivation domain has a small peak around residues 17–25, right at the TADI motif according to UniProt, while the rest of that domain varies a lot.
 
-![bv-05-phan-tich-trinh-tu-3-en](/vault-assets/bv-05-phan-tich-trinh-tu-3-en-cebf930e.webp)
+![Number of species (out of 7) that keep the human p53 residue at each position, computed from pairwise alignments](/vault-assets/bv-05-phan-tich-trinh-tu-3-en-cebf930e.webp)
 *Figure 3. Number of species (out of 7) that keep the human p53 residue at each position, computed from pairwise alignments; the solid line is a 9-position moving average. Colored boxes: domains according to UniProt; green lines: zinc-binding residues; red lines: R175, Y220, R248, R273.*
 
 Question 2: are the zinc-binding and hotspot residues kept?
@@ -422,7 +422,7 @@ Question 4: do paralogs "slip through" as orthologs? Human TP73 and TP63 share 6
 
 Question 5: can the tree separate orthologs from paralogs? Figure 4 is an NJ tree built from p-distances (1 − identity) for every pair, rooted on the fruit fly. The six TP53 sequences form one clade, TP63 and TP73 form a separate clade, and Ciona sits outside both. Inside the TP53 clade, the branching order does not match the generally accepted species relationships (zebrafish sits next to the group with human, mouse and chicken). According to TimeTree (Kumar et al., 2022), zebrafish split off before the tetrapods (frog, chicken, mouse, human). This is a limitation of uncorrected p-distances with no branch support. An ML tree with ModelFinder and UFBoot from a MAFFT MSA is the proper next step. What Figure 4 can be trusted for is the gene-family level (TP53 separate from TP63/TP73), not the species order inside it.
 
-![bv-05-phan-tich-trinh-tu-4-en](/vault-assets/bv-05-phan-tich-trinh-tu-4-en-3cf46aba.webp)
+![Illustrative NJ tree from p-distances of pairwise alignments (10 sequences, without CEP-1)](/vault-assets/bv-05-phan-tich-trinh-tu-4-en-3cf46aba.webp)
 *Figure 4. Illustrative NJ tree from p-distances of pairwise alignments (10 sequences, without CEP-1). For illustrating the separation of orthologs and paralogs only; it does not replace an ML tree.*
 
 ## 8. Discussion and limitations

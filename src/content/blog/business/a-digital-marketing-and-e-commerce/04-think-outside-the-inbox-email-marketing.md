@@ -99,7 +99,7 @@ Mục 2 cho thấy con số ROI tổng của email khó tin; câu hỏi tiếp t
 
 Sahni et al. (2018) chạy field experiment ngẫu nhiên với ba công ty, gửi tới hàng triệu người. Trong thí nghiệm chính, thêm tên người nhận vào subject line làm open rate tăng từ 9,05% lên 10,80%, tỉ lệ tạo sales lead từ 0,39% lên 0,51%, và tỉ lệ huỷ đăng ký giảm từ 1,2% xuống 1,0%. Các thí nghiệm với những công ty khác cho thấy tác dụng mở rộng từ thu hút khách mới sang giữ chân khách cũ. Cơ chế các tác giả đề xuất: chi tiết không mang thông tin về sản phẩm (tên người nhận) làm người đọc chú ý xử lý phần còn lại của thông điệp hơn.
 
-![bv-04-think-outside-the-inbox-email-marketi-1](/vault-assets/bv-04-think-outside-the-inbox-email-marketi-1-0e084a0b.webp)
+![Kết quả thí nghiệm thêm tên vào subject line của Sahni et al](/vault-assets/bv-04-think-outside-the-inbox-email-marketi-1-0e084a0b.webp)
 *Hình 1. Kết quả thí nghiệm thêm tên vào subject line của Sahni et al. (2018), đọc theo thay đổi tương đối (trái) và tuyệt đối (phải).*
 
 Hình 1 cho thấy cùng một kết quả có hai cách đọc. Open rate tăng 19,3% theo tương đối nhưng chỉ 1,75 điểm phần trăm theo tuyệt đối. Lead tăng 30,8% tương đối, tức thêm 0,12 điểm phần trăm: cứ 10.000 thư thêm khoảng 12 lead. Lần tới gặp một con số dạng "+46% open rate", hãy hỏi: đó là thay đổi tương đối hay tuyệt đối, so với nhóm nào, hai nhóm có được chia ngẫu nhiên không?
@@ -188,7 +188,7 @@ for name, p1, p2 in [("open", 0.0905, 0.1080),
 
 Phát hiện chênh lệch open rate 9,05% so với 10,80% cần 4.582 người mỗi nhóm; chênh lệch lead 0,39% so với 0,51% cần 48.834 người mỗi nhóm; chênh lệch unsubscribe 1,2% so với 1,0% cần 42.693 người mỗi nhóm. Doanh nghiệp có list dưới 10.000 địa chỉ có thể test chỉ số tần suất cao như click, nhưng gần như không đủ dữ liệu để test lead hay doanh thu trong một lần gửi. Đây là phiên bản nhỏ của lập luận Lewis và Rao (2015).
 
-![bv-04-think-outside-the-inbox-email-marketi-2](/vault-assets/bv-04-think-outside-the-inbox-email-marketi-2-47fd993c.webp)
+![Cỡ mẫu mỗi nhóm cần để phát hiện chênh lệch open rate, mức nền 9,05%, α = 0,05 hai phía, power 80%](/vault-assets/bv-04-think-outside-the-inbox-email-marketi-2-47fd993c.webp)
 *Hình 2. Cỡ mẫu mỗi nhóm cần để phát hiện chênh lệch open rate, mức nền 9,05%, α = 0,05 hai phía, power 80%.*
 
 Các máy tính cỡ mẫu trực tuyến phổ biến thường hỏi quy mô tổng thể, độ tin cậy và sai số cho phép: chúng tính cỡ mẫu để **ước lượng một tỉ lệ**, không phải để **so sánh hai nhóm**. Dùng nhầm loại máy tính sẽ cho con số quá nhỏ.

@@ -70,7 +70,7 @@ English has two more distinctions built into verb forms: progressive (*is drinki
 
 Vietnamese expresses tense and aspect with words placed around the verb, not with inflection (Phan, 2023). The markers "đã, đang, vừa, mới, rồi" (past, in progress, just, recently, already) can usually be dropped once context is clear: "Hôm qua tôi gặp Lan" ("Yesterday I meet Lan") needs no "đã" because "hôm qua" (yesterday) already places the event. For a learner, the practical upshot is simple: don't translate one-to-one, as in "đã = passé composé" or "đang = présent". The article on [tense, aspect, mood and voice](/en/blog/temps-aspect-mode-et-voix-thi-the-thuc-va-dang/) lays out this framework in more detail.
 
-![bv-17-present-passe-recent-et-passe-compose-1-en](/vault-assets/bv-17-present-passe-recent-et-passe-compose-1-en-95d233d5.webp)
+![Where the event (E) sits relative to the moment of speech (S) in the four cases covered here](/vault-assets/bv-17-present-passe-recent-et-passe-compose-1-en-95d233d5.webp)
 *Figure 1. Where the event (E) sits relative to the moment of speech (S) in the four cases covered here. Illustrative diagram, drawn for this article.*
 
 ## 3. Présent: more than "right now"

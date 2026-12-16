@@ -237,7 +237,7 @@ Welch:   t = 3.27, p = 0.0015
 Cohen's d = 0.65
 ```
 
-![bv-02-ask-questions-to-make-data-driven-dec-1](/vault-assets/bv-02-ask-questions-to-make-data-driven-dec-1-d8241995.webp)
+![Độ sâu mỏ của 50 con G](/vault-assets/bv-02-ask-questions-to-make-data-driven-dec-1-d8241995.webp)
 
 **Hình 2.** Độ sâu mỏ của 50 con *G. fortis* không sống sót và 50 con sống sót qua hạn hán 1977. Khoảng tin cậy 95% theo phân phối t (df = 49): 8,86–9,36 mm và 9,43–9,91 mm. Dữ liệu: HHMI BioInteractive (2021), trích từ dữ liệu của P. R. Grant và B. R. Grant.
 

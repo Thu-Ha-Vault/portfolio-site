@@ -104,7 +104,7 @@ Imparfait và passé composé đều nói về quá khứ; chúng khác nhau ở
 
 Công cụ thứ hai là **thời điểm tham chiếu**. Reichenbach (1947) tách ba điểm trên trục thời gian: lúc nói (S, *speech*), lúc sự việc xảy ra (E, *event*) và mốc mà người nói đang đứng để nhìn (R, *reference*). Plus-que-parfait là trường hợp E đứng trước R, và R đứng trước S (Reichenbach, 1947, tr. 297). Imparfait là dải nền trải qua một R trong quá khứ.
 
-![bv-18-l-imparfait-et-le-plus-que-parfait-1](/vault-assets/bv-18-l-imparfait-et-le-plus-que-parfait-1-f978175b.webp)
+![Ba lớp của một câu chuyện quá khứ: imparfait là dải nền, passé composé là điểm sự kiện trên dải, plus-que-parfait là điểm nằm trước mốc](/vault-assets/bv-18-l-imparfait-et-le-plus-que-parfait-1-f978175b.webp)
 
 *Hình 1. Ba lớp của một câu chuyện quá khứ: imparfait là dải nền, passé composé là điểm sự kiện trên dải, plus-que-parfait là điểm nằm trước mốc. Tự vẽ, phỏng theo ý tưởng của Reichenbach (1947).*
 
@@ -263,7 +263,7 @@ Plus-que-parfait gồm trợ động từ chia ở imparfait cộng quá khứ p
 ### Nghĩa cơ bản
 Plus-que-parfait đặt một việc trước một mốc quá khứ; mốc đó có thể ở imparfait, passé composé hoặc passé simple: *Elle lisait un livre qu'elle avait acheté le matin même* (Boularès & Frérot, 1997).
 
-![bv-18-l-imparfait-et-le-plus-que-parfait-2](/vault-assets/bv-18-l-imparfait-et-le-plus-que-parfait-2-fb6a22db.webp)
+![Passé composé dùng để kể và plus-que-parfait trên sơ đồ E–R–S](/vault-assets/bv-18-l-imparfait-et-le-plus-que-parfait-2-fb6a22db.webp)
 
 *Hình 2. Passé composé dùng để kể và plus-que-parfait trên sơ đồ E–R–S. Tự vẽ, phỏng theo Reichenbach (1947).*
 

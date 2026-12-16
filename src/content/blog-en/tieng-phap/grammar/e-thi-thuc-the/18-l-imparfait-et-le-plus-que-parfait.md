@@ -105,7 +105,7 @@ The imparfait and the passé composé both talk about the past; they differ in *
 
 The second tool is **reference time**. Reichenbach (1947) separates three points on the timeline: the moment of speech (S, *speech*), the moment the event happens (E, *event*), and the point from which the speaker is looking (R, *reference*). The plus-que-parfait is the case where E comes before R, and R comes before S (Reichenbach, 1947, p. 297). The imparfait is a background band that stretches across a past R.
 
-![bv-18-l-imparfait-et-le-plus-que-parfait-1-en](/vault-assets/bv-18-l-imparfait-et-le-plus-que-parfait-1-en-6c057e23.webp)
+![Three layers of a past-tense story: the imparfait is the background band, the passé composé is an event point on that band, the plus-que-parfait is a point…](/vault-assets/bv-18-l-imparfait-et-le-plus-que-parfait-1-en-6c057e23.webp)
 
 *Figure 1. Three layers of a past-tense story: the imparfait is the background band, the passé composé is an event point on that band, the plus-que-parfait is a point before the anchor. Original drawing, adapted from Reichenbach's (1947) idea.*
 
@@ -264,7 +264,7 @@ The plus-que-parfait is the auxiliary in the imparfait plus a past participle: *
 ### Core meaning
 The plus-que-parfait places an event before a past reference point; that point can be in the imparfait, the passé composé or the passé simple: *Elle lisait un livre qu'elle avait acheté le matin même* (Boularès & Frérot, 1997).
 
-![bv-18-l-imparfait-et-le-plus-que-parfait-2-en](/vault-assets/bv-18-l-imparfait-et-le-plus-que-parfait-2-en-34e066f9.webp)
+![The passé composé used in narration and the plus-que-parfait on an E–R–S diagram](/vault-assets/bv-18-l-imparfait-et-le-plus-que-parfait-2-en-34e066f9.webp)
 
 *Figure 2. The passé composé used in narration and the plus-que-parfait on an E–R–S diagram. Original drawing, adapted from Reichenbach (1947).*
 

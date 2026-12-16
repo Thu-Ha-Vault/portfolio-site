@@ -223,7 +223,7 @@ What remains is 6,128,575 rides over 366 days: 3,966,774 member rides (64.7%) an
 
 The typical casual ride is 2.4 minutes longer than the typical member ride (2.25–2.58), a ratio of 1.28 (1.26–1.30). By the mean, the gap is 5.9 minutes, a ratio of 1.49 (1.47–1.51). The difference between the two measures comes from the right tail: the casual P99 is twice the member P99, and 3.8% of casual rides last more than an hour compared with 0.6% of member rides (Figure 2). Both numbers are correct, but they answer different questions: the median describes a typical ride, the mean describes total minutes of use. The statement “casual riders ride one and a half times as long” describes total usage time, not a commonly observed ride.
 
-![bv-08-case-study-1-en](/vault-assets/bv-08-case-study-1-en-99e2f840.webp)
+![Cumulative distribution of ride length by group, log-scaled x-axis](/vault-assets/bv-08-case-study-1-en-99e2f840.webp)
 
 **Figure 2.** Cumulative distribution of ride length by group, log-scaled x-axis. Dashed lines are medians, dotted lines are means.
 
@@ -233,7 +233,7 @@ Weekend rides make up 37.6% of casual rides and 23.7% of member rides, a gap of 
 
 On weekdays, 18.6% of member rides start between 6 and 9 a.m., compared with 9.5% of casual rides, a gap of 9.1 points (8.9–9.3). In the afternoon the two groups are close: 30.7% and 29.2% of weekday rides start between 4 and 7 p.m., and both peak at 5 p.m. Figure 3 shows that members have two weekday peaks, while casual riders have one weekday afternoon peak and a broad band from midday through the afternoon on Saturday and Sunday. Across all 168 day-hour cells, the dissimilarity index is 0.18: 18% of one group's rides would have to move to another cell for the two distributions to match.
 
-![bv-08-case-study-2-en](/vault-assets/bv-08-case-study-2-en-2509e29f.webp)
+![Share of rides by day of week and start hour, out of each group's total rides](/vault-assets/bv-08-case-study-2-en-2509e29f.webp)
 
 **Figure 3.** Share of rides by day of week and start hour, out of each group's total rides.
 
@@ -241,7 +241,7 @@ On weekdays, 18.6% of member rides start between 6 and 9 a.m., compared with 9.5
 
 Both groups ride more in the warm season, but casual riders swing far more. The busiest casual month (July, 345,533 rides) is 14.5 times the quietest (January, 23,876 rides); for members the ratio is 4.7 (August versus December). The casual share of rides therefore rises from 17.9% in January to 40.9% in July (Figure 4).
 
-![bv-08-case-study-3-en](/vault-assets/bv-08-case-study-3-en-17bc96e1.webp)
+![Rides per month by group (top) and the casual share of rides (bottom), with months assigned by started_at](/vault-assets/bv-08-case-study-3-en-17bc96e1.webp)
 
 **Figure 4.** Rides per month by group (top) and the casual share of rides (bottom), with months assigned by `started_at`; the 108 rides that started on October 31, 2025 are not plotted.
 
@@ -255,7 +255,7 @@ About four-fifths of rides have a start station name; the missing rate is nearly
 
 The two groups' ten busiest stations have no station in common. On the casual side are Navy Pier (49,970 casual rides, 75.8% of the station's rides), DuSable Lake Shore Dr & Monroe St (78.4%), Michigan Ave & Oak St, Millennium Park, Shedd Aquarium (81.8%), Field Museum (81.0%), and other lakefront stations. On the member side are stations on Canal St, Clinton St, Kingsbury St, and Wells St in the downtown area, where casual riders make up only about 19–33%. The top ten stations account for 11.5% of casual rides with a station name but only 6.2% of member rides: casual riding is more concentrated in space. In Figure 5, stations with a high casual share line up in a strip along the lakefront.
 
-![bv-08-case-study-4-en](/vault-assets/bv-08-case-study-4-en-2b20c76c.webp)
+![The 649 stations with at least 1,000 starting rides, placed by their coordinates, with no basemap](/vault-assets/bv-08-case-study-4-en-2b20c76c.webp)
 
 **Figure 5.** The 649 stations with at least 1,000 starting rides, placed by their coordinates, with no basemap. Color is the casual share of rides; dot size is the number of rides.
 

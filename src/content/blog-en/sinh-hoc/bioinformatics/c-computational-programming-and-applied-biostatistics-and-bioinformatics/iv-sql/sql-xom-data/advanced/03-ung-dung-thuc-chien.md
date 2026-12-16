@@ -299,7 +299,7 @@ ORDER BY cohort_month;
 
 To get a matrix big enough to be interesting, this section uses **simulated** data: 211 customers in 12 cohorts, January through December 2025 (14–20 customers per cohort). After the first month, each customer has a 0.15 chance per month of leaving for good; if they haven't left, they make a transaction that month with probability 0.7. The data are cut off on December 31, 2025.
 
-![bv-03-ung-dung-thuc-chien-1-en](/vault-assets/bv-03-ung-dung-thuc-chien-1-en-9f044488.webp)
+![Retention matrix from simulated data for 211 customers, cutoff December 31, 2025](/vault-assets/bv-03-ung-dung-thuc-chien-1-en-9f044488.webp)
 *Figure 1. Retention matrix from simulated data for 211 customers, cutoff December 31, 2025. Gray cells have not been observed yet (`NULL`).*
 
 The triangle shape is typical of every cohort matrix: the 2025-01 cohort has 12 months of follow-up, while the 2025-12 cohort has only month 0. Month-1 retention ranges from 0.29 (2025-05) to 0.73 (2025-03) even though every customer came from the same mechanism; in a cohort of 15–20 people, each person is worth 5–7 percentage points.
@@ -404,7 +404,7 @@ On the simulated data the query returns 8 event times, from $\hat S(0) = 0.7922$
 
 Because the data are simulated, the true value is knowable: keep running the data-generating process for many months past the cutoff until every customer has a final transaction, then compute the share whose survival time exceeds t.
 
-![bv-03-ung-dung-thuc-chien-2-en](/vault-assets/bv-03-ung-dung-thuc-chien-2-en-cd578465.webp)
+![Same simulated data: the true value (full follow-up), Kaplan–Meier from data cut off on December 31, 2025, and the crude rate that treats the last observed…](/vault-assets/bv-03-ung-dung-thuc-chien-2-en-cd578465.webp)
 *Figure 2. Same simulated data: the true value (full follow-up), Kaplan–Meier from data cut off on December 31, 2025, and the crude rate that treats the last observed transaction as the end.*
 
 **Table 5.** Share not yet churned, $P(T > t)$

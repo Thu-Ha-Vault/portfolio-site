@@ -245,7 +245,7 @@ for n in (2, 1):
 # n = 1: switches on at u ≈ 2.00, switches off at u ≈ 2.00
 ```
 
-![bv-05-ieu-hoa-hoat-ong-gen-1-en](/vault-assets/bv-05-ieu-hoa-hoat-ong-gen-1-en-36b46c14.webp)
+![Illustrative simulation (chosen parameters, not measured data)](/vault-assets/bv-05-ieu-hoa-hoat-ong-gen-1-en-36b46c14.webp)
 *Figure 1. Illustrative simulation (chosen parameters, not measured data). Left: with n = 2, a cell that is off switches on only when u exceeds about 5.1, while a cell that is on switches off only when u drops below about 2.0. Right: with n = 1, the same positive feedback loop, but no hysteresis.*
 
 Figure 1 gives an intuitive picture of two points from Ozbudak and colleagues (2004): positive feedback can create a switch with "memory," but it does not always do so.

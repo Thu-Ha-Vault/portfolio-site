@@ -265,7 +265,7 @@ print(journey)
 # 3     4     Paid search          0.0       100.0    25.0
 ```
 
-![bv-01-foundations-of-digital-marketing-and--1-en](/vault-assets/bv-01-foundations-of-digital-marketing-and-1-en-be60a3df.webp)
+![Same journey, three models, three different stories about "which channel works" (hypothetical data)](/vault-assets/bv-01-foundations-of-digital-marketing-and-1-en-be60a3df.webp)
 
 *Figure 4. Same journey, three models, three different stories about "which channel works" (hypothetical data).*
 
@@ -304,7 +304,7 @@ print("true incremental:", y.sum() - buy(np.zeros(N, bool), retarget).sum(),
 # true incremental: 126 4
 ```
 
-![bv-01-foundations-of-digital-marketing-and--2-en](/vault-assets/bv-01-foundations-of-digital-marketing-and-2-en-4be818ae.webp)
+![Simulation (not real data): last click gives retargeting credit for 522 orders, while the channel actually produced only 4](/vault-assets/bv-01-foundations-of-digital-marketing-and-2-en-4be818ae.webp)
 
 *Figure 5. Simulation (not real data): last click gives retargeting credit for 522 orders, while the channel actually produced only 4.*
 

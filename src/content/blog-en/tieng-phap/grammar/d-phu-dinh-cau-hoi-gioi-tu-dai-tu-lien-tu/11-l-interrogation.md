@@ -82,7 +82,7 @@ If you learned English first, it's tempting to compare *est-ce que* to *do*. The
 
 In an intonation question, only the voice tells the listener that a question is being asked. A statement usually falls at the end; a yes/no question usually rises on the last syllable (Figure 1).
 
-![bv-11-l-interrogation-1-en](/vault-assets/bv-11-l-interrogation-1-en-2c9ebccf.webp)
+![Pitch contours of Vous êtes irlandais](/vault-assets/bv-11-l-interrogation-1-en-2c9ebccf.webp)
 
 **Figure 1.** Pitch contours of *Vous êtes irlandais.* and *Vous êtes irlandais ?* Simulated data to illustrate the trend, not measurements from a recording.
 

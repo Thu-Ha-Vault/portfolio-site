@@ -62,7 +62,7 @@ $$\mathrm{MAD} = 1{,}4826 \times \operatorname{median}\left(|x_i - \tilde{x}|\ri
 
 Hằng số 1,4826 đưa MAD về cùng thang với SD khi dữ liệu có phân phối chuẩn (Bruce & Bruce, 2017). Hàm `mad()` của R nhân sẵn hằng số này (R Core Team, 2025). Với tám chi nhánh, MAD là 148,26; bỏ 950 còn 118,6. MAD không phải ước lượng bền vững duy nhất: Rousseeuw và Croux (1993) đề xuất hai ước lượng $S_n$ và $Q_n$, chịu được tỷ lệ dữ liệu bẩn cao như MAD nhưng hiệu quả hơn khi dữ liệu chuẩn.
 
-![bv-05-data-exploration-using-descriptive-st-1](/vault-assets/bv-05-data-exploration-using-descriptive-st-1-bb64a7e4.webp)
+![Tám chi nhánh với mean ± SD (đỏ) và median ± MAD (xanh), trước và sau khi bỏ chi nhánh 950](/vault-assets/bv-05-data-exploration-using-descriptive-st-1-bb64a7e4.webp)
 *Hình 1. Tám chi nhánh với mean ± SD (đỏ) và median ± MAD (xanh), trước và sau khi bỏ chi nhánh 950. Một giá trị kéo mean và SD dịch xa hơn hẳn median và MAD.*
 
 ### 2.3. Breakdown point
@@ -93,7 +93,7 @@ $$|z_i| \le \frac{n-1}{\sqrt{n}}$$
 
 Với n = 8, cận trên là 2,47; với n = 10 là 2,85; phải từ n = 11 (cận 3,02) thì |z| > 3 mới có thể xảy ra. Điểm càng xa càng kéo mean về phía nó và làm SD phình to, nên z của nó không tăng mãi. Đổi 950 thành 9.000, z của chi nhánh đó chỉ là 2,47, đúng bằng cận trên. Với mẫu nhỏ, chuyện thường gặp trong thí nghiệm sinh học có 3 đến 10 lần lặp, quy tắc |z| > 3 về mặt toán học không gắn cờ được gì.
 
-![bv-05-data-exploration-using-descriptive-st-2](/vault-assets/bv-05-data-exploration-using-descriptive-st-2-06b0d1da.webp)
+![Điểm z lớn nhất có thể đạt được theo cỡ mẫu](/vault-assets/bv-05-data-exploration-using-descriptive-st-2-06b0d1da.webp)
 *Hình 2. Điểm |z| lớn nhất có thể đạt được theo cỡ mẫu. Đường cong chỉ vượt ngưỡng 3 từ n = 11.*
 
 Điểm yếu thứ hai là **hiệu ứng che lấp** (masking): khi có nhiều outlier cùng lúc, chính chúng làm mean và SD lệch đi, nên outlier này "che" outlier kia (Rousseeuw & Hubert, 2011). Một mô phỏng nhỏ cho thấy rõ điều này. Lấy 30 giá trị từ phân phối chuẩn N(0, 1) rồi thêm k giá trị bằng 8, tức là cách tâm khoảng 8 SD. Với k = 1, cả ba quy tắc đều gắn cờ điểm đó (z = 4,33). Với k = 3, SD tăng lên 2,58 và z của mỗi điểm 8 chỉ còn 2,85, nên |z| > 3 không gắn cờ điểm nào; hàng rào Tukey và robust z > 3 gắn cờ đủ cả ba. Với k = 5, z giảm còn 2,28; |z| > 3 vẫn không gắn cờ gì, còn hai quy tắc kia gắn cờ đủ năm điểm.
@@ -118,7 +118,7 @@ Biến `wt` (khối lượng xe, nghìn pound) trong bộ dữ liệu `mtcars` c
 - |z| > 3: z lớn nhất là 2,26, không xe nào.
 - Robust z > 2,5: 3 xe (2,74; 2,63; 2,51); robust z > 3: không xe nào.
 
-![bv-05-data-exploration-using-descriptive-st-3](/vault-assets/bv-05-data-exploration-using-descriptive-st-3-6bab620b.webp)
+![Biến mtcarswt (n = 32) dưới sáu quy tắc](/vault-assets/bv-05-data-exploration-using-descriptive-st-3-6bab620b.webp)
 *Hình 3. Biến `mtcars$wt` (n = 32) dưới sáu quy tắc. Điểm đỏ là xe bị gắn cờ.*
 
 Như vậy, hai cách "loại outlier" thường gặp trong R, lọc theo `quantile()` và lọc theo `boxplot.stats()$out`, sẽ để lại 29 và 30 xe. Khối code dưới đây tái lập Hình 3.
@@ -154,7 +154,7 @@ rownames(mtcars)[f$tukey_t7]
 
 Cả ba quy tắc trên đều **đối xứng**: chúng đặt ngưỡng cách tâm bằng nhau ở hai phía. Dữ liệu sinh học thì thường lệch phải (nồng độ hormone, số lượng tế bào, thời gian sống). Thử mô phỏng 2000 mẫu, mỗi mẫu 200 giá trị, từ phân phối chuẩn và từ phân phối lognormal(0, 1), rồi tính tỷ lệ điểm bị gắn cờ (Hình 4).
 
-![bv-05-data-exploration-using-descriptive-st-4](/vault-assets/bv-05-data-exploration-using-descriptive-st-4-1eb0a88c.webp)
+![Tỷ lệ điểm bị gắn cờ trung bình qua 2000 mẫu mô phỏng (n = 200)](/vault-assets/bv-05-data-exploration-using-descriptive-st-4-1eb0a88c.webp)
 *Hình 4. Tỷ lệ điểm bị gắn cờ trung bình qua 2000 mẫu mô phỏng (n = 200). Với dữ liệu lognormal, mọi điểm đều đến từ cùng một phân phối, nên mọi cờ đều là cờ "oan".*
 
 Trên dữ liệu chuẩn, các quy tắc gắn cờ từ 0,26% (|z| > 3) đến 1,41% (robust z > 2,5). Trên dữ liệu lognormal, con số tăng vọt: Tukey 7,77%, |z| > 3 là 2,12%, robust z > 3 là 9,71% và robust z > 2,5 là 12,07%. Hàng rào Tukey đúng là gắn cờ nhiều hơn |z| trên dữ liệu lệch, nhưng gần như toàn bộ các điểm đó là phần đuôi hợp lệ của phân phối, không phải lỗi. Vậy nhận xét "quy tắc IQR hợp với dữ liệu lệch" cần được hiểu đúng: IQR bền vững hơn SD, nhưng hàng rào đối xứng không hề được thiết kế cho phân phối lệch.
@@ -215,7 +215,7 @@ Hyndman và Fan (1996) hệ thống hoá các cách tính đang dùng thành ch�
 
 Tám chi nhánh chính là trường hợp "dữ liệu nhỏ" mà Bruce và Bruce (2017) cảnh báo, và ở đây lựa chọn định nghĩa làm đổi kết luận. Chênh lệch giữa các hàng rào trên lên tới 127,5 triệu (từ 833,75 đến 961,25), và giá trị 950 nằm lọt giữa hàng rào type 8 (918,75) và type 6 (961,25).
 
-![bv-05-data-exploration-using-descriptive-st-5](/vault-assets/bv-05-data-exploration-using-descriptive-st-5-3114be9c.webp)
+![Hàng rào trên của chín type so với chi nhánh 950 (vạch đỏ)](/vault-assets/bv-05-data-exploration-using-descriptive-st-5-3114be9c.webp)
 *Hình 5. Hàng rào trên của chín type so với chi nhánh 950 (vạch đỏ). Chỉ hàng rào type 6 vượt qua 950.*
 
 ```r
@@ -274,7 +274,7 @@ Gộp cả ba loài, tương quan Pearson giữa chiều dài mỏ và độ sâ
 
 Trong cả ba loài, mỏ dài hơn thì sâu hơn. Hồi quy cũng vậy: hệ số góc của `lm(bill_depth_mm ~ bill_length_mm)` là −0,085 mm độ sâu trên mỗi mm chiều dài, nhưng khi thêm biến `species` vào mô hình, hệ số góc thành +0,200.
 
-![bv-05-data-exploration-using-descriptive-st-6](/vault-assets/bv-05-data-exploration-using-descriptive-st-6-71568e1c.webp)
+![Chiều dài và độ sâu mỏ của 342 cá thể](/vault-assets/bv-05-data-exploration-using-descriptive-st-6-71568e1c.webp)
 *Hình 6. Chiều dài và độ sâu mỏ của 342 cá thể. Đường nét đứt là hồi quy gộp, các đường liền là hồi quy trong từng loài.*
 
 ### 5.3. Cơ chế

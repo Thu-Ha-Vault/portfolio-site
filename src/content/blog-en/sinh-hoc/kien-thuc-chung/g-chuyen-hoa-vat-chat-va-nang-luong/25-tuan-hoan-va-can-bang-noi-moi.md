@@ -162,7 +162,7 @@ The average heart rate also allows a quick check. Cardiac output equals heart ra
 
 Across species, heart rate falls as body mass rises, but not in inverse proportion, $f \propto 1/M$. Lindstedt and Schaeffer (2002) summarize that biological rhythms such as heart rate and breathing rate in mammals scale with roughly $M^{-1/4}$, while cardiac output scales with roughly $M^{3/4}$.
 
-![bv-25-tuan-hoan-va-can-bang-noi-moi-1-en](/vault-assets/bv-25-tuan-hoan-va-can-bang-noi-moi-1-en-8deb7b7f.webp)
+![Two functional forms of heart rate versus body mass, normalized to 1 at 1 kg](/vault-assets/bv-25-tuan-hoan-va-can-bang-noi-moi-1-en-8deb7b7f.webp)
 *Figure 1. Two functional forms of heart rate versus body mass, normalized to 1 at 1 kg. An illustration of functional form, not measured data.*
 
 From 10 g to 10 tonnes, body mass increases $10^6$-fold. If $f \propto 1/M$, heart rate would drop a millionfold; under $M^{-1/4}$ it drops only $10^{6/4} \approx 31.6$-fold. Figure 1 shows the difference: on log axes, the two assumptions are straight lines with slopes of −1 and −1/4. Bigger animals do have slower hearts, but the decline follows the −1/4 power of body mass, which is far gentler than inverse proportion.

@@ -94,7 +94,7 @@ Công thức $H_t$ nói về từng locus. Câu hỏi của người chọn gi�
 
 </div>
 
-![bv-16-ung-dung-di-truyen-hoc-vao-chon-giong-1](/vault-assets/bv-16-ung-dung-di-truyen-hoc-vao-chon-giong-1-68f5e895.webp)
+![Tỉ lệ locus còn dị hợp theo số thế hệ tự thụ phấn kể từ F1 (tính theo công thức H_t = H_0(1/2)^t, không phải số liệu đo), so với cây đơn bội kép đạt đồng hợp ở…](/vault-assets/bv-16-ung-dung-di-truyen-hoc-vao-chon-giong-1-68f5e895.webp)
 *Hình 1. Tỉ lệ locus còn dị hợp theo số thế hệ tự thụ phấn kể từ F1 (tính theo công thức $H_t = H_0(1/2)^t$, không phải số liệu đo), so với cây đơn bội kép đạt đồng hợp ở mọi locus sau một bước (mục 4.2).*
 
 ### 2.3. Ưu thế lai: hiện tượng, giả thuyết và bằng chứng
@@ -307,7 +307,7 @@ Ví dụ sơ cấp: lúa mì làm bánh mì là thể lục bội, mỗi gen th�
 
 Khác biệt với công nghệ gen ở mục 6: cây chuyển gen mang một gen ngoại lai, còn cây chỉnh sửa gen có thể chỉ mang một thay đổi nhỏ ở gen vốn có của chính nó. Chỉnh sửa gen vẫn có giới hạn: phải biết gen nào quy định tính trạng, và các hướng còn cần cải tiến gồm hệ thống đưa công cụ vào tế bào, độ đặc hiệu của chỉnh sửa và hiệu quả sửa chữa theo khuôn tương đồng (Chen et al., 2019). Với các tính trạng do hàng trăm gen nhỏ quy định, chọn lọc hệ gen ở mục 7.2 vẫn là công cụ phù hợp hơn.
 
-![bv-16-ung-dung-di-truyen-hoc-vao-chon-giong-2](/vault-assets/bv-16-ung-dung-di-truyen-hoc-vao-chon-giong-2-95bc3cc1.webp)
+![Các mốc trong chọn giống được dẫn trong bài, 1917–2016](/vault-assets/bv-16-ung-dung-di-truyen-hoc-vao-chon-giong-2-95bc3cc1.webp)
 *Hình 2. Các mốc trong chọn giống được dẫn trong bài, 1917–2016.*
 
 ## 8. So sánh các phương pháp tạo giống

@@ -176,7 +176,7 @@ Khi tạo vector bằng `c()`, các phần tử bị ép về cùng một kiểu
 
 Mục 3.3.1 của *R Language Definition* nêu quy tắc gồm ba ý (R Core Team, n.d.-b). Khi hai vector khác độ dài tham gia một phép toán theo phần tử, vector ngắn được lặp lại tới độ dài vector dài. Nếu độ dài vector dài không phải bội số của vector ngắn, R vẫn tính nhưng in cảnh báo. Phép toán có một vector độ dài 0 cho kết quả độ dài 0.
 
-![bv-01-lam-quen-voi-r-1](/vault-assets/bv-01-lam-quen-voi-r-1-821e59e0.webp)
+![Recycling khi cộng vector 1:6 với c(10, 20) (trên) và với 1:4 (dưới)](/vault-assets/bv-01-lam-quen-voi-r-1-821e59e0.webp)
 *Hình 1. Recycling khi cộng vector 1:6 với `c(10, 20)` (trên) và với 1:4 (dưới). Chỉ trường hợp dưới có cảnh báo.*
 
 ```r
@@ -314,7 +314,7 @@ c(median = median(t), quantile(t, c(0.25, 0.75)))
 
 ### 7.2. Kết quả
 
-![bv-01-lam-quen-voi-r-2](/vault-assets/bv-01-lam-quen-voi-r-2-ab31c0de.webp)
+![Thời gian chạy theo n (hai trục log)](/vault-assets/bv-01-lam-quen-voi-r-2-ab31c0de.webp)
 *Hình 2. Thời gian chạy theo n (hai trục log). Điểm là trung vị, thanh là IQR.*
 
 **Bảng 4.** Trung vị thời gian (giây) và số lần chậm hơn so với `x * 2`

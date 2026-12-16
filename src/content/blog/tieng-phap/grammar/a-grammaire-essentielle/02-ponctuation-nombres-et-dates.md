@@ -172,7 +172,7 @@ print(so_kieu_phap(1000000, 0)) # 1 000 000
 
 *Vingt* đứng riêng đọc [vɛ̃], chữ t câm. Trong số ghép thì khác. Bảng phiên âm 189.863 mục đã dùng ở [bài 01](/blog/alphabet-accents-et-prononciation-bang-chu-cai-dau-va-phat-am/) (ký hiệu IPA theo mô tả của Fougeron & Smith, 1993) cho thấy chữ t được đọc ở cả 10 mục từ 21 đến 29 (gồm *vingt-et-une*): *vingt-deux* [vɛ̃tdø]. Nhưng ở cả 19 mục từ 81 đến 99, chữ t câm: *quatre-vingt-deux* [katʁəvɛ̃dø], *quatre-vingt-un* [katʁəvɛ̃œ̃].
 
-![bv-02-ponctuation-nombres-et-dates-1](/vault-assets/bv-02-ponctuation-nombres-et-dates-1-5f58be23.webp)
+![Chữ t trong vingt: được đọc ở cả 10 số từ 21 đến 29, câm ở cả 19 số từ 81 đến 99](/vault-assets/bv-02-ponctuation-nombres-et-dates-1-5f58be23.webp)
 
 Hình này có hai giới hạn. Bảng chỉ ghi cách đọc từ đứng riêng, không ghi cách đọc trong câu. Bảng cũng không ghi rõ nguồn, nên chỉ dùng để minh hoạ, không thay chuẩn phát âm.
 
@@ -291,7 +291,7 @@ Vậy làm sao biết giống của tên nước? Mẹo hay dạy là "tận cù
 - Trong 179 tên số ít, 87 tên tận cùng bằng -e và 81 tên trong số đó là giống cái (93%). Sáu ngoại lệ giống đực: *Bélize, Cambodge, Mexique, Mozambique, Suriname, Zimbabwe* (*au Mexique, au Cambodge*).
 - 92 tên tận cùng bằng chữ khác; 83 tên là giống đực (90%).
 
-![bv-02-ponctuation-nombres-et-dates-2](/vault-assets/bv-02-ponctuation-nombres-et-dates-2-b507686f.webp)
+![Giống của 179 tên nước số ít theo chữ cái cuối, và giới từ chỉ nơi đến (en, au, à, aux) của 194 nước](/vault-assets/bv-02-ponctuation-nombres-et-dates-2-b507686f.webp)
 
 Mẹo "-e → giống cái" vì thế đúng với khoảng 9 trên 10 tên nước, đủ dùng hằng ngày nhưng không thay được việc tra. *En* là giới từ phổ biến nhất (92 nước) vì nó gom cả nước giống cái lẫn nước giống đực bắt đầu bằng nguyên âm như *en Irak, en Uruguay*. Nhóm ít được dạy là *à* không kèm mạo từ, gặp ở 19 nước, phần lớn là đảo quốc hoặc nước nhỏ: *à Cuba, à Madagascar, à Singapour, à Monaco*. Danh sách của OQLF ghi *Vietnam* (hoặc *Viet Nam*) là giống đực, với câu mẫu *J'irai au Vietnam*.
 
@@ -309,7 +309,7 @@ Mười quy tắc cần nhớ, kèm chuẩn áp dụng:
 
 1. Trước dấu hai chấm, phía trong « » và trước % có espace insécable (OQLF).
 2. Trước ; ? !: Québec không cách hoặc dùng khoảng hẹp; văn bản in ở Pháp thường có khoảng hẹp.
-3. # là *croisillon*; trait d'union (-) khác tiret (–).
+3. \# là *croisillon*; trait d'union (-) khác tiret (–).
 4. 70 = 60 + 10, 80 = 4 × 20, 90 = 4 × 20 + 10; Bỉ và Thụy Sĩ dùng *septante, nonante*.
 5. *Et* chỉ có ở 21–71, không có ở 81, 91, 101.
 6. Gạch nối: truyền thống chỉ nối dưới 100; chính tả 1990 nối tất cả.

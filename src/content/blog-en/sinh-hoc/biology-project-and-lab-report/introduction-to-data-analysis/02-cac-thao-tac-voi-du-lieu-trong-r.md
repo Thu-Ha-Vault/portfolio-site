@@ -122,7 +122,7 @@ table(combi$Outlet_Identifier, is.na(combi$Item_Weight))
 
 The result changes the whole story. All 2,439 missing `Item_Weight` cells sit in exactly two stores: OUT019 (880/880 rows) and OUT027 (1,559/1,559 rows). The other eight stores have no missing cells at all. Likewise, `Outlet_Size` is blank for all of three stores: OUT010, OUT017 and OUT045. Figure 2 shows these "blocks" of missingness.
 
-![bv-02-cac-thao-tac-voi-du-lieu-trong-r-2-en](/vault-assets/bv-02-cac-thao-tac-voi-du-lieu-trong-r-2-en-f69e0582.webp)
+![Share of missing cells by store in three columns (train + test, 14,204 rows)](/vault-assets/bv-02-cac-thao-tac-voi-du-lieu-trong-r-2-en-f69e0582.webp)
 
 *Figure 2. Share of missing cells by store in three columns (train + test, 14,204 rows). Missing `Item_Weight` and `Outlet_Size` values cluster in blocks by store; zeros in `Item_Visibility` are spread evenly at 5–7% across all stores.*
 
@@ -324,11 +324,11 @@ The MCSEs of RMSE and of the bias of the mean are all below 0.005; that of the `
 
 Four results stand out: (1) product lookup recovers the values exactly in all three scenarios, including MNAR; (2) mean replacement shrinks the SD from 4.64 to 3.93–4.16 because more than 1,400 cells pile up at a single value (Figure 3); (3) `mice` pmm has the highest RMSE (6.49–7.14) but keeps the SD close to the truth in A and B; (4) with the known weight of the same product added as an auxiliary variable, `mice` recovers the values almost exactly.
 
-![bv-02-cac-thao-tac-voi-du-lieu-trong-r-3-en](/vault-assets/bv-02-cac-thao-tac-voi-du-lieu-trong-r-3-en-7a6a6b7f.webp)
+![Distribution of Item_Weight in the masked cells of one scenario-A iteration (1,412 cells): true values, after mean replacement and after mice pmm (first…](/vault-assets/bv-02-cac-thao-tac-voi-du-lieu-trong-r-3-en-7a6a6b7f.webp)
 
 *Figure 3. Distribution of `Item_Weight` in the masked cells of one scenario-A iteration (1,412 cells): true values, after mean replacement and after mice pmm (first imputed dataset). The middle panel has a different y-axis from the other two.*
 
-![bv-02-cac-thao-tac-voi-du-lieu-trong-r-4-en](/vault-assets/bv-02-cac-thao-tac-voi-du-lieu-trong-r-4-en-87872118.webp)
+![Item_Weight coefficient (mean of 200 iterations) ± 1.96 × SE by method and scenario](/vault-assets/bv-02-cac-thao-tac-voi-du-lieu-trong-r-4-en-87872118.webp)
 
 *Figure 4. `Item_Weight` coefficient (mean of 200 iterations) ± 1.96 × SE by method and scenario. The dashed line is the reference value on the complete data.*
 

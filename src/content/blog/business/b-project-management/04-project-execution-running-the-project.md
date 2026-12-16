@@ -136,7 +136,7 @@ print("Hệ số PS, có kiểm soát leader:  ", round(b2[1], 2))
 
 Tương quan thô là 0,48, đủ để viết thành tiêu đề "nhóm an toàn tâm lý làm việc tốt hơn". Khi tách theo chất lượng trưởng nhóm, tương quan trong từng tầng gần bằng 0, và hệ số hồi quy của psychological safety giảm từ 3,69 về −0,05.
 
-![bv-04-project-execution-running-the-project-3](/vault-assets/bv-04-project-execution-running-the-project-3-5d7d2a80.webp)
+![Dữ liệu mô phỏng 200 nhóm: đường đứt là quan hệ chung](/vault-assets/bv-04-project-execution-running-the-project-3-5d7d2a80.webp)
 *Hình 3. Dữ liệu mô phỏng 200 nhóm: đường đứt là quan hệ chung; trong từng nhóm trưởng nhóm, quan hệ gần như phẳng.*
 
 Mô phỏng không nói rằng nghiên cứu thật bị nhiễu như vậy. Edmondson (1999) có đo leader coaching, và Frazier et al. (2017) kiểm tra tác động vượt trên quan hệ với lãnh đạo. Nó chỉ cho thấy vì sao phải hỏi "đã kiểm soát gì" trước khi đọc một con số tương quan. Vấn đề thứ hai là thiết kế cắt ngang (cross-sectional). Trình tự thời gian là một tiêu chí ủng hộ quan hệ nhân quả (Grimes & Schulz, 2002), nhưng đo cả hai biến cùng lúc thì không biết cái nào có trước. Nhóm làm tốt có thể **vì thế** mới thấy an toàn. Vấn đề thứ ba là phần lớn nghiên cứu ở đây là quan sát, không phải thực nghiệm có phân nhóm ngẫu nhiên, và nghiên cứu can thiệp thì ít, kết quả lẫn lộn (O'Donovan & McAuliffe, 2020). Vì vậy câu đúng mức là "nhóm có psychological safety cao **thường** có learning behavior và hiệu suất cao hơn", không phải "psychological safety **làm tăng** hiệu suất".
@@ -173,7 +173,7 @@ Tuckman (1965) đăng trên *Psychological Bulletin* một bài tổng quan kho�
 
 Mười hai năm sau, Tuckman và Jensen (1977) xem lại 22 nghiên cứu công bố sau bài 1965. Chỉ một nghiên cứu trong số đó đặt mục tiêu kiểm tra trực tiếp giả thuyết bốn giai đoạn. Sau tổng quan, hai tác giả thêm giai đoạn thứ năm là **adjourning** (giải tán) và kêu gọi thêm nghiên cứu thực nghiệm. Vì vậy, khi nói "năm giai đoạn của Tuckman", cách ghi nguồn đúng là Tuckman (1965) cho bốn giai đoạn đầu và Tuckman và Jensen (1977) cho adjourning.
 
-![bv-04-project-execution-running-the-project-1](/vault-assets/bv-04-project-execution-running-the-project-1-eed8ac24.webp)
+![Các mốc chính của mô hình phát triển nhóm, 1965–2010](/vault-assets/bv-04-project-execution-running-the-project-1-eed8ac24.webp)
 *Hình 1. Các mốc chính của mô hình phát triển nhóm, 1965–2010.*
 
 ### 3.3. Vì sao mô hình phổ biến
@@ -184,7 +184,7 @@ Bonebright (2010) kể lại 40 năm của mô hình và cho thấy nó phổ bi
 
 Gersick (1988) theo dõi toàn bộ vòng đời của 8 nhóm thật có deadline. Các nhóm không đi qua một chuỗi giai đoạn phổ quát. Thay vào đó, chúng đi theo kiểu **punctuated equilibrium** (cân bằng gián đoạn): những pha tương đối ì xen với các bước chuyển đột ngột. Tiến độ được kích hoạt bởi ý thức về thời gian và deadline nhiều hơn là bởi khối lượng việc đã xong.
 
-![bv-04-project-execution-running-the-project-2](/vault-assets/bv-04-project-execution-running-the-project-2-b1324ed0.webp)
+![Sơ đồ minh hoạ: Tuckman là chuỗi bậc thang (adjourning thêm năm 1977)](/vault-assets/bv-04-project-execution-running-the-project-2-b1324ed0.webp)
 *Hình 2. Sơ đồ minh hoạ: Tuckman là chuỗi bậc thang (adjourning thêm năm 1977); Gersick là hai pha với một bước chuyển quanh điểm giữa vòng đời.*
 
 Với PM, hệ quả cụ thể là các mốc giữa dự án và review giữa kỳ là thời điểm can thiệp tốt. Một retrospective đặt ở giữa dự án có thể trùng với lúc nhóm sẵn sàng đổi cách làm nhất.

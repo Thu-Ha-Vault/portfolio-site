@@ -132,7 +132,7 @@ If the action in the subordinate clause finishes before the action in the future
 
 *Après que* takes the indicative in standard French. Larousse notes that the subjunctive after *après que* is very common, by analogy with *avant que*, and advises avoiding it in careful writing (Larousse, n.d.). Gustafsson (2024) asks whether the subjunctive after *après que* is less frequent than people assume; this article doesn't report that chapter's findings. On an exam, stick with the indicative. When narrating in the past with the *passé simple*, *après que* usually takes the *passé antérieur* (see [passé antérieur](/en/blog/le-passe-simple-et-le-passe-anterieur-qua-khu-don-va-qua-khu-truoc/)).
 
-![bv-15-les-conjonctions-1-en](/vault-assets/bv-15-les-conjonctions-1-en-8a742dfd.webp)
+![Mood and tense of the clause after time conjunctions](/vault-assets/bv-15-les-conjonctions-1-en-8a742dfd.webp)
 *Figure 2. Mood and tense of the clause after time conjunctions. Illustrative diagram, not data.*
 
 ## 5. Conjunctions that trigger the subjunctive, and how to avoid them

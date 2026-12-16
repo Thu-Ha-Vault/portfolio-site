@@ -240,7 +240,7 @@ for exp in range(2, 8):
 | 10⁶ | 131 ms | 114 ms | 3,7 ms | 102 ms | 0,95 ms | 35 |
 | 10⁷ | 1,40 s | 1,24 s | 38 ms | 1,03 s | 9,1 ms | 37 |
 
-![bv-07-introduction-to-data-analysis-using-p-1](/vault-assets/bv-07-introduction-to-data-analysis-using-p-1-b0546937.webp)
+![Thời gian tính theo n trên thang log–log (số liệu Bảng 2)](/vault-assets/bv-07-introduction-to-data-analysis-using-p-1-b0546937.webp)
 
 **Hình 4.** Thời gian tính theo n trên thang log–log (số liệu Bảng 2). List comprehension không được vẽ vì gần trùng với vòng `for`.
 
@@ -534,7 +534,7 @@ Pimentel et al. (2019) thu thập hơn 1,4 triệu notebook từ các repository
 
 Samuel và Mietchen (2024) làm việc tương tự với notebook gắn với bài báo trong PubMed Central: 27.271 notebook từ 2.660 repository GitHub, liên kết với 3.467 bài báo. Trong đó 22.578 notebook viết bằng Python; 15.817 có khai báo phụ thuộc trong các file chuẩn; 10.388 cài được đủ phụ thuộc và được chạy lại. Kết quả là 1.203 notebook chạy hết không lỗi, gồm 879 cho kết quả giống bản gốc và 324 cho kết quả khác (Hình 6). Tính từ các số liệu này, 879/10.388 ≈ 8,5% số notebook được chạy lại cho đúng kết quả cũ; so với toàn bộ 22.578 notebook Python thì tỷ lệ là khoảng 3,9%. Hai tỷ lệ này là phép tính của bài viết từ số liệu trong tóm tắt của bài báo.
 
-![bv-07-introduction-to-data-analysis-using-p-2](/vault-assets/bv-07-introduction-to-data-analysis-using-p-2-dc5abde6.webp)
+![Số notebook còn lại qua từng bước chạy lại, vẽ từ số liệu trong tóm tắt của Samuel và Mietchen (2024)](/vault-assets/bv-07-introduction-to-data-analysis-using-p-2-dc5abde6.webp)
 
 **Hình 6.** Số notebook còn lại qua từng bước chạy lại, vẽ từ số liệu trong tóm tắt của Samuel và Mietchen (2024); tỷ lệ phần trăm do bài viết tính.
 

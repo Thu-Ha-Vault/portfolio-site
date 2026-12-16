@@ -237,7 +237,7 @@ Welch:   t = 3.27, p = 0.0015
 Cohen's d = 0.65
 ```
 
-![bv-02-ask-questions-to-make-data-driven-dec-1-en](/vault-assets/bv-02-ask-questions-to-make-data-driven-dec-1-en-40f60902.webp)
+![Beak depth of the 50 G](/vault-assets/bv-02-ask-questions-to-make-data-driven-dec-1-en-40f60902.webp)
 
 **Figure 2.** Beak depth of the 50 *G. fortis* that did not survive and the 50 that survived the 1977 drought. The 95% confidence intervals, based on the t distribution (df = 49), are 8.86–9.36 mm and 9.43–9.91 mm. Data: HHMI BioInteractive (2021), drawn from the data of P. R. Grant and B. R. Grant.
 

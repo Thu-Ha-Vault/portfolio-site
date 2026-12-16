@@ -98,7 +98,7 @@ $$t = \frac{\bar d}{s_d / \sqrt{n}} = \frac{1.58}{1.230 / \sqrt{10}} \approx 4.0
 
 Why is $s_d$ so much smaller? The variance of a difference between two variables is $\operatorname{Var}(X_2 - X_1) = \sigma_1^2 + \sigma_2^2 - 2\rho\,\sigma_1\sigma_2$. Two measurements on the same person are very strongly correlated ($r = 0.795$): someone who sleeps much longer on drug 1 also tends to sleep much longer on drug 2. Plugging in the numbers, $1.789^2 + 2.002^2 - 2 \times 0.795 \times 1.789 \times 2.002 \approx 1.51$, so $s_d \approx 1.23$. The term $-2\rho\sigma_1\sigma_2$ is the between-subject variability that the paired design removes; the independent t-test does not know which two measurements belong to the same person, so it leaves that variability in the error.
 
-![bv-03-bai-tap-r-co-ban-va-phan-tich-du-lieu-1-en](/vault-assets/bv-03-bai-tap-r-co-ban-va-phan-tich-du-lieu-1-en-3418f786.webp)
+![The sleep data viewed according to its design](/vault-assets/bv-03-bai-tap-r-co-ban-va-phan-tich-du-lieu-1-en-3418f786.webp)
 
 **Figure 1.** The `sleep` data viewed according to its design. (a) Each line connects one patient's extra hours of sleep on drug 1 and drug 2. (b) The within-person differences: 9 of 10 people slept longer on drug 2, and the remaining person showed no change. Panel (b) is adapted from the example in `?sleep`.
 
@@ -187,7 +187,7 @@ Are the chicks that lost measurements similar to the rest? If lighter chicks are
 
 On diet 1, day 12, the mean of all chicks still being weighed is 108.5 g; counting only the 16 chicks with measurements through day 21, it is 114.4 g. The day-21 mean for diet 1 is therefore probably higher than what all 20 original chicks would have reached, and because this is the group that lost the most chicks, comparisons between diets on day 21 are not entirely fair.
 
-![bv-03-bai-tap-r-co-ban-va-phan-tich-du-lieu-2-en](/vault-assets/bv-03-bai-tap-r-co-ban-va-phan-tich-du-lieu-2-en-00bc2382.webp)
+![Growth curves of the 50 chicks in ChickWeight, split by diet](/vault-assets/bv-03-bai-tap-r-co-ban-va-phan-tich-du-lieu-2-en-00bc2382.webp)
 
 **Figure 2.** Growth curves of the 50 chicks in `ChickWeight`, split by diet. Black lines ending in an x are chicks without a day-21 measurement; four of the five were the lightest in their group at their last weighing.
 
@@ -326,7 +326,7 @@ The median of 7,870 sits below the 10,000 cutoff, so all 32 countries with missi
 
 The mean life expectancy of the 32 countries missing GNI is 71.2 years, well above the low group (64.8), so pushing them into that group pulls its mean up to 66.5. Median imputation both erases the "no data" group and distorts the profile of the group that absorbs the extra members.
 
-![bv-03-bai-tap-r-co-ban-va-phan-tich-du-lieu-3-en](/vault-assets/bv-03-bai-tap-r-co-ban-va-phan-tich-du-lieu-3-en-7b87742a.webp)
+![GNI per capita by WHO region in WHO1.csv](/vault-assets/bv-03-bai-tap-r-co-ban-va-phan-tich-du-lieu-3-en-7b87742a.webp)
 
 **Figure 4.** GNI per capita by WHO region in `WHO1.csv`. Blue points are countries with data; red diamonds are the 32 countries missing GNI, all assigned the same median value of 7,870. Dashed lines mark the two cutoffs, 10,000 and 20,000.
 

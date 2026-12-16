@@ -296,7 +296,7 @@ ORDER BY cohort_month;
 
 Để có ma trận đủ lớn, bài dùng dữ liệu **giả lập**: 211 khách trong 12 cohort từ tháng 1 đến tháng 12/2025 (14–20 khách mỗi cohort). Sau tháng đầu, mỗi tháng một khách có xác suất 0,15 rời đi hẳn; nếu chưa rời đi, khách giao dịch trong tháng với xác suất 0,7. Dữ liệu chốt ngày 31/12/2025.
 
-![bv-03-ung-dung-thuc-chien-1](/vault-assets/bv-03-ung-dung-thuc-chien-1-d642872b.webp)
+![Ma trận retention từ dữ liệu giả lập 211 khách, chốt 31/12/2025](/vault-assets/bv-03-ung-dung-thuc-chien-1-d642872b.webp)
 *Hình 1. Ma trận retention từ dữ liệu giả lập 211 khách, chốt 31/12/2025. Ô xám là ô chưa quan sát (`NULL`).*
 
 Hình tam giác là đặc trưng của mọi ma trận cohort: cohort 2025-01 có 12 tháng theo dõi, cohort 2025-12 chỉ có tháng 0. Retention tháng thứ 1 dao động từ 0,29 (2025-05) đến 0,73 (2025-03) dù mọi khách sinh ra từ cùng một cơ chế; với cohort 15–20 người, mỗi người chiếm 5–7 điểm phần trăm.
@@ -401,7 +401,7 @@ Trên dữ liệu giả lập, truy vấn cho 8 mốc có sự kiện, từ $\ha
 
 Vì dữ liệu là giả lập, có thể biết giá trị đúng: chạy tiếp quá trình sinh dữ liệu nhiều tháng sau ngày chốt để mọi khách đều có lần giao dịch cuối, rồi tính tỉ lệ người có thời gian sống lớn hơn t.
 
-![bv-03-ung-dung-thuc-chien-2](/vault-assets/bv-03-ung-dung-thuc-chien-2-6735456b.webp)
+![Cùng dữ liệu giả lập: giá trị đúng (theo dõi đủ), Kaplan–Meier từ dữ liệu chốt 31/12/2025, và tỉ lệ thô coi lần giao dịch cuối đã thấy là kết thúc](/vault-assets/bv-03-ung-dung-thuc-chien-2-6735456b.webp)
 *Hình 2. Cùng dữ liệu giả lập: giá trị đúng (theo dõi đủ), Kaplan–Meier từ dữ liệu chốt 31/12/2025, và tỉ lệ thô coi lần giao dịch cuối đã thấy là kết thúc.*
 
 **Bảng 5.** Tỉ lệ chưa rời đi, $P(T > t)$

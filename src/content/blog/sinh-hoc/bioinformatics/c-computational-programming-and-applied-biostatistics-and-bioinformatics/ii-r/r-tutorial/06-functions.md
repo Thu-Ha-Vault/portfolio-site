@@ -292,7 +292,7 @@ Trên 100.000 ngày sinh (Bảng 3, Hình 1), `matrix(unlist())` nhanh nhất (0
 | `matrix(unlist())` | 0,07 | 0,066 |
 | `as.Date()` + `format()` | 0,86 | 0,97 |
 
-![bv-06-functions-1](/vault-assets/bv-06-functions-1-4bef5330.webp)
+![Thời gian tách 100.000 ngày sinh theo sáu cách (thang log)](/vault-assets/bv-06-functions-1-4bef5330.webp)
 *Hình 1. Thời gian tách 100.000 ngày sinh theo sáu cách (thang log). Số đo trên một máy, nên đọc thứ hạng hơn là số tuyệt đối.*
 
 Vòng `for` mọc dần bằng `rbind()` mất 0,61 giây cho 10.000 ngày, so với 0,035 giây khi cấp phát trước, chậm hơn khoảng 17 lần. Với trung bình theo 12 nhóm trên 10⁶ số: vòng `for` 0,074 giây, `tapply()` 0,053 giây, `rowsum()` 0,023 giây.
@@ -303,7 +303,7 @@ Với 42 dòng, mọi cách đều dưới 1 mili giây mỗi lần gọi, và c
 
 **Trẻ sinh non có nhẹ cân hơn không?** Có. Đây là liên hệ mạnh nhất trong bộ dữ liệu. Năm trẻ sinh trước 37 tuần (33 đến 35 tuần) nặng trung bình 2,44 kg, so với 3,43 kg ở 37 trẻ đủ tháng. Bốn trong năm trẻ sinh non mang mã nhẹ cân, so với 2 trong 37 trẻ đủ tháng. Tương quan giữa tuổi thai và cân nặng là r = 0,71 (95% CI 0,52–0,83; p = 1,5 × 10⁻⁷). Hình 2 cho thấy quan hệ gần tuyến tính, và các điểm của nhóm mẹ hút thuốc nằm thấp hơn ở cùng tuổi thai.
 
-![bv-06-functions-2](/vault-assets/bv-06-functions-2-89c5f43e.webp)
+![Tuổi thai và cân nặng khi sinh của 42 trẻ, theo tình trạng hút thuốc của mẹ](/vault-assets/bv-06-functions-2-89c5f43e.webp)
 *Hình 2. Tuổi thai và cân nặng khi sinh của 42 trẻ, theo tình trạng hút thuốc của mẹ. Đường chấm: 37 tuần; đường gạch: 2,5 kg.*
 
 **Tỉ lệ mẹ hút thuốc và bố hút thuốc ở mỗi bệnh viện.** Hai tỉ lệ được đặt cạnh nhau thay vì gộp thành một tỉ số. Biến bố hút thuốc suy ra từ `paternal.cigarettes > 0`, có 5 giá trị thiếu:
@@ -335,7 +335,7 @@ round(do.call(rbind, tapply(bw$birthweight, bw$smoker, desc)), 3)
 
 Hình 3 cho thấy hai phân phối chồng lên nhau nhiều, nhưng cả ba trẻ dưới 2,5 kg đều thuộc nhóm mẹ hút thuốc. Shapiro–Wilk cho p = 0,70 và 0,95, không có dấu hiệu lệch chuẩn rõ.
 
-![bv-06-functions-3](/vault-assets/bv-06-functions-3-fd37ebff.webp)
+![Cân nặng khi sinh theo tình trạng hút thuốc của mẹ](/vault-assets/bv-06-functions-3-fd37ebff.webp)
 *Hình 3. Cân nặng khi sinh theo tình trạng hút thuốc của mẹ. Hộp: tứ phân vị; hình thoi: trung bình; đường gạch: ngưỡng nhẹ cân 2,5 kg của WHO.*
 
 ```r
@@ -405,7 +405,7 @@ power.prop.test(p1 = 0.10, p2 = 0.1735537, power = 0.8)$n
 
 Chiều của mọi kết quả khớp với hai meta-analysis: trẻ có mẹ hút thuốc nhẹ hơn, và tỉ lệ nhẹ cân cao hơn (Di et al., 2022; Pereira et al., 2017). OR mẫu khoảng 5,4 cao hơn nhiều so với OR gộp 1,89–2,00, nhưng khoảng tin cậy 0,53–277,5 chứa trọn cả hai giá trị gộp lẫn giá trị 1 (Hình 4). Ước lượng điểm dựa trên 6 ca nhẹ cân, trong đó nhóm mẹ không hút chỉ có 1 ca; chỉ cần ca đó đổi mã là OR thay đổi hoàn toàn.
 
-![bv-06-functions-4](/vault-assets/bv-06-functions-4-0086de0c.webp)
+![Odds ratio cho nhẹ cân sơ sinh ở trẻ có mẹ hút thuốc: hai meta-analysis (số liệu theo tóm tắt của Di et al., 2022 và Pereira et al., 2017) và bộ birthweight…](/vault-assets/bv-06-functions-4-0086de0c.webp)
 *Hình 4. Odds ratio cho nhẹ cân sơ sinh ở trẻ có mẹ hút thuốc: hai meta-analysis (số liệu theo tóm tắt của Di et al., 2022 và Pereira et al., 2017) và bộ `birthweight` (Fisher exact test). Trục log; đường gạch: OR = 1.*
 
 Có hai lý do để không tin con số 5,4. Thứ nhất, ước lượng OR ở mẫu nhỏ có xu hướng lệch xa giá trị 1: bằng mô phỏng, Nemes et al. (2009) cho thấy hồi quy logistic ước lượng quá cao OR khi cỡ mẫu nhỏ đến vừa, và độ lệch này có hệ thống, hướng ra xa giá trị null. OR của Fisher không phải OR logistic, nhưng cũng dựa trên cùng sáu ca ít ỏi, nên nhiều khả năng chịu cùng kiểu bất ổn. Thứ hai, Button et al. (2013) chỉ ra rằng nghiên cứu power thấp dễ bỏ sót hiệu ứng thật, và khi có kết quả "có ý nghĩa" thì effect size thường bị phóng đại. Hiệu ứng trên cân nặng liên tục trong bài (0,375 kg, p = 0,041) cũng có thể lớn hơn giá trị thật vì lý do này.

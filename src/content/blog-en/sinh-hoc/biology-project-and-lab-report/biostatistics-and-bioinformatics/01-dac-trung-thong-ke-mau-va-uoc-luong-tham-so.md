@@ -159,7 +159,7 @@ At the same sample size, choosing z or t matters about 2.5 to more than 4 times 
 | 36 values | 99% | 6.566 | 6.660 | 7.042 | 1.072 | 1.057 |
 | 18 values | 99% | 8.350 | 8.592 | 9.667 | 1.158 | 1.125 |
 
-![bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-1-en](/vault-assets/bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-1-en-cd78121a.webp)
+![Confidence intervals for the mean of four data sets, computed three ways](/vault-assets/bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-1-en-cd78121a.webp)
 
 **Figure 1.** Confidence intervals for the mean of four data sets, computed three ways; the number on the right is the width ratio of method (c) to method (a).
 
@@ -315,7 +315,7 @@ for k, n in [(60, 100), (120, 400), (2, 30)]:
 
 The true coverage probability of an interval for a proportion can be computed exactly by summing the binomial probabilities of every k whose interval contains p. Figure 2 plots this quantity for n = 30 and n = 100, following the approach of Brown et al. (2001).
 
-![bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-2-en](/vault-assets/bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-2-en-d4fa1ffd.webp)
+![Actual coverage probability of nominal 95% Wald and Wilson intervals as a function of the true proportion p, computed exactly from the binomial distribution…](/vault-assets/bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-2-en-d4fa1ffd.webp)
 
 **Figure 2.** Actual coverage probability of nominal 95% Wald and Wilson intervals as a function of the true proportion p, computed exactly from the binomial distribution (y-axis cut at 0.5).
 
@@ -338,7 +338,7 @@ One more point about design: the proportion of traps with a rat is a relative de
 
 In the set of 100 calcium values, 99 lie between 79.9 and 130.2 mg/L, and one is 6.0 (Figure 3).
 
-![bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-3-en](/vault-assets/bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-3-en-e421ee76.webp)
+![Distribution of the 100 calcium values: individual points, box plot, the two Tukey fences (dotted lines), and the 2.2–2.6 mmol/L reference interval converted…](/vault-assets/bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-3-en-e421ee76.webp)
 
 **Figure 3.** Distribution of the 100 calcium values: individual points, box plot, the two Tukey fences (dotted lines), and the 2.2–2.6 mmol/L reference interval converted to mg/L (green band).
 
@@ -360,7 +360,7 @@ Table 6 compares the sample statistics across the four scenarios.
 
 One value, 1% of the sample, raises the SD by 35%, flips skewness from 0.12 to −2.90, pushes kurtosis from −0.10 to 19.11, and turns a sample that looks very normal (Shapiro–Wilk p = 0.78) into one that rejects normality at any conventional significance level. The CI widens by about a third and shifts downward. The median and the MAD change by only 0.15. The three scenarios without 6.0 give nearly identical results, so the conclusion does not depend on which number you "correct" it to.
 
-![bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-4-en](/vault-assets/bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-4-en-b39682e2.webp)
+![Histogram of the calcium data set before and after dropping the value 6.0](/vault-assets/bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-4-en-b39682e2.webp)
 
 **Figure 4.** Histogram of the calcium data set before and after dropping the value 6.0.
 

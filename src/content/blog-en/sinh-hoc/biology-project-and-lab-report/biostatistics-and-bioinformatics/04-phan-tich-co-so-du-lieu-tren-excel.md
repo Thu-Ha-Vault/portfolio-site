@@ -496,7 +496,7 @@ The weight–length relationship W = a·L^b becomes a straight line after taking
 
 Froese (2006) shows that the mean K implied by a weight–length relationship equals 100·a·L^(b−3), so when b differs from 3, K depends on length: with this table's coefficients, predicted K is 0.34 at L = 16 cm and 0.39 at L = 22 cm. Comparing Fulton's K between groups of fish of different sizes therefore easily confounds a size effect with differences in condition. Le Cren (1951) proposed the relative condition factor Kn = W/(a·L^b), which compares actual weight with predicted weight; Froese (2006) proposed a relative weight computed from the species' mean a and b for comparing condition across populations.
 
-![bv-04-phan-tich-co-so-du-lieu-tren-excel-1-en](/vault-assets/bv-04-phan-tich-co-so-du-lieu-tren-excel-1-en-679e179a.webp)
+![log W against log L for 25 C](/vault-assets/bv-04-phan-tich-co-so-du-lieu-tren-excel-1-en-679e179a.webp)
 
 **Figure 3.** log W against log L for 25 *C. grayii*, with the fitted regression line and the line from FishBase coefficients. Fish 18 sits close to the regression line: its error is in Wo, not in W.
 
@@ -587,13 +587,13 @@ A 1 cm width is a subjective choice. The Freedman–Diaconis rule sets the width
 
 For L in *C. grayii* (n = 25, IQR = 3.3 cm), Freedman–Diaconis gives h ≈ 2.26 cm, or about three bins over the 6.8 cm range; R and NumPy round up to 4 bins 1.7 cm wide. Sturges gives k ≈ 5.6, rounded to 6 bins. A 1 cm width gives 8 bins, many holding only 1–3 fish. In Figure 4, the 1 cm bins produce a sharp peak at (20.5, 21.5] and a few "secondary peaks" to the left; with 4 bins, the picture is just a left-skewed distribution. With n = 25, the secondary peaks are almost certainly sampling noise. The NumPy documentation also notes that Freedman–Diaconis can be too conservative for small datasets, while Sturges assumes roughly normal data (NumPy Developers, n.d.).
 
-![bv-04-phan-tich-co-so-du-lieu-tren-excel-2-en](/vault-assets/bv-04-phan-tich-co-so-du-lieu-tren-excel-2-en-a98ce2bb.webp)
+![Distribution of length L for 25 C](/vault-assets/bv-04-phan-tich-co-so-du-lieu-tren-excel-2-en-a98ce2bb.webp)
 
 **Figure 4.** Distribution of length L for 25 *C. grayii* under three binning choices. The 1 cm bins follow Excel's right-closed convention.
 
 For weight W in the second table (n = 165, from 13 to 272 g, median 55 g, IQR = 38 g, skewness ≈ 2.33), Freedman–Diaconis gives h ≈ 13.9 g, or 19 bins; Sturges gives about 9 bins. A bin column of 13, 23, …, 263, 272 built as in Section 7.1 gives 27 bins, 8 of them empty in the right tail. All three choices (Figure 5) lead to the same conclusion: a clearly right-skewed distribution, a peak at (53, 63] g with 27 fish, and 124/165 fish (75%) in (23, 83] g. On a log scale, the distribution is much closer to symmetric.
 
-![bv-04-phan-tich-co-so-du-lieu-tren-excel-3-en](/vault-assets/bv-04-phan-tich-co-so-du-lieu-tren-excel-3-en-2e9396d2.webp)
+![Distribution of weight W for the 165 individuals in the second table: 10 g bins (right-closed), Freedman–Diaconis, and a log scale with the number of bins from…](/vault-assets/bv-04-phan-tich-co-so-du-lieu-tren-excel-3-en-2e9396d2.webp)
 
 **Figure 5.** Distribution of weight W for the 165 individuals in the second table: 10 g bins (right-closed), Freedman–Diaconis, and a log scale with the number of bins from Sturges.
 

@@ -94,7 +94,7 @@ print({p: round(v, 3) for p, v in pr.items()})
 # {'A': 0.373, 'B': 0.196, 'C': 0.394, 'D': 0.038}
 ```
 
-![bv-02-attract-and-engage-customers-with-dig-1-en](/vault-assets/bv-02-attract-and-engage-customers-with-dig-1-en-cc8a99d9.webp)
+![PageRank across iterations on a hypothetical four-page graph (illustration, own calculation)](/vault-assets/bv-02-attract-and-engage-customers-with-dig-1-en-cc8a99d9.webp)
 *Figure 1. PageRank across iterations on a hypothetical four-page graph (illustration, own calculation).*
 
 C receives links from three pages, so it scores highest. A gets only one link, but that link comes from C, the most important page, so A comes second. Nobody links to D, so it keeps only the baseline $(1-d)/N$. That is why PageRank is not the same as counting links. One link from an important page outweighs many links from obscure ones, and the more links a page sends out, the less score each one carries.
@@ -288,7 +288,7 @@ print("Share of sales attributed to ads:",
       round(df.loc[df.ads_on, "attributed"].sum() / df.loc[df.ads_on, "sales"].sum() * 100, 1), "%")  # 25.0 %
 ```
 
-![bv-02-attract-and-engage-customers-with-dig-2-en](/vault-assets/bv-02-attract-and-engage-customers-with-dig-2-en-e7526b16.webp)
+![Geo holdout simulation: average sales per region in the paused group and the control group (simulated data)](/vault-assets/bv-02-attract-and-engage-customers-with-dig-2-en-e7526b16.webp)
 *Figure 3. Geo holdout simulation: average sales per region in the paused group and the control group (simulated data).*
 
 Difference-in-differences estimates that the paused group loses about 33.1 USD per region per week, or about 3.0% of sales, matching the true effect built into the simulation. The "attributed to ads" report still shows 25%, more than eight times higher. Note also that the test group was already selling less before the ads were paused, so only the changes can be compared, not the absolute levels.

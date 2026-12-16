@@ -121,7 +121,7 @@ table(combi$Outlet_Identifier, is.na(combi$Item_Weight))
 
 Kết quả thay đổi toàn bộ câu chuyện. Toàn bộ 2439 ô thiếu `Item_Weight` nằm ở đúng hai cửa hàng: OUT019 (880/880 dòng) và OUT027 (1559/1559 dòng). Tám cửa hàng còn lại không thiếu ô nào. Tương tự, `Outlet_Size` trống ở trọn ba cửa hàng OUT010, OUT017 và OUT045. Hình 2 cho thấy các "khối" thiếu này.
 
-![bv-02-cac-thao-tac-voi-du-lieu-trong-r-2](/vault-assets/bv-02-cac-thao-tac-voi-du-lieu-trong-r-2-9a25c1d4.webp)
+![Tỷ lệ ô thiếu theo cửa hàng ở ba cột (train + test, 14204 dòng)](/vault-assets/bv-02-cac-thao-tac-voi-du-lieu-trong-r-2-9a25c1d4.webp)
 
 *Hình 2. Tỷ lệ ô thiếu theo cửa hàng ở ba cột (train + test, 14204 dòng). Thiếu `Item_Weight` và `Outlet_Size` dồn thành khối theo cửa hàng; số 0 ở `Item_Visibility` rải đều 5–7% ở mọi cửa hàng.*
 
@@ -323,11 +323,11 @@ MCSE của RMSE và của độ chệch trung bình đều dưới 0,005, của 
 
 Bốn kết quả nổi bật: (1) tra theo mã hàng khôi phục chính xác ở cả ba kịch bản, kể cả MNAR; (2) mean làm co SD từ 4,64 xuống 3,93–4,16 vì hơn 1400 ô dồn vào một giá trị (Hình 3); (3) `mice` pmm có RMSE cao nhất (6,49–7,14) nhưng giữ SD gần đúng ở A và B; (4) thêm biến phụ là cân nặng đã biết của cùng mã hàng thì `mice` gần như khôi phục chính xác.
 
-![bv-02-cac-thao-tac-voi-du-lieu-trong-r-3](/vault-assets/bv-02-cac-thao-tac-voi-du-lieu-trong-r-3-431ee66d.webp)
+![Phân bố Item_Weight ở các ô bị che trong một lần lặp kịch bản A (1412 ô): giá trị thật, sau khi thay bằng trung bình và sau mice pmm (bộ điền thứ nhất)](/vault-assets/bv-02-cac-thao-tac-voi-du-lieu-trong-r-3-431ee66d.webp)
 
 *Hình 3. Phân bố `Item_Weight` ở các ô bị che trong một lần lặp kịch bản A (1412 ô): giá trị thật, sau khi thay bằng trung bình và sau mice pmm (bộ điền thứ nhất). Trục tung của hình giữa khác hai hình còn lại.*
 
-![bv-02-cac-thao-tac-voi-du-lieu-trong-r-4](/vault-assets/bv-02-cac-thao-tac-voi-du-lieu-trong-r-4-fe78a4a3.webp)
+![Hệ số Item_Weight (trung bình 200 lần lặp) ± 1,96 × SE theo phương pháp và kịch bản](/vault-assets/bv-02-cac-thao-tac-voi-du-lieu-trong-r-4-fe78a4a3.webp)
 
 *Hình 4. Hệ số `Item_Weight` (trung bình 200 lần lặp) ± 1,96 × SE theo phương pháp và kịch bản. Đường đứt đoạn là giá trị tham chiếu trên dữ liệu đầy đủ.*
 

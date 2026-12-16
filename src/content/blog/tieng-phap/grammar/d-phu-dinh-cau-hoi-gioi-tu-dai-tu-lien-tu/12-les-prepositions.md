@@ -165,7 +165,7 @@ Bang Mỹ theo quy tắc gần giống tên nước, thêm lựa chọn *dans le
 
 Tiếng Anh dùng *for* cho cả việc còn tiếp diễn (*I have lived here for three years*), việc đã xong (*I lived there for three years*) và việc dự định (*I'm leaving for two weeks*). Tiếng Pháp tách thành *depuis, pendant, pour*, và thì của động từ thường đi kèm với lựa chọn đó. Hình 2 đặt sáu cách nói lên một trục.
 
-![bv-12-les-prepositions-1](/vault-assets/bv-12-les-prepositions-1-e1f6f160.webp)
+![Giới từ thời gian trên một trục](/vault-assets/bv-12-les-prepositions-1-e1f6f160.webp)
 
 *Hình 2. Giới từ thời gian trên một trục. Sơ đồ minh hoạ, không phải dữ liệu đo: chấm tròn là một mốc, thanh ngang là một khoảng, mũi tên là khoảng còn kéo dài. Thanh* en *ở dòng trên cùng chỉ độ dài cần để làm xong; vị trí của nó trên trục không mang nghĩa thời điểm.*
 

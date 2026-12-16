@@ -165,7 +165,7 @@ print(scores.value_counts().sort_index().to_dict())   # always report the distri
 
 Collapsing 11 score levels into three groups throws information away. Figure 1 builds two hypothetical distributions with the same NPS of +45. Store A has 60% promoters, 25% passives, and 15% detractors. Store B has 45% promoters, 55% passives, and no detractors.
 
-![bv-07-satisfaction-guaranteed-develop-custo-1-en](/vault-assets/bv-07-satisfaction-guaranteed-develop-custo-1-en-084b5298.webp)
+![Two constructed 0–10 score distributions with the same NPS of +45](/vault-assets/bv-07-satisfaction-guaranteed-develop-custo-1-en-084b5298.webp)
 *Figure 1. Two constructed 0–10 score distributions with the same NPS of +45. Red: detractors (0–6); gray: passives (7–8); green: promoters (9–10).*
 
 Store A needs to find out why 15% of its customers are unhappy. Store B needs to find out why more than half its customers think it's merely "fine." The +45 doesn't tell you which situation you're in.
@@ -217,7 +217,7 @@ Take a common illustrative example. A store spends $75 to acquire a customer, wh
 
 The "$115 profit" customer actually leaves the store about $6 in the red (Figure 2).
 
-![bv-07-satisfaction-guaranteed-develop-custo-2-en](/vault-assets/bv-07-satisfaction-guaranteed-develop-custo-2-en-6fd9ad0a.webp)
+![From 190 in revenue to profit after CAC: subtracting cost of goods (40% margin), discounting at 10% per year, and subtracting the 75 CAC](/vault-assets/bv-07-satisfaction-guaranteed-develop-custo-2-en-6fd9ad0a.webp)
 *Figure 2. From $190 in revenue to profit after CAC: subtracting cost of goods (40% margin), discounting at 10% per year, and subtracting the $75 CAC. Illustrative numbers.*
 
 ```python
@@ -298,12 +298,12 @@ print(clv_margin.describe().round(2))   # 946 customers; median 11.57, mean 24.5
 
 The code was run on Python 3.12 with `lifetimes` 0.11.3, setuptools 80.10.2, and pandas 3.1.2. Three things are easy to get wrong. The `freq` parameter has to match the time unit of the data (weekly data left at the default daily setting produces completely wrong CLV). `discount_rate` is a **monthly** rate, and 0.01 per month works out to about 12.7% per year. And the output of `customer_lifetime_value` is discounted **revenue**, which you must multiply by margin before comparing it with CAC.
 
-![bv-07-satisfaction-guaranteed-develop-custo-3-en](/vault-assets/bv-07-satisfaction-guaranteed-develop-custo-3-en-e5e55898.webp)
+![Probability that a customer is still active under BG/NBD on CDNOW data, T = 38.9 weeks](/vault-assets/bv-07-satisfaction-guaranteed-develop-custo-3-en-e5e55898.webp)
 *Figure 3. Probability that a customer is still active under BG/NBD on CDNOW data, T = 38.9 weeks. The bottom row is customers with no repeat purchases.*
 
 Figure 3 shows how the model "thinks." A customer with 10 repeat purchases, the last one in week 37, has a P(alive) of about 0.90. A customer who also bought 10 times but last bought in week 10, then went quiet for nearly 29 weeks, has a P(alive) close to 0: with such a frequent buying rhythm, a long silence is a strong sign the customer has left. A customer with a single repeat purchase in week 5 has a P(alive) of about 0.32. The same silence means different things depending on the earlier buying rhythm, and a rigid rule like "no purchase in 6 months means the customer is lost" misses this. The figure also shows one limitation of BG/NBD: customers with no repeat purchases always have P(alive) = 1, because the model only lets a customer become inactive right after a repeat purchase.
 
-![bv-07-satisfaction-guaranteed-develop-custo-4-en](/vault-assets/bv-07-satisfaction-guaranteed-develop-custo-4-en-5a13ccd1.webp)
+![Distribution of 12-month CLV (gross profit, assumed 40% margin, 1% monthly discount rate) for the 946 CDNOW customers with repeat purchases](/vault-assets/bv-07-satisfaction-guaranteed-develop-custo-4-en-5a13ccd1.webp)
 *Figure 4. Distribution of 12-month CLV (gross profit, assumed 40% margin, 1% monthly discount rate) for the 946 CDNOW customers with repeat purchases. Dashed line: assumed CAC of $20.*
 
 The CLV distribution is heavily right-skewed: the median is about $11.57 and the mean $24.50, roughly 2.1 times higher. The top 10% of customers by CLV account for about 46.8% of the group's total predicted CLV. With an assumed CAC of $20, about 32.7% of repeat customers have a 12-month CLV above CAC. This is late-1990s music retail data with an assumed margin, not a benchmark for your store. What carries over is the shape of the distribution: setting an acquisition budget from average CLV will overstate what a typical customer is worth.

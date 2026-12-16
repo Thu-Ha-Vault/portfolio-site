@@ -71,7 +71,7 @@ PMI publishes its *Pulse of the Profession* survey every year, and the 48/43/31 
 
 The Pulse 2017 appendix, labeled *Mean Percentages*: met goals 69%, within budget 57%, on time 51%, scope creep 49%, deemed failures 14% (PMI, 2017a, p. 20). The complement of "on time" is 49%, not 48%. The Pulse 2018 appendix, global total column: met goals 69%, within budget 57%, on time 52%, scope creep 52%, deemed failures 15%, and an average of 32% of the budget lost when a project fails (PMI, 2018, p. 25). The complements come out to exactly 31%, 43%, and 48%. The familiar trio belongs to **Pulse 2018**.
 
-![bv-01-foundations-of-project-management-1-en](/vault-assets/bv-01-foundations-of-project-management-1-en-d2375ff6.webp)
+![Share of projects completed in the past 12 months, by respondents' average estimates, Pulse 2017 and 2018](/vault-assets/bv-01-foundations-of-project-management-1-en-d2375ff6.webp)
 *Figure 1. Share of projects completed in the past 12 months, by respondents' average estimates, Pulse 2017 and 2018. Redrawn from the appendix tables (PMI, 2017a, p. 20; PMI, 2018, p. 25).*
 
 ### 2.2. What do these numbers actually measure?
@@ -184,7 +184,7 @@ C. Main milestones already due:    1/3 = 33.3%
 (5, 10, 50.0)
 ```
 
-![bv-01-foundations-of-project-management-2-en](/vault-assets/bv-01-foundations-of-project-management-2-en-42e70157.webp)
+![The "on-time" rate of the same project under three denominators, using simulated data for 12 tasks](/vault-assets/bv-01-foundations-of-project-management-2-en-42e70157.webp)
 *Figure 2. The "on-time" rate of the same project under three denominators, using simulated data for 12 tasks.*
 
 Same table, different denominator, and the on-time rate drops from 83% to 50% to 33%. Method A looks best because it ignores exactly the tasks that are in trouble. An overdue task that isn't finished has no completion date, so it quietly falls out of the denominator, a small-scale case of survivorship bias. Method C comes out lowest because two of the three main milestones are still open even though most subtasks are done; that is a question of the level of analysis. If a single project can be "83% on time" or "33% on time" depending on how you count, an average of thousands of respondents, each counting their own way, deserves even more caution.

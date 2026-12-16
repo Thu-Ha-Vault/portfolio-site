@@ -98,7 +98,7 @@ These three modal verbs (verbes modaux) follow the "boot" pattern: *nous* and *v
 
 In the Lexique 3.83 lexical database, counted over a corpus of film subtitles, *pouvoir* occurs 5,524 times per million words, *vouloir* 5,249 and *devoir* 3,233, ranking 6th, 7th and 10th among verbs; *falloir* occurs 1,654 times and ranks 16th (New et al., 2004; Open Lexicon, n.d.).
 
-![bv-09-verbes-pronominaux-modaux-impersonnel-1-en](/vault-assets/bv-09-verbes-pronominaux-modaux-impersonnel-1-en-79bf95f4.webp)
+![Frequency of the top 20 verbs in Lexique 3.83 (freqlemfilms2 column, occurrences per million words of film subtitles)](/vault-assets/bv-09-verbes-pronominaux-modaux-impersonnel-1-en-79bf95f4.webp)
 *Figure 1. Frequency of the top 20 verbs in Lexique 3.83 (freqlemfilms2 column, occurrences per million words of film subtitles). Red: the verbs discussed in this article. Data: Open Lexicon (n.d.).*
 
 After *vouloir, pouvoir, devoir*, as well as *savoir* and *falloir*, the infinitive follows directly with no preposition: *Je veux partir*, *Il faut partir* (Boulares & Frérot, n.d., pp. 76–77). English says *want to leave*; French has no "to."
@@ -194,7 +194,7 @@ Many verbs take both a direct and an indirect object: *donner, envoyer, prêter,
 
 Most verbs take *avoir* in the passé composé. A small group of intransitive verbs takes *être*, and learners often memorize them with the picture of a house, "la maison d'être."
 
-![bv-09-verbes-pronominaux-modaux-impersonnel-2-en](/vault-assets/bv-09-verbes-pronominaux-modaux-impersonnel-2-en-d0646554.webp)
+![The être house: verbs of motion and change of state placed around a house](/vault-assets/bv-09-verbes-pronominaux-modaux-impersonnel-2-en-d0646554.webp)
 *Figure 2. The être house: verbs of motion and change of state placed around a house. Redrawn for illustration.*
 
 The sixteen verbs in the figure are *naître, mourir, devenir, tomber, monter, descendre, rester, arriver, entrer, aller, sortir, partir, venir, rentrer, retourner, passer*, plus derived verbs like *revenir, redescendre*. There is an explanation that is easier to remember than a list.
@@ -203,7 +203,7 @@ These are **unaccusative verbs**. Their subject does not actively do anything; i
 
 Sorace (2000) arranged intransitive verbs on a seven-step scale called the auxiliary selection hierarchy. At the top are change-of-location verbs, which select BE most consistently; at the bottom are controlled, non-motional processes, which select HAVE most consistently; the steps in between vary from language to language. Verbs at the BE end form the core of unaccusativity and express a change with an endpoint (Keller & Sorace, 2003).
 
-![bv-09-verbes-pronominaux-modaux-impersonnel-3-en](/vault-assets/bv-09-verbes-pronominaux-modaux-impersonnel-3-en-ad3fcc71.webp)
+![The auxiliary selection hierarchy, adapted from Sorace (2000)](/vault-assets/bv-09-verbes-pronominaux-modaux-impersonnel-3-en-ad3fcc71.webp)
 *Figure 3. The auxiliary selection hierarchy, adapted from Sorace (2000). The French examples are for illustration only and are not taken from Sorace (2000).*
 
 In French, *être* is stable at the change-of-location step: *arriver, partir, tomber*. At the change-of-state step, only some verbs take *être* (*naître, mourir, devenir*), while many others take *avoir*: *Il a grandi*, *Elle a vieilli*. And *marcher, courir, nager* are verbs of motion that take *avoir* (*J'ai couru*): they are controlled activities with no destination. *Arriver* takes *être* (*Je suis arrivé*) because it expresses a change of location with an endpoint. The question to ask: does the subject *do* something, or *undergo* something?

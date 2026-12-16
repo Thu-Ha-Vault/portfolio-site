@@ -362,7 +362,7 @@ Có thể bộ dữ liệu gốc dùng định nghĩa khác, có thể đây là
 
 Tính lại Câu 4 theo ngưỡng WHO: nhóm dưới 2,5 kg chỉ còn 3 trẻ, mẹ nặng trung bình 51,33 kg trước mang thai, so với 57,97 kg ở 39 trẻ còn lại; Welch t-test cho p ≈ 0,14. Chiều chênh lệch vẫn như cũ, nhưng với 3 trẻ thì không thể nói gì hơn một mô tả (Hình 2).
 
-![bv-04-data-frames-2](/vault-assets/bv-04-data-frames-2-65ad6d75.webp)
+![Cân nặng trước mang thai của mẹ theo nhóm nhẹ cân, hai cách định nghĩa: theo cột low.birthweight có sẵn (trái) và theo ngưỡng WHO dưới 2,5 kg (phải)](/vault-assets/bv-04-data-frames-2-65ad6d75.webp)
 
 *Hình 2. Cân nặng trước mang thai của mẹ theo nhóm nhẹ cân, hai cách định nghĩa: theo cột `low.birthweight` có sẵn (trái) và theo ngưỡng WHO dưới 2,5 kg (phải). Mỗi chấm là một trẻ; hộp là khoảng tứ phân vị, vạch giữa là trung vị. Dữ liệu: `birthweight.csv` (UC Davis Bioinformatics Core, 2022), n = 42.*
 
@@ -418,7 +418,7 @@ Trang trợ giúp `?data.frame` của R dẫn đúng một nguồn: chương 3 "
 
 Cấu trúc này lan sang Python với pandas DataFrame (McKinney, 2010), và trong R được làm mới với tibble thuộc tidyverse (Wickham et al., 2019). Hình 1 đặt các mốc trên một trục thời gian.
 
-![bv-04-data-frames-1](/vault-assets/bv-04-data-frames-1-59bc6c40.webp)
+![Các mốc chính từ mô hình quan hệ đến data frame hiện đại](/vault-assets/bv-04-data-frames-1-59bc6c40.webp)
 
 *Hình 1. Các mốc chính từ mô hình quan hệ đến data frame hiện đại. Nguồn: Codd (1970); Becker et al. (1988); Chambers & Hastie (1992); Ihaka & Gentleman (1996); McKinney (2010); Wickham (2014); Wickham et al. (2019).*
 

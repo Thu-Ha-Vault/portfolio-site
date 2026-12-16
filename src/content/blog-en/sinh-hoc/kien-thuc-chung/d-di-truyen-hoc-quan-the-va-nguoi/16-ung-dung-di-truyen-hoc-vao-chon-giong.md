@@ -96,7 +96,7 @@ The $H_t$ formula is about a single locus. The breeder's question is different: 
 
 </div>
 
-![bv-16-ung-dung-di-truyen-hoc-vao-chon-giong-1-en](/vault-assets/bv-16-ung-dung-di-truyen-hoc-vao-chon-giong-1-en-201fbfc6.webp)
+![Proportion of loci still heterozygous by number of selfing generations after F1 (calculated from H_t = H_0(1/2)^t, not measured data), compared with doubled…](/vault-assets/bv-16-ung-dung-di-truyen-hoc-vao-chon-giong-1-en-201fbfc6.webp)
 *Figure 1. Proportion of loci still heterozygous by number of selfing generations after F1 (calculated from $H_t = H_0(1/2)^t$, not measured data), compared with doubled haploids, which are homozygous at every locus after a single step (section 4.2).*
 
 ### 2.3. Heterosis: the phenomenon, the hypotheses and the evidence
@@ -309,7 +309,7 @@ A primary example: bread wheat is hexaploid, and each gene usually has three hom
 
 The difference from the genetic engineering in section 6: a transgenic plant carries a foreign gene, while a gene-edited plant may carry only a small change in one of its own genes. Gene editing still has limits. You have to know which gene controls the trait, and areas that still need work include delivery of the tools into cells, editing specificity and the efficiency of homology-directed repair (Chen et al., 2019). For traits controlled by hundreds of small-effect genes, the genomic selection described in section 7.2 remains the better tool.
 
-![bv-16-ung-dung-di-truyen-hoc-vao-chon-giong-2-en](/vault-assets/bv-16-ung-dung-di-truyen-hoc-vao-chon-giong-2-en-c15baec0.webp)
+![Breeding milestones cited in this article, 1917–2016](/vault-assets/bv-16-ung-dung-di-truyen-hoc-vao-chon-giong-2-en-c15baec0.webp)
 *Figure 2. Breeding milestones cited in this article, 1917–2016.*
 
 ## 8. Comparing breeding methods

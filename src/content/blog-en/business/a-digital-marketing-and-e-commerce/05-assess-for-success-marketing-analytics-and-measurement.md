@@ -122,7 +122,7 @@ print("Survey 95%/±5%:", math.ceil(z ** 2 * 0.25 / 0.05 ** 2))
 
 With a 3% baseline, two-sided α = 0.05, and 80% power, you need 207,938 users per group to detect a 5% relative lift (3.0% to 3.15%), 53,211 for 10% (to 3.3%), and 13,914 for 20% (to 3.6%). Halve the lift you want to detect and the sample size grows about fourfold. Figure 1 plots power against sample size for three MDE levels.
 
-![bv-05-assess-for-success-marketing-analytic-1-en](/vault-assets/bv-05-assess-for-success-marketing-analytic-1-en-c00e9fb2.webp)
+![Statistical power by users per group, 3% baseline, two-sided α = 0.05](/vault-assets/bv-05-assess-for-success-marketing-analytic-1-en-c00e9fb2.webp)
 *Figure 1. Statistical power by users per group, 3% baseline, two-sided α = 0.05. The dashed line marks 80% power. Computed with the normal approximation.*
 
 Many online sample size calculators solve a different problem: estimating **one** proportion in a survey with a given margin of error, using $n = z^2 p(1-p)/E^2$. At 95% confidence, a ±5% margin, and p = 0.5, that formula gives 385 people; at 99%, 664. Those numbers are right for a survey, but for an A/B test on a 3% conversion rate they leave you more than a hundred times short. The "30 or more is enough" rule doesn't apply either: at a rate as low as 3%, thirty people often produce zero conversions (see [the article on data cleaning and the n ≥ 30 rule](/en/blog/process-data-from-dirty-to-clean/)).
@@ -170,7 +170,7 @@ for k in (1, 5, 10, 20):                    # number of evenly spaced looks
 
 Looking once at the end gives 5.3% false positives, close to the nominal 5%. Looking 5 times gives 14.8%, 10 times gives 19.9%, and 20 times gives 25.2%: one in every four useless experiments gets declared a winner.
 
-![bv-05-assess-for-success-marketing-analytic-2-en](/vault-assets/bv-05-assess-for-success-marketing-analytic-2-en-86a90619.webp)
+![False positive rate in 10,000 simulated A/A tests (3% conversion rate, 20,000 users per group) when stopping at the first z > 1.96, by number of looks at the…](/vault-assets/bv-05-assess-for-success-marketing-analytic-2-en-86a90619.webp)
 *Figure 2. False positive rate in 10,000 simulated A/A tests (3% conversion rate, 20,000 users per group) when stopping at the first |z| > 1.96, by number of looks at the results.*
 
 There are two fixes. The simplest is to fix the sample size in advance and read the results once, when the sample is complete. The second is a sequential test. Johari et al. (2022) propose "always-valid" p-values and confidence intervals that allow continuous monitoring while still controlling false positives, and the method has been deployed on the Optimizely platform.
@@ -243,7 +243,7 @@ incremental = (conv[D].mean() - conv[~D].mean()) * D.sum()
 print(f"Last {last}, First {first}, Linear {linear:.0f}, Experiment {incremental:.0f}")
 ```
 
-![bv-05-assess-for-success-marketing-analytic-3-en](/vault-assets/bv-05-assess-for-success-marketing-analytic-3-en-9e7ed49c.webp)
+![Conversions credited to display under three attribution models, compared with incremental conversions measured by the experiment](/vault-assets/bv-05-assess-for-success-marketing-analytic-3-en-9e7ed49c.webp)
 *Figure 3. Conversions credited to display under three attribution models, compared with incremental conversions measured by the experiment. Simulated data (200,000 users, seed 7).*
 
 Last click credits display with only 144 conversions, because nearly every order ends with search. First click credits 1,056, more than the true figure, because it also counts people who would have searched and bought anyway. Linear credits 600. None of the models is right. Which way each one misses depends on behavioral structure the model can't see. Comparing first click with last click shows that display tends to start journeys, but that's still observational analysis, not evidence that display caused the orders.

@@ -127,7 +127,7 @@ Step names are easy to confuse (Google's Manage and USGS's Manage Quality are tw
 | Long-term archiving, preservation | — | — | — | — | Archive | Preserve | Preservation Action |
 | Destruction | — | — | — | — | Destroy | — | (Dispose) |
 
-![bv-01-foundations-data-data-everywhere-1-en](/vault-assets/bv-01-foundations-data-data-everywhere-1-en-27368882.webp)
+![Table 1 as a heatmap](/vault-assets/bv-01-foundations-data-data-everywhere-1-en-27368882.webp)
 
 **Figure 1.** Table 1 as a heatmap. Dark cells: an explicit step (a main step or a cross-cutting element); light cells: the function is implicit in another step or is only an occasional action; gray cells: absent. The dashed line separates the analysis models (left) from the data life cycles (right). Sources: Fayyad et al. (1996a); Wild and Pfannkuch (1999); Higgins (2008); Faundeen et al. (2014); Google (n.d.); IBM (n.d.).
 

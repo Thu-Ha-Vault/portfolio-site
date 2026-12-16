@@ -72,7 +72,7 @@ Tense places an event on the time line relative to an anchor. Linguists distingu
 
 Reichenbach (1947) described each tense with three points: S (speech time), E (event time) and R (reference time, the vantage point from which the sentence views the event). For the *plus-que-parfait* the order is E – R – S: the event precedes the reference point, and the reference point lies in the past. For the *futur antérieur* the order is S – E – R: the event comes after the moment of speaking but before a future anchor (Hamm & Bott, 2024).
 
-![bv-16-temps-aspect-mode-et-voix-1-en](/vault-assets/bv-16-temps-aspect-mode-et-voix-1-en-81650a33.webp)
+![Six indicative tenses in terms of S, R and E (redrawn after Reichenbach, 1947, and Hamm & Bott, 2024)](/vault-assets/bv-16-temps-aspect-mode-et-voix-1-en-81650a33.webp)
 *Figure 1. Six indicative tenses in terms of S, R and E (redrawn after Reichenbach, 1947, and Hamm & Bott, 2024). In the conditionnel row, E follows R; where E falls relative to S is not fixed.*
 
 S–R–E is an illustration, not a complete theory of tense. It says nothing about aspect: the *imparfait* and the *passé simple* share the configuration E,R – S, yet they are not interchangeable.
@@ -99,7 +99,7 @@ In French, the *imparfait* is the imperfective tense. It presents an action as o
 
 The *passé composé* and *passé simple* are perfective: the passé composé for actions that can be located in the past, the passé simple for actions in written narrative; with both, the imparfait keeps the descriptive role (Boularès & Frérot, 1997).
 
-![bv-16-temps-aspect-mode-et-voix-2-en](/vault-assets/bv-16-temps-aspect-mode-et-voix-2-en-e65a9031.webp)
+![Two viewpoints in "Je lisais quand il est arrivé": the imparfait opens a "window" inside the reading, the passé composé presents the arrival as one bounded…](/vault-assets/bv-16-temps-aspect-mode-et-voix-2-en-e65a9031.webp)
 *Figure 2. Two viewpoints in "Je lisais quand il est arrivé": the imparfait opens a "window" inside the reading, the passé composé presents the arrival as one bounded whole.*
 
 ### Background and foreground in storytelling

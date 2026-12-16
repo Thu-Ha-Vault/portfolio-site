@@ -150,7 +150,7 @@ INSERT INTO fish VALUES
  (9, 19.9, 'III'), (10, 21.0, 'IV'), (11, 22.0, 'IV'), (12, 22.0, 'V');
 ```
 
-![bv-03-sap-xep-tim-kiem-1](/vault-assets/bv-03-sap-xep-tim-kiem-1-695bcaed.webp)
+![Chiều dài 12 cá mô phỏng, xếp giảm dần](/vault-assets/bv-03-sap-xep-tim-kiem-1-695bcaed.webp)
 *Hình 1. Chiều dài 12 cá mô phỏng, xếp giảm dần. Ba cá 21,0 cm (cam) nằm đúng ở ranh giới Top 5: chỉ còn một chỗ cho ba con.*
 
 "5 cá dài nhất" không có một đáp án duy nhất: bốn con đầu chắc chắn (8, 6, 11, 12), chỗ thứ năm thuộc về một trong ba con 21,0 cm. Bảng 4 so sánh các cách viết trên cùng dữ liệu.
@@ -234,7 +234,7 @@ Với `OFFSET`, S11 chen lên đầu đẩy mọi dòng xuống một bậc, nê
 
 Về tốc độ, thí nghiệm dùng bảng `variants` mô phỏng 1 triệu dòng với khoá chính số nguyên, đo thời gian lấy một trang 20 dòng ở các vị trí khác nhau, mỗi điểm 30 lần (SQLite 3.45.3 in-memory, Python 3.13.2, CPU Intel Core i5-5350U, 23/11/2026). Ở trang đầu, hai cách gần như bằng nhau (trung vị 0,029 ms và 0,027 ms). Khi bỏ qua 900.000 dòng, `OFFSET` mất trung vị 12,97 ms, còn keyset vẫn 0,028 ms (Hình 2). `EXPLAIN QUERY PLAN` cho thấy keyset là một lần tìm trên khoá chính, không duyệt các dòng phía trước.
 
-![bv-03-sap-xep-tim-kiem-2](/vault-assets/bv-03-sap-xep-tim-kiem-2-b494763a.webp)
+![Thời gian lấy một trang 20 dòng theo vị trí trang, bảng 1 triệu dòng, trục tung thang log](/vault-assets/bv-03-sap-xep-tim-kiem-2-b494763a.webp)
 *Hình 2. Thời gian lấy một trang 20 dòng theo vị trí trang, bảng 1 triệu dòng, trục tung thang log. Trung vị 30 lần chạy, vạch lỗi là khoảng tứ phân vị. Kết quả từ một máy, chỉ để so sánh tương đối.*
 
 Con số tuyệt đối phụ thuộc phần cứng và phiên bản; điều ổn định là hình dạng: thời gian của `OFFSET` tăng gần tuyến tính theo số dòng bị bỏ, còn keyset gần như phẳng khi có index trên khoá. Keyset cũng có giới hạn: không nhảy thẳng đến trang thứ k được mà phải đi tuần tự (Winand, 2014), và cần khoá sắp xếp duy nhất; sắp theo cột có giá trị trùng thì phải thêm cột phá hoà vào cả `ORDER BY` lẫn `WHERE`. Với dữ liệu hệ gen, khoá tự nhiên là toạ độ ghép. Nếu `chrom` là chuỗi, ghép thẳng `(chrom, start)` sẽ đi theo thứ tự từ điển, chr10 trước chr2 (Bảng 5 ở mục 7). Nên dùng số `rank` từ bảng tra ở mục 7 làm khoá đầu: `WHERE (rank, start) > (:last_rank, :last_start)` đi cùng `ORDER BY rank, start`. Cách viết này cần hệ quản trị hỗ trợ so sánh bộ giá trị (row value); SQLite có hỗ trợ.

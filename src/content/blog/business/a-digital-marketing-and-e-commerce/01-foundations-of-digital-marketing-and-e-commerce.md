@@ -264,7 +264,7 @@ print(journey)
 # 3     4     Paid search          0.0       100.0    25.0
 ```
 
-![bv-01-foundations-of-digital-marketing-and--1](/vault-assets/bv-01-foundations-of-digital-marketing-and-1-e395c4f1.webp)
+![Cùng một hành trình, ba mô hình cho ba câu chuyện khác nhau về "kênh nào hiệu quả" (dữ liệu giả định)](/vault-assets/bv-01-foundations-of-digital-marketing-and-1-e395c4f1.webp)
 
 *Hình 4. Cùng một hành trình, ba mô hình cho ba câu chuyện khác nhau về "kênh nào hiệu quả" (dữ liệu giả định).*
 
@@ -303,7 +303,7 @@ print("gia tăng thật:", y.sum() - buy(np.zeros(N, bool), retarget).sum(),
 # gia tăng thật: 126 4
 ```
 
-![bv-01-foundations-of-digital-marketing-and--2](/vault-assets/bv-01-foundations-of-digital-marketing-and-2-e90e92c2.webp)
+![Mô phỏng (không phải dữ liệu thực): last-click ghi cho retargeting 522 đơn, trong khi kênh này chỉ thực sự tạo ra 4 đơn](/vault-assets/bv-01-foundations-of-digital-marketing-and-2-e90e92c2.webp)
 
 *Hình 5. Mô phỏng (không phải dữ liệu thực): last-click ghi cho retargeting 522 đơn, trong khi kênh này chỉ thực sự tạo ra 4 đơn.*
 

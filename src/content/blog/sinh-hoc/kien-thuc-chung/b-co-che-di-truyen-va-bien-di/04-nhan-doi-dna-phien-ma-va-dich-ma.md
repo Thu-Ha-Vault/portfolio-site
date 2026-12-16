@@ -127,7 +127,7 @@ Mô hình xoắn kép gợi ý cách sao chép nhưng chưa nói hai mạch con 
 
 Hình 1 cho thấy vì sao hai thế hệ là đủ. Đây là dự đoán của từng mô hình do mô phỏng tạo ra, không phải dữ liệu đo.
 
-![bv-04-nhan-oi-dna-phien-ma-va-dich-ma-1](/vault-assets/bv-04-nhan-oi-dna-phien-ma-va-dich-ma-1-ed620ae6.webp)
+![Băng DNA dự đoán trong gradient CsCl theo ba mô hình, thế hệ 0–3 sau khi chuyển từ ¹⁵N sang ¹⁴N](/vault-assets/bv-04-nhan-oi-dna-phien-ma-va-dich-ma-1-ed620ae6.webp)
 *Hình 1. Băng DNA dự đoán trong gradient CsCl theo ba mô hình, thế hệ 0–3 sau khi chuyển từ ¹⁵N sang ¹⁴N. Độ dày băng tỉ lệ với phần phân tử; số bên cạnh là số phân tử ở băng đó trên tổng số. Dữ liệu mô phỏng; số phân tử ở mỗi băng khớp với kết quả của đoạn code ở mục 9.*
 
 Ở nhân thực, Taylor, Woods và Hughes (1957) cho rễ đậu tằm (*Vicia faba*) nhân đôi trong môi trường có thymidine đánh dấu bằng tritium (³H), sau đó chuyển sang môi trường không đánh dấu, rồi dùng phóng xạ tự ghi để xem nhiễm sắc tử nào mang phóng xạ. Kiểu phân bố phóng xạ qua các lần phân bào tương thích với nhân đôi bán bảo tồn ở mức nhiễm sắc thể.
@@ -199,7 +199,7 @@ Hình dạng θ phù hợp với nhân đôi đi theo hai chạc từ một đi�
 
 Từ đó, một đơn vị tái bản có $m$ đoạn Okazaki (tính cả hai chạc) cần $m + 2$ đoạn mồi. Với $r$ đơn vị tái bản có tổng $m$ đoạn Okazaki, số đoạn mồi là $m + 2r$. Nếu phân tử nhân đôi $k$ lần và lần nào cũng giống nhau, tổng số "lần nhân đôi một phân tử" là $1 + 2 + \dots + 2^{k-1} = 2^k - 1$, nên tổng số đoạn mồi là $(m + 2r)(2^k - 1)$.
 
-![bv-04-nhan-oi-dna-phien-ma-va-dich-ma-2](/vault-assets/bv-04-nhan-oi-dna-phien-ma-va-dich-ma-2-3797e456.webp)
+![Một bong bóng tái bản với 3 đoạn Okazaki ở mỗi chạc (m = 6)](/vault-assets/bv-04-nhan-oi-dna-phien-ma-va-dich-ma-2-3797e456.webp)
 *Hình 2. Một bong bóng tái bản với 3 đoạn Okazaki ở mỗi chạc (m = 6). Hai mạch liên tục mỗi mạch một mồi (số 1, 2), sáu đoạn Okazaki mỗi đoạn một mồi: tổng 8 = 6 + 2. Sơ đồ tự vẽ, không theo tỉ lệ.*
 
 Khi giả định thay đổi, công thức thay đổi theo. Nếu đơn vị tái bản chỉ có một chạc (nhân đôi một chiều, gặp ở một số vi khuẩn theo IGNOU, n.d.-a), số mồi là $m + 1$. Công thức cũng là mô hình đếm: ở điểm khởi đầu thực tế, cách mạch liên tục được mồi phức tạp hơn ba giả định trên.

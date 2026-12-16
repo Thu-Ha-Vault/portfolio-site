@@ -96,7 +96,7 @@ flowchart TB
 
 Oxygen có độ âm điện lớn hơn hydrogen và phân tử nước gấp khúc, nên đầu oxygen mang một phần điện tích âm, hai đầu hydrogen mang một phần điện tích dương. Nước là phân tử **phân cực (polar)**, tạo được liên kết hydrogen với các phân tử bên cạnh (Bộ Giáo dục và Đào tạo, n.d.; Campbell et al., n.d.).
 
-![Hình - Phân tử nước và liên kết hiđro](/vault-assets/hinh-phan-tu-nuoc-va-lien-ket-hidro-dd9ab524.svg)
+![Phân tử nước và liên kết hiđro](/vault-assets/hinh-phan-tu-nuoc-va-lien-ket-hidro-dd9ab524.svg)
 
 Từ đó có ba đặc tính (Campbell et al., n.d.): **nhiệt dung riêng cao**, vì phải phá bớt liên kết hydrogen trước khi nhiệt độ tăng; là **dung môi của chất phân cực và ion**, vì các đầu tích điện bao quanh và tách chúng ra; và **phân biệt chất ưa nước (hydrophilic) với chất kị nước (hydrophobic)**.
 
@@ -136,7 +136,7 @@ Giữa các phân tử phospholipid trong màng **không có liên kết cộng 
 
 **Bậc 1** là trình tự amino acid nối bằng liên kết peptide giữa nhóm –COOH của amino acid này và nhóm –NH₂ của amino acid kế tiếp, có chiều từ đầu N đến đầu C (Hoàng Trọng Phán, 2012). Phản ứng nhận biết liên kết peptide như phản ứng biuret có trong bài thực hành định tính amino acid và protein.
 
-![Hình - Công thức amino acid và liên kết peptide](/vault-assets/hinh-cong-thuc-amino-acid-va-lien-ket-peptide-1bfe7b9b.svg)
+![Công thức amino acid và liên kết peptide](/vault-assets/hinh-cong-thuc-amino-acid-va-lien-ket-peptide-1bfe7b9b.svg)
 
 **Bậc 2** gồm **xoắn α (α-helix)** và **phiến β (β-sheet)**, giữ bởi liên kết hydrogen giữa nhóm C=O và N–H của *khung* peptide, không phụ thuộc gốc R. Pauling, Corey và Branson (1951) đề xuất hai cấu hình xoắn có liên kết hydrogen của chuỗi polypeptide, trong đó có xoắn α. Eisenberg (2003) nhận xét các mô hình này chính xác đáng kinh ngạc nhưng chưa giải quyết chiều xoắn. Xoắn α trong protein tự nhiên là **xoắn phải**: một khảo sát Ngân hàng dữ liệu protein (PDB) chỉ xác nhận 31 đoạn xoắn trái trong 7.284 protein, phần lớn dài khoảng 4 gốc (Novotny & Kleywegt, 2005).
 
@@ -191,7 +191,7 @@ $$T_m \approx 69{,}3 + 0{,}41 \times \%GC \quad (^\circ\mathrm{C})$$
 
 Phương trình chỉ áp dụng cho DNA sợi dài ở điều kiện muối tương ứng; đoạn mồi PCR ngắn hay nồng độ muối khác cần công thức khác.
 
-![bv-01-thanh-phan-hoa-hoc-cua-te-bao-1](/vault-assets/bv-01-thanh-phan-hoa-hoc-cua-te-bao-1-abaa5882.webp)
+![Đường Tm theo %GC tính từ phương trình Marmur–Doty thường được trích dẫn](/vault-assets/bv-01-thanh-phan-hoa-hoc-cua-te-bao-1-abaa5882.webp)
 
 *Hình 4. Đường Tm theo %GC tính từ phương trình Marmur–Doty thường được trích dẫn. Đây là đường tính toán minh hoạ, không phải số đo; ba điểm ứng với DNA có 30%, 50% và 70% G+C.*
 
@@ -236,7 +236,7 @@ DNA thắng ở tiêu chí lưu trữ; RNA thắng ở tiêu chí biểu hiện.
 
 RNA vẫn là vật chất di truyền ở một số virus (Bộ Giáo dục và Đào tạo, n.d.; Hoàng Trọng Phán, 2012). Trong tế bào động vật có vú, theo khối lượng, rRNA chiếm khoảng 80–90% RNA tổng số, tRNA khoảng 10–15%, mRNA chỉ khoảng 3–7% (Palazzo & Lee, 2015). Quá trình nhân đôi, phiên mã và dịch mã được trình bày ở [bài về nhân đôi DNA, phiên mã và dịch mã](/blog/nhan-doi-dna-phien-ma-va-dich-ma/).
 
-![bv-01-thanh-phan-hoa-hoc-cua-te-bao-2](/vault-assets/bv-01-thanh-phan-hoa-hoc-cua-te-bao-2-ca2effa8.webp)
+![Khoảng tỉ lệ các loại RNA trong RNA tổng số của tế bào động vật có vú, theo khối lượng (số liệu: Palazzo & Lee, 2015, Bảng 1)](/vault-assets/bv-01-thanh-phan-hoa-hoc-cua-te-bao-2-ca2effa8.webp)
 
 *Hình 5. Khoảng tỉ lệ các loại RNA trong RNA tổng số của tế bào động vật có vú, theo khối lượng (số liệu: Palazzo & Lee, 2015, Bảng 1).*
 

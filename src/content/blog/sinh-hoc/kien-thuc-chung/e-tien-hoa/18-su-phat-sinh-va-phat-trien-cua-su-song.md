@@ -187,7 +187,7 @@ Nutman và cộng sự (2016) mô tả các cấu trúc hình nón cao 1–4 cm 
 
 Tranh luận này quan trọng vì nó quyết định khoảng thời gian giữa lúc Trái Đất có nước lỏng (khoảng 4,4 tỉ năm, theo Wilde et al., 2001) và lúc có dấu vết sự sống chắc chắn. Nếu cấu trúc Isua là sinh học, sự sống đã có mặt và tạo cấu trúc đủ lớn để thấy bằng mắt chỉ vài trăm triệu năm sau khi Trái Đất ổn định. Nếu không, bằng chứng hoá thạch chắc chắn sớm nhất muộn hơn. Dù theo cách nào, ước tính LUCA khoảng 4,2 tỉ năm của Moody và cộng sự (2024) vẫn gợi ý sự sống xuất hiện sớm trong lịch sử Trái Đất.
 
-![bv-18-su-phat-sinh-va-phat-trien-cua-su-son-2](/vault-assets/bv-18-su-phat-sinh-va-phat-trien-cua-su-son-2-55ccf27f.webp)
+![Các mốc chính của liên đại Tiền Cambrian trên thang tuyến tính](/vault-assets/bv-18-su-phat-sinh-va-phat-trien-cua-su-son-2-55ccf27f.webp)
 *Hình 2. Các mốc chính của liên đại Tiền Cambrian trên thang tuyến tính. Số liệu: ICS v2024/12 (Cohen et al., 2013), Wilde et al. (2001), Moody et al. (2024), Nutman et al. (2016), Lyons et al. (2014), Narbonne (2005).*
 
 ### 5.3. Nguồn gốc sinh vật nhân thực
@@ -220,7 +220,7 @@ Cách đọc bảng: tuổi đáy của một kỉ cũng là tuổi đỉnh củ
 
 "Đệ tam" (Tertiary) không còn là đơn vị chính thức trong bảng ICS; khoảng thời gian này nay chia thành Paleogene và Neogene. "Đệ tứ" tương ứng Quaternary. Tên tiếng Việt cho Paleogene và Neogene chưa thống nhất giữa các tài liệu, nên bài giữ tên tiếng Anh theo ICS. Bảng cũng có hai đơn vị ít được nhắc trong tài liệu phổ thông: Hadean, liên đại đầu tiên trước 4031 Ma, và Ediacaran, kỉ cuối của Nguyên sinh, nơi xuất hiện những sinh vật đa bào lớn đầu tiên.
 
-![bv-18-su-phat-sinh-va-phat-trien-cua-su-son-1](/vault-assets/bv-18-su-phat-sinh-va-phat-trien-cua-su-son-1-5a3ec41f.webp)
+![Các kỉ của liên đại Hiển sinh theo ICS v2024/12 và vị trí năm đợt tuyệt chủng lớn](/vault-assets/bv-18-su-phat-sinh-va-phat-trien-cua-su-son-1-5a3ec41f.webp)
 *Hình 1. Các kỉ của liên đại Hiển sinh theo ICS v2024/12 và vị trí năm đợt tuyệt chủng lớn. Số liệu: Cohen et al. (2013, v2024/12).*
 
 ```python

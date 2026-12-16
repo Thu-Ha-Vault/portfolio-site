@@ -107,7 +107,7 @@ Với danh từ chỉ đồ vật và khái niệm, giống không liên quan đ
 
 Để có số cho từng đuôi, bài này chạy cùng ý tưởng trên Lexique 3.83, một cơ sở dữ liệu từ vựng tiếng Pháp mở có ghi từ loại và giống (New et al., 2004; Open Lexicon, n.d.). Chỉ xét các lemma danh từ có một giống duy nhất và tần suất ít nhất 1 lần trên một triệu từ trong sách hoặc phụ đề phim, tức là các danh từ thông dụng.
 
-![bv-03-les-noms-1](/vault-assets/bv-03-les-noms-1-0f106bc2.webp)
+![Tỉ lệ danh từ thông dụng mang đúng giống dự đoán theo đuôi, Lexique 3.83 (tự tính](/vault-assets/bv-03-les-noms-1-0f106bc2.webp)
 *Hình 1. Tỉ lệ danh từ thông dụng mang đúng giống dự đoán theo đuôi, Lexique 3.83 (tự tính; xanh = đuôi giống đực, cam = đuôi giống cái).*
 
 **Bảng 2.** Đuôi từ, giống dự đoán và ngoại lệ thông dụng (Lexique 3.83, lemma thông dụng)

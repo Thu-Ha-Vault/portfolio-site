@@ -110,7 +110,7 @@ print(table.drop(columns="so_phan_tu").sum().rename("Tổng ATP/glucose"))
 # Cũ: 36 và 38; đo được: 30 và 32
 ```
 
-![bv-23-quang-hop-va-ho-hap-o-thuc-vat-1](/vault-assets/bv-23-quang-hop-va-ho-hap-o-thuc-vat-1-9e75958c.webp)
+![Nguồn ATP từ một glucose theo bốn kịch bản](/vault-assets/bv-23-quang-hop-va-ho-hap-o-thuc-vat-1-9e75958c.webp)
 *Hình 1. Nguồn ATP từ một glucose theo bốn kịch bản. Phần chênh lệch lớn nhất nằm ở 8 NADH ti thể (24 so với 20 ATP).*
 
 30 hay 32 phụ thuộc vào đường đi của electron từ 2 NADH tế bào chất: màng trong ti thể không cho NADH đi qua, và các "con thoi" (shuttle) khác nhau cho hiệu suất khác nhau. Giáo trình sinh lý thực vật của Taiz và Zeiger (2010) ghi khoảng 60 ATP cho mỗi phân tử sucrose, tức khoảng 30 ATP cho mỗi hexose, khớp với cận dưới của Bảng 1.

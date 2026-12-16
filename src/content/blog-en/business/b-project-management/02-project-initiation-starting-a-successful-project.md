@@ -87,7 +87,7 @@ Outcome goal: "cut API response time to 200 ms this sprint." The matching learni
 
 Projects are team efforts, so Kleingeld, van Mierlo, and Arends (2011) is closer to real life. Their meta-analysis found that specific, difficult group goals raised group performance well above nonspecific goals (d = 0.80; k = 23 effect sizes); across all types of group goals, d = 0.56 (k = 49). The biggest numbers in the meta-analysis, though, belong to individual goals in interdependent groups: "egocentric" goals (maximize your own performance) had a very large negative effect, d = −1.75 (k = 6), while "groupcentric" goals (maximize your contribution to the group) had d = 1.20 (k = 4).
 
-![bv-02-project-initiation-starting-a-success-2-en](/vault-assets/bv-02-project-initiation-starting-a-success-2-en-b7e51ea8.webp)
+![Effect sizes of goals in two meta-analyses](/vault-assets/bv-02-project-initiation-starting-a-success-2-en-b7e51ea8.webp)
 *Figure 2. Effect sizes of goals in two meta-analyses. Data from the abstracts of Wood et al. (1987) and Kleingeld et al. (2011).*
 
 The group level differs from the individual level in one respect: Kleingeld et al. found no moderating effect of task complexity, whereas Wood et al. found a clear one for individuals. The authors also note how few recent field studies of group goals in organizations exist. So extending lab findings to project-level goals is a reasonable extrapolation, not a settled conclusion.
@@ -184,7 +184,7 @@ On this article's reading, Google treating 0.7 as a good score for aspirational 
 
 Gary et al. (2017) ran two experiments in which participants managed a business simulation with either a moderate goal or a stretch goal. Compared with moderate goals, stretch goals helped a few people reach very high results, but many abandoned the stretch goal for a lower self-set goal, or switched to a "survival" goal when facing bankruptcy. The result was higher performance variance, a right-skewed distribution, and **no positive main effect** on performance. Large gaps between goal and performance led participants to take more risks, lowered their commitment, and produced lower risk-adjusted performance.
 
-![bv-02-project-initiation-starting-a-success-1-en](/vault-assets/bv-02-project-initiation-starting-a-success-1-en-488c7004.webp)
+![Concept figure with simulated data (5,000 points per group, same mean): stretch goals make the distribution of results wider and right-skewed](/vault-assets/bv-02-project-initiation-starting-a-success-1-en-488c7004.webp)
 *Figure 3. Concept figure with simulated data (5,000 points per group, same mean): stretch goals make the distribution of results wider and right-skewed. It illustrates what the abstract of Gary et al. (2017) describes and does not use the paper's data.*
 
 The implication: aspirational OKRs suit a portfolio of many projects, where a few big wins make up for many misses and misses are cheap. For a single project with a fixed budget and a hard deadline, use committed OKRs.

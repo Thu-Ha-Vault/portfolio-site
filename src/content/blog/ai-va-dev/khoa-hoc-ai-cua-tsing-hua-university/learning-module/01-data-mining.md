@@ -205,7 +205,7 @@ Yang et al. (2015) ước tính hồi cứu cho giai đoạn 29/3/2009–11/7/20
 | AR(3) | 0,957 | 0,813 | 1,191 |
 | Naive (RMSE tuyệt đối) | 1 (0,348) | 1 (0,600) | 1 (0,499) |
 
-![bv-01-data-mining-1](/vault-assets/bv-01-data-mining-1-7bf1aa92.webp)
+![RMSE tương đối của bốn mô hình theo từng giai đoạn](/vault-assets/bv-01-data-mining-1-7bf1aa92.webp)
 
 *Hình 2. RMSE tương đối của bốn mô hình theo từng giai đoạn; số liệu chép từ Bảng 1 của Yang et al. (2015). Cột dưới đường đứt là tốt hơn mô hình naive.*
 
@@ -304,7 +304,7 @@ Bảng 4 là kết quả cho bốn mùa 2011/12–2014/15 (tuần 40 đến tu�
 | AR(3) | 0,410 | 0,423 | 0,594 | 0,618 |
 | LASSO 52 lag | 0,358 | 0,372 | 0,475 | 0,505 |
 
-![bv-01-data-mining-2](/vault-assets/bv-01-data-mining-2-7803f896.webp)
+![Mùa cúm 2012/13 ở Hoa Kỳ: wILI bản cuối, wILI công bố lần đầu và ước tính của LASSO 52 lag dùng dữ liệu as-of](/vault-assets/bv-01-data-mining-2-7803f896.webp)
 
 *Hình 3. Mùa cúm 2012/13 ở Hoa Kỳ: wILI bản cuối, wILI công bố lần đầu và ước tính của LASSO 52 lag dùng dữ liệu as-of. Dữ liệu CDC ILINet qua Delphi Epidata, tải 28/11/2026.*
 

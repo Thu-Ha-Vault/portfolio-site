@@ -182,7 +182,7 @@ print((100 * ps / total).round(2))   # freqlivres 7.13, freqfilms2 0.36
 
 Unambiguous passé simple forms have 12,094.3 tokens per million words in books (7.13% of all verb tokens) and 819.0 in subtitles (0.36%). Per million words, books have about 15 times as many as subtitles (New & Pallier, n.d.; computed December 15, 2026).
 
-![bv-19-le-passe-simple-et-le-passe-anterieur-1-en](/vault-assets/bv-19-le-passe-simple-et-le-passe-anterieur-1-en-1f3edf79.webp)
+![Share of verb tokens by tense, counting only unambiguous forms (every tag in the same tense), in books and subtitles](/vault-assets/bv-19-le-passe-simple-et-le-passe-anterieur-1-en-1f3edf79.webp)
 *Figure 1. Share of verb tokens by tense, counting only unambiguous forms (every tag in the same tense), in books and subtitles. Data: Lexique 3.83 (New & Pallier, n.d.). The present is undercounted because many present forms match the subjunctive or imperative and are excluded.*
 
 For comparison, the imparfait takes 20.80% in books and 5.30% in subtitles; the present 17.03% vs. 33.84%; the futur simple 1.56% vs. 3.08%. The imperfect subjunctive, a tense that survives almost only in literature, has 0.50% vs. 0.01%. The passé simple is not "dead" in that way: in novels, roughly one verb token in 14 is an unambiguous passé simple form.
@@ -191,7 +191,7 @@ For comparison, the imparfait takes 20.80% in books and 5.30% in subtitles; the 
 
 Broken down by person, in books the third person singular accounts for 81.2% and the third person plural for 9.4% of unambiguous passé simple tokens, about 90.6% combined. The *je* form takes 6.9%, most likely from first-person novels; the second person is close to zero. In subtitles, the third person totals about 82%.
 
-![bv-19-le-passe-simple-et-le-passe-anterieur-2-en](/vault-assets/bv-19-le-passe-simple-et-le-passe-anterieur-2-en-02cc636f.webp)
+![Distribution by person of unambiguous passé simple tokens in books](/vault-assets/bv-19-le-passe-simple-et-le-passe-anterieur-2-en-02cc636f.webp)
 *Figure 2. Distribution by person of unambiguous passé simple tokens in books. Data: Lexique 3.83 (New & Pallier, n.d.).*
 
 *Table 5. The 15 most frequent unambiguous passé simple forms in books, tokens per million words (Lexique 3.83; VER and AUX rows of the same form added together).*
@@ -277,7 +277,7 @@ The conjunctions that typically introduce the passé antérieur are *quand, lors
 
 Calling the passé antérieur "the literary plus-que-parfait" oversimplifies, because the plus-que-parfait can also precede an action in the passé simple: *Le bébé s'était endormi : elle sortit sans faire de bruit* (Boularès & Frérot, 1997). Here the plus-que-parfait describes a state that already held; the passé antérieur, by contrast, stresses an action completed **just before** the next one. The title of Bertinetto's (1987) paper proposes calling the tense *passé immédiatement antérieur*. Abecassis (2007) revisits its place in the tense system.
 
-![bv-19-le-passe-simple-et-le-passe-anterieur-3-en](/vault-assets/bv-19-le-passe-simple-et-le-passe-anterieur-3-en-3c40baa8.webp)
+![Schematic (not data): the passé antérieur places an action as finished just before an event in the passé simple](/vault-assets/bv-19-le-passe-simple-et-le-passe-anterieur-3-en-3c40baa8.webp)
 *Figure 4. Schematic (not data): the passé antérieur places an action as finished just before an event in the passé simple; the plus-que-parfait places it as finished earlier, possibly long before.*
 
 Compare two constructed sentences: *Dès qu'il eut fermé la porte, le téléphone sonna* ("The moment he closed the door, the phone rang"), where the two actions follow each other directly; and *Il avait fermé la porte depuis longtemps quand le téléphone sonna*, where closing the door lies well in the past and the passé antérieur would sound off.

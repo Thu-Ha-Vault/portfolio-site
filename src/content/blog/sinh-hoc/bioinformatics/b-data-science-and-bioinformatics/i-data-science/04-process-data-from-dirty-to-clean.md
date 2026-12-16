@@ -456,7 +456,7 @@ log-normal     100   91.6%      7.9%      0.4%
 log-normal    1000   94.2%      4.3%      1.5%
 ```
 
-![bv-04-data-cleaning-2](/vault-assets/bv-04-data-cleaning-2-01cb84c2.webp)
+![Tỷ lệ t-interval 95% nằm hẳn về một phía của μ (kết quả của code trên)](/vault-assets/bv-04-data-cleaning-2-01cb84c2.webp)
 
 **Hình 4.** Tỷ lệ t-interval 95% nằm hẳn về một phía của μ (kết quả của code trên).
 
@@ -466,7 +466,7 @@ Với normal, mỗi phía hụt khoảng 2,5% ở mọi n. Với exponential ở
 
 Theo Greenland et al. (2016), mức tin cậy 95% là tần suất mà **các khoảng tạo bởi cùng một phương pháp** chứa giá trị thật khi mọi giả định đều đúng, tức tính chất của phương pháp chứ không của một khoảng cụ thể. Vì vậy, một khoảng tin cậy (confidence interval, CI) 95% cụ thể không có 95% cơ hội chứa giá trị thật (ngộ nhận số 19), không dự đoán 95% ước lượng của các nghiên cứu sau (số 22), và hai CI chồng nhau không có nghĩa là khác biệt không significant (số 21). Hiểu sai CI rất phổ biến: Hoekstra et al. (2014) đưa sáu phát biểu sai về CI cho 120 nhà nghiên cứu và 442 sinh viên tâm lý học, và trung bình mỗi người vẫn đồng ý với hơn ba.
 
-![bv-04-data-cleaning-1](/vault-assets/bv-04-data-cleaning-1-5134db99.webp)
+![100 khoảng tin cậy 95%, mỗi khoảng từ một mẫu n = 30 của phân phối normal (một lần chạy](/vault-assets/bv-04-data-cleaning-1-5134db99.webp)
 
 **Hình 5.** 100 khoảng tin cậy 95%, mỗi khoảng từ một mẫu n = 30 của phân phối normal (một lần chạy; trung bình qua 200 lần chạy là 4,8 khoảng không chứa μ).
 

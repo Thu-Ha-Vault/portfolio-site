@@ -436,7 +436,7 @@ A threshold of 10 removes the surviving females (n = 9). The threshold is a scie
 
 This section uses descriptive statistics only, to illustrate the technique; testing the difference between the two groups is the job of the Darwin's finches article.
 
-![bv-05-group-by-having-tong-hop-du-lieu-1-en](/vault-assets/bv-05-group-by-having-tong-hop-du-lieu-1-en-74a4459d.webp)
+![Beak depth of 100 G. fortis finches by survival × sex group. Black bars are group means; gray × marks show the group removed by HAVING COUNT() >= 10. Data:…](/vault-assets/bv-05-group-by-having-tong-hop-du-lieu-1-en-74a4459d.webp)
 
 **Figure 1.** Beak depth of 100 *G. fortis* finches by survival × sex group. Black bars are group means; gray × marks show the group removed by `HAVING COUNT(*) >= 10`. Data: HHMI BioInteractive (2021).
 

@@ -100,7 +100,7 @@ The case reported by Kim et al. (2018) shows how these sources add up. The autho
 
 In a student's variant-calling pipeline, the five groups look very concrete. Group (a) is a README that says "data from SRA" with no run accession. Group (b) is a tool that only lived on the author's personal page, which has since gone offline. Group (c) is a script with absolute paths like `...` or a manual Excel fix in the middle. Group (d) is an environment file that lists `bcftools` with no version number. Group (e) is rerunning with a different thread count and watching a few reads in repeats change places. Table 1 collects the five groups, the evidence and the matching layer of tooling; section 3 goes through each layer.
 
-![bv-11-quy-trinh-tai-lap-workflow-container--1-en](/vault-assets/bv-11-quy-trinh-tai-lap-workflow-container-1-en-611a76f9.webp)
+![Failure rates in three studies that measured whether analyses could be rerun](/vault-assets/bv-11-quy-trinh-tai-lap-workflow-container-1-en-611a76f9.webp)
 *Figure 1. Failure rates in three studies that measured whether analyses could be rerun. Numbers come from the abstracts of Ioannidis et al. (2009), Mangul et al. (2019) and Trisovic et al. (2022); the three studies measured different things, so the bars should not be compared directly.*
 
 | Source of drift | Evidence | Layer that addresses it | Still unsolved |

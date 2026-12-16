@@ -70,7 +70,7 @@ Cũng cần phân biệt bar chart với histogram, hai loại hình trông gi�
 
 Hình 1 cho thấy sáu loại biểu đồ trong bảng, vẽ từ chính hai bộ dữ liệu của bài.
 
-![bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-1](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-1-0b5e9b21.webp)
+![Sáu loại biểu đồ base R thường gặp, vẽ từ dữ liệu giả lập 45 học sinh và mtcars](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-1-0b5e9b21.webp)
 *Hình 1. Sáu loại biểu đồ base R thường gặp, vẽ từ dữ liệu giả lập 45 học sinh và `mtcars`.*
 
 Quy trình chọn biểu đồ có thể tóm thành sơ đồ sau.
@@ -120,7 +120,7 @@ barplot(bang, legend.text = TRUE)                 # cột chồng
 barplot(bang, beside = TRUE, legend.text = TRUE)  # cột kép
 ```
 
-![bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-2](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-2-f2e991e3.webp)
+![Cùng một bảng chéo giới tính × xếp loại (n = 45) vẽ bằng cột chồng (trái) và cột kép (phải)](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-2-f2e991e3.webp)
 *Hình 2. Cùng một bảng chéo giới tính × xếp loại (n = 45) vẽ bằng cột chồng (trái) và cột kép (phải).*
 
 Trong Hình 2, câu hỏi "ở mức Khá, nam hay nữ nhiều hơn" được trả lời ngay ở bên phải: nữ có 3 học sinh, nam không có ai. Ở bên trái bạn phải ước lượng độ dài đoạn trên. Cột chồng vẫn có chỗ dùng: khi **tổng** mỗi cột là thông tin chính (tổng số học sinh mỗi mức), đoạn dưới cùng là nhóm cần so sánh nhất, hoặc chỉ có hai nhóm con.
@@ -135,7 +135,7 @@ dotchart(as.vector(tab), labels = names(tab), xlab = "Số học sinh")
 pie(table(du_lieu$xep_loai))
 ```
 
-![bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-3](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-3-039bc1d0.webp)
+![Phân bố xếp loại của 45 học sinh giả lập: pie chart (trái) và dot chart sắp theo số đếm (phải)](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-3-039bc1d0.webp)
 *Hình 3. Phân bố xếp loại của 45 học sinh giả lập: pie chart (trái) và dot chart sắp theo số đếm (phải).*
 
 Trên pie trong Hình 3, rất khó nói "Trung bình" (4 học sinh) hay "Khá" (3) lớn hơn; trên dot chart thì thấy ngay. Bruce và Bruce (2017) ghi nhận giới thống kê thường tránh pie chart vì nó chứa ít thông tin trực quan hơn bar chart.
@@ -162,7 +162,7 @@ t.test(can_nang ~ gioi_tinh, data = du_lieu)   # mặc định là Welch t-test
 
 Nhóm nam có 22 học sinh, trung bình 52,33 kg (SD 4,73); nhóm nữ có 23 học sinh, trung bình 48,61 kg (SD 5,89). Welch t-test cho t = 2,34, df ≈ 41,8, p = 0,024. Nếu chỉ vẽ cột trung bình ± SD (panel trái của Hình 4), người đọc sẽ thấy hai cột chênh nhau gần 4 kg, có thêm p < 0,05, và dễ kết luận "nam nặng hơn".
 
-![bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-4](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-4-0b7342d9.webp)
+![Cân nặng theo giới của 45 học sinh giả lập, vẽ theo ba cách](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-4-0b7342d9.webp)
 *Hình 4. Cân nặng theo giới của 45 học sinh giả lập, vẽ theo ba cách. Vạch ngang ở panel giữa là trung bình nhóm. Cả 45 giá trị được sinh từ cùng một phân phối.*
 
 Panel giữa và phải cho thấy một bức tranh khác. Hai đám điểm chồng lấn gần hết, khoảng từ 41 đến 59 kg. Nhóm nữ có một giá trị đơn lẻ 32,04 kg, thấp hơn hẳn các điểm còn lại; khi vẽ boxplot cho cả 45 giá trị, đây là điểm duy nhất nằm ngoài râu. Bỏ giá trị này đi, trung bình nhóm nữ tăng từ 48,61 lên 49,36 kg và p vẫn là 0,044, nên kết quả không chỉ do một điểm. Lời giải thích đơn giản hơn: đây là **dương tính giả** (false positive). Khi không có khác biệt thật, khoảng 5% số lần lặp lại thí nghiệm sẽ cho p < 0,05 chỉ do ngẫu nhiên, và `set.seed(42)` tình cờ rơi vào nhóm đó.
@@ -179,7 +179,7 @@ p <- replicate(10000, {
 mean(p < 0.05)   # 0.0461
 ```
 
-![bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-5](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-5-becac7d0.webp)
+![Phân bố p-value của 10.000 bộ dữ liệu mô phỏng không có khác biệt thật](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-5-becac7d0.webp)
 *Hình 5. Phân bố p-value của 10.000 bộ dữ liệu mô phỏng không có khác biệt thật. Cột đỏ: p < 0,05.*
 
 Kết quả là 4,61% số lần cho p < 0,05, gần với mức 5% lý thuyết, và các p-value phân bố gần đều từ 0 đến 1 (Hình 5). Bài học không phải là t-test sai, mà là một con số tóm tắt kèm một p-value không đủ để người đọc đánh giá. Hiện từng điểm dữ liệu cho người đọc tự thấy mức chồng lấn của hai nhóm, đúng tinh thần "reveal, don't conceal" của Weissgerber et al. (2019).
@@ -218,7 +218,7 @@ hist(du_lieu$can_nang, breaks = seq(30, 60, by = 10))  # đúng 3 lớp
 hist(du_lieu$can_nang, breaks = 15)                    # 14 lớp rộng 2 kg
 ```
 
-![bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-6](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-6-5fbe4236.webp)
+![Cùng 45 giá trị cân nặng, ba cách chia khoảng cho ba hình dạng khác nhau](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-6-5fbe4236.webp)
 *Hình 6. Cùng 45 giá trị cân nặng, ba cách chia khoảng cho ba hình dạng khác nhau.*
 
 3 lớp gần như xoá mất hình dạng, 6 lớp cho một phân bố lệch trái nhẹ, 14 lớp cho hình răng cưa nhiều nhiễu. Với mẫu vài chục quan sát, histogram không ổn định; nên vẽ kèm strip chart hoặc thử vài giá trị `breaks`.
@@ -250,7 +250,7 @@ Trong dữ liệu giả lập có một học sinh điểm 0, một học sinh �
 
 Theo quy ước thứ hai, mỗi mức có dạng "từ … đến dưới …": từ 5,0 đến dưới 6,5 là Trung bình, từ 8,0 trở lên là Giỏi (mốc 10 được giữ nhờ `include.lowest = TRUE`). Nhóm Giỏi đổi từ 9 lên 12 học sinh chỉ vì cách đóng khoảng. Quy ước nào đúng tuỳ vào quy định xếp loại bạn đang áp dụng, nên hãy viết rõ quy ước đó trong phần phương pháp. Hình 7 cho thấy từng học sinh rơi vào mức nào theo mỗi quy ước.
 
-![bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-7](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-7-c2f4fa58.webp)
+![Điểm toán của 45 học sinh giả lập, tô màu theo mức xếp loại](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-7-c2f4fa58.webp)
 *Hình 7. Điểm toán của 45 học sinh giả lập, tô màu theo mức xếp loại. Trên: quy ước mặc định, điểm 0 thành `NA` (xám). Dưới: khoảng đóng bên trái. Đường đứt là các mốc 5; 6,5; 8.*
 
 <div class="callout callout-warning">
@@ -300,7 +300,7 @@ with(mtcars, plot(wt, mpg,
 with(mtcars, cor(wt, mpg))   # -0.868
 ```
 
-![bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-8](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-8-de93f931.webp)
+![Khối lượng và mức tiêu hao nhiên liệu của 32 mẫu xe trong mtcars, nhãn trục có đơn vị](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-8-de93f931.webp)
 *Hình 8. Khối lượng và mức tiêu hao nhiên liệu của 32 mẫu xe trong `mtcars`, nhãn trục có đơn vị. Hệ số tương quan Pearson r = −0,87 chỉ dùng để mô tả.*
 
 ## 7. Tái lập: từ `set.seed(42)` đến R Markdown

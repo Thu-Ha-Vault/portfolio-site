@@ -162,7 +162,7 @@ $$\widehat{\text{FDR}}(s) = \frac{N_{\text{decoy}}(\geq s)}{N_{\text{target}}(\g
 
 Elias and Gygi (2007) showed that this assumption is reasonable, that a **concatenated** target-decoy search works better than separate searches, that the error of the estimate can be calculated, and that different ways of building decoys give similar results when done properly. Figure 1 illustrates this with simulated data.
 
-![bv-08-proteomics-va-cau-truc-protein-1-en](/vault-assets/bv-08-proteomics-va-cau-truc-protein-1-en-f6acc7f4.webp)
+![Simulation of 60,000 target PSMs (15,000 correct, 45,000 wrong) and 45,000 decoy PSMs](/vault-assets/bv-08-proteomics-va-cau-truc-protein-1-en-f6acc7f4.webp)
 
 *Figure 1. Simulation of 60,000 target PSMs (15,000 correct, 45,000 wrong) and 45,000 decoy PSMs. The lowest cutoff giving an estimated FDR ≤ 1% is a score of 49.5; in the simulation, where the answer is known, the true FDR above that cutoff is 1.10%. Simulated data, not measured data.*
 
@@ -278,7 +278,7 @@ The discovery cohort had 21 HCC patients and 15 controls, but the samples were *
 
 The first thing to read closely is multiple-testing correction. The methods mention Benjamini–Hochberg only for the GO and KEGG enrichment analysis; for differential proteins they mention only a t-test and p < 0.05, with no correction (Dong et al., 2022). If all 281 proteins were tested and every null hypothesis were true, the expected number of false positives at p < 0.05 would be 281 × 0.05 ≈ 14; if only the 54 fold-change-filtered proteins were tested, about 2.7. Figure 2 simulates the first scenario.
 
-![bv-08-proteomics-va-cau-truc-protein-2-en](/vault-assets/bv-08-proteomics-va-cau-truc-protein-2-en-00a735cc.webp)
+![2,000 simulations: 281 proteins unchanged between two groups, 3 samples per group, two-sample t-test](/vault-assets/bv-08-proteomics-va-cau-truc-protein-2-en-00a735cc.webp)
 
 *Figure 2. 2,000 simulations: 281 proteins unchanged between two groups, 3 samples per group, two-sample t-test. On average 13.97 proteins reach unadjusted p < 0.05; after BH at 0.05, the average is 0.06 proteins, and 94.7% of simulations have no protein left. Simulated data.*
 
@@ -323,7 +323,7 @@ pLDDT below 50 is a fairly strong indicator of disorder (EMBL-EBI, n.d.-a; Tunya
 
 Two real proteins show why a mean pLDDT is the wrong thing to read. The AlphaFold DB v6 model of p53 (P04637, 393 amino acids) has a mean pLDDT of 75.06, with 52.7% of residues very high and 29.8% very low. ABL1 (P00519, 1,130 amino acids) has a mean pLDDT of 63.38, with 49.2% of residues very low (EMBL-EBI, n.d.-b). Figure 3 plots pLDDT by position, shaded according to UniProt annotations.
 
-![bv-08-proteomics-va-cau-truc-protein-3-en](/vault-assets/bv-08-proteomics-va-cau-truc-protein-3-en-64ab57b3.webp)
+![Per-residue pLDDT for p53 and ABL1 (AlphaFold DB, model v6)](/vault-assets/bv-08-proteomics-va-cau-truc-protein-3-en-64ab57b3.webp)
 
 *Figure 3. Per-residue pLDDT for p53 and ABL1 (AlphaFold DB, model v6). Gray: disordered regions per UniProt; green: the p53 DNA-binding domain (102–292) and the ABL1 kinase domain (242–493); purple: the p53 oligomerization region (325–356). Dotted lines: thresholds at 90, 70, 50.*
 
@@ -351,7 +351,7 @@ for name, (a, b) in regions.items():
 
 pLDDT tells you whether each region is predicted well, but not whether two regions are placed correctly relative to each other. That is PAE's job (predicted aligned error). Cell (x, y) of the PAE matrix is the expected position error, in ångströms, at residue x when the predicted and true structures are aligned on residue y (EMBL-EBI, n.d.-a). Low PAE between two domains means their relative position is predicted with confidence. High PAE means you should not interpret the relative orientation of the two domains.
 
-![bv-08-proteomics-va-cau-truc-protein-4-en](/vault-assets/bv-08-proteomics-va-cau-truc-protein-4-en-98b7c601.webp)
+![PAE matrix for ABL1 (AlphaFold DB, model v6)](/vault-assets/bv-08-proteomics-va-cau-truc-protein-4-en-98b7c601.webp)
 
 *Figure 4. PAE matrix for ABL1 (AlphaFold DB, model v6). Darker means lower error. Red lines mark the kinase domain, 242–493.*
 

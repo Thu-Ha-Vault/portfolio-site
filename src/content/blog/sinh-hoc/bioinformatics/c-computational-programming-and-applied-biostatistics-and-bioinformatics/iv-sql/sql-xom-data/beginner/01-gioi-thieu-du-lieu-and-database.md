@@ -45,7 +45,7 @@ Cơ sở dữ liệu (database) là tập dữ liệu có tổ chức, được 
 
 Dữ liệu nằm trong các **bảng** (table, trong lý thuyết gọi là relation). Mỗi **cột** (column, attribute) là một loại thông tin, như `symbol` hay `salary`; mỗi **dòng** (row, tuple hay bản ghi) là một đối tượng cụ thể, như một gene hay một nhân viên. Khác biệt với một sheet Excel nằm ở **schema**: bản khai báo tên cột, **kiểu dữ liệu** của từng cột, **khoá chính** (primary key) định danh mỗi dòng, **khoá ngoại** (foreign key) nối sang bảng khác, và các **ràng buộc** (constraint) như `NOT NULL` hay `CHECK`. Schema có trước dữ liệu; mỗi giá trị nhập vào phải hợp với nó.
 
-![bv-01-gioi-thieu-du-lieu-database-1](/vault-assets/bv-01-gioi-thieu-du-lieu-database-1-e576fc4c.webp)
+![Các thành phần của bảng gene: tên bảng, cột, dòng, khoá chính và kiểu dữ liệu khai báo trong schema](/vault-assets/bv-01-gioi-thieu-du-lieu-database-1-e576fc4c.webp)
 *Hình 1. Các thành phần của bảng `gene`: tên bảng, cột, dòng, khoá chính và kiểu dữ liệu khai báo trong schema. Dữ liệu minh hoạ.*
 
 **SQL** (Structured Query Language) là ngôn ngữ khai báo để làm việc với cơ sở dữ liệu quan hệ: bạn mô tả kết quả muốn có, DBMS tự quyết định cách lấy. Với bảng `employees` gồm các cột `id`, `full_name`, `department` và `salary`, câu sau lấy tên và lương của mọi nhân viên:
@@ -98,7 +98,7 @@ Sau đó lỗi không giảm. Abeysooriya và cộng sự (2021) quét PubMed Ce
 
 Cộng đồng danh pháp đã phản ứng theo cách hiếm thấy: hướng dẫn danh pháp gene người năm 2020 của HGNC ghi rằng mọi ký hiệu bị Excel tự chuyển thành ngày đã được đổi, ví dụ SEPT1 thành SEPTIN1, MARCH1 thành MARCHF1 (Bruford et al., 2020). Abeysooriya et al. (2021) lưu ý việc đổi tên ở người và chuột không giải quyết hết, vì ký hiệu gene của nhiều loài khác vẫn có thể bị đổi, và máy tính cài ngôn ngữ khác vẫn có thể bị ảnh hưởng.
 
-![bv-01-gioi-thieu-du-lieu-database-2](/vault-assets/bv-01-gioi-thieu-du-lieu-database-2-f7120639.webp)
+![Bốn mốc chính của vấn đề lỗi tên gene do bảng tính, 2004–2021](/vault-assets/bv-01-gioi-thieu-du-lieu-database-2-f7120639.webp)
 *Hình 2. Bốn mốc chính của vấn đề lỗi tên gene do bảng tính, 2004–2021. Số liệu từ Zeeberg et al. (2004), Ziemann et al. (2016), Bruford et al. (2020) và Abeysooriya et al. (2021).*
 
 Các con số này chỉ phản ánh những tạp chí và giai đoạn được quét, không phải mọi lĩnh vực.

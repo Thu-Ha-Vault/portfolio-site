@@ -328,7 +328,7 @@ CASE evaluates its WHEN branches in order and stops at the first true one, so th
 
 The thresholds of 100 and 20 are illustrative conventions, not biological boundaries. The honest approach is to report sensitivity: rerun with a few threshold sets and see which conclusions still hold.
 
-![bv-03-ket-hop-tat-ca-ky-nang-1-en](/vault-assets/bv-03-ket-hop-tat-ca-ky-nang-1-en-38010157.webp)
+![Number of genes per tier under three threshold sets (log-scale y-axis)](/vault-assets/bv-03-ket-hop-tat-ca-ky-nang-1-en-38010157.webp)
 
 *Figure 3. Number of genes per tier under three threshold sets (log-scale y-axis). Data: ClinVar November 16, 2026, GRCh38, narrow definition.*
 

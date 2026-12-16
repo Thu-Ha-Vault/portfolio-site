@@ -133,7 +133,7 @@ CATTCTTCACGTAGTTCTCGAGCCTTGGTTTTCAGC
 
 The PHRED base caller assigns each base an estimated probability of being called wrong, P, and the quality score is defined as Q = −10 log10 P (Ewing & Green, 1998; Ewing et al., 1998; Cock et al., 2010). It is a log scale: Q10, Q20, Q30 and Q40 correspond to P = 0.1, 0.01, 0.001 and 0.0001. Q30 means, on average, 1 error per 1,000 bases. Every 10 additional Q points cut P tenfold (→ [part 03 on log scales](/en/blog/toan-va-thong-ke-cho-sinh-hoc/)).
 
-![bv-04-inh-dang-du-lieu-va-co-so-du-lieu-sin-1-en](/vault-assets/bv-04-inh-dang-du-lieu-va-co-so-du-lieu-sin-1-en-86968458.webp)
+![Relationship between the Phred score Q and the error probability P, plotted from Q = −10 log10 P](/vault-assets/bv-04-inh-dang-du-lieu-va-co-so-du-lieu-sin-1-en-86968458.webp)
 *Figure 1. Relationship between the Phred score Q and the error probability P, plotted from Q = −10 log10 P. The y-axis is logarithmic, so the curve is a straight line.*
 
 ### 4.3. Three incompatible encodings
@@ -267,7 +267,7 @@ Under BEDv1, BED uses a **0-based, half-open** system: the first base of a chrom
 
 BED has 3 to 12 fields; the first 3 (chrom, chromStart, chromEnd) are required, and BED10 and BED11 are prohibited (§1.5). When chromStart equals chromEnd, the line represents an insertion point between two bases (§1.6). The system has advantages: a region's length is simply end − start, and for two adjacent regions the end of the first equals the start of the second.
 
-![bv-04-inh-dang-du-lieu-va-co-so-du-lieu-sin-2-en](/vault-assets/bv-04-inh-dang-du-lieu-va-co-so-du-lieu-sin-2-en-8a58a69e.webp)
+![The stretch chr17:7675083–7675093 (GRCh38, + strand)](/vault-assets/bv-04-inh-dang-du-lieu-va-co-so-du-lieu-sin-2-en-8a58a69e.webp)
 *Figure 2. The stretch chr17:7675083–7675093 (GRCh38, + strand). The top row shows 0-based gap indices, the bottom row 1-based base indices (last four digits). The green base is the R175H position (7675088); the red base is what you get when you use the VCF POS as the BED start by mistake. Sequence from Ensembl REST (release 116, November 26, 2026).*
 
 ### 7.2. GFF3, GTF, Wiggle and bedGraph
@@ -331,7 +331,7 @@ MANE Select is a shared transcript set chosen by NCBI and EMBL-EBI, one represen
 
 So "the TP53 region" can mean 25,768 bp (the Ensembl gene, covering every transcript) or 19,070 bp (the MANE transcript alone). That difference comes from annotation, not from the counting system, and the only way to avoid confusion is to say which region you used.
 
-![bv-04-inh-dang-du-lieu-va-co-so-du-lieu-sin-3-en](/vault-assets/bv-04-inh-dang-du-lieu-va-co-so-du-lieu-sin-3-en-ed3b2fbc.webp)
+![The TP53 locus on chr17 (GRCh38): gene ENSG00000141510 from Ensembl 116, MANE transcript ENST00000269305.9 with its 11 exons (dark blue marks the CDS), and the…](/vault-assets/bv-04-inh-dang-du-lieu-va-co-so-du-lieu-sin-3-en-ed3b2fbc.webp)
 *Figure 3. The TP53 locus on chr17 (GRCh38): gene ENSG00000141510 from Ensembl 116, MANE transcript ENST00000269305.9 with its 11 exons (dark blue marks the CDS), and the R175H position. Data from Ensembl REST, November 26, 2026.*
 
 ### 8.3. The R175H variant written seven ways

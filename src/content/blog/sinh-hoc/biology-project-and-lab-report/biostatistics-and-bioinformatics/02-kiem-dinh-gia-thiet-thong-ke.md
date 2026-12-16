@@ -131,7 +131,7 @@ print(type1(10, 30, 2, 1))  # khoảng [0.07, 0.16, 0.05]
 | n₁ = n₂ = 15, SD bằng nhau | 0,048 | 0,048 | 0,047 |
 | n₁ = 10, n₂ = 30, SD bằng nhau | 0,053 | 0,050 | 0,051 |
 
-![bv-02-kiem-inh-gia-thiet-thong-ke-1](/vault-assets/bv-02-kiem-inh-gia-thiet-thong-ke-1-1c58c327.webp)
+![Tỷ lệ bác bỏ sai của ba quy trình trong bốn kịch bản mô phỏng](/vault-assets/bv-02-kiem-inh-gia-thiet-thong-ke-1-1c58c327.webp)
 
 **Hình 1.** Tỷ lệ bác bỏ sai của ba quy trình trong bốn kịch bản mô phỏng. Đường nét đứt là α = 0,05.
 
@@ -181,7 +181,7 @@ Một ví dụ cụ thể: bộ số liệu hoạt độ carboxylesterase 35 qua
 
 Bộ số liệu 35 + 35 này còn một điểm quan trọng hơn. Nhìn kỹ cột đối chứng, 35 giá trị thực chất là một khối 10 giá trị (2,35; 2,48; 2,49; 2,52; 2,49; 2,47; 2,11; 1,64; 2,19; 2,38) lặp lại ba lần rưỡi (Hình 3). Cột thí nghiệm cũng chỉ có 10 giá trị khác nhau, lặp theo từng đoạn. Dù do chép số liệu hay nhân bản để làm ví dụ, nếu dữ liệu thật chỉ có 10 quan sát độc lập mỗi nhóm thì phân tích trên 35 dòng là **giả lặp** (pseudoreplication): coi các quan sát không độc lập như thể độc lập, làm thổi phồng cỡ mẫu và thu hẹp sai số (Hurlbert, 1984).
 
-![bv-02-kiem-inh-gia-thiet-thong-ke-2](/vault-assets/bv-02-kiem-inh-gia-thiet-thong-ke-2-d753f601.webp)
+![35 giá trị của nhóm đối chứng theo thứ tự dòng](/vault-assets/bv-02-kiem-inh-gia-thiet-thong-ke-2-d753f601.webp)
 
 **Hình 3.** 35 giá trị của nhóm đối chứng theo thứ tự dòng. Mỗi màu là một khối 10 dòng; mẫu hình lặp lại y hệt.
 
@@ -216,7 +216,7 @@ anova(m0, m1, test = "Chisq")           # p ~ 0.013
 
 Giai đoạn 1971–1975, odds tử vong ở xã A cao gấp 3,37 lần xã B (95% CI chính xác 2,02–5,89; χ² p ≈ 5 × 10⁻⁷). Giai đoạn 1981–1986, OR = 1,35 (0,80–2,39; p = 0,24). Odds ratio gộp Mantel–Haenszel là 2,25 (95% CI 1,57–3,20; p = 3,7 × 10⁻⁶). Nhưng hồi quy logistic cho thấy tương tác xã × giai đoạn có ý nghĩa (so sánh deviance, p = 0,013): khác biệt giữa hai xã ở giai đoạn sau nhỏ hơn rõ rệt so với giai đoạn đầu. Khi odds ratio không đồng nhất giữa các lớp, một con số gộp không đủ để mô tả số liệu; cần báo cáo riêng từng giai đoạn như Hình 4.
 
-![bv-02-kiem-inh-gia-thiet-thong-ke-3](/vault-assets/bv-02-kiem-inh-gia-thiet-thong-ke-3-ecdf055b.webp)
+![Odds ratio tử vong trẻ dưới một tuổi, xã A so với xã B, theo giai đoạn và gộp Mantel–Haenszel](/vault-assets/bv-02-kiem-inh-gia-thiet-thong-ke-3-ecdf055b.webp)
 
 **Hình 4.** Odds ratio tử vong trẻ dưới một tuổi, xã A so với xã B, theo giai đoạn và gộp Mantel–Haenszel. Thanh ngang là khoảng tin cậy 95%; trục hoành theo thang log.
 
@@ -294,7 +294,7 @@ Sản lượng mật của ba giống ong, mỗi giống 9 tổ: F(2, 24) = 9,75
 
 Diễn giải đúng: giống c ổn định nhất (phương sai nhỏ nhất), nhưng năng suất trung bình không cao hơn giống a một cách có ý nghĩa. Độ ổn định là tiêu chí có giá trị riêng trong chọn giống, nhưng khác với năng suất trung bình.
 
-![bv-02-kiem-inh-gia-thiet-thong-ke-4](/vault-assets/bv-02-kiem-inh-gia-thiet-thong-ke-4-fea960e5.webp)
+![Từng quan sát (chấm xám), trung bình và khoảng tin cậy 95% (xanh) cho bốn giống lúa và ba giống ong](/vault-assets/bv-02-kiem-inh-gia-thiet-thong-ke-4-fea960e5.webp)
 
 **Hình 5.** Từng quan sát (chấm xám), trung bình và khoảng tin cậy 95% (xanh) cho bốn giống lúa và ba giống ong. Chữ đỏ là nhóm Tukey: hai nhóm có chung chữ không khác nhau có ý nghĩa ở α = 0,05.
 
@@ -417,7 +417,7 @@ Phân nào tốt nhất? Phân B có nhiều cây ra hoa nhất (189 cây) nhưn
 
 Residual chuẩn hoá điều chỉnh (adjusted standardized residual) cho biết ô nào đóng góp vào khác biệt; giá trị tuyệt đối lớn hơn khoảng 2 là đáng chú ý. Hình 6 cho thấy khác biệt tập trung ở **đối chứng**: ít cây ra hoa hơn kỳ vọng (−3,99) và nhiều cây không ra hoa hơn kỳ vọng (+4,13). χ² tổng thể chủ yếu cho thấy bón phân tốt hơn không bón; nó không chứng minh A tốt hơn B. Muốn xếp hạng cần so sánh cặp các tỷ lệ có hiệu chỉnh, và chênh lệch 93,5% so với 91,7% trên khoảng 200 cây mỗi nhóm khó phân biệt được.
 
-![bv-02-kiem-inh-gia-thiet-thong-ke-5](/vault-assets/bv-02-kiem-inh-gia-thiet-thong-ke-5-d06321d7.webp)
+![Residual chuẩn hoá điều chỉnh của bảng phân bón × kết quả](/vault-assets/bv-02-kiem-inh-gia-thiet-thong-ke-5-d06321d7.webp)
 
 **Hình 6.** Residual chuẩn hoá điều chỉnh của bảng phân bón × kết quả. Màu đỏ: nhiều hơn kỳ vọng; màu xanh: ít hơn kỳ vọng.
 

@@ -222,7 +222,7 @@ Còn 6.128.575 chuyến trong 366 ngày, gồm 3.966.774 chuyến member (64,7%)
 
 Chuyến điển hình của casual dài hơn của member 2,4 phút (2,25–2,58), tức gấp 1,28 lần (1,26–1,30). Tính theo mean, khoảng cách là 5,9 phút, gấp 1,49 lần (1,47–1,51). Phần chênh giữa hai cách tính đến từ đuôi phải: P99 của casual gấp đôi của member, và 3,8% chuyến casual dài hơn một giờ so với 0,6% ở member (Hình 2). Cả hai con số đều đúng, nhưng trả lời hai câu hỏi khác nhau: median nói về chuyến điển hình, mean nói về tổng số phút sử dụng. Câu “khách vãng lai đi lâu gấp rưỡi” mô tả tổng thời gian sử dụng, không mô tả một chuyến thường gặp.
 
-![bv-08-case-study-1](/vault-assets/bv-08-case-study-1-330adab2.webp)
+![Phân phối tích luỹ của thời lượng chuyến theo nhóm, trục hoành thang log](/vault-assets/bv-08-case-study-1-330adab2.webp)
 
 **Hình 2.** Phân phối tích luỹ của thời lượng chuyến theo nhóm, trục hoành thang log. Đường đứt là median, đường chấm là mean.
 
@@ -232,7 +232,7 @@ Chuyến cuối tuần chiếm 37,6% ở casual và 23,7% ở member, chênh 13,
 
 Trong ngày thường, 18,6% chuyến member bắt đầu từ 6 đến trước 9 giờ sáng, so với 9,5% ở casual, chênh 9,1 điểm (8,9–9,3). Buổi chiều thì hai nhóm gần nhau: 30,7% và 29,2% số chuyến ngày thường bắt đầu từ 16 đến trước 19 giờ, và cả hai cùng đạt đỉnh lúc 17 giờ. Hình 3 cho thấy member có hai đỉnh ngày thường, còn casual có một đỉnh chiều ngày thường và một dải rộng từ trưa đến chiều thứ Bảy, Chủ nhật. Gộp cả 168 ô ngày–giờ, chỉ số khác biệt (dissimilarity index) là 0,18: phải chuyển 18% số chuyến của một nhóm sang ô khác thì hai phân phối mới trùng nhau.
 
-![bv-08-case-study-2](/vault-assets/bv-08-case-study-2-f8aad6b7.webp)
+![Tỷ lệ chuyến theo ngày trong tuần và giờ bắt đầu, tính trên tổng số chuyến của từng nhóm](/vault-assets/bv-08-case-study-2-f8aad6b7.webp)
 
 **Hình 3.** Tỷ lệ chuyến theo ngày trong tuần và giờ bắt đầu, tính trên tổng số chuyến của từng nhóm.
 
@@ -240,7 +240,7 @@ Trong ngày thường, 18,6% chuyến member bắt đầu từ 6 đến trước
 
 Cả hai nhóm đều đi nhiều hơn vào mùa ấm, nhưng casual dao động mạnh hơn nhiều. Tháng cao nhất của casual (tháng 7, 345.533 chuyến) gấp 14,5 lần tháng thấp nhất (tháng 1, 23.876 chuyến); ở member tỷ số này là 4,7 (tháng 8 so với tháng 12). Tỷ lệ chuyến casual vì thế đi từ 17,9% trong tháng 1 lên 40,9% trong tháng 7 (Hình 4).
 
-![bv-08-case-study-3](/vault-assets/bv-08-case-study-3-de869f73.webp)
+![Số chuyến theo tháng của từng nhóm (trên) và tỷ lệ chuyến casual (dưới), tháng tính theo started_at](/vault-assets/bv-08-case-study-3-de869f73.webp)
 
 **Hình 4.** Số chuyến theo tháng của từng nhóm (trên) và tỷ lệ chuyến casual (dưới), tháng tính theo `started_at`; không vẽ 108 chuyến bắt đầu ngày 31/10/2025.
 
@@ -254,7 +254,7 @@ Khoảng bốn phần năm số chuyến có tên trạm xuất phát; tỷ lệ
 
 Mười trạm đông nhất của hai nhóm không trùng nhau trạm nào. Phía casual là Navy Pier (49.970 chuyến casual, 75,8% số chuyến của trạm), DuSable Lake Shore Dr & Monroe St (78,4%), Michigan Ave & Oak St, Millennium Park, Shedd Aquarium (81,8%), Field Museum (81,0%) và các trạm ven hồ khác. Phía member là các trạm trên Canal St, Clinton St, Kingsbury St và Wells St ở khu trung tâm, nơi casual chỉ chiếm khoảng 19–33%. Mười trạm đầu chiếm 11,5% số chuyến casual có tên trạm nhưng chỉ 6,2% số chuyến member: casual tập trung hơn về không gian. Trên Hình 5, các trạm có tỷ lệ casual cao xếp thành một dải dọc bờ hồ.
 
-![bv-08-case-study-4](/vault-assets/bv-08-case-study-4-f988cfdb.webp)
+![649 trạm có ít nhất 1.000 chuyến xuất phát, đặt theo toạ độ, không có bản đồ nền](/vault-assets/bv-08-case-study-4-f988cfdb.webp)
 
 **Hình 5.** 649 trạm có ít nhất 1.000 chuyến xuất phát, đặt theo toạ độ, không có bản đồ nền. Màu là tỷ lệ chuyến casual, cỡ chấm là số chuyến.
 

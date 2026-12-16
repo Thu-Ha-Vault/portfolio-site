@@ -150,7 +150,7 @@ B(2k, ½) has mean E(m) = k and variance Var(m) = k/2. The number of phenotypic 
 
 By the central limit theorem, when k is large, B(2k, ½) approaches the normal distribution N(k, k/2). Add environmental noise and the originally discrete classes merge into continuous variation. The standard Vietnamese textbook reaches the same conclusion: as the number of additive genes grows, phenotypes form a continuous range of variation (Bộ GD&ĐT, n.d.-a). Figure 1 shows that process on simulated data.
 
-![bv-10-tuong-tac-gen-1-en](/vault-assets/bv-10-tuong-tac-gen-1-en-f0771ba2.webp)
+![Top row: distribution of the number of dominant alleles B(2k, ½) for k = 1, 2, 3, 5, 10, overlaid with the normal curve N(k, k/2)](/vault-assets/bv-10-tuong-tac-gen-1-en-f0771ba2.webp)
 *Figure 1. Top row: distribution of the number of dominant alleles B(2k, ½) for k = 1, 2, 3, 5, 10, overlaid with the normal curve N(k, k/2). Bottom row: the same distribution plus environmental noise with variance equal to the genetic variance (h² = 0.5), 20,000 simulated individuals per panel.*
 
 ### From Mendel to the infinitesimal model and heritability
@@ -217,7 +217,7 @@ print(rejection_rate([9, 6, 1], [9, 6, 1], n=100))   # type I error, close to 0.
 
 The three lines print roughly 0.83, 0.76 and 0.046. Figure 2 summarizes the results for the three three-class models and three model pairs.
 
-![bv-10-tuong-tac-gen-2-en](/vault-assets/bv-10-tuong-tac-gen-2-en-5d2502f0.webp)
+![Left: rejection rate at n = 100 (10,000 simulated samples per cell, α = 0.05)](/vault-assets/bv-10-tuong-tac-gen-2-en-5d2502f0.webp)
 *Figure 2. Left: rejection rate at n = 100 (10,000 simulated samples per cell, α = 0.05); the diagonal is the type I error. Right: power by F2 sample size (4,000 samples per point).*
 
 The simulation shows three things. First, 9:6:1 and 9:3:4 separate very easily: at n = 50, power is already about 0.98–0.99, because the middle classes of the two models differ twofold. Second, the hardest pair is 12:3:1 versus 9:6:1: at n = 50 power is only about 0.76–0.82, and it takes about 50–60 individuals to reach 80%. Third, 9:7 versus 3:1 needs about 50 individuals, while 9:7 and 15:1 separate with just a few dozen.
@@ -234,7 +234,7 @@ This sets up a paradox. What is known about biochemical pathways and gene networ
 
 A small calculation makes the paradox visible. Take the 9:7 model, where only A–B– has value 1 and everything else 0: this is "absolute" functional epistasis. In a random-mating population with dominant allele frequency p at both loci, the genetic variance can be split into additive $V_A$, dominance $V_D$ and epistatic $V_I$ components by regression weighted by genotype frequencies.
 
-![bv-10-tuong-tac-gen-3-en](/vault-assets/bv-10-tuong-tac-gen-3-en-77710182.webp)
+![Shares of V_A, V_D and V_I in the genetic variance of the 9:7 model by dominant allele frequency p, assuming Hardy–Weinberg and linkage equilibrium](/vault-assets/bv-10-tuong-tac-gen-3-en-77710182.webp)
 *Figure 3. Shares of $V_A$, $V_D$ and $V_I$ in the genetic variance of the 9:7 model by dominant allele frequency p, assuming Hardy–Weinberg and linkage equilibrium.*
 
 The result: when p is between about 0.23 and 0.63, $V_A$ accounts for at least half of $V_G$ even though the mechanism is pure epistasis. When the dominant allele is rare (p = 0.1), most of the variance is epistatic ($V_I$ ≈ 68%); when it is very common (p = 0.9), the trait behaves almost like a recessive one and $V_D$ makes up about 81%. One mechanism gives three very different variance pictures, purely because allele frequencies change. So you cannot read variance components straight off a mechanism, and you cannot work backward from a small $V_I$ to conclude that the genes don't interact.

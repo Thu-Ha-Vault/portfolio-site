@@ -66,7 +66,7 @@ Only 9.3% of lemmas show up in both positions, but that group makes up 37.3% of 
 
 The strongest single predictor is the number of syllables. Adjectives with fewer than two syllables come before the noun 72.0% of the time; two-syllable adjectives 36.7%; adjectives with more than two syllables only 7.4% (Figure 1).
 
-![bv-06-les-adjectifs-1-en](/vault-assets/bv-06-les-adjectifs-1-en-e0502cf7.webp)
+![Share of attributive adjectives placed before the noun, by number of syllables](/vault-assets/bv-06-les-adjectifs-1-en-e0502cf7.webp)
 *Figure 1. Share of attributive adjectives placed before the noun, by number of syllables. Redrawn from Table 4 of Thuilier, Fox and Crabbé (2010).*
 
 ### Meaning type and word formation
@@ -181,7 +181,7 @@ On the page, the feminine looks like a silent *-e* tacked on. Out loud, the femi
 
 Lexique 3.83 is an open lexical database of French that records the pronunciation and frequency of each word form (New et al., 2004; Open Lexicon, n.d.). Taking one masculine–feminine singular pair per adjective, spelled differently, gives 4,766 pairs. Of these, 53.5% are pronounced differently. Among the 100 pairs most frequent in books, the figure is 76% (Figure 2).
 
-![bv-06-les-adjectifs-2-en](/vault-assets/bv-06-les-adjectifs-2-en-5327ab9d.webp)
+![Share of masculine–feminine singular adjective pairs pronounced differently in Lexique 3.83, by how the feminine is formed](/vault-assets/bv-06-les-adjectifs-2-en-5327ab9d.webp)
 *Figure 2. Share of masculine–feminine singular adjective pairs pronounced differently in Lexique 3.83, by how the feminine is formed. Data: Open Lexicon (n.d.), downloaded December 10, 2026.*
 
 Split by how the feminine is formed, the pattern gets sharper. When the masculine ends in a vowel and just adds *-e* (*joli → jolie, vrai → vraie*), only 1.0% of pairs sound different. When the masculine ends in a silent consonant and adds *-e* (*petit → petite*), 78.5% sound different. When the ending changes outright (*bon → bonne, heureux → heureuse*), the figure is 87.1%. Pairs that sound the same usually have a final consonant that was already pronounced: *cher/chère, noir/noire*.
@@ -236,7 +236,7 @@ Comparatives of superiority, inferiority and equality use *plus, moins, aussi + 
 
 Ngram computes each string's frequency against all n-grams **of the same length**, so the two sides of each pair (a 2-gram and a 3-gram) don't share a denominator; don't divide one by the other to get an "X times more" figure. Ngram also counts only printed books, and *pire* is used as a noun as well (*le pire est à venir*). What the data do show is the direction of the gap: in books, *pire* is far more common.
 
-![bv-06-les-adjectifs-3-en](/vault-assets/bv-06-les-adjectifs-3-en-8cda5b1d.webp)
+![Mean 2000–2019 frequency of four strings in Google Books Ngram, 2019 French corpus, no smoothing](/vault-assets/bv-06-les-adjectifs-3-en-8cda5b1d.webp)
 *Figure 3. Mean 2000–2019 frequency of four strings in Google Books Ngram, 2019 French corpus, no smoothing. Frequencies are per million n-grams of the same length, so the bars compare only roughly. Queried December 10, 2026.*
 
 *Petit* has a comparative form *moindre* used for abstract senses (degree, importance), as in *le moindre doute*, alongside *plus petit* for physical size (Centre national de ressources textuelles et lexicales [CNRTL], n.d.).

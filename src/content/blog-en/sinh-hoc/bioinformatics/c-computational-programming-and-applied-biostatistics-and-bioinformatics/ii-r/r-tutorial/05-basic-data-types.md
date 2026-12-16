@@ -140,7 +140,7 @@ typeof(c(1, list(2)))   #> "list"
 
 `?c` writes the order from low to high with `<`, while Wickham (2019) writes it the other way with arrows: character → double → integer → logical. Both say the same thing: character strings "win" over every numeric and logical type. When you meet an unfamiliar version of the hierarchy, check its direction with a quick test: `typeof(c(TRUE, "a"))` gives `"character"`.
 
-![bv-05-basic-data-types-1-en](/vault-assets/bv-05-basic-data-types-1-en-2bcf0a83.webp)
+![The coercion ladder of c() according to ?c](/vault-assets/bv-05-basic-data-types-1-en-2bcf0a83.webp)
 *Figure 1. The coercion ladder of `c()` according to `?c`. Coercing up always works; coercing down with `as.*()` can produce NA or lose information.*
 
 ### When coercion loses information
@@ -360,7 +360,7 @@ round(colMeans(res), 2)
 #> 0.00 1.26 1.68
 ```
 
-![bv-05-basic-data-types-2-en](/vault-assets/bv-05-basic-data-types-2-en-bfcb2107.webp)
+![Bias of the complete-case mean across 1,000 simulations (simulated data, seed 2026)](/vault-assets/bv-05-basic-data-types-2-en-bfcb2107.webp)
 *Figure 2. Bias of the complete-case mean across 1,000 simulations (simulated data, seed 2026).*
 
 Under MCAR, the complete-case mean is unbiased; you only lose precision because the sample is smaller. Under MAR, the mean is biased upward by about 1.26 years because younger fathers (who go with younger mothers) are excluded more often. Under MNAR, the bias is about 1.68 years. The difference lies here: under MAR, the information needed to correct the bias (the mother's age) is in the data, so methods such as multiple imputation can use it (Sterne et al., 2009); under MNAR, that information sits in the very values that were lost. Looking only at the observed data, the two scenarios look the same, just as Sterne et al. (2009) warn.

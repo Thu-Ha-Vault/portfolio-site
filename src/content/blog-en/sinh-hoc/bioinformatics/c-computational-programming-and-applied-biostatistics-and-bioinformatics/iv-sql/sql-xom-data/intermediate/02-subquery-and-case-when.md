@@ -230,7 +230,7 @@ Good unnesting doesn't mean the optimizer always chooses well. Leis et al. (2015
 
 `EXPLAIN QUERY PLAN` explains the numbers. On SQLite 3.37.0 and 3.45.3, `IN` becomes a `LIST SUBQUERY`: the inner list is computed once, then each element is looked up by primary key. `EXISTS` becomes a `CORRELATED SCALAR SUBQUERY` with `SCAN c`: a full scan of the ClinVar table for every variant. SQLite 3.54.0 changes the `EXISTS` plan to `BLOOM FILTER ON c` and `SEARCH c EXISTS USING AUTOMATIC PARTIAL COVERING INDEX`: the engine builds a temporary index and a Bloom filter on its own, which means it has rewritten EXISTS as a join. `NOT EXISTS` and the correlated scalar on 3.54.0 are still a `CORRELATED SCALAR SUBQUERY`. DuckDB 2.0.1 turns `EXISTS` into a `SEMI` hash join, `NOT IN` into a `MARK` hash join, and the correlated scalar into a hash join against the output of a hash group by, so it has unnested them.
 
-![bv-02-subquery-case-when-1-en](/vault-assets/bv-02-subquery-case-when-1-en-6a673ca5.webp)
+![Run time (log scale) of five queries on four engines, 20,000 variants, no index](/vault-assets/bv-02-subquery-case-when-1-en-6a673ca5.webp)
 *Figure 3. Run time (log scale) of five queries on four engines, 20,000 variants, no index.*
 
 You can inspect the execution plan on your own data by putting `EXPLAIN QUERY PLAN` in front of a query in SQLite, or by typing `.eqp on` in the command-line tool so that every following statement prints its plan; DuckDB and PostgreSQL use `EXPLAIN`. Three signs to watch for on SQLite: `CORRELATED SCALAR SUBQUERY` together with `SCAN` means the inner table is rescanned for each outer row; `LIST SUBQUERY` means the list is computed once; `AUTOMATIC INDEX` means the engine built a temporary index because no suitable one exists, a hint that you should create a real index.
@@ -315,7 +315,7 @@ WHERE v.af > (SELECT AVG(v2.af) FROM variant v2 WHERE v2.gene_id = v.gene_id)
    OR v.af IS NULL;
 ```
 
-![bv-02-subquery-case-when-2-en](/vault-assets/bv-02-subquery-case-when-2-en-19ac9b54.webp)
+![Left: simulated AF distribution (log scale)](/vault-assets/bv-02-subquery-case-when-2-en-19ac9b54.webp)
 *Figure 4. Left: simulated AF distribution (log scale); dashed lines mark the 0.5% and 5% thresholds. Right: number of variants per group when the CASE has an `IS NULL` branch.*
 
 A threshold in SQL is only a filtering step. Clinical classification under the ACMG/AMP guidelines is a multi-criteria process; within it, criterion BA1, an allele frequency above 5% in the Exome Sequencing Project, 1000 Genomes or ExAC, counts as stand-alone evidence of a benign variant (Richards et al., 2015).

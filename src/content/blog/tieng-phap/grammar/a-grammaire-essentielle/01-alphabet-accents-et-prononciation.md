@@ -84,7 +84,7 @@ Dấu tiếng Pháp làm ba việc: ghi âm (é [e] khác è [ɛ]), phân biệt
 | Tréma (¨) | ë, ï, ü, ÿ | nguyên âm đọc tách riêng |
 | Cédille (¸) | ç | c đọc [s] trước a, o, u |
 
-![bv-01-alphabet-accents-et-prononciation-1](/vault-assets/bv-01-alphabet-accents-et-prononciation-1-8d5c6935.webp)
+![Số mục chứa mỗi chữ có dấu trong bảng 189.863 mục phiên âm (thang log)](/vault-assets/bv-01-alphabet-accents-et-prononciation-1-8d5c6935.webp)
 *Hình 1. Số mục chứa mỗi chữ có dấu trong bảng 189.863 mục phiên âm (thang log). é có trong 58.591 mục, ù chỉ trong 3 mục.*
 
 **Accent aigu** chỉ đứng trên e và ghi [e]: *café*, *été*, *école*. Đây là dấu phổ biến nhất, có trong 58.591 mục, gấp gần 11 lần è (5.349 mục), một phần vì đuôi phân từ *-é, -ée, -és, -ées* của động từ nhóm 1. Bảng không có mục nào chứa á, í hay ú, và chỉ một mục chứa ó.
@@ -174,7 +174,7 @@ Số liệu có ba giới hạn. Một, nguồn gốc của bảng phiên âm ch
 
 Có 3.889 mục chứa đúng một chữ x không ở cuối từ. Gộp chung, x đọc [ks] ở 3.023 mục (77,7%), [gz] ở 833 mục (21,4%), cách khác ở 33 mục. Tách theo vị trí (Hình 2), quy luật hiện rõ.
 
-![bv-01-alphabet-accents-et-prononciation-2](/vault-assets/bv-01-alphabet-accents-et-prononciation-2-3d0194fd.webp)
+![Cách đọc chữ x theo vị trí trong từ: 3.889 mục có một x không ở cuối từ và 1.365 mục kết thúc bằng x](/vault-assets/bv-01-alphabet-accents-et-prononciation-2-3d0194fd.webp)
 *Hình 2. Cách đọc chữ x theo vị trí trong từ: 3.889 mục có một x không ở cuối từ và 1.365 mục kết thúc bằng x.*
 
 Khi từ bắt đầu bằng ex và theo sau là nguyên âm hoặc h, x đọc [gz] ở 685 trên 696 mục (98,4%): *exemple*, *exact* [ɛgzakt], *examen*, *exhiber*. Trong 11 ngoại lệ, 6 mục thuộc họ từ có exo-, còn lại là thuật ngữ như *exérèse* [ɛkseʁɛz]. Ở các vị trí khác giữa từ, x đọc [ks] ở 3.013 trên 3.193 mục (94,4%): *taxi*, *luxe*, *excuse* [ɛkskyz]. Trong 148 mục [gz] còn lại, 97 mục có ex + nguyên âm nằm sau một tiền tố: *inexact* [inɛgzakt], *coexister* [koɛgziste].
@@ -208,7 +208,7 @@ h gần như không bao giờ phát ra âm: trong 3.621 mục bắt đầu bằn
 
 Mẹo CaReFuL nói phụ âm cuối thường câm, trừ c, r, f, l.
 
-![bv-01-alphabet-accents-et-prononciation-3](/vault-assets/bv-01-alphabet-accents-et-prononciation-3-9a88ff71.webp)
+![Tỉ lệ mục có phụ âm cuối được đọc, theo chữ cái cuối](/vault-assets/bv-01-alphabet-accents-et-prononciation-3-9a88ff71.webp)
 *Hình 3. Tỉ lệ mục có phụ âm cuối được đọc, theo chữ cái cuối. Xanh: c, r, f, l; xám: các chữ khác và đuôi -er.*
 
 c, r, f, l được đọc ở cuối từ trong 84,5% đến 99,9% số mục: *lac* [lak], *finir* [finiʁ], *neuf* [nœf], *sel* [sɛl]. Ngoại lệ lớn là đuôi -er: r chỉ được đọc ở 4,6% trong 6.917 mục, vì nhóm này chứa hàng nghìn động từ nguyên mẫu như *parler* [paʁle]; các từ như *mer*, *fer*, *cher*, *hiver* vẫn đọc r. Ngược lại, t (3,4%), s (3,2%) và z (0,3%, chủ yếu đuôi -ez của động từ) gần như luôn câm; d và g cũng thường câm. p được đọc ở 78,4% nhưng chỉ dựa trên 134 mục, phần lớn từ mượn, chưa đủ để rút ra quy tắc. Vài ngoại lệ thường gặp cần thuộc riêng: *sept* [sɛt], *net* [nɛt], *ours* [uʁs], *fils* [fis], *gaz* [gaz].

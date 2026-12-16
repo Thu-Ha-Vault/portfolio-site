@@ -240,7 +240,7 @@ Khung là phần dễ sai nhất vì thường không được viết ra.
 - `RANGE BETWEEN 1 PRECEDING AND CURRENT ROW`: mọi dòng có giá trị sắp xếp trong đoạn [x − 1, x], tính cả mọi peer của dòng hiện tại.
 - `GROUPS BETWEEN 1 PRECEDING AND CURRENT ROW`: nhóm peer hiện tại và một nhóm peer trước đó (SQLite, n.d.; Oracle, n.d.).
 
-![bv-01-window-functions-1](/vault-assets/bv-01-window-functions-1-a01d2624.webp)
+![Khung của dòng 5 (x = 5) theo ba đơn vị trên dãy x = 1, 2, 2, 3, 5, 5](/vault-assets/bv-01-window-functions-1-a01d2624.webp)
 *Hình 1. Khung của dòng 5 (x = 5) theo ba đơn vị trên dãy x = 1, 2, 2, 3, 5, 5. Ô xanh là dòng nằm trong khung; vạch xám trên đầu đánh dấu nhóm peer. Khung được lấy trực tiếp từ SQLite bằng `json_group_array`.*
 
 Trong Hình 1, cùng một mệnh đề "1 PRECEDING AND CURRENT ROW" cho ba khung khác nhau. `ROWS` lấy dòng 4 và 5 nhưng bỏ dòng 6, dù dòng 6 có cùng giá trị x = 5. `RANGE` lấy các dòng có x trong [4, 5], tức dòng 5 và 6; dòng 4 (x = 3) nằm ngoài khoảng. `GROUPS` lấy nhóm peer hiện tại {5, 6} và nhóm peer liền trước {4}.
@@ -331,7 +331,7 @@ FROM cov;
 
 Ở vị trí 105, `ROWS` trộn hai vị trí 101 và 102 cách 3–4 bp; `RANGE` chỉ giữ những vị trí thật sự nằm trong 3 bp. `PARTITION BY chrom` ngăn cửa sổ tràn từ chr1 sang chr2. Nếu bảng đã đủ mọi vị trí kể cả độ phủ 0 (ví dụ xuất bằng `samtools depth -a`), hai khung cho cùng kết quả. Cột `ma_c5` (cửa sổ trung tâm ±2 bp, không in) ở vị trí 105 là 31,0; cửa sổ này tự thu hẹp ở biên.
 
-![bv-01-window-functions-2](/vault-assets/bv-01-window-functions-2-e03008e7.webp)
+![Dữ liệu mô phỏng: độ phủ quanh 30 ở đoạn 1–80 bp, quanh 12 ở đoạn 121–200 bp, vùng 81–120 bp có độ phủ 0 nên không có trong bảng](/vault-assets/bv-01-window-functions-2-e03008e7.webp)
 *Hình 2. Dữ liệu mô phỏng: độ phủ quanh 30 ở đoạn 1–80 bp, quanh 12 ở đoạn 121–200 bp, vùng 81–120 bp có độ phủ 0 nên không có trong bảng. Đường liền: trung bình 10 dòng; đường đứt: trung bình 10 bp.*
 
 Ngay sau vùng trống trong Hình 2, ở vị trí 121, trung bình 10 dòng là 28,0 vì chín dòng trước đó thuộc đoạn 72–80 bp có độ phủ cao, trong khi trung bình 10 bp là 9,0, đúng với độ phủ thật quanh đó. Đường `ROWS` cần đến vị trí 130 mới bắt kịp đường `RANGE`. Nếu bạn dùng trung bình trượt để gọi vùng mất đoạn hay vùng độ phủ thấp, `ROWS` sẽ làm ranh giới vùng lệch đi vài chục bp.

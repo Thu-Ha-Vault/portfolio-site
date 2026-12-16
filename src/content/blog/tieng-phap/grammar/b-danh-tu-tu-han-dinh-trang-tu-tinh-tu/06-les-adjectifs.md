@@ -64,7 +64,7 @@ Chỉ 9,3% số lemma xuất hiện ở cả hai vị trí, nhưng nhóm này ch
 
 Yếu tố dự đoán mạnh nhất là số âm tiết. Tính từ dưới hai âm tiết đứng trước 72,0% số lần; tính từ hai âm tiết 36,7%; tính từ trên hai âm tiết chỉ 7,4% (Hình 1).
 
-![bv-06-les-adjectifs-1](/vault-assets/bv-06-les-adjectifs-1-989ced9a.webp)
+![Tỉ lệ tính từ épithète đứng trước danh từ theo số âm tiết](/vault-assets/bv-06-les-adjectifs-1-989ced9a.webp)
 *Hình 1. Tỉ lệ tính từ épithète đứng trước danh từ theo số âm tiết. Vẽ lại từ bảng 4 của Thuilier, Fox và Crabbé (2010).*
 
 ### Loại nghĩa và cấu tạo từ
@@ -179,7 +179,7 @@ Nhìn chữ, giống cái có vẻ chỉ là thêm *-e* câm. Khi nói, giống 
 
 Lexique 3.83 là cơ sở dữ liệu từ vựng tiếng Pháp mở, ghi phiên âm và tần suất của từng dạng từ (New et al., 2004; Open Lexicon, n.d.). Lấy mỗi tính từ một cặp giống đực – giống cái số ít viết khác nhau, được 4.766 cặp. 53,5% cặp đọc khác nhau. Trong 100 cặp gặp nhiều nhất trong sách, tỉ lệ là 76% (Hình 2).
 
-![bv-06-les-adjectifs-2](/vault-assets/bv-06-les-adjectifs-2-95d9575f.webp)
+![Tỉ lệ cặp tính từ giống đực – giống cái số ít đọc khác nhau trong Lexique 3.83, chia theo cách tạo giống cái](/vault-assets/bv-06-les-adjectifs-2-95d9575f.webp)
 *Hình 2. Tỉ lệ cặp tính từ giống đực – giống cái số ít đọc khác nhau trong Lexique 3.83, chia theo cách tạo giống cái. Dữ liệu: Open Lexicon (n.d.), tải ngày 10/12/2026.*
 
 Chia theo cách tạo giống cái thì quy luật rõ hơn. Khi giống đực tận cùng bằng nguyên âm và chỉ thêm *-e* (*joli → jolie, vrai → vraie*), chỉ 1,0% cặp đọc khác. Khi giống đực tận cùng bằng phụ âm câm và thêm *-e* (*petit → petite*), 78,5% cặp đọc khác. Khi đuôi đổi hẳn (*bon → bonne, heureux → heureuse*), con số là 87,1%. Cặp đọc giống thường có phụ âm cuối vốn đã đọc: *cher/chère, noir/noire*.
@@ -234,7 +234,7 @@ So sánh hơn, kém, bằng dùng *plus, moins, aussi + tính từ + que*: *Pari
 
 Ngram tính mỗi chuỗi trên tổng số n-gram **cùng độ dài**, nên hai vế của mỗi cặp (2-gram và 3-gram) không chung mẫu số; đừng chia ra "gấp mấy lần". Ngram cũng chỉ đếm sách in, và *pire* còn dùng như danh từ (*le pire est à venir*). Điều đọc ra được là chiều chênh lệch: trong sách, *pire* gặp nhiều hơn hẳn.
 
-![bv-06-les-adjectifs-3](/vault-assets/bv-06-les-adjectifs-3-164a705c.webp)
+![Tần suất trung bình 2000–2019 của bốn chuỗi trong Google Books Ngram, corpus tiếng Pháp 2019, không làm mượt](/vault-assets/bv-06-les-adjectifs-3-164a705c.webp)
 *Hình 3. Tần suất trung bình 2000–2019 của bốn chuỗi trong Google Books Ngram, corpus tiếng Pháp 2019, không làm mượt. Tần suất tính trên một triệu n-gram cùng độ dài, nên chỉ so thô được. Truy vấn ngày 10/12/2026.*
 
 *Petit* có dạng so sánh *moindre* dùng cho nghĩa trừu tượng (mức độ, tầm quan trọng): *le moindre doute*, bên cạnh *plus petit* cho kích thước (Centre national de ressources textuelles et lexicales [CNRTL], n.d.).

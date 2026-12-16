@@ -456,7 +456,7 @@ log-normal     100     91.6%      7.9%       0.4%
 log-normal    1000     94.2%      4.3%       1.5%
 ```
 
-![bv-04-data-cleaning-2-en](/vault-assets/bv-04-data-cleaning-2-en-a86859a2.webp)
+![Proportion of 95% t-intervals lying entirely on one side of μ (output of the code above)](/vault-assets/bv-04-data-cleaning-2-en-a86859a2.webp)
 
 **Figure 4.** Proportion of 95% t-intervals lying entirely on one side of μ (output of the code above).
 
@@ -466,7 +466,7 @@ For the normal distribution, each side misses about 2.5% at every n. For the exp
 
 According to Greenland et al. (2016), a 95% confidence level is the frequency with which **intervals produced by the same method** contain the true value when all assumptions are correct, that is, a property of the method rather than of any particular interval. A specific 95% confidence interval (CI) therefore does not have a 95% chance of containing the true value (misinterpretation no. 19), does not predict where 95% of the estimates from future studies will fall (no. 22), and two overlapping CIs do not mean the difference is not significant (no. 21). Misreading CIs is very common: Hoekstra et al. (2014) presented six false statements about CIs to 120 researchers and 442 psychology students, and on average each person still endorsed more than three.
 
-![bv-04-data-cleaning-1-en](/vault-assets/bv-04-data-cleaning-1-en-6465377e.webp)
+![One hundred 95% confidence intervals, each from a sample of n = 30 from a normal distribution (a single run](/vault-assets/bv-04-data-cleaning-1-en-6465377e.webp)
 
 **Figure 5.** One hundred 95% confidence intervals, each from a sample of n = 30 from a normal distribution (a single run; averaged over 200 runs, 4.8 intervals miss μ).
 

@@ -188,7 +188,7 @@ print(n("clin_sig = NULL"), n("clin_sig IS NULL"))   # 0 2
 
 `<>` and `NOT` return the same 2 rows, so "Pathogenic" plus "not Pathogenic" covers only 4 of 6. The frequency column behaves the same way: `af < 0.01` and `af >= 0.01` return 2 rows each. The two variants with no frequency are neither "rare" nor "common," and they also drop out of `BETWEEN 0 AND 1`. The last row of the table is the harshest case: add one NULL to a `NOT IN` list and the result goes to 0.
 
-![bv-02-select-where-truy-van-co-ban-1-en](/vault-assets/bv-02-select-where-truy-van-co-ban-1-en-d5b14d8b.webp)
+![Rows matching the condition, matching its negation, and in neither, on the simulated variant table (6 rows) and the simulated fish table from section 4 (8 rows)](/vault-assets/bv-02-select-where-truy-van-co-ban-1-en-d5b14d8b.webp)
 
 *Figure 2. Rows matching the condition, matching its negation, and in neither, on the simulated variant table (6 rows) and the simulated fish table from section 4 (8 rows). Counted with SQLite 3.45.3.*
 

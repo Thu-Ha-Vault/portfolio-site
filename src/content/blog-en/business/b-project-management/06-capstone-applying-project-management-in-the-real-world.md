@@ -202,10 +202,10 @@ print(f"3 tasks merging: mean {merge.mean():.1f}, P(all 3 ≤ E) {np.mean(merge 
 | PERT-beta | 12.67 | 5.5 | 11.2 | 18.0 | 22.1 | 14% | 58% | 86% |
 | Triangular | 19.30 | 7.2 | 17.5 | 28.7 | 34.4 | 5% | 33% | 58% |
 
-![bv-06-capstone-applying-project-management--1-en](/vault-assets/bv-06-capstone-applying-project-management-1-en-5a4fc819.webp)
+![PERT-beta and triangular densities for o = 4, m = 6, p = 48 hours (simulated, seed 2026)](/vault-assets/bv-06-capstone-applying-project-management-1-en-5a4fc819.webp)
 *Figure 1. PERT-beta and triangular densities for o = 4, m = 6, p = 48 hours (simulated, seed 2026).*
 
-![bv-06-capstone-applying-project-management--2-en](/vault-assets/bv-06-capstone-applying-project-management-2-en-3e2c473c.webp)
+![S-curve (CDF): probability of finishing by m, E, and E + σ](/vault-assets/bv-06-capstone-applying-project-management-2-en-3e2c473c.webp)
 *Figure 2. S-curve (CDF): probability of finishing by m, E, and E + σ.*
 
 Reporting "6 hours" (the mode) to your manager corresponds to roughly a 14% chance of finishing on time. Reporting the PERT $E$ corresponds to about 58%. A better report speaks in percentiles: "P50 is about 11 hours, P80 about 18 hours, if we accept the PERT-beta assumption."
@@ -217,7 +217,7 @@ Take ten independent tasks in sequence, each like reading B. The sum of the mode
 
 With three parallel tasks that merge, the next task has to wait for all three. The average wait is about 18.5 hours, compared with 12.67 hours for one task's $E$; the probability that all three finish by 12.67 hours is only about 20%. This is called merge bias. Fulkerson (1962) proved that his lower-bound approximation for estimating project duration is usually much better than, and never worse than, replacing each random time with its expected value. MacCrimmon and Ryavec (1964) analyzed the error at the network level.
 
-![bv-06-capstone-applying-project-management--3-en](/vault-assets/bv-06-capstone-applying-project-management-3-en-9c87e61a.webp)
+![Top: total of 10 tasks in sequence vs](/vault-assets/bv-06-capstone-applying-project-management-3-en-9c87e61a.webp)
 *Figure 3. Top: total of 10 tasks in sequence vs. the sum of the modes. Bottom: waiting time at the merge point of 3 parallel tasks.*
 
 These two results put numbers on what [the critical path article](/en/blog/project-planning-putting-it-all-together/) says in words: a deterministic schedule is always optimistic at merge points.

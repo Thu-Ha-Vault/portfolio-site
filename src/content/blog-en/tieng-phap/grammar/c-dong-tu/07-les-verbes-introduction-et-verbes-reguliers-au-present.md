@@ -47,7 +47,7 @@ A French verb in the present tense (présent de l'indicatif) has 6 slots for per
 
 Every verb in the present tense has a 6-slot table: three persons times two numbers. On paper, the table for *parler* has 5 spellings (*parle* repeats in the *je* and *il* slots). By ear there are only 3.
 
-![bv-07-les-verbes-introduction-et-verbes-reg-1-en](/vault-assets/bv-07-les-verbes-introduction-et-verbes-reg-1-en-5f67fb0b.webp)
+![Present tense of parler](/vault-assets/bv-07-les-verbes-introduction-et-verbes-reg-1-en-5f67fb0b.webp)
 *Figure 1. Present tense of* parler*. The four orange slots are all pronounced /paʁl/; only* nous parlons *and* vous parlez *have their own final sound. Transcriptions from Lexique 3.83 (New et al., 2004), converted to IPA.*
 
 The four orange slots form the shape of a boot (the boot pattern). The shape comes from pronunciation, not spelling: the endings *-e, -es, -e, -ent* are all silent, so all four slots are left with the bare stem *parl-*. Herschensohn (1993) proposed teaching French verb inflection from the spoken language rather than from writing, and this article follows that approach.
@@ -239,7 +239,7 @@ lex = pd.DataFrame({
 print(count(lex))
 ```
 
-![bv-07-les-verbes-introduction-et-verbes-reg-2-en](/vault-assets/bv-07-les-verbes-introduction-et-verbes-reg-2-en-771068a5.webp)
+![Share of verbs (type) and uses (token) by group in Lexique 3.83, computed with the code above (6,373 verbs)](/vault-assets/bv-07-les-verbes-introduction-et-verbes-reg-2-en-771068a5.webp)
 *Figure 2. Share of verbs (type) and uses (token) by group in Lexique 3.83, computed with the code above (6,373 verbs).*
 
 Group 1 has 5,677 verbs, or 89.1%, close to the "more than 90%" that OQLF (n.d.-f) gives, but only 30.3% of uses. Group 3 has 502 verbs (7.9%) yet accounts for 36.3% of uses; *être* and *avoir* alone account for 32.2%. Group 2 is small on both counts: 192 verbs (3.0%), 1.2% of uses. The 20 most frequent verbs include *être, avoir*, 14 group 3 verbs (*aller, faire, dire, pouvoir, vouloir, savoir, voir, devoir, venir, suivre, prendre, croire, falloir, attendre*) and only 4 group 1 verbs (*parler, aimer, passer, penser*). Read the rank of *suivre* with caution, since its form *suis* is identical to *je suis* from *être*.

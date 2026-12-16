@@ -79,7 +79,7 @@ Người đã học tiếng Anh dễ so *est-ce que* với *do*. Chỗ khác nha
 
 Trong câu hỏi bằng ngữ điệu, chỉ có giọng nói cho biết đây là câu hỏi. Câu khẳng định thường hạ giọng ở cuối; câu hỏi yes/no thường lên giọng ở âm tiết cuối (Hình 1).
 
-![bv-11-l-interrogation-1](/vault-assets/bv-11-l-interrogation-1-da1bea3d.webp)
+![Đường cao độ của Vous êtes irlandais](/vault-assets/bv-11-l-interrogation-1-da1bea3d.webp)
 
 **Hình 1.** Đường cao độ của *Vous êtes irlandais.* và *Vous êtes irlandais ?* Dữ liệu mô phỏng để minh hoạ xu hướng, không phải số đo từ bản ghi âm.
 

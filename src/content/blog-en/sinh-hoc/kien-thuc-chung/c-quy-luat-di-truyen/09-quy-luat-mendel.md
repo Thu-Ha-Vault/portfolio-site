@@ -293,7 +293,7 @@ For the progeny test in experiment 1, $H_0$ is that the true-breeding : segregat
 1. **Expected counts large enough.** A common rule of thumb is that every $E_i$ should be about 5 or more; recommendations of this kind are usually traced back to Cochran (1954). In Mendel's data the smallest $E$ is 34.75, which is very safe.
 2. **Independent observations.** Each seed should be an independent "draw." For seeds from the same pod or the same plant, this assumption may not hold perfectly, and that is a limitation when applying χ² to seed counts.
 
-![bv-09-quy-luat-mendel-1-en](/vault-assets/bv-09-quy-luat-mendel-1-en-47230ed1.webp)
+![Top: the χ² distribution with 1 degree of freedom and the seven observed values (vertical position only spreads out the labels)](/vault-assets/bv-09-quy-luat-mendel-1-en-47230ed1.webp)
 *Figure 1. Top: the χ² distribution with 1 degree of freedom and the seven observed values (vertical position only spreads out the labels); the dashed line is the 3.84 critical value. Bottom: the χ² distribution with 7 degrees of freedom; the shaded area is the probability of a total less than or equal to 2.14. Calculated from the data in Abbott & Fairbanks (2016).*
 
 ## 5. "Too good to be true?": Fisher 1936 and the rebuttals
@@ -320,7 +320,7 @@ The actual counts for experiments 3–7 combined are 166 true-breeding : 334 seg
 
 The 3.24 figure is computed on the 500 plants of experiments 3–7 (Figure 2). Fisher and Hartl & Fairbanks use 600 plants, counting one repeat of an experiment, which gives 399 segregating : 201 true-breeding and χ² = 3.31. The "fits too well" conclusion here also rests on one assumption: that each plant really was tested with only 10 offspring. Section 5.3 takes up exactly that point.
 
-![bv-09-quy-luat-mendel-3-en](/vault-assets/bv-09-quy-luat-mendel-3-en-c4ee09c0.webp)
+![Segregating plants out of 100 in experiments 3–7 of the progeny test (Abbott & Fairbanks, 2016), compared with the 2 : 1 expectation (66.7) and the expectation…](/vault-assets/bv-09-quy-luat-mendel-3-en-c4ee09c0.webp)
 *Figure 2. Segregating plants out of 100 in experiments 3–7 of the progeny test (Abbott & Fairbanks, 2016), compared with the 2 : 1 expectation (66.7) and the expectation corrected for the 10-seed test (62.9).*
 
 ### 5.3. The rebuttals
@@ -378,7 +378,7 @@ Penetrance is the percentage of individuals with a given genotype that show the 
 
 Mendel's F2 experiments had N from 580 to 8,023, enough to rule out ratios that are far off, such as 2 : 1.
 
-![bv-09-quy-luat-mendel-2-en](/vault-assets/bv-09-quy-luat-mendel-2-en-fb814a22.webp)
+![Power of the χ² test (1 df, α = 0.05, H0 of 3 : 1) by sample size when the true ratio is 2 : 1, 7 : 3 or 2.7 : 1](/vault-assets/bv-09-quy-luat-mendel-2-en-fb814a22.webp)
 *Figure 3. Power of the χ² test (1 df, α = 0.05, H0 of 3 : 1) by sample size when the true ratio is 2 : 1, 7 : 3 or 2.7 : 1. The gray band is the sample size range of the seven F2 experiments. Calculated with the noncentral χ² distribution.*
 
 ### 6.6. The test cross

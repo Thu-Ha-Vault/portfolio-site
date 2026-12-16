@@ -550,11 +550,12 @@ function transformInline(text, fromAbs, stats) {
     const [file] = target.split('#');
     const ext = path.extname(file).toLowerCase();
     if (IMAGE_EXT.has(ext)) {
-      const alt = alias && !/^\d+(x\d+)?$/.test(alias) ? alias : path.basename(file, ext);
+      const alt = alias && !/^\d+(x\d+)?$/.test(alias) ? alias : path.basename(file, ext).replace(/^(?:Hình|Figure) - /i, '');
       const url = publishAsset(file, fromAbs, alt);
       if (url === PRIVATE) return '';
       if (url) return `![${mdText(alt)}](${url})`;
       stats.missingAssets++;
+      console.warn(`image missing or oversized: ${file} (in ${rel(fromAbs)})`);
       return '';
     }
     if (!ext || ext === '.md') return linkFor(target, alias, fromAbs, stats);
@@ -672,8 +673,34 @@ function hideLocalPaths(text) {
   return out.join('\n');
 }
 
+// Alt text for an image embed with no description: the first sentence of the caption printed
+// right under it ("*Hình 2. …*", "**Figure 1.** …"), instead of the file name. A size-only
+// alias (|652) is dropped: sizes are not used on the site.
+const CAPTIONED_EMBED =
+  /^([ \t]*!\[\[)([^\]|\n]+\.(?:png|jpe?g|webp|gif|svg|avif))(?:\|\d+(?:x\d+)?)?(\]\][ \t]*\n(?:[ \t]*\n)?[ \t]*)(\*{1,2}(?:Hình|Figure|Fig\.)\s*\d+[a-z]?[.:]?[^\n]*)/gim;
+function captionAlt(caption) {
+  let t = caption
+    .replace(/!?\[\[([^\]|]*)\|([^\]]*)\]\]/g, '$2')
+    .replace(/!?\[\[([^\]]*)\]\]/g, '$1')
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/[*`$\\]/g, '')
+    .replace(/(^|[^\w])_+|_+(?=[^\w]|$)/g, '$1')
+    .replace(/^\s*(?:Hình|Figure|Fig\.)\s*\d+[a-z]?\s*[.:]?\s*/i, '')
+    .replace(/[|[\]]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  const cut = t.search(/[.;](\s|$)/);
+  if (cut >= 20) t = t.slice(0, cut);
+  if (t.length > 160) t = t.slice(0, 160).replace(/\s+\S*$/, '') + '…';
+  return t;
+}
+
 function convertBody(content, fromAbs, stats) {
   content = content.replace(/%%[\s\S]*?%%/g, '');
+  content = content.replace(CAPTIONED_EMBED, (m, open, file, mid, caption) => {
+    const alt = captionAlt(caption);
+    return alt.length >= 8 ? `${open}${file}|${alt}${mid}${caption}` : m;
+  });
   const lines = content.split('\n');
   const out = [];
   let fence = null; // { marker, lang, buf }

@@ -241,7 +241,7 @@ for exp in range(2, 8):
 | 10⁶ | 131 ms | 114 ms | 3.7 ms | 102 ms | 0.95 ms | 35 |
 | 10⁷ | 1.40 s | 1.24 s | 38 ms | 1.03 s | 9.1 ms | 37 |
 
-![bv-07-introduction-to-data-analysis-using-p-1-en](/vault-assets/bv-07-introduction-to-data-analysis-using-p-1-en-eda9f7b4.webp)
+![Computation time versus n on a log–log scale (data from Table 2)](/vault-assets/bv-07-introduction-to-data-analysis-using-p-1-en-eda9f7b4.webp)
 
 **Figure 4.** Computation time versus n on a log–log scale (data from Table 2). The list comprehension is not plotted because it nearly overlaps the `for` loop.
 
@@ -535,7 +535,7 @@ Pimentel et al. (2019) collected more than 1.4 million notebooks from GitHub rep
 
 Samuel and Mietchen (2024) did something similar with notebooks associated with papers in PubMed Central: 27,271 notebooks from 2,660 GitHub repositories, linked to 3,467 papers. Of these, 22,578 notebooks were written in Python; 15,817 declared their dependencies in standard files; 10,388 had all dependencies installed successfully and were rerun. The result: 1,203 notebooks ran to completion without errors, of which 879 produced the same results as the original and 324 produced different results (Figure 6). Computed from these figures, 879/10,388 ≈ 8.5% of the rerun notebooks reproduced the original results; relative to all 22,578 Python notebooks, the rate is about 3.9%. These two percentages are this article's own calculations from the figures in the paper's abstract.
 
-![bv-07-introduction-to-data-analysis-using-p-2-en](/vault-assets/bv-07-introduction-to-data-analysis-using-p-2-en-de281f28.webp)
+![Number of notebooks remaining at each step of the rerun, plotted from the figures in the abstract of Samuel and Mietchen (2024)](/vault-assets/bv-07-introduction-to-data-analysis-using-p-2-en-de281f28.webp)
 
 **Figure 6.** Number of notebooks remaining at each step of the rerun, plotted from the figures in the abstract of Samuel and Mietchen (2024); percentages calculated by this article.
 

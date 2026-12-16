@@ -200,7 +200,7 @@ Locus nhóm máu MN là ví dụ tốt vì hai alen M và N đồng trội, xét
 - Kiểm định 216 lần thì khoảng 11 mẫu bị bác bỏ ở mức 0,05 chỉ do ngẫu nhiên, ngay cả khi mọi quần thể đều cân bằng. Sau hiệu chỉnh Bonferroni ($\alpha = 0{,}05/216 \approx 2{,}3 \times 10^{-4}$), còn 21 mẫu theo chi-square và 19 theo exact test.
 - $\hat F$ có trung vị −0,003, phần lớn mẫu nằm sát cân bằng, nhưng trải từ −0,53 đến +0,35.
 
-![bv-14-di-truyen-hoc-quan-the-1](/vault-assets/bv-14-di-truyen-hoc-quan-the-1-ff5e6d22.webp)
+![Mỗi điểm là một mẫu MN trên tam giác de Finetti: khoảng cách tới ba cạnh biểu diễn tần số MM, MN, NN](/vault-assets/bv-14-di-truyen-hoc-quan-the-1-ff5e6d22.webp)
 *Hình 1. Mỗi điểm là một mẫu MN trên tam giác de Finetti: khoảng cách tới ba cạnh biểu diễn tần số MM, MN, NN; đường cong là vị trí các quần thể cân bằng HW. Màu theo exact test có hiệu chỉnh Bonferroni. Dữ liệu: Mourant et al. (1976) qua gói HardyWeinberg 1.7.9.*
 
 Trong 19 mẫu bác bỏ sau hiệu chỉnh, 13 thừa dị hợp và 6 thiếu dị hợp. Thiếu dị hợp có nhiều lời giải thích sinh học như cận huyết hay gộp quần thể; thừa dị hợp mạnh thì khó giải thích bằng sinh học hơn nhiều. Mẫu đầu tiên của bộ dữ liệu, ở Nga, gồm 1.743 MM, 3.222 MN và 763 NN, có $\hat F = -0{,}16$ và $P \approx 10^{-33}$. Một mẫu ở Mỹ gồm 90 MM, 473 MN, 56 NN có $\hat F = -0{,}53$: 76% số người là dị hợp, trong khi với tần số alen của mẫu, HWE chỉ cho khoảng 50%. Với những điểm như vậy, giả thuyết đầu tiên cần kiểm tra là lỗi chép số, gộp nhầm hàng hay lỗi định typ; muốn khẳng định nguyên nhân phải đối chiếu nguồn gốc từng con số.
@@ -270,7 +270,7 @@ $$AA = p^2 + pqF, \qquad Aa = 2pq(1 - F), \qquad aa = q^2 + pqF.$$
 
 Với tự phối liên tục từ quần thể có $F_0 = 0$, dị hợp giảm một nửa mỗi thế hệ nên $1 - F_n = (1/2)^n$, tức $F_n = 1 - (1/2)^n$: 0,5; 0,75; 0,875; 0,9375; 0,96875 với $n = 1$ đến 5. Công thức $H_n = h/2^n$ ở trên là trường hợp riêng khi xuất phát từ $h = 2pq$.
 
-![bv-14-di-truyen-hoc-quan-the-2](/vault-assets/bv-14-di-truyen-hoc-quan-the-2-b4ab50df.webp)
+![Tự phối liên tục: tỉ lệ dị hợp (cột) giảm một nửa mỗi thế hệ, hệ số cận huyết F_n (đường) tiến về 1](/vault-assets/bv-14-di-truyen-hoc-quan-the-2-b4ab50df.webp)
 *Hình 2. Tự phối liên tục: tỉ lệ dị hợp (cột) giảm một nửa mỗi thế hệ, hệ số cận huyết $F_n$ (đường) tiến về 1. Tính từ công thức.*
 
 ### 4.3. Giao phối cận huyết: cùng hướng, chậm hơn
@@ -344,7 +344,7 @@ Nguyên nhân là alen hiếm gần như chỉ nằm trong dị hợp. Tỉ lệ
 
 Công thức trên giả định quần thể vô hạn. Mô hình Wright–Fisher thêm yếu tố ngẫu nhiên: mỗi thế hệ, sau chọn lọc, quần thể $N$ cá thể được tạo bằng cách rút $2N$ giao tử với tần số alen a là $q/(1+q)$. Mô phỏng 400 lần lặp với $q_0 = 0{,}5$ cho kết quả sau 10 thế hệ: trung bình 0,0836 với $N = 500$, sát giá trị giải tích 0,0833; với $N = 50$, trung bình 0,0751 và alen đã mất hẳn ở 5% số lần lặp. Sau 30 thế hệ, alen mất ở 77,5% số lần lặp với $N = 50$, chỉ 0,75% với $N = 500$.
 
-![bv-14-di-truyen-hoc-quan-the-3](/vault-assets/bv-14-di-truyen-hoc-quan-the-3-6259caeb.webp)
+![Tần số alen lặn gây chết: lời giải giải tích (đen) và trung bình 400 lần mô phỏng Wright–Fisher với N = 500 và N = 50](/vault-assets/bv-14-di-truyen-hoc-quan-the-3-6259caeb.webp)
 *Hình 3. Tần số alen lặn gây chết: lời giải giải tích (đen) và trung bình 400 lần mô phỏng Wright–Fisher với $N = 500$ và $N = 50$; dải màu chứa 95% số lần lặp. Dữ liệu mô phỏng.*
 
 Quần thể lớn bám sát lời giải; quần thể nhỏ dao động mạnh vì phiêu bạt chồng lên chọn lọc, đúng như bảng giả định ở mục 2.2 dự báo. Khi thêm đột biến tạo lại alen a, quần thể đạt cân bằng chọn lọc – đột biến, nội dung của bài [cơ chế tiến hoá](/blog/bang-chung-va-co-che-tien-hoa/).

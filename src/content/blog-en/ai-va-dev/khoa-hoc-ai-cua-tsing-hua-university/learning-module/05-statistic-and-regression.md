@@ -134,7 +134,7 @@ Add up the three rates: 3.16 + 0.12 + 5.8 = 9.08%, which is more than the 8.87% 
 
 The simulation in Section 8 shows the same pattern (Figure 1). The code sets a 5% probability for straight-liners and 3% for random responders; across 5,000 simulated questionnaires, this produced 285 straight-liners (5.7%) and 160 random responders (3.2%), for 8.90% careless questionnaires in total. The three indices flag 6.14%, 1.82%, and 3.08% of questionnaires respectively. Those add up to 11.04%, but only 10.36% of questionnaires are flagged by at least one index.
 
-![bv-05-statistic-and-regression-1-en](/vault-assets/bv-05-statistic-and-regression-1-en-b732e9b7.webp)
+![Share of questionnaires flagged by each index in simulated data (n = 5,000, seed 2026)](/vault-assets/bv-05-statistic-and-regression-1-en-b732e9b7.webp)
 *Figure 1. Share of questionnaires flagged by each index in simulated data (n = 5,000, seed 2026). Source: the article's simulation; code in Section 8.*
 
 Together the three indices catch all 285 straight-liners and 151 of the 160 random responders, but they also wrongly flag 82 of the 4,555 normal questionnaires (1.8%). Long-string catches straight-liners and Mahalanobis distance catches most random responders; each index misses cases on its own.
@@ -209,7 +209,7 @@ $$\alpha_{std} = \frac{k\bar r}{1 + (k-1)\bar r}$$
 | 30 | 0.77 | 0.91 |
 | 145 | 0.94 | 0.98 |
 
-![bv-05-statistic-and-regression-2-en](/vault-assets/bv-05-statistic-and-regression-2-en-3576e442.webp)
+![Standardized alpha by number of items at four levels of average correlation](/vault-assets/bv-05-statistic-and-regression-2-en-3576e442.webp)
 *Figure 2. Standardized alpha by number of items at four levels of average correlation; vertical line at k = 145, horizontal line at 0.70. Source: computed from the formula.*
 
 With about 145 items, an average correlation of only 0.25, a weak correlation, is enough for an alpha of 0.98. Cortina (1993) illustrates exactly this: a high alpha can come from a large number of items rather than from tightly related items.
@@ -252,7 +252,7 @@ $$n_0 = \frac{z^2 p(1-p)}{e^2}, \qquad n = \frac{n_0}{1 + \frac{n_0 - 1}{N}}$$
 
 With z = 1.96 (95% confidence), p = 0.5, and margin of error e = 0.05, $n_0$ ≈ 384. The finite population correction gives n ≈ 278 for N = 1,000 and 370 for N = 10,000; the resulting table looks like Krejcie and Morgan's (1970).
 
-![bv-05-statistic-and-regression-3-en](/vault-assets/bv-05-statistic-and-regression-3-en-d4a3d58b.webp)
+![Minimum sample size by population size](/vault-assets/bv-05-statistic-and-regression-3-en-d4a3d58b.webp)
 *Figure 3. Minimum sample size by population size. Source: computed from Cochran's (1977) formula.*
 
 The "about 400 is enough" figure is right for exactly one job: estimating one proportion within ±5% under simple random sampling. Subgroup comparisons, multiple regression, and cluster samples all need larger samples.
@@ -300,7 +300,7 @@ For a binary dependent variable, the linear probability model (LPM) runs OLS dir
 
 On the simulated data in Section 8 (5,000 students, with the probability of entering an elite university rising with a standardized exam score z), the LPM coefficient is 0.198; the logit coefficient is 2.055, an odds ratio of 7.81. The logit's marginal effect at the mean (MEM) is 0.148, while the average marginal effect across the sample (AME) is 0.197.
 
-![bv-05-statistic-and-regression-4-en](/vault-assets/bv-05-statistic-and-regression-4-en-678b2a31.webp)
+![Predicted probabilities from the LPM and logit on simulated data](/vault-assets/bv-05-statistic-and-regression-4-en-678b2a31.webp)
 *Figure 4. Predicted probabilities from the LPM and logit on simulated data. Source: the article's simulation.*
 
 0.198 and 0.148 do not contradict each other: they are two different estimands. The LPM coefficient approximates the average change in probability across the sample, so compare it with the AME (0.197), not the MEM. In the simulation, 17.7% of the LPM's predicted probabilities fall outside [0, 1], right in the two tails of Figure 4.

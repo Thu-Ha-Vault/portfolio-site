@@ -134,7 +134,7 @@ Bậc dinh dưỡng và bậc tiêu thụ lệch nhau 1: châu chấu là sinh v
 
 </div>
 
-![Hình - Lưới thức ăn và bậc dinh dưỡng](/vault-assets/hinh-luoi-thuc-an-va-bac-dinh-duong-bf300a9e.svg)
+![Lưới thức ăn và bậc dinh dưỡng](/vault-assets/hinh-luoi-thuc-an-va-bac-dinh-duong-bf300a9e.svg)
 
 *Hình minh hoạ một lưới thức ăn trên cạn và các bậc dinh dưỡng.*
 
@@ -170,7 +170,7 @@ print(pd.Series(TL.round(2), index=loai).to_string())
 
 Kết quả: S = 6, L = 8, L/S = 1,33, C = 0,222; bậc dinh dưỡng lần lượt 1; 2; 2,5; 3; 3,75 và 4,12 cho cỏ, châu chấu, chuột, ếch, rắn, cú. Chuột ăn cả cỏ lẫn châu chấu nên đứng giữa bậc 2 và 3. Một số nghiên cứu dùng mẫu số khác cho connectance, nên khi so sánh cần kiểm tra công thức.
 
-![bv-20-quan-xa-sinh-vat-1](/vault-assets/bv-20-quan-xa-sinh-vat-1-6e54a546.webp)
+![Lưới thức ăn minh hoạ 6 loài, trục tung là bậc dinh dưỡng trung bình theo con mồi](/vault-assets/bv-20-quan-xa-sinh-vat-1-6e54a546.webp)
 
 *Hình 1. Lưới thức ăn minh hoạ 6 loài, trục tung là bậc dinh dưỡng trung bình theo con mồi. Dữ liệu giả định.*
 
@@ -200,7 +200,7 @@ Phát biểu đầy đủ hơn: quần xã ở vĩ độ thấp thường có nh
 
 Diễn thế sinh thái (ecological succession) là quá trình biến đổi tuần tự của quần xã qua các giai đoạn, tương ứng với sự biến đổi của môi trường (Mai Sỹ Tuấn & Cù Huy Quảng, n.d.). Diễn thế nguyên sinh bắt đầu từ môi trường chưa có sinh vật, như đá trọc sau phun trào núi lửa: địa y, rêu, cỏ, cây bụi rồi cây gỗ lần lượt thay nhau. Diễn thế thứ sinh bắt đầu ở nơi quần xã cũ đã bị huỷ diệt, như rừng sau cháy hay nương rẫy bỏ hoang, nên đã có đất và nguồn hạt. Tài liệu chuyên THPT cho rằng diễn thế thứ sinh chủ yếu dẫn tới quần xã ổn định nhưng kém đa dạng, gọi là "không đỉnh cực" (disclimax); nên đọc đây là một quan điểm, chưa phải quy luật.
 
-![Hình - Diễn thế nguyên sinh và thứ sinh](/vault-assets/hinh-dien-the-nguyen-sinh-va-thu-sinh-9030919b.svg)
+![Diễn thế nguyên sinh và thứ sinh](/vault-assets/hinh-dien-the-nguyen-sinh-va-thu-sinh-9030919b.svg)
 
 *Hình minh hoạ diễn thế nguyên sinh và thứ sinh.*
 
@@ -230,7 +230,7 @@ Phục hồi tự nhiên có trợ giúp (assisted natural regeneration, ANR) l�
 
 Vườn quốc gia Cát Bà (Hải Phòng) có danh lục 357 loài động vật có xương sống ở cạn thuộc 4 lớp và 1595 loài thực vật bậc cao có mạch thuộc 5 ngành. Danh lục được tổng hợp trong một báo cáo thực tập thiên nhiên năm 2023 (Nhóm 4 – K66 Sinh học, 2023); đây là dữ liệu thứ cấp, không phải số đếm thực địa.
 
-![bv-20-quan-xa-sinh-vat-2](/vault-assets/bv-20-quan-xa-sinh-vat-2-7f40fa79.webp)
+![Thành phần loài VQG Cát Bà theo lớp (động vật) và ngành (thực vật)](/vault-assets/bv-20-quan-xa-sinh-vat-2-7f40fa79.webp)
 
 *Hình 2. Thành phần loài VQG Cát Bà theo lớp (động vật) và ngành (thực vật). Dữ liệu thứ cấp, tổng hợp năm 2023.*
 

@@ -137,7 +137,7 @@ print("PS coefficient, leader controlled:    ", round(b2[1], 2))
 
 The raw correlation is 0.48, enough to support a headline like "psychologically safe teams perform better." Once you split by leader quality, the correlation within each stratum is close to zero, and the regression coefficient for psychological safety drops from 3.69 to −0.05.
 
-![bv-04-project-execution-running-the-project-3-en](/vault-assets/bv-04-project-execution-running-the-project-3-en-7e6798f6.webp)
+![Simulated data for 200 teams: the dashed line is the pooled relationship](/vault-assets/bv-04-project-execution-running-the-project-3-en-7e6798f6.webp)
 *Figure 3. Simulated data for 200 teams: the dashed line is the pooled relationship; within each leader group, the relationship is nearly flat.*
 
 The simulation doesn't claim that real studies are confounded this way. Edmondson (1999) did measure leader coaching, and Frazier et al. (2017) tested effects beyond the relationship with leaders. It only shows why you should ask "what was controlled for?" before reading a correlation. The second issue is cross-sectional design. Temporal sequence is one criterion that supports a causal link (Grimes & Schulz, 2002), but when both variables are measured at the same time, you can't tell which came first. A team that performs well may feel safe **because** it performs well. The third issue is that most of this research is observational rather than randomized, and intervention studies are few, with mixed results (O'Donovan & McAuliffe, 2020). So the claim at the right strength is "teams with high psychological safety **tend to** show more learning behavior and higher performance," not "psychological safety **increases** performance."
@@ -174,7 +174,7 @@ Tuckman (1965) published a review of about 50 articles on small-group developmen
 
 Twelve years later, Tuckman and Jensen (1977) reviewed 22 studies published after the 1965 paper. Only one of them set out to directly test the four-stage hypothesis. After the review, the two authors added a fifth stage, **adjourning**, and called for more empirical research. So when you refer to "Tuckman's five stages," the correct citation is Tuckman (1965) for the first four and Tuckman and Jensen (1977) for adjourning.
 
-![bv-04-project-execution-running-the-project-1-en](/vault-assets/bv-04-project-execution-running-the-project-1-en-abed7142.webp)
+![Key milestones in group development models, 1965–2010](/vault-assets/bv-04-project-execution-running-the-project-1-en-abed7142.webp)
 *Figure 1. Key milestones in group development models, 1965–2010.*
 
 ### 3.3. Why the model caught on
@@ -185,7 +185,7 @@ Bonebright (2010) traces the model's 40-year history and shows that it became po
 
 Gersick (1988) followed 8 real teams with deadlines through their entire life cycles. The teams did not move through a universal sequence of stages. Instead, they followed a pattern of **punctuated equilibrium**: relatively inert phases broken up by sudden transitions. Progress was triggered more by the team's awareness of time and deadlines than by the amount of work completed.
 
-![bv-04-project-execution-running-the-project-2-en](/vault-assets/bv-04-project-execution-running-the-project-2-en-6e905979.webp)
+![Conceptual illustration: Tuckman as a staircase of stages (adjourning added in 1977)](/vault-assets/bv-04-project-execution-running-the-project-2-en-6e905979.webp)
 *Figure 2. Conceptual illustration: Tuckman as a staircase of stages (adjourning added in 1977); Gersick as two phases with a transition around the midpoint of the life cycle.*
 
 For a PM, the concrete takeaway is that mid-project milestones and midpoint reviews are good moments to intervene. A retrospective placed at the middle of a project may coincide with the point when the team is most ready to change how it works.

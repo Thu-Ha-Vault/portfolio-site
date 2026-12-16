@@ -98,7 +98,7 @@ flowchart TB
 
 Oxygen is more electronegative than hydrogen and the water molecule is bent, so the oxygen end carries a partial negative charge and the two hydrogen ends carry partial positive charges. Water is a **polar** molecule that forms hydrogen bonds with its neighbors (Bộ Giáo dục và Đào tạo, n.d.; Campbell et al., n.d.).
 
-![Hình - Phân tử nước và liên kết hiđro](/vault-assets/hinh-phan-tu-nuoc-va-lien-ket-hidro-dd9ab524.svg)
+![Phân tử nước và liên kết hiđro](/vault-assets/hinh-phan-tu-nuoc-va-lien-ket-hidro-dd9ab524.svg)
 
 Three properties follow (Campbell et al., n.d.): a **high specific heat**, because some hydrogen bonds must break before the temperature can rise; the role of **solvent for polar substances and ions**, because its charged ends surround and separate them; and the sorting of substances into **hydrophilic and hydrophobic**.
 
@@ -138,7 +138,7 @@ There is **no covalent bond at all** between phospholipid molecules in a membran
 
 **Primary structure** is the amino acid sequence, joined by peptide bonds between the –COOH group of one amino acid and the –NH₂ group of the next, running from the N-terminus to the C-terminus (Hoàng Trọng Phán, 2012). Tests that detect peptide bonds, such as the biuret test, are in the lab article on qualitative analysis of amino acids and proteins.
 
-![Hình - Công thức amino acid và liên kết peptide](/vault-assets/hinh-cong-thuc-amino-acid-va-lien-ket-peptide-1bfe7b9b.svg)
+![Công thức amino acid và liên kết peptide](/vault-assets/hinh-cong-thuc-amino-acid-va-lien-ket-peptide-1bfe7b9b.svg)
 
 **Secondary structure** includes the **α-helix** and the **β-sheet**, held by hydrogen bonds between the C=O and N–H groups of the peptide *backbone*, independent of the R groups. Pauling, Corey, and Branson (1951) proposed two hydrogen-bonded helical configurations of the polypeptide chain, one of them the α-helix. Eisenberg (2003) notes that these models were remarkably accurate but did not settle handedness. α-helices in natural proteins are **right-handed**: a survey of the Protein Data Bank (PDB) confirmed only 31 left-handed helices in 7,284 proteins, most of them about 4 residues long (Novotny & Kleywegt, 2005).
 
@@ -193,7 +193,7 @@ $$T_m \approx 69.3 + 0.41 \times \%GC \quad (^\circ\mathrm{C})$$
 
 The equation applies only to long DNA under matching salt conditions; short PCR primers or other salt concentrations need different formulas.
 
-![bv-01-thanh-phan-hoa-hoc-cua-te-bao-1-en](/vault-assets/bv-01-thanh-phan-hoa-hoc-cua-te-bao-1-en-c16dd817.webp)
+![Tm as a function of %GC, calculated from the commonly cited Marmur–Doty equation](/vault-assets/bv-01-thanh-phan-hoa-hoc-cua-te-bao-1-en-c16dd817.webp)
 
 *Figure 4. Tm as a function of %GC, calculated from the commonly cited Marmur–Doty equation. This is an illustrative calculated line, not measured data; the three points correspond to DNA with 30%, 50%, and 70% G+C.*
 
@@ -238,7 +238,7 @@ DNA wins on storage; RNA wins on expression. Kruger et al. (1982) showed that an
 
 RNA is still the genetic material of some viruses (Bộ Giáo dục và Đào tạo, n.d.; Hoàng Trọng Phán, 2012). In mammalian cells, by mass, rRNA makes up about 80–90% of total RNA, tRNA about 10–15%, and mRNA only about 3–7% (Palazzo & Lee, 2015). Replication, transcription, and translation are covered in the [article on DNA replication, transcription, and translation](/en/blog/nhan-doi-dna-phien-ma-va-dich-ma/).
 
-![bv-01-thanh-phan-hoa-hoc-cua-te-bao-2-en](/vault-assets/bv-01-thanh-phan-hoa-hoc-cua-te-bao-2-en-48e3bab6.webp)
+![Ranges for each type of RNA as a share of total RNA in mammalian cells, by mass (data: Palazzo & Lee, 2015, Table 1)](/vault-assets/bv-01-thanh-phan-hoa-hoc-cua-te-bao-2-en-48e3bab6.webp)
 
 *Figure 5. Ranges for each type of RNA as a share of total RNA in mammalian cells, by mass (data: Palazzo & Lee, 2015, Table 1).*
 

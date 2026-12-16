@@ -64,7 +64,7 @@ Events are sets, so operations on events are set operations (Table 1; Wasserman,
 
 Events $A_1, A_2, \dots$ are **disjoint** (mutually exclusive) if $A_i \cap A_j = \emptyset$ for all $i \neq j$. A **partition** of $\Omega$ is a sequence of pairwise disjoint events that covers the sample space: $\bigcup_{i=1}^{\infty} A_i = \Omega$. The three genotypes $AA$, $Aa$, $aa$ form a partition of the genotype space at a locus with two alleles.
 
-![bv-01-probability-1-en](/vault-assets/bv-01-probability-1-en-95866b04.webp)
+![Two disjoint events (left) and two events with a nonempty intersection (right)](/vault-assets/bv-01-probability-1-en-95866b04.webp)
 
 **Figure 1.** Two disjoint events (left) and two events with a nonempty intersection (right).
 
@@ -123,7 +123,7 @@ $$\binom{n}{k} = \frac{n!}{k!\,(n-k)!}, \qquad \binom{n}{0} = \binom{n}{n} = 1, 
 
 Figure 2 is the sample space for $n = 2$: the 9 : 3 : 3 : 1 ratio is simply the result of counting 16 equally likely cells by color. [Gene interaction](/en/blog/tuong-tac-gen/) changes how cells are grouped into phenotypes, giving ratios such as 9 : 7, but the 16-cell sample space stays the same.
 
-![bv-01-probability-2-en](/vault-assets/bv-01-probability-2-en-6fd83380.webp)
+![Punnett square for the AaBb times AaBb cross: 16 equally likely gamete combinations, colored by phenotype](/vault-assets/bv-01-probability-2-en-6fd83380.webp)
 
 **Figure 2.** Punnett square for the $AaBb \times AaBb$ cross: 16 equally likely gamete combinations, colored by phenotype.
 
@@ -367,7 +367,7 @@ Share of experiments with chi2 > 3.84: 0.055
 
 First, the recessive proportion fluctuates widely when $N$ is small (0.28 with 100 offspring) and approaches 0.25 as $N$ grows (Figure 4): that is the frequentist interpretation, and the content of the law of large numbers in the article on convergence of random variables. Second, with $r = 0.5$ the four phenotype classes are close to 9/16, 3/16, 3/16, 1/16 and $D \approx 0$. With $r = 0.12$, the parental proportion rises to 0.89 and $D \approx 0.19$, matching Table 4. With a single added parameter $r$, the model reproduces a departure of the size observed in sweet peas; using 1/4 for each gamete type here is the "multiplying without independence" error.
 
-![bv-01-probability-3-en](/vault-assets/bv-01-probability-3-en-5fe1608e.webp)
+![Cumulative proportion of the recessive phenotype in five simulated runs of the Aa times Aa cross, 100,000 offspring each (simulated data, seed 2026)](/vault-assets/bv-01-probability-3-en-5fe1608e.webp)
 
 **Figure 4.** Cumulative proportion of the recessive phenotype in five simulated runs of the $Aa \times Aa$ cross, 100,000 offspring each (simulated data, seed 2026).
 
@@ -442,7 +442,7 @@ Simulated NPV = 0.99990, analytic = 0.99989
 
 The simulation does not use Bayes' theorem: it assigns disease to 1% of the population, gives each person a result according to sensitivity and specificity, and counts. Of 59,268 positives, 9,881 have the disease, a proportion of 0.1667, matching the formula. Figure 5 plots the formula across the full range of prevalence. PPV drops very quickly when the disease is rare, and in that region specificity matters more than sensitivity: raising specificity from 0.95 to 0.999 lifts PPV at 1% prevalence from 0.17 to about 0.91. NPV moves in the opposite direction.
 
-![bv-01-probability-4-en](/vault-assets/bv-01-probability-4-en-9a8f63da.webp)
+![PPV (solid) and NPV (dashed) as functions of prevalence for three sensitivity–specificity pairs](/vault-assets/bv-01-probability-4-en-9a8f63da.webp)
 
 **Figure 5.** PPV (solid) and NPV (dashed) as functions of prevalence for three sensitivity–specificity pairs; the marked point is the illustrative example of section 7.2 (computed from Bayes' formula).
 

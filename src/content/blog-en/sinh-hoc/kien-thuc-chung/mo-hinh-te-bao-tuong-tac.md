@@ -163,7 +163,7 @@ Fixing labels is a text job. What's left is the drawing itself, which simplifies
 
 **Scale.** On a cell diagram, ribosomes, microtubules, and mitochondria are often drawn at nearly the same size so they're visible. Figure 1 puts them on a log scale.
 
-![bv-mo-hinh-te-bao-tuong-tac-1-en](/vault-assets/bv-mo-hinh-te-bao-tuong-tac-1-en-97bb8f0a.webp)
+![Typical sizes of several cell components on a log scale](/vault-assets/bv-mo-hinh-te-bao-tuong-tac-1-en-97bb8f0a.webp)
 *Figure 1. Typical sizes of several cell components on a log scale. Blue bars show ranges; red dots show geometric means. Data: NIGMS (2021) for the cell, nucleus, mitochondrion, and ribosome; Choi et al. (2009) for microtubules; Kukat et al. (2011) for mitochondrial nucleoids.*
 
 From a 20–30 nm ribosome to a cell with an average diameter of about 30 µm is roughly three orders of magnitude. Drawn to scale in a 600 px figure, with the cell filling the frame, a ribosome would be only about half a pixel. An interactive model can handle this with a scale bar that changes with zoom level, or with a separate "true scale" mode.

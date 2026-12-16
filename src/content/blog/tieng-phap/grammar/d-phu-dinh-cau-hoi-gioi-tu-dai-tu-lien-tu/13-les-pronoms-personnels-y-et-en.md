@@ -168,7 +168,7 @@ Tiếng Pháp có một khuôn cố định trước động từ:
 
 **CHỦ NGỮ + (ne) + [me/te/se/nous/vous] + [le/la/les] + [lui/leur] + [y] + [en] + ĐỘNG TỪ / TRỢ ĐỘNG TỪ + (pas)**
 
-![bv-13-les-pronoms-personnels-y-et-en-1](/vault-assets/bv-13-les-pronoms-personnels-y-et-en-1-77c092a1.webp)
+![Thứ tự đại từ bổ ngữ tiếng Pháp trước động từ theo năm ô (me/te/se/nous/vous, le/la/les, lui/leur, y, en), minh hoạ bằng bốn trường hợp](/vault-assets/bv-13-les-pronoms-personnels-y-et-en-1-77c092a1.webp)
 
 Hình 2. Khuôn năm ô và bốn trường hợp dùng (sơ đồ minh hoạ).
 

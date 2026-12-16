@@ -88,7 +88,7 @@ er = [l for l in tok.index if l.endswith("er") and l != "aller"]
 print("-er: % type, % token =", ti_le(tok, er))
 ```
 
-![bv-08-les-verbes-irreguliers-au-present-1](/vault-assets/bv-08-les-verbes-irreguliers-au-present-1-c9a7fe5a.webp)
+![20 động từ có tần suất cao nhất trong Lexique 3.83 (cột freqlemfilms2, gộp VER và AUX, đã trừ dòng "suis" gán cho suivre)](/vault-assets/bv-08-les-verbes-irreguliers-au-present-1-c9a7fe5a.webp)
 *Hình 1. 20 động từ có tần suất cao nhất trong Lexique 3.83 (cột `freqlemfilms2`, gộp VER và AUX, đã trừ dòng "suis" gán cho suivre).*
 
 Mười động từ đứng đầu là *être, avoir, aller, faire, dire, pouvoir, vouloir, savoir, voir, devoir*; cộng lại chúng chiếm 53,7% lượt dùng động từ. Không có động từ -er nào trong số đó. Động từ -er đầu tiên là *parler*, hạng 12. Mười chín động từ bài này bàn tới (*être, avoir, aller, faire, venir, devenir, revenir, tenir, boire, croire, voir, savoir, connaître, dire, lire, écrire, conduire, décrire, inscrire*) chiếm 51,1%.
@@ -149,7 +149,7 @@ Người biết tiếng Anh sẽ thấy quen: *be, have, go, do, say, see, come,
 
 Bảng cho thấy ba kiểu phân bố. Với *croire, voir* (và *aller*), ô *ils* đi với số ít: đúng hình chiếc ủng. Với *savoir, connaître, dire, lire, écrire, conduire*, ô *ils* đi với *nous/vous*: số ít một gốc, số nhiều một gốc. Với *venir, boire*, ô *ils* có gốc riêng.
 
-![bv-08-les-verbes-irreguliers-au-present-2](/vault-assets/bv-08-les-verbes-irreguliers-au-present-2-66c97f6e.webp)
+![Ba kiểu phân bố gốc khi nói: venir và boire có ba gốc, voir có hai gốc theo hình chiếc ủng](/vault-assets/bv-08-les-verbes-irreguliers-au-present-2-66c97f6e.webp)
 *Hình 2. Ba kiểu phân bố gốc khi nói: venir và boire có ba gốc, voir có hai gốc theo hình chiếc ủng.*
 
 ```mermaid

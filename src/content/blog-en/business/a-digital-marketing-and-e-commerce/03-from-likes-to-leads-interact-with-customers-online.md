@@ -266,7 +266,7 @@ for name, color in [("Red", "#FF0000"), ("Green", "#00FF00"),
 # Black  #000000  21.00:1  normal text AA: pass  large text AA: pass
 ```
 
-![bv-03-from-likes-to-leads-interact-with-cus-1-en](/vault-assets/bv-03-from-likes-to-leads-interact-with-cus-1-en-7ad4721b.webp)
+![Contrast ratios of four pure sRGB colors on a white background, computed with the WCAG 2.2 formula](/vault-assets/bv-03-from-likes-to-leads-interact-with-cus-1-en-7ad4721b.webp)
 *Figure 1. Contrast ratios of four pure sRGB colors on a white background, computed with the WCAG 2.2 formula.*
 
 Pure red on white fails 4.5:1 for normal text but passes 3:1 for large text. Beyond contrast, other accessibility practices still apply: alt text for images, captions for video, capitalizing the first letter of each word in hashtags (#SocialMediaTips) so screen readers read them correctly, and going easy on emoji.
@@ -321,7 +321,7 @@ for lift in [0.10, 0.05, 0.02, 0.01]:
 # lift   1%:   15,697,759 per group
 ```
 
-![bv-03-from-likes-to-leads-interact-with-cus-2-en](/vault-assets/bv-03-from-likes-to-leads-interact-with-cus-2-en-db617964.webp)
+![Sample size per group by the lift to be detected, for three coefficients of variation (illustrative calculation, not real data)](/vault-assets/bv-03-from-likes-to-leads-interact-with-cus-2-en-db617964.webp)
 *Figure 2. Sample size per group by the lift to be detected, for three coefficients of variation (illustrative calculation, not real data).*
 
 **Table 5.** Metrics by funnel stage and how they relate to business results
@@ -376,7 +376,7 @@ Technically, retargeting relies on a pixel (a snippet of code that records websi
 
 ## 11. Discussion: an evidence map for the five pillars
 
-![bv-03-from-likes-to-leads-interact-with-cus-3-en](/vault-assets/bv-03-from-likes-to-leads-interact-with-cus-3-en-01a0ac07.webp)
+![Number of sources or recommendations this article places at each evidence level, by pillar](/vault-assets/bv-03-from-likes-to-leads-interact-with-cus-3-en-01a0ac07.webp)
 *Figure 3. Number of sources or recommendations this article places at each evidence level, by pillar.*
 
 The strongest evidence (A–B) clusters in strategy, analytics, and paid social: earned media moves sales, owned and earned media have different effects, likes don't create goodwill on their own, the value of a like depends on paid ads, retargeting depends on stage and degree of personalization, and measuring ads is much harder than most people think. Moderate evidence (C–D) sits in engagement and listening. Weak or missing evidence (E–F) clusters in planning: generic posting times, the rule of seven, real-time marketing.

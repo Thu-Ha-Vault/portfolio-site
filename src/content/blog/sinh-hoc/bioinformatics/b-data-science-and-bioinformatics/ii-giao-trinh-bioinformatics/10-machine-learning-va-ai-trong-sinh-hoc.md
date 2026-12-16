@@ -50,7 +50,7 @@ Kaufman và cộng sự (2012) định nghĩa rò rỉ trong data mining là vi�
 
 Thí nghiệm sau chạy được trên laptop trong vài phút. Tạo 100 mẫu, mỗi mẫu có 10.000 "gen" lấy ngẫu nhiên từ phân phối chuẩn, rồi gán nhãn bệnh/khỏe ngẫu nhiên 50/50. Không gen nào liên quan đến nhãn. Cách làm thứ nhất chọn 20 gen có thống kê F mạnh nhất trên **toàn bộ** 100 mẫu, rồi mới chạy 5-fold cross-validation (CV) với hồi quy logistic phạt L1 (→ Classification). Cách làm thứ hai đặt bước chọn gen **trong** `Pipeline`, để mỗi fold tự chọn 20 gen chỉ từ phần train của fold đó. Lặp lại 100 lần với 100 bộ dữ liệu khác nhau:
 
-![bv-10-machine-learning-va-ai-trong-sinh-hoc-1](/vault-assets/bv-10-machine-learning-va-ai-trong-sinh-hoc-1-e7d9dc14.webp)
+![AUROC trung bình 5-fold trên dữ liệu toàn nhiễu, 100 lần lặp](/vault-assets/bv-10-machine-learning-va-ai-trong-sinh-hoc-1-e7d9dc14.webp)
 *Hình 1. AUROC trung bình 5-fold trên dữ liệu toàn nhiễu, 100 lần lặp. Chọn gen trước CV: trung bình 0,760 (khoảng 0,632–0,886). Chọn gen trong Pipeline: trung bình 0,488 (0,330–0,700). Dữ liệu mô phỏng, script chạy ngày 28/11/2026 với scikit-learn 1.9.0.*
 
 Không lần lặp nào của cách thứ nhất cho AUROC dưới 0,63, dù mô hình không có gì để học. 20 gen kia được chọn vì chúng *tình cờ* tách hai nhóm tốt trên chính các mẫu về sau đóng vai tập test. Với 10.000 gen và 100 mẫu, luôn có vài chục gen như vậy.
@@ -142,7 +142,7 @@ Một bệnh nhân có thể đóng góp nhiều mẫu: sinh thiết ở nhiều
 
 Mô phỏng thứ hai dùng 30 bệnh nhân × 4 mẫu, 200 đặc trưng; nhãn gán theo bệnh nhân, còn dấu vân tay biểu hiện riêng của mỗi người **không liên quan** đến nhãn. Random forest với `StratifiedKFold` đạt AUROC trung bình 0,996, với `StratifiedGroupKFold` theo bệnh nhân chỉ còn 0,491 (Hình 2, trái).
 
-![bv-10-machine-learning-va-ai-trong-sinh-hoc-2](/vault-assets/bv-10-machine-learning-va-ai-trong-sinh-hoc-2-2b27b246.webp)
+![Cùng dữ liệu, chỉ khác cách chia train/test, 30 lần lặp](/vault-assets/bv-10-machine-learning-va-ai-trong-sinh-hoc-2-2b27b246.webp)
 *Hình 2. Cùng dữ liệu, chỉ khác cách chia train/test, 30 lần lặp. Trái: 30 bệnh nhân × 4 mẫu, AUROC 0,996 khi chia theo mẫu và 0,491 khi chia theo bệnh nhân. Phải: 60 họ protein giả lập × 10 thành viên, độ chính xác 0,960 khi chia ngẫu nhiên và 0,572 khi chia theo họ. Dữ liệu mô phỏng.*
 
 Cách chia có đúng không thì kiểm tra thẳng: không nhóm nào được xuất hiện ở cả hai phía.
@@ -265,7 +265,7 @@ Bảng tổng hợp zero-shot trên 217 assay thay thế gồm 97 mô hình (OAT
 | Site-Independent | 76 | 0,359 | 0,012 | 0,375 | 0,427 | 0,317 |
 | ESM2 (8M) | 93 | 0,226 | 0,015 | 0,090 | 0,200 | 0,262 |
 
-![bv-10-machine-learning-va-ai-trong-sinh-hoc-3](/vault-assets/bv-10-machine-learning-va-ai-trong-sinh-hoc-3-5de4b56d.webp)
+![Spearman trung bình zero-shot theo nhóm cho sáu mô hình, vẽ lại từ bảng ProteinGym (OATML-Markslab, n.d.-b), truy cập 28/11/2026](/vault-assets/bv-10-machine-learning-va-ai-trong-sinh-hoc-3-5de4b56d.webp)
 *Hình 3. Spearman trung bình zero-shot theo nhóm cho sáu mô hình, vẽ lại từ bảng ProteinGym (OATML-Markslab, n.d.-b), truy cập 28/11/2026.*
 
 Bảng này cho ba bài học.
@@ -292,7 +292,7 @@ print(bang.loc[bang["Model_name"].isin(mo_hinh), cot].to_string(index=False))
 
 TP53 là gen ức chế khối u được nhắc ở bài phân tích trình tự (→ [Phân tích trình tự](/blog/phan-tich-trinh-tu/)). ProteinGym có bốn assay DMS cho TP53: ba assay mang nhãn `Giacomelli_2018` ứng với ba điều kiện chọn lọc khác nhau (Null_Etoposide, Null_Nutlin, WT_Nutlin) và một assay mang nhãn `Kotler_2018`, theo tên trong bảng của ProteinGym.
 
-![bv-10-machine-learning-va-ai-trong-sinh-hoc-4](/vault-assets/bv-10-machine-learning-va-ai-trong-sinh-hoc-4-5ec9ab9b.webp)
+![Spearman zero-shot trên bốn assay TP53, vẽ lại từ bảng theo assay của ProteinGym (OATML-Markslab, n.d.-c), truy cập 28/11/2026](/vault-assets/bv-10-machine-learning-va-ai-trong-sinh-hoc-4-5ec9ab9b.webp)
 *Hình 4. Spearman zero-shot trên bốn assay TP53, vẽ lại từ bảng theo assay của ProteinGym (OATML-Markslab, n.d.-c), truy cập 28/11/2026.*
 
 ESM2 650M đạt 0,432 (Null_Etoposide), 0,404 (Null_Nutlin), 0,400 (WT_Nutlin) và 0,678 (Kotler). Ở WT_Nutlin, ESM2 650M **thấp hơn** Site-Independent (0,445); ở Kotler thì cao hơn (0,678 so với 0,629). Ngược với xu hướng trung bình ở mục 3.3, trên cả bốn assay TP53 bản 15B đều cao hơn bản 650M, ví dụ 0,497 so với 0,432 ở Null_Etoposide (OATML-Markslab, n.d.-c). Hỏi "mô hình nào tốt hơn với TP53" thì câu trả lời tuỳ vào assay bạn chọn.

@@ -180,7 +180,7 @@ print((100 * ps / tong).round(2))   # freqlivres 7.13, freqfilms2 0.36
 
 Các dạng chắc chắn là passé simple có 12.094,3 lượt trên một triệu từ trong sách (7,13% tổng lượt động từ) và 819,0 trong phụ đề (0,36%). Theo lượt trên một triệu từ, sách gấp phụ đề khoảng 15 lần (New & Pallier, n.d.; tính ngày 15/12/2026).
 
-![bv-19-le-passe-simple-et-le-passe-anterieur-1](/vault-assets/bv-19-le-passe-simple-et-le-passe-anterieur-1-ab4c7e28.webp)
+![Tỉ lệ lượt động từ theo thì, chỉ tính các dạng chắc chắn (mọi nhãn cùng một thì), trong sách và phụ đề](/vault-assets/bv-19-le-passe-simple-et-le-passe-anterieur-1-ab4c7e28.webp)
 *Hình 1. Tỉ lệ lượt động từ theo thì, chỉ tính các dạng chắc chắn (mọi nhãn cùng một thì), trong sách và phụ đề. Dữ liệu: Lexique 3.83 (New & Pallier, n.d.). Présent có tỉ lệ thấp hơn thực tế vì nhiều dạng présent trùng với subjonctif hoặc impératif và bị loại.*
 
 Để so sánh: imparfait chiếm 20,80% trong sách và 5,30% trong phụ đề; présent 17,03% so với 33,84%; futur simple 1,56% so với 3,08%. Subjonctif imparfait, thì gần như chỉ còn trong văn chương, có 0,50% so với 0,01%. Passé simple chưa "chết" như vậy: trong tiểu thuyết, cứ khoảng 14 lượt động từ lại có một lượt là dạng passé simple chắc chắn.
@@ -189,7 +189,7 @@ Các dạng chắc chắn là passé simple có 12.094,3 lượt trên một tri
 
 Tách theo ngôi, trong sách ngôi thứ ba số ít chiếm 81,2% và ngôi thứ ba số nhiều chiếm 9,4% số lượt passé simple chắc chắn, cộng lại khoảng 90,6%. Ngôi *je* chiếm 6,9%, nhiều khả năng từ tiểu thuyết kể ở ngôi thứ nhất; ngôi thứ hai gần như bằng không. Trong phụ đề, tổng ngôi thứ ba khoảng 82%.
 
-![bv-19-le-passe-simple-et-le-passe-anterieur-2](/vault-assets/bv-19-le-passe-simple-et-le-passe-anterieur-2-83780b0d.webp)
+![Phân bố ngôi của các lượt passé simple chắc chắn trong sách](/vault-assets/bv-19-le-passe-simple-et-le-passe-anterieur-2-83780b0d.webp)
 *Hình 2. Phân bố ngôi của các lượt passé simple chắc chắn trong sách. Dữ liệu: Lexique 3.83 (New & Pallier, n.d.).*
 
 *Bảng 5. 15 dạng passé simple chắc chắn thường gặp nhất trong sách, lượt trên một triệu từ (Lexique 3.83; cộng dòng VER và AUX của cùng dạng).*
@@ -275,7 +275,7 @@ Các liên từ hay đi với passé antérieur là *quand, lorsque, après que,
 
 Gọi passé antérieur là "plus-que-parfait của văn học" là đơn giản quá mức, vì plus-que-parfait cũng đứng trước được một hành động ở passé simple: *Le bébé s'était endormi : elle sortit sans faire de bruit* (Boularès & Frérot, 1997). Ở đây plus-que-parfait nói về một trạng thái đã có từ trước; passé antérieur thì nhấn việc vừa hoàn tất **ngay trước** việc tiếp theo. Tiêu đề bài báo của Bertinetto (1987) đề nghị gọi thì này là *passé immédiatement antérieur*. Abecassis (2007) bàn lại vị trí của nó trong hệ thống thì.
 
-![bv-19-le-passe-simple-et-le-passe-anterieur-3](/vault-assets/bv-19-le-passe-simple-et-le-passe-anterieur-3-ff00e675.webp)
+![Sơ đồ minh hoạ (không phải dữ liệu): passé antérieur đặt việc xong ngay trước sự việc ở passé simple](/vault-assets/bv-19-le-passe-simple-et-le-passe-anterieur-3-ff00e675.webp)
 *Hình 4. Sơ đồ minh hoạ (không phải dữ liệu): passé antérieur đặt việc xong ngay trước sự việc ở passé simple; plus-que-parfait đặt việc xong từ trước, có thể cách xa.*
 
 So hai câu tự soạn: *Dès qu'il eut fermé la porte, le téléphone sonna* ("Anh vừa đóng cửa thì điện thoại reo"): hai việc liền nhau. *Il avait fermé la porte depuis longtemps quand le téléphone sonna*: việc đóng cửa lùi xa về trước, và passé antérieur khó đứng ở đây.

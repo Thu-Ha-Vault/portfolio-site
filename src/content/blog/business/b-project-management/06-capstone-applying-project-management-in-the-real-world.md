@@ -201,10 +201,10 @@ print(f"3 việc hội tụ: TB {hoi_tu.mean():.1f}, P(cả 3 ≤ E) {np.mean(ho
 | PERT-beta | 12,67 | 5,5 | 11,2 | 18,0 | 22,1 | 14% | 58% | 86% |
 | Tam giác | 19,30 | 7,2 | 17,5 | 28,7 | 34,4 | 5% | 33% | 58% |
 
-![bv-06-capstone-applying-project-management--1](/vault-assets/bv-06-capstone-applying-project-management-1-78e04a76.webp)
+![Mật độ PERT-beta và tam giác cho o = 4, m = 6, p = 48 giờ (mô phỏng, seed 2026)](/vault-assets/bv-06-capstone-applying-project-management-1-78e04a76.webp)
 *Hình 1. Mật độ PERT-beta và tam giác cho o = 4, m = 6, p = 48 giờ (mô phỏng, seed 2026).*
 
-![bv-06-capstone-applying-project-management--2](/vault-assets/bv-06-capstone-applying-project-management-2-c4ae8ffd.webp)
+![Đường S (CDF): xác suất xong trước các mốc m, E và E + σ](/vault-assets/bv-06-capstone-applying-project-management-2-c4ae8ffd.webp)
 *Hình 2. Đường S (CDF): xác suất xong trước các mốc m, E và E + σ.*
 
 Báo cáo "6 giờ" (mode) cho cấp trên tương ứng xác suất đúng hạn khoảng 14%. Báo cáo $E$ PERT tương ứng khoảng 58%. Một câu báo cáo tốt hơn sẽ nói theo phân vị: "P50 khoảng 11 giờ, P80 khoảng 18 giờ, nếu chấp nhận giả định PERT-beta".
@@ -216,7 +216,7 @@ Lấy mười việc độc lập nối tiếp, mỗi việc như cách B. Tổn
 
 Với ba việc song song hội tụ, việc sau phải chờ cả ba. Thời gian chờ trung bình khoảng 18,5 giờ, so với $E$ một việc là 12,67 giờ; xác suất cả ba xong trước 12,67 giờ chỉ khoảng 20%. Hiện tượng này gọi là merge bias. Fulkerson (1962) chứng minh phương pháp xấp xỉ cận dưới của ông cho ước lượng thời gian dự án thường tốt hơn nhiều và không bao giờ kém hơn cách thay mỗi thời gian ngẫu nhiên bằng giá trị kỳ vọng. MacCrimmon và Ryavec (1964) phân tích sai số ở mức toàn mạng.
 
-![bv-06-capstone-applying-project-management--3](/vault-assets/bv-06-capstone-applying-project-management-3-771d23db.webp)
+![Trên: tổng 10 việc nối tiếp so với tổng các mode](/vault-assets/bv-06-capstone-applying-project-management-3-771d23db.webp)
 *Hình 3. Trên: tổng 10 việc nối tiếp so với tổng các mode. Dưới: thời gian chờ ở điểm hội tụ của 3 việc song song.*
 
 Hai kết quả này đưa ra con số cho điều [bài về đường găng](/blog/project-planning-putting-it-all-together/) nói bằng lời: lịch tất định luôn lạc quan ở điểm hội tụ.

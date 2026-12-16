@@ -70,7 +70,7 @@ PMI công bố khảo sát *Pulse of the Profession* hằng năm, còn bộ ba 4
 
 Phụ lục Pulse 2017, nhãn *Mean Percentages*: đạt mục tiêu 69%, trong ngân sách 57%, đúng hạn 51%, phình phạm vi 49%, bị coi là thất bại 14% (PMI, 2017a, tr. 20). Phần bù của "đúng hạn" là 49%, không phải 48%. Phụ lục Pulse 2018, cột tổng toàn cầu: đạt mục tiêu 69%, trong ngân sách 57%, đúng hạn 52%, phình phạm vi 52%, bị coi là thất bại 15%, và trung bình 32% ngân sách bị mất khi dự án thất bại (PMI, 2018, tr. 25). Phần bù đúng bằng 31%, 43% và 48%. Bộ ba quen thuộc thuộc về **Pulse 2018**.
 
-![bv-01-foundations-of-project-management-1](/vault-assets/bv-01-foundations-of-project-management-1-eb73ca96.webp)
+![Tỷ lệ dự án hoàn thành trong 12 tháng qua theo ước tính trung bình của người trả lời, Pulse 2017 và 2018](/vault-assets/bv-01-foundations-of-project-management-1-eb73ca96.webp)
 *Hình 1. Tỷ lệ dự án hoàn thành trong 12 tháng qua theo ước tính trung bình của người trả lời, Pulse 2017 và 2018. Vẽ lại từ bảng phụ lục (PMI, 2017a, tr. 20; PMI, 2018, tr. 25).*
 
 ### 2.2. Các con số này thực chất đo gì?
@@ -182,7 +182,7 @@ C. Chỉ mốc Main đã đến hạn:     1/3 = 33.3%
 (5, 10, 50.0)
 ```
 
-![bv-01-foundations-of-project-management-2](/vault-assets/bv-01-foundations-of-project-management-2-e18247e1.webp)
+![Tỷ lệ "đúng hạn" của cùng một dự án theo ba mẫu số, trên dữ liệu mô phỏng 12 việc](/vault-assets/bv-01-foundations-of-project-management-2-e18247e1.webp)
 *Hình 2. Tỷ lệ "đúng hạn" của cùng một dự án theo ba mẫu số, trên dữ liệu mô phỏng 12 việc.*
 
 Cùng một bảng, chỉ đổi mẫu số, tỷ lệ đúng hạn đi từ 83% xuống 50% rồi 33%. Cách A đẹp nhất vì nó bỏ qua đúng những việc có vấn đề. Việc quá hạn mà chưa xong không có ngày hoàn thành nên tự rơi khỏi mẫu số, một dạng thiên lệch sống sót (survivorship bias) thu nhỏ. Cách C thấp nhất vì hai trong ba mốc chính còn mở dù phần lớn việc con đã xong; đây là chuyện cấp độ phân tích. Một dự án đã có thể "đúng hạn 83%" hay "33%" tuỳ cách đếm. Trung bình từ hàng nghìn người, mỗi người tự chọn cách đếm, càng phải đọc thận trọng.

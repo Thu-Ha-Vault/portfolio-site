@@ -100,7 +100,7 @@ Section 2 showed that email's overall ROI figure is hard to trust. The next ques
 
 Sahni et al. (2018) ran randomized field experiments with three companies, sending email to millions of people. In the main experiment, adding the recipient's name to the subject line raised the open rate from 9.05% to 10.80%, raised the sales lead rate from 0.39% to 0.51%, and cut the unsubscribe rate from 1.2% to 1.0%. Experiments with the other companies showed the effect extends from acquiring new customers to retaining existing ones. The mechanism the authors propose: a detail that carries no information about the product (the recipient's name) makes people put more effort into processing the rest of the message.
 
-![bv-04-think-outside-the-inbox-email-marketi-1-en](/vault-assets/bv-04-think-outside-the-inbox-email-marketi-1-en-f9927159.webp)
+![Results of the subject-line name experiment in Sahni et al](/vault-assets/bv-04-think-outside-the-inbox-email-marketi-1-en-f9927159.webp)
 *Figure 1. Results of the subject-line name experiment in Sahni et al. (2018), read as relative change (left) and absolute change (right).*
 
 Figure 1 shows the same result read two ways. The open rate rose 19.3% in relative terms but only 1.75 percentage points in absolute terms. Leads rose 30.8% in relative terms, or 0.12 percentage points: roughly 12 more leads for every 10,000 emails. The next time you see a figure like "+46% open rate," ask: is that a relative or an absolute change, compared with which group, and were the two groups assigned at random?
@@ -189,7 +189,7 @@ for name, p1, p2 in [("open", 0.0905, 0.1080),
 
 Detecting the open-rate difference of 9.05% versus 10.80% takes 4,582 people per group; the lead difference of 0.39% versus 0.51% takes 48,834 per group; and the unsubscribe difference of 1.2% versus 1.0% takes 42,693 per group. A business with fewer than 10,000 addresses can test high-frequency metrics such as clicks, but it almost never has enough data to test leads or revenue in a single send. This is a small-scale version of the Lewis and Rao (2015) argument.
 
-![bv-04-think-outside-the-inbox-email-marketi-2-en](/vault-assets/bv-04-think-outside-the-inbox-email-marketi-2-en-ffd26620.webp)
+![Sample size per group needed to detect a difference in open rate, baseline 9.05%, two-sided α = 0.05, 80% power](/vault-assets/bv-04-think-outside-the-inbox-email-marketi-2-en-ffd26620.webp)
 *Figure 2. Sample size per group needed to detect a difference in open rate, baseline 9.05%, two-sided α = 0.05, 80% power.*
 
 Popular online sample-size calculators usually ask for population size, confidence level, and margin of error. They calculate the sample needed to **estimate one proportion**, not to **compare two groups**. Using the wrong kind of calculator gives you a number that is too small.

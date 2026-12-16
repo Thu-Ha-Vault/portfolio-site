@@ -137,7 +137,7 @@ Trophic level and consumer order differ by 1: a grasshopper is a primary consume
 
 </div>
 
-![bv-20-quan-xa-sinh-vat-3-en](/vault-assets/bv-20-quan-xa-sinh-vat-3-en-55d1dacd.svg)
+![An illustrated terrestrial food web and its trophic levels](/vault-assets/bv-20-quan-xa-sinh-vat-3-en-55d1dacd.svg)
 
 *An illustrated terrestrial food web and its trophic levels.*
 
@@ -173,7 +173,7 @@ print(pd.Series(TL.round(2), index=species).to_string())
 
 Output: S = 6, L = 8, L/S = 1.33, C = 0.222; the trophic levels are 1, 2, 2.5, 3, 3.75, and 4.12 for grass, grasshopper, mouse, frog, snake, and owl. The mouse eats both grass and grasshoppers, so it sits between levels 2 and 3. Some studies use a different denominator for connectance, so check the formula before comparing numbers.
 
-![bv-20-quan-xa-sinh-vat-1-en](/vault-assets/bv-20-quan-xa-sinh-vat-1-en-e9b60e10.webp)
+![Illustrative 6-species food web](/vault-assets/bv-20-quan-xa-sinh-vat-1-en-e9b60e10.webp)
 
 *Figure 1. Illustrative 6-species food web; the vertical axis is the prey-averaged trophic level. Hypothetical data.*
 
@@ -203,7 +203,7 @@ A fuller statement: low-latitude communities usually have more species and more 
 
 Ecological succession is the sequential change of a community through a series of stages, matched by changes in the environment (Mai Sỹ Tuấn & Cù Huy Quảng, n.d.). Primary succession starts in an environment with no living organisms, such as bare rock after a volcanic eruption: lichens, mosses, grasses, shrubs, and then trees replace one another in turn. Secondary succession starts where an earlier community was destroyed, such as forest after fire or abandoned swidden fields, so soil and a seed supply are already present. The Vietnamese specialized high school text holds that secondary succession mostly leads to a stable but less diverse community, called a disclimax; read this as one view, not a rule.
 
-![bv-20-quan-xa-sinh-vat-4-en](/vault-assets/bv-20-quan-xa-sinh-vat-4-en-5f5bf3c4.svg)
+![An illustration of primary and secondary succession](/vault-assets/bv-20-quan-xa-sinh-vat-4-en-5f5bf3c4.svg)
 
 *An illustration of primary and secondary succession.*
 
@@ -233,7 +233,7 @@ Assisted natural regeneration (ANR) speeds up natural succession rather than rep
 
 Cát Bà National Park (Hải Phòng, northern Vietnam) has a checklist of 357 terrestrial vertebrate species in 4 classes and 1,595 vascular plant species in 5 divisions. The checklist was compiled in a 2023 field-course report (Nhóm 4 – K66 Sinh học, 2023); it is secondary data, not field counts.
 
-![bv-20-quan-xa-sinh-vat-2-en](/vault-assets/bv-20-quan-xa-sinh-vat-2-en-95d842bd.webp)
+![Species composition of Cát Bà National Park by class (animals) and division (plants)](/vault-assets/bv-20-quan-xa-sinh-vat-2-en-95d842bd.webp)
 
 *Figure 2. Species composition of Cát Bà National Park by class (animals) and division (plants). Secondary data, compiled in 2023.*
 

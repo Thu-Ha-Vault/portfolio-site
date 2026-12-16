@@ -427,7 +427,7 @@ The downloaded file's md5 matches the ENA value. All three methods agree to thre
 
 Every read is exactly 150 bp long. There are 8,480 N bases out of 166,063,500. Per-read GC has a mean of 50.54%, a standard deviation of 6.49 percentage points and a median of 51.33% (Figure 3).
 
-![bv-02-nen-tang-tinh-toan-1-en](/vault-assets/bv-02-nen-tang-tinh-toan-1-en-a08b5d9d.webp)
+![Per-read GC distribution of SRR2589044_1](/vault-assets/bv-02-nen-tang-tinh-toan-1-en-a08b5d9d.webp)
 *Figure 3. Per-read GC distribution of SRR2589044_1. Orange marks reads that contain the adapter trimming sequence. Solid line: REL606 genome GC; dashed line: pooled GC of all reads.*
 
 The two "quick" counts disagree. `gzip -dc SRR2589044_1.fastq.gz | grep -c '^@'` returns 1,367,821, an excess of 260,731 lines, meaning 23.55% of reads have a quality line that starts with `@`. No error message appears; the problem shows up only when you compare against ENA. Adding the prefix, `grep -c '^@SRR'` gives exactly 1,107,090. The total line count (`wc -l`) is 4,428,360, exactly 4 × 1,107,090.

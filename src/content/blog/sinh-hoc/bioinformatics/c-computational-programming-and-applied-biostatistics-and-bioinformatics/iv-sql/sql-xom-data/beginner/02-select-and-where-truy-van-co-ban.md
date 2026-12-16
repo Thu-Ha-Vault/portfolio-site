@@ -186,7 +186,7 @@ print(n("clin_sig = NULL"), n("clin_sig IS NULL"))   # 0 2
 
 `<>` và `NOT` cho cùng 2 dòng, nên "Pathogenic" cộng "không Pathogenic" chỉ được 4 trên 6. Cột tần số cũng vậy: `af < 0.01` và `af >= 0.01` mỗi bên 2 dòng. Hai biến thể chưa có tần số không phải "hiếm", cũng không phải "phổ biến", và rơi khỏi cả `BETWEEN 0 AND 1`. Dòng cuối của bảng là trường hợp nặng nhất: thêm một NULL vào danh sách `NOT IN` là kết quả về 0.
 
-![bv-02-select-where-truy-van-co-ban-1](/vault-assets/bv-02-select-where-truy-van-co-ban-1-5ed8548f.webp)
+![Số dòng thoả điều kiện, thoả điều kiện phủ định và không thuộc cả hai, trên bảng biến thể mô phỏng (6 dòng) và bảng cá mô phỏng ở mục 4 (8 dòng)](/vault-assets/bv-02-select-where-truy-van-co-ban-1-5ed8548f.webp)
 
 *Hình 2. Số dòng thoả điều kiện, thoả điều kiện phủ định và không thuộc cả hai, trên bảng biến thể mô phỏng (6 dòng) và bảng cá mô phỏng ở mục 4 (8 dòng). Đếm bằng SQLite 3.45.3.*
 

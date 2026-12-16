@@ -69,7 +69,7 @@ Tiếng Anh còn có hai phân biệt khác thể hiện bằng hình thái: ti�
 
 Tiếng Việt diễn đạt thì và thể bằng các từ đứng quanh động từ, không bằng biến tố (Phan, 2023). Các từ "đã, đang, vừa, mới, rồi" thường có thể bỏ khi ngữ cảnh đã rõ: "Hôm qua tôi gặp Lan" không cần "đã" vì "hôm qua" đã định vị sự việc. Hệ quả cho người học: đừng dịch một – một "đã = passé composé", "đang = présent". Bài [thì, thể, thức và dạng](/blog/temps-aspect-mode-et-voix-thi-the-thuc-va-dang/) trình bày khung này đầy đủ hơn.
 
-![bv-17-present-passe-recent-et-passe-compose-1](/vault-assets/bv-17-present-passe-recent-et-passe-compose-1-2dba9fb6.webp)
+![Vị trí sự việc (E) so với lúc nói (S) ở bốn trường hợp trong bài](/vault-assets/bv-17-present-passe-recent-et-passe-compose-1-2dba9fb6.webp)
 *Hình 1. Vị trí sự việc (E) so với lúc nói (S) ở bốn trường hợp trong bài. Sơ đồ minh hoạ, tự vẽ.*
 
 ## 3. Présent: nhiều hơn "bây giờ"

@@ -189,7 +189,7 @@ Table 3 places the $R^2$ from fitting on the full dataset next to $R^2_{\text{ou
 | M7 lasso, nested | 3.70 ± 0.13 | 2.44 ± 0.05 | 0.838 | — |
 | M8 Random Forest | 3.64 ± 0.06 | 2.33 ± 0.03 | 0.843 | — |
 
-![bv-04-phan-tich-du-lieu-nha-o-boston-1-en](/vault-assets/bv-04-phan-tich-du-lieu-nha-o-boston-1-en-79046ddc.webp)
+![Out-of-sample RMSE of the nine models](/vault-assets/bv-04-phan-tich-du-lieu-nha-o-boston-1-en-79046ddc.webp)
 
 **Figure 2.** Out-of-sample RMSE of the nine models. Small dots are individual repetitions; large dots and horizontal bars are the mean ± standard deviation. Orange marks M4, the model with a hand-picked formula; green is Random Forest.
 
@@ -242,7 +242,7 @@ print(f"RF - M4: mean {diff.mean():.3f}, RF better in {(diff < 0).mean():.0%} of
 
 Across 200 random 80:20 splits, the RMSE of M1 has a median of 4.88 (5th–95th percentile: 3.93–5.79), M4 3.80 (2.98–4.72), and Random Forest 3.73 (2.64–5.00) (Figure 3). Each interval is almost 2 thousand USD wide, many times the difference between the best models.
 
-![bv-04-phan-tich-du-lieu-nha-o-boston-2-en](/vault-assets/bv-04-phan-tich-du-lieu-nha-o-boston-2-en-f7635bf0.webp)
+![RMSE over 200 random 80:20 splits](/vault-assets/bv-04-phan-tich-du-lieu-nha-o-boston-2-en-f7635bf0.webp)
 
 **Figure 3.** RMSE over 200 random 80:20 splits. Each dot is one split, and the red bar is the median; the dashed line marks an RMSE of 2.93 for comparison.
 
@@ -314,13 +314,13 @@ Dropping `black` raises the RMSE of M1 by 0.05 and does not make Random Forest w
 
 In Figure 4A, the residuals of the censored tracts lie on a downward diagonal, because with $y$ fixed at 50 the residual is exactly $50 - \hat y$. Fifteen of these 16 tracts have positive residuals, averaging 8.9 thousand USD: the model systematically underpredicts at the top of the price range. The moving average also bends slightly at both ends.
 
-![bv-04-phan-tich-du-lieu-nha-o-boston-3-en](/vault-assets/bv-04-phan-tich-du-lieu-nha-o-boston-3-en-55862d84.webp)
+![Residual diagnostics for M4 (n = 506)](/vault-assets/bv-04-phan-tich-du-lieu-nha-o-boston-3-en-55862d84.webp)
 
 **Figure 4.** Residual diagnostics for M4 (n = 506). A: residuals against fitted values; orange triangles are the 16 tracts with `medv` = 50. B: standardized residuals against leverage, with Cook's distance contours at 0.5 and 1.
 
 In Figure 4B, tracts 372, 373 and 369 (all with `medv` = 50) have standardized residuals of 6.46, 6.02 and 5.66; under a normal distribution, values above 4 are already very rare, so the residual tails are clearly heavier than normal. Tract 365 has a leverage of 0.23 and a standardized residual of −4.47, giving a Cook's distance of 0.47, right next to the 0.5 contour: its average number of rooms is 8.78, among the highest, yet `medv` is only 21.9. All four tracts have `rad` = 24, where the interactions with `rad` act most strongly. A point near the threshold such as tract 365 deserves a closer look and a refit without it, rather than a conclusion that "there are no influential points" (Cook, 1977).
 
-![bv-04-phan-tich-du-lieu-nha-o-boston-4-en](/vault-assets/bv-04-phan-tich-du-lieu-nha-o-boston-4-en-5d7147bd.webp)
+![Partial dependence of lstat: Random Forest (solid line) and M3 with lstat^2 (dashed line), both fitted on the full dataset](/vault-assets/bv-04-phan-tich-du-lieu-nha-o-boston-4-en-5d7147bd.webp)
 
 **Figure 5.** Partial dependence of `lstat`: Random Forest (solid line) and M3 with $lstat^2$ (dashed line), both fitted on the full dataset; gray dots are the data.
 

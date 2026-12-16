@@ -59,7 +59,7 @@ Phương pháp phả hệ theo dõi một tính trạng qua nhiều thế hệ t
 
 Ký hiệu phả hệ có chuẩn quốc tế do Hội Tư vấn Di truyền Quốc gia Hoa Kỳ (National Society of Genetic Counselors, NSGC) khuyến nghị từ năm 1995. Bản đánh giá năm 2008 kết luận đây là chuẩn duy nhất được thừa nhận nhất quán để vẽ tiền sử bệnh gia đình (Bennett et al., 2008). Bản cập nhật năm 2022 không thêm ký hiệu mới; nó làm rõ cách ghi giới tính khi sinh và bản dạng giới, và điều chỉnh cách thể hiện người mang gen. Khi vẽ phả hệ lâm sàng, bạn nên tra trực tiếp bản này (Bennett et al., 2022).
 
-![bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-1](/vault-assets/bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-1-c5352a9b.webp)
+![Ký hiệu phả hệ cơ bản và một phả hệ mẫu, tự vẽ theo University of Iowa (n.d.) dựa trên khuyến nghị NSGC](/vault-assets/bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-1-c5352a9b.webp)
 *Hình 1. Ký hiệu phả hệ cơ bản và một phả hệ mẫu, tự vẽ theo University of Iowa (n.d.) dựa trên khuyến nghị NSGC.*
 
 Hai chi tiết dễ quên khi vẽ: sinh đôi cùng trứng có thêm vạch ngang nối hai nhánh, và người đầu dò (proband), tức người bệnh đầu tiên đưa gia đình đến với thầy thuốc, được đánh dấu bằng mũi tên (University of Iowa, n.d.). Thế hệ đánh số La Mã, từng người đánh số Ả Rập từ trái sang phải; "II-2" là người thứ hai của thế hệ thứ hai.
@@ -154,7 +154,7 @@ for ten, bo, me in [("Aa x Aa", Aa, Aa),
 # (1/3:2/3) x (1/3:2/3)      P(trội)=8/9  AA=1/2  Aa=1/2
 ```
 
-![bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-2](/vault-assets/bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-2-078ca8fc.webp)
+![Xác suất kiểu gen của người con có kiểu hình trội trong ba phép lai, tính bằng code ở trên](/vault-assets/bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-2-078ca8fc.webp)
 *Hình 2. Xác suất kiểu gen của người con có kiểu hình trội trong ba phép lai, tính bằng code ở trên.*
 
 <div class="callout callout-warning">
@@ -222,7 +222,7 @@ Phân tích gộp lớn nhất về chủ đề này tổng hợp 17.804 tính t
 
 Chiều cao là ví dụ rõ. Silventoinen và cộng sự phân tích 30.111 cặp sinh đôi trọn vẹn ở tám nước. Hệ số di truyền của chiều cao người trưởng thành ở nam là 0,87–0,93 và gần như không khác giữa các nước; ở nữ thấp hơn và dao động nhiều hơn, 0,68–0,84 theo mô hình có thành phần môi trường chung (Silventoinen et al., 2003). Chiều cao trung bình của nam vẫn chênh từ 177 cm (Ý) đến 184 cm (Hà Lan), với số đo phần lớn do người tham gia tự khai (bảy trên tám quần thể). Hai điều không mâu thuẫn: hệ số di truyền mô tả biến dị *trong* từng quần thể, còn chênh lệch *giữa* các quần thể có thể do môi trường.
 
-![bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-3](/vault-assets/bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-3-e8448513.webp)
+![Hệ số di truyền của chiều cao theo giới ở tám nước (Silventoinen et al., 2003), so với trung bình mọi tính trạng (Polderman et al., 2015)](/vault-assets/bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-3-e8448513.webp)
 *Hình 3. Hệ số di truyền của chiều cao theo giới ở tám nước (Silventoinen et al., 2003), so với trung bình mọi tính trạng (Polderman et al., 2015).*
 
 Màu mắt thì từng được dạy như chuỗi trội lặn một gen. Nghiên cứu liên kết toàn hệ gen (GWAS) trên gần 195.000 người tìm thấy 61 vùng gen liên quan, 50 vùng chưa từng biết; các biến thể phổ biến giải thích 53,2% biến dị màu mắt (Simcoe et al., 2021). Màu mắt là tính trạng đa gen. Nhóm máu ABO thì vẫn là ví dụ tốt về một gen nhiều alen ([bài Quy luật Mendel](/blog/quy-luat-mendel/)).
@@ -335,7 +335,7 @@ Câu thứ ba thay đổi nhiều nhất: liệu pháp gen nay đã có kết qu
 
 Chỉnh sửa BCL11A không sửa đột biến HBB mà kích hoạt lại một gen có sẵn. Vì thế nên phân biệt ít nhất **bổ sung gen**, **thay thế hoặc sửa gen**, và **chỉnh sửa để đổi điều hoà gen**, thay vì chỉ hai loại "bổ sung gen lành" và "thay gen bệnh".
 
-![bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-4](/vault-assets/bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-4-57ab78e8.webp)
+![Một số mốc di truyền y học nhắc trong bài, 1934–2024 (tự vẽ từ các nguồn đã trích)](/vault-assets/bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-4-57ab78e8.webp)
 *Hình 4. Một số mốc di truyền y học nhắc trong bài, 1934–2024 (tự vẽ từ các nguồn đã trích).*
 
 ## 8. Kết luận và bảng tra nhanh

@@ -132,7 +132,7 @@ print(type1(10, 30, 2, 1))  # roughly [0.07, 0.16, 0.05]
 | n₁ = n₂ = 15, equal SDs | 0.048 | 0.048 | 0.047 |
 | n₁ = 10, n₂ = 30, equal SDs | 0.053 | 0.050 | 0.051 |
 
-![bv-02-kiem-inh-gia-thiet-thong-ke-1-en](/vault-assets/bv-02-kiem-inh-gia-thiet-thong-ke-1-en-b476ed71.webp)
+![False rejection rates of the three procedures in four simulated scenarios](/vault-assets/bv-02-kiem-inh-gia-thiet-thong-ke-1-en-b476ed71.webp)
 
 **Figure 1.** False rejection rates of the three procedures in four simulated scenarios. The dashed line marks α = 0.05.
 
@@ -182,7 +182,7 @@ A concrete example: the carboxylesterase activity dataset with 35 observations p
 
 This 35 + 35 dataset has a more important feature. Looking closely at the control column, the 35 values are really one block of 10 values (2.35, 2.48, 2.49, 2.52, 2.49, 2.47, 2.11, 1.64, 2.19, 2.38) repeated three and a half times (Figure 3). The treatment column likewise contains only 10 distinct values, repeated in segments. Whether this came from copying data or from duplicating rows to build an example, if the real data hold only 10 independent observations per group, then analyzing 35 rows is **pseudoreplication**: treating non-independent observations as if they were independent, which inflates the sample size and shrinks the standard error (Hurlbert, 1984).
 
-![bv-02-kiem-inh-gia-thiet-thong-ke-2-en](/vault-assets/bv-02-kiem-inh-gia-thiet-thong-ke-2-en-7c589f3a.webp)
+![The 35 control-group values in row order](/vault-assets/bv-02-kiem-inh-gia-thiet-thong-ke-2-en-7c589f3a.webp)
 
 **Figure 3.** The 35 control-group values in row order. Each color is a 10-row block; the pattern repeats exactly.
 
@@ -217,7 +217,7 @@ anova(m0, m1, test = "Chisq")           # p ~ 0.013
 
 In 1971–1975, the odds of death in commune A were 3.37 times those in commune B (exact 95% CI 2.02–5.89; χ² p ≈ 5 × 10⁻⁷). In 1981–1986, OR = 1.35 (0.80–2.39; p = 0.24). The pooled Mantel–Haenszel odds ratio is 2.25 (95% CI 1.57–3.20; p = 3.7 × 10⁻⁶). But logistic regression shows a significant commune × period interaction (deviance comparison, p = 0.013): the difference between the two communes is clearly smaller in the later period than in the earlier one. When the odds ratio is not homogeneous across strata, a single pooled number is not enough to describe the data; each period has to be reported separately, as in Figure 4.
 
-![bv-02-kiem-inh-gia-thiet-thong-ke-3-en](/vault-assets/bv-02-kiem-inh-gia-thiet-thong-ke-3-en-57ff6668.webp)
+![Odds ratio of death before age one, commune A vs](/vault-assets/bv-02-kiem-inh-gia-thiet-thong-ke-3-en-57ff6668.webp)
 
 **Figure 4.** Odds ratio of death before age one, commune A vs. commune B, by period and pooled with Mantel–Haenszel. Horizontal bars are 95% confidence intervals; the horizontal axis is on a log scale.
 
@@ -295,7 +295,7 @@ Honey yield of three bee strains, 9 hives each: F(2, 24) = 9.75, p = 0.0008; η�
 
 The correct interpretation: strain c is the most consistent (smallest variance), but its mean yield is not significantly higher than that of strain a. Consistency is a valuable selection criterion in its own right, but it is not the same thing as mean yield.
 
-![bv-02-kiem-inh-gia-thiet-thong-ke-4-en](/vault-assets/bv-02-kiem-inh-gia-thiet-thong-ke-4-en-3af44561.webp)
+![Individual observations (gray dots), means and 95% confidence intervals (blue) for the four rice varieties and three bee strains](/vault-assets/bv-02-kiem-inh-gia-thiet-thong-ke-4-en-3af44561.webp)
 
 **Figure 5.** Individual observations (gray dots), means and 95% confidence intervals (blue) for the four rice varieties and three bee strains. Red letters are Tukey groupings: two groups sharing a letter do not differ significantly at α = 0.05.
 
@@ -418,7 +418,7 @@ Which fertilizer is best? Fertilizer B has the most flowering plants (189), but 
 
 Adjusted standardized residuals show which cells drive the difference; absolute values above about 2 are noteworthy. Figure 6 shows that the difference is concentrated in the **control**: fewer flowering plants than expected (−3.99) and more non-flowering plants than expected (+4.13). The overall χ² mainly shows that fertilizing beats not fertilizing; it does not show that A is better than B. Ranking them would require adjusted pairwise comparisons of proportions, and 93.5% vs. 91.7% on about 200 plants per group is hard to tell apart.
 
-![bv-02-kiem-inh-gia-thiet-thong-ke-5-en](/vault-assets/bv-02-kiem-inh-gia-thiet-thong-ke-5-en-90b5f14d.webp)
+![Adjusted standardized residuals for the fertilizer × outcome table](/vault-assets/bv-02-kiem-inh-gia-thiet-thong-ke-5-en-90b5f14d.webp)
 
 **Figure 6.** Adjusted standardized residuals for the fertilizer × outcome table. Red: more than expected; blue: fewer than expected.
 

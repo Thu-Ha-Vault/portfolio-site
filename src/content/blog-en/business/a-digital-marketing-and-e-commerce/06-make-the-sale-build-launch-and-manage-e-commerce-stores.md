@@ -193,7 +193,7 @@ Marginal ROAS is the additional revenue divided by the additional spend when you
 
 Look at the two ROAS columns. Average ROAS falls slowly, from 2.0 to 1.18, and always stays above 1. If that's all you look at, every spend level seems "profitable." Marginal ROAS falls much faster, from 2.0 to 0.2. The step from $25,000 to $30,000 has a marginal ROAS of 0.8: the extra $5,000 brings in only $4,000 of revenue, even if the goods cost nothing at all.
 
-![bv-06-make-the-sale-build-launch-and-manage-1-en](/vault-assets/bv-06-make-the-sale-build-launch-and-manage-1-en-03ba2560.webp)
+![Average and marginal ROAS by ad spend in the illustrative table (hypothetical data)](/vault-assets/bv-06-make-the-sale-build-launch-and-manage-1-en-03ba2560.webp)
 *Figure 1. Average and marginal ROAS by ad spend in the illustrative table (hypothetical data).*
 
 If "profit" is just revenue minus ad spend (the 100% gross margin column), the best level is $25,000, with a profit of $15,000. That column quietly assumes the goods have no cost, which no retailer ever gets.
@@ -305,7 +305,7 @@ for m in [1.0, 0.6, 0.5]:
 
 Results: V ≈ $93,726 (SE 8,442) and K ≈ $36,288 (SE 5,714). The spend at which marginal ROAS equals the break-even threshold is about $22,031 at a 100% gross margin (delta-method SE $1,528), $8,886 at 60% (SE $352), and $4,950 at 50% (SE $697). Fitting the exponential form gives a ≈ $60,915 and very similar optima: $22,272, $9,533, and $4,986. To check the delta method, you can bootstrap the residuals: add resampled residuals back onto the fitted curve and refit 2,000 times. The 95% interval for the optimum at a 100% gross margin is $19,631–$25,219 with Michaelis–Menten and $20,681–$24,416 with the exponential form.
 
-![bv-06-make-the-sale-build-launch-and-manage-2-en](/vault-assets/bv-06-make-the-sale-build-launch-and-manage-2-en-bd130b80.webp)
+![Michaelis–Menten response curve (95% delta-method band) and exponential saturation curve fitted to the 9 points of the illustrative table (hypothetical data)](/vault-assets/bv-06-make-the-sale-build-launch-and-manage-2-en-bd130b80.webp)
 *Figure 2. Michaelis–Menten response curve (95% delta-method band) and exponential saturation curve fitted to the 9 points of the illustrative table (hypothetical data); diamonds mark the optimal spend at gross margins of 100%, 60%, and 50%. The gray area is extrapolation.*
 
 The curve puts the marginal-ROAS-equals-1 point at about $22,000, while the discrete grid in Table 2 picks $25,000. The two results don't conflict. The table only has $5,000 steps, and the points at $25,000 and $30,000 sit above the fitted curve; the bootstrap interval of $19,631–$25,219 contains both values. Extrapolation is the bigger worry. Within the range of the data the two curves almost overlap, but their asymptotes are $93,726 and $60,915, and at $80,000 of spend the two models predict $64,479 and $58,451. Data between $0 and $40,000 can't tell you which form holds beyond that range, so "what if we double the budget?" is the hardest question to answer. The nine hypothetical points are also almost noise-free, so the standard errors above only illustrate the method.

@@ -93,7 +93,7 @@ Output: 100 bp gives 1.2 × 10⁻⁶; 1,000 bp gives 1.2 × 10⁻⁵; 10,000 bp 
 | Per genome, per sexual generation | 0.1–100 | Higher eukaryotes | Drake et al. (1998) |
 | Per genome, per generation | 3–4 × 10⁻³ | Bacteria, phages | IGNOU (n.d.) |
 
-![bv-06-ot-bien-gen-1-en](/vault-assets/bv-06-ot-bien-gen-1-en-f00e4cc8.webp)
+![Mutation rate values on a single log₁₀ axis](/vault-assets/bv-06-ot-bien-gen-1-en-f00e4cc8.webp)
 *Figure 1. Mutation rate values on a single log₁₀ axis. The diamond is the illustrative calculation with an assumed target size of 10³ bp.*
 
 ### 2.5. The mutation rate is not fixed
@@ -269,7 +269,7 @@ Kimura (1968) proposed the neutral theory of molecular evolution, and King and J
 
 Eyre-Walker and Keightley (2007) reviewed the distribution of fitness effects (DFE) of new mutations. The shares of beneficial, nearly neutral and deleterious mutations differ among species, and the DFE of coding DNA differs from that of non-coding DNA. Beneficial mutations are rare, and the distribution of deleterious mutations is complex, with several peaks.
 
-![bv-06-ot-bien-gen-2-en](/vault-assets/bv-06-ot-bien-gen-2-en-fe1ba598.webp)
+![Conceptual sketch of the DFE, drawn from simulated data based on the qualitative description in Eyre-Walker and Keightley (2007)](/vault-assets/bv-06-ot-bien-gen-2-en-fe1ba598.webp)
 *Figure 2. Conceptual sketch of the DFE, drawn from simulated data based on the qualitative description in Eyre-Walker and Keightley (2007); not measured values.*
 
 So "mostly neutral at the molecular level" and "usually harmful at the organism level" do not contradict each other. The first statement is about mutations that land at random across the whole genome. The second is about mutations already expressed in a phenotype, which usually sit in functional regions.

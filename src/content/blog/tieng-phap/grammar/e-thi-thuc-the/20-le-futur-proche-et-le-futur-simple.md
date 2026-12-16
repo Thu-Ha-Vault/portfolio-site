@@ -129,7 +129,7 @@ Futur proche cho việc gần, futur simple cho việc xa. Comeau và Villeneuve
 
 Boularès và Frérot (1997, tr. 48) viết rằng futur proche cho thấy sự **liên tục với hiện tại**, còn futur simple cho thấy một **sự đứt đoạn**. OQLF nói cùng ý khi đặt khác biệt ở mối liên hệ với lúc nói (OQLF, n.d.-b). Theo cách hiểu này, *Il va neiger demain* dùng futur proche vì người nói thấy dấu hiệu từ bây giờ, còn *Il neigera demain* trình bày việc ngày mai như một dự báo tách khỏi hiện tại. Dự định học tiếng Nhật năm sau cũng đã có từ bây giờ, nên futur proche tự nhiên.
 
-![bv-20-le-futur-proche-et-le-futur-simple-1](/vault-assets/bv-20-le-futur-proche-et-le-futur-simple-1-06a3e060.webp)
+![Ba cách nói về một việc sắp tới](/vault-assets/bv-20-le-futur-proche-et-le-futur-simple-1-06a3e060.webp)
 *Hình 1. Ba cách nói về một việc sắp tới. Sơ đồ minh hoạ khái niệm theo cách giải thích của Boularès và Frérot (1997, tr. 48), không phải dữ liệu.*
 
 Giả thuyết này giải thích được cả ví dụ gần lẫn xa: việc gần thường nối với hiện tại, nhưng việc xa đã thành dự định cũng vậy.
@@ -193,7 +193,7 @@ print("Tổng số lượt:", dang["tong"].sum())
 
 Futur proche chiếm 41,3 % ở ESLO1 và 72,4 % ở ESLO2. Tác giả tóm tắt là từ 42 % lên 72 % (Abouda & Skrovec, 2017); chênh lệch nhỏ ở ESLO1 có thể do cách làm tròn, nên bài này ghi cả hai. Dù tính cách nào, trong khoảng 40 năm futur proche đã đi từ thiểu số lên gần ba phần tư số lượt.
 
-![bv-20-le-futur-proche-et-le-futur-simple-2](/vault-assets/bv-20-le-futur-proche-et-le-futur-simple-2-590041ff.webp)
+![Futur simple và futur proche trong ESLO1 và ESLO2](/vault-assets/bv-20-le-futur-proche-et-le-futur-simple-2-590041ff.webp)
 *Hình 2. Futur simple và futur proche trong ESLO1 và ESLO2. Vẽ lại từ bảng 2 của Abouda và Skrovec (2017).*
 
 ### Khoảng cách vẫn có liên quan, như một xu hướng

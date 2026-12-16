@@ -190,7 +190,7 @@ The mapping has three limitations. It is **one person's assessment**, while ISCB
 
 The J3 and L3 columns are completely empty. The F3 column is nearly full, which fits a roadmap aimed at being able to run pipelines. Figure 1 converts the 36 weeks into the four domains: each part's weeks are split by cell weight (● = 1, ◐ = 0.5, ○ = 0) and then summed by domain.
 
-![bv-00-gioi-thieu-va-cach-dung-giao-trinh-1-en](/vault-assets/bv-00-gioi-thieu-va-cach-dung-giao-trinh-1-en-d4599a71.webp)
+![Weeks allocated to the four ISCB v3 domains, calculated from Table 3](/vault-assets/bv-00-gioi-thieu-va-cach-dung-giao-trinh-1-en-d4599a71.webp)
 *Figure 1. Weeks allocated to the four ISCB v3 domains, calculated from Table 3.*
 
 This conversion is rough, since a week of Git is not "equal" to a week of DESeq2. But the ranking is clear: about 95% of the time goes to the three technical domains and less than 5% (1.7 weeks) to professional conduct.

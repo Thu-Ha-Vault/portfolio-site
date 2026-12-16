@@ -201,7 +201,7 @@ The `useast.ensembl.org` mirror is a different case. Its DNS now points to `jun2
 
 Two measurement artifacts are worth knowing when you run checks yourself: OLIGO returned code 406 to default `curl` but 200 when sent browser-like headers (the server blocks bots), and UCSC raised a certificate error on the checking machine, which runs an old macOS version, but returned 200 from an external service. An error code should be rechecked from another environment before drawing conclusions.
 
-![bv-05-bang-tra-cuu-lap-trinh-va-cong-cu-tin-2-en](/vault-assets/bv-05-bang-tra-cuu-lap-trinh-va-cong-cu-tin-2-en-7a12bd37.webp)
+![The 19 tools classified into five tiers, split by original label](/vault-assets/bv-05-bang-tra-cuu-lap-trinh-va-cong-cu-tin-2-en-7a12bd37.webp)
 
 **Figure 2.** The 19 tools classified into five tiers, split by original label. Source: check of November 18, 2026.
 
@@ -246,7 +246,7 @@ MAVID was published in 2004; its last 200 capture on the Wayback Machine is from
 
 </div>
 
-![bv-05-bang-tra-cuu-lap-trinh-va-cong-cu-tin-1-en](/vault-assets/bv-05-bang-tra-cuu-lap-trinh-va-cong-cu-tin-1-en-d90b952c.webp)
+![Year of the original paper and the span of HTTP 200 captures on the Wayback Machine for the seven tools labeled X](/vault-assets/bv-05-bang-tra-cuu-lap-trinh-va-cong-cu-tin-1-en-d90b952c.webp)
 
 **Figure 3.** Year of the original paper and the span of HTTP 200 captures on the Wayback Machine for the seven tools labeled X. Source: Wayback CDX API, queried November 18, 2026; publication years from DOIs.
 

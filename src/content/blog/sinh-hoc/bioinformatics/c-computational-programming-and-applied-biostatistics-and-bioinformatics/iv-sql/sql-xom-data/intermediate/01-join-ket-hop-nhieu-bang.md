@@ -213,7 +213,7 @@ Cả (a) và (c) trả về 17 194 nhóm. Đọc kế hoạch từ trên xuống
 
 Ở (b), khi cấm automatic index, kế hoạch là hai `SCAN` lồng nhau: mỗi dòng `variant` kéo theo một lần quét toàn bộ `go_annot`. Ở cỡ 200 000 biến thể, đó là khoảng 12 tỷ cặp, nên điều kiện này chỉ đo ở dữ liệu nhỏ hơn. Hình 3 đo cả ba điều kiện ở nhiều cỡ dữ liệu (số gene bằng một phần mười số biến thể), mỗi điểm là trung vị 5 lần chạy.
 
-![bv-01-join-ket-hop-nhieu-bang-1](/vault-assets/bv-01-join-ket-hop-nhieu-bang-1-9a9e2cd8.webp)
+![Thời gian truy vấn ba bảng theo cỡ dữ liệu](/vault-assets/bv-01-join-ket-hop-nhieu-bang-1-9a9e2cd8.webp)
 *Hình 3. Thời gian truy vấn ba bảng theo cỡ dữ liệu. Điều kiện (b) chỉ đo tới 20 000 biến thể.*
 
 Với 20 000 biến thể, (b) mất 6,18 giây, (a) 0,033 giây, (c) 0,022 giây. Thời gian (b) tăng khoảng bốn lần mỗi khi dữ liệu gấp đôi (1,60 giây ở 10 000 biến thể, 6,18 giây ở 20 000), đúng kiểu tăng theo tích số dòng: cả hai bảng cùng gấp đôi thì số cặp gấp bốn. Hai đường (a) và (c) tăng gần tuyến tính, và (c) luôn nhanh hơn (a) vì không phải dựng index tạm. Automatic index là lưới an toàn tốt, nhưng với bảng được truy vấn nhiều lần, index trên cột khoá ngoại vẫn đáng tạo vì chi phí dựng index tạm bị trả lại ở mỗi lần chạy.
@@ -241,7 +241,7 @@ Số đúng là 8 437 067,6 từ 167 568 biến thể. Nối thẳng cho con s�
 
 Truy vấn chạy nhanh và con số trông hợp lý. Nếu không có sẵn con số đúng để so, bạn sẽ chẳng có lý do gì để nghi.
 
-![bv-01-join-ket-hop-nhieu-bang-2](/vault-assets/bv-01-join-ket-hop-nhieu-bang-2-59cb89f7.webp)
+![Cùng một câu hỏi cho bốn con số tuỳ cách nối](/vault-assets/bv-01-join-ket-hop-nhieu-bang-2-59cb89f7.webp)
 *Hình 4. Cùng một câu hỏi cho bốn con số tuỳ cách nối.*
 
 ```sql

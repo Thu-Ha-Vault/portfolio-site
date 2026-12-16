@@ -161,7 +161,7 @@ Ngôn ngữ khai báo chỉ có ích khi chạy đủ nhanh. Giữa thập niên
 
 **INGRES** ra đời ở Đại học California, Berkeley. Bài của Stonebraker và cộng sự (1976) mô tả một hệ quan hệ đa người dùng, cung cấp hai ngôn ngữ con dữ liệu phi thủ tục và chạy trên hệ điều hành UNIX.
 
-![bv-01-tutorial-1](/vault-assets/bv-01-tutorial-1-9ea18880.webp)
+![Các mốc chính của SQL, 1970–2023](/vault-assets/bv-01-tutorial-1-9ea18880.webp)
 *Hình 1. Các mốc chính của SQL, 1970–2023. Nguồn: Codd (1970); Chamberlin & Boyce (1974); Astrahan et al. (1976); Stonebraker et al. (1976); ISO (1987, 2023); Eisenberg & Melton (1999); Eisenberg et al. (2004); PostgreSQL Global Development Group (n.d.-c); Kulkarni & Michels (2012); Michels et al. (2018); Eisentraut (2023). Mốc ANSI 1986 theo nguồn thứ cấp.*
 
 ## 5. Chuẩn hoá: từ ANSI 1986 đến ISO/IEC 9075:2023

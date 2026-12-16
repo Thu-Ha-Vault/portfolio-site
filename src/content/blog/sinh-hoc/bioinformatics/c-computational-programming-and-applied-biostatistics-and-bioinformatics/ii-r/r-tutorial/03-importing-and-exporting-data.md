@@ -392,7 +392,7 @@ class(b$length); class(d$length)
 | `NA` ở `paternal.age` | 4 | 4 | 4 |
 | Trung vị thời gian, 210 000 hàng | 0,980 s | 0,379 s | 0,057 s |
 
-![bv-03-importing-and-exporting-data-1](/vault-assets/bv-03-importing-and-exporting-data-1-a8dee4a4.webp)
+![Thời gian đọc file CSV 210 000 hàng bằng ba hàm](/vault-assets/bv-03-importing-and-exporting-data-1-a8dee4a4.webp)
 *Hình 1. Thời gian đọc file CSV 210 000 hàng bằng ba hàm; cột là trung vị, điểm là từng lần đo (10 lần mỗi hàm). Dữ liệu đo ngày 23/11/2026 trên một máy.*
 
 Có hai kết quả chính. Ba hàm cho cùng giá trị và cùng số `NA`, nhưng `read_csv()` đọc 13 cột số nguyên thành double: readr mặc định đoán mọi số là double (`guess_parser("52")` trả `"double"`). `fread()` nhanh hơn `read.csv()` khoảng 17 lần, `read_csv()` nhanh hơn khoảng 2,6 lần.

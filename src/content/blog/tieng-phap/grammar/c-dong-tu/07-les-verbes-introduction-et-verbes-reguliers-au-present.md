@@ -46,7 +46,7 @@ Thì hiện tại của động từ tiếng Pháp (présent de l'indicatif) có
 
 Mỗi động từ ở thì hiện tại có một bảng 6 ô: ba ngôi nhân hai số. Trên giấy, bảng của *parler* có 5 cách viết (*parle* lặp ở ô *je* và ô *il*). Khi nghe thì chỉ còn 3.
 
-![bv-07-les-verbes-introduction-et-verbes-reg-1](/vault-assets/bv-07-les-verbes-introduction-et-verbes-reg-1-9b08421c.webp)
+![Thì hiện tại của parler](/vault-assets/bv-07-les-verbes-introduction-et-verbes-reg-1-9b08421c.webp)
 *Hình 1. Thì hiện tại của* parler*. Bốn ô tô cam đọc giống nhau /paʁl/; chỉ* nous parlons *và* vous parlez *có âm cuối riêng. Phiên âm theo Lexique 3.83 (New et al., 2004), chuyển sang IPA.*
 
 Bốn ô tô cam tạo thành hình chiếc ủng (boot pattern). Hình này sinh ra từ cách đọc chứ không từ chữ viết: đuôi *-e, -es, -e, -ent* đều câm, nên cả bốn ô chỉ còn gốc *parl-*. Herschensohn (1993) đề xuất dạy biến hình động từ tiếng Pháp từ ngôn ngữ nói thay vì từ chữ viết, và bài này đi theo hướng đó.
@@ -238,7 +238,7 @@ lex = pd.DataFrame({
 print(dem(lex))
 ```
 
-![bv-07-les-verbes-introduction-et-verbes-reg-2](/vault-assets/bv-07-les-verbes-introduction-et-verbes-reg-2-680212b4.webp)
+![Tỉ lệ số động từ (type) và lượt dùng (token) theo nhóm trong Lexique 3.83, tính bằng đoạn code trên (6.373 động từ)](/vault-assets/bv-07-les-verbes-introduction-et-verbes-reg-2-680212b4.webp)
 *Hình 2. Tỉ lệ số động từ (type) và lượt dùng (token) theo nhóm trong Lexique 3.83, tính bằng đoạn code trên (6.373 động từ).*
 
 Nhóm 1 có 5.677 động từ, tức 89,1%, xấp xỉ mức "hơn 90%" mà OQLF (n.d.-f) nêu, nhưng chỉ chiếm 30,3% lượt dùng. Nhóm 3 có 502 động từ (7,9%) mà chiếm 36,3% lượt dùng; riêng *être* và *avoir* chiếm 32,2%. Nhóm 2 nhỏ ở cả hai mặt: 192 động từ (3,0%), 1,2% lượt dùng. Trong 20 động từ gặp nhiều nhất có *être, avoir*, 14 động từ nhóm 3 (*aller, faire, dire, pouvoir, vouloir, savoir, voir, devoir, venir, suivre, prendre, croire, falloir, attendre*) và chỉ 4 động từ nhóm 1 (*parler, aimer, passer, penser*). Thứ hạng của *suivre* nên đọc thận trọng, vì dạng *suis* trùng với *je suis* của *être*.

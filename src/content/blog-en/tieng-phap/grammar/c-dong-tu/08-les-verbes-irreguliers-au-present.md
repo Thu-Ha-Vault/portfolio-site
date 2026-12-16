@@ -89,7 +89,7 @@ er = [l for l in tok.index if l.endswith("er") and l != "aller"]
 print("-er: % types, % tokens =", share(tok, er))
 ```
 
-![bv-08-les-verbes-irreguliers-au-present-1-en](/vault-assets/bv-08-les-verbes-irreguliers-au-present-1-en-74acbb25.webp)
+![The 20 highest-frequency verbs in Lexique 3.83 (freqlemfilms2 column, VER and AUX combined, with the "suis" row assigned to suivre removed)](/vault-assets/bv-08-les-verbes-irreguliers-au-present-1-en-74acbb25.webp)
 *Figure 1. The 20 highest-frequency verbs in Lexique 3.83 (`freqlemfilms2` column, VER and AUX combined, with the "suis" row assigned to suivre removed).*
 
 The top 10 verbs are *être, avoir, aller, faire, dire, pouvoir, vouloir, savoir, voir, devoir*; together they account for 53.7% of verb uses. Not one of them is an -er verb. The first -er verb is *parler*, in 12th place. The nineteen verbs this article covers (*être, avoir, aller, faire, venir, devenir, revenir, tenir, boire, croire, voir, savoir, connaître, dire, lire, écrire, conduire, décrire, inscrire*) account for 51.1%.
@@ -150,7 +150,7 @@ In article 07, -er verbs had a single spoken stem: *parle, parles, parle, parlen
 
 The table shows three distribution patterns. With *croire, voir* (and *aller*), the *ils* slot goes with the singular: a true boot. With *savoir, connaître, dire, lire, écrire, conduire*, the *ils* slot goes with *nous/vous*: one stem for the singular, one for the plural. With *venir, boire*, *ils* has a stem of its own.
 
-![bv-08-les-verbes-irreguliers-au-present-2-en](/vault-assets/bv-08-les-verbes-irreguliers-au-present-2-en-ea6d985b.webp)
+![Three distributions of spoken stems: venir and boire have three stems, voir has two in the boot pattern](/vault-assets/bv-08-les-verbes-irreguliers-au-present-2-en-ea6d985b.webp)
 *Figure 2. Three distributions of spoken stems: venir and boire have three stems, voir has two in the boot pattern.*
 
 ```mermaid

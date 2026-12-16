@@ -495,7 +495,7 @@ Quan hệ khối lượng–chiều dài W = a·L^b thành đường thẳng sau
 
 Froese (2006) cho thấy K trung bình suy từ quan hệ W–L bằng 100·a·L^(b−3), nên khi b khác 3, K phụ thuộc chiều dài: với hệ số của bảng này, K dự đoán là 0,34 ở L = 16 cm và 0,39 ở L = 22 cm. So K Fulton giữa hai nhóm cá khác kích thước vì vậy dễ lẫn hiệu ứng kích thước với thể trạng. Le Cren (1951) đề xuất hệ số béo tương đối Kn = W/(a·L^b), so khối lượng thực với khối lượng dự đoán; Froese (2006) đề xuất khối lượng tương đối tính từ a và b trung bình của loài để so sánh giữa các quần thể.
 
-![bv-04-phan-tich-co-so-du-lieu-tren-excel-1](/vault-assets/bv-04-phan-tich-co-so-du-lieu-tren-excel-1-dbfd2182.webp)
+![Quan hệ log W – log L của 25 cá C](/vault-assets/bv-04-phan-tich-co-so-du-lieu-tren-excel-1-dbfd2182.webp)
 
 **Hình 3.** Quan hệ log W – log L của 25 cá *C. grayii*, đường hồi quy và đường theo hệ số FishBase. Cá số 18 nằm sát đường hồi quy: lỗi của nó ở Wo, không ở W.
 
@@ -586,13 +586,13 @@ Các thư viện không cùng quy ước đầu mút: `hist()` của R mặc đ�
 
 Với L của *C. grayii* (n = 25, IQR = 3,3 cm), Freedman–Diaconis cho h ≈ 2,26 cm, tức khoảng ba bin trên khoảng 6,8 cm; R và NumPy làm tròn lên thành 4 bin rộng 1,7 cm. Sturges cho k ≈ 5,6, làm tròn thành 6 bin. Bin 1 cm cho 8 bin, nhiều bin chỉ có 1–3 cá. Trên Hình 4, bin 1 cm tạo một đỉnh nhọn ở (20,5; 21,5] và vài "đỉnh phụ" bên trái; với 4 bin, đó chỉ là một phân bố lệch trái. Với n = 25, các đỉnh phụ gần như chắc chắn là nhiễu lấy mẫu. Tài liệu NumPy cũng lưu ý Freedman–Diaconis có thể quá thận trọng với dữ liệu nhỏ, còn Sturges giả định dữ liệu xấp xỉ chuẩn (NumPy Developers, n.d.).
 
-![bv-04-phan-tich-co-so-du-lieu-tren-excel-2](/vault-assets/bv-04-phan-tich-co-so-du-lieu-tren-excel-2-e1ed2b62.webp)
+![Phân bố chiều dài L của 25 cá C](/vault-assets/bv-04-phan-tich-co-so-du-lieu-tren-excel-2-e1ed2b62.webp)
 
 **Hình 4.** Phân bố chiều dài L của 25 cá *C. grayii* với ba cách chọn bin. Bin 1 cm theo quy ước cận phải đóng của Excel.
 
 Với khối lượng W ở bảng thứ hai (n = 165, từ 13 đến 272 g, trung vị 55 g, IQR = 38 g, hệ số bất đối xứng ≈ 2,33), Freedman–Diaconis cho h ≈ 13,9 g, tức 19 bin; Sturges cho khoảng 9 bin. Cột bin 13, 23, …, 263, 272 lập theo cách ở mục 7.1 cho 27 bin, 8 bin ở đuôi phải trống. Ở cả ba cách (Hình 5), kết luận không đổi: phân bố lệch phải rõ, đỉnh ở (53; 63] g với 27 cá, và khoảng (23; 83] g chứa 124/165 cá (75%). Trên thang log, phân bố gần đối xứng hơn nhiều.
 
-![bv-04-phan-tich-co-so-du-lieu-tren-excel-3](/vault-assets/bv-04-phan-tich-co-so-du-lieu-tren-excel-3-36f314c2.webp)
+![Phân bố khối lượng W của 165 cá thể ở bảng thứ hai: bin 10 g (cận phải đóng), Freedman–Diaconis, và thang log với số bin theo Sturges](/vault-assets/bv-04-phan-tich-co-so-du-lieu-tren-excel-3-36f314c2.webp)
 
 **Hình 5.** Phân bố khối lượng W của 165 cá thể ở bảng thứ hai: bin 10 g (cận phải đóng), Freedman–Diaconis, và thang log với số bin theo Sturges.
 

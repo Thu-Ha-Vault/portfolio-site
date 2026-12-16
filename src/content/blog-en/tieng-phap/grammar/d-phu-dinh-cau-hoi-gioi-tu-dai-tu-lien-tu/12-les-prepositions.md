@@ -168,7 +168,7 @@ U.S. states follow rules close to those for countries, with *dans le* as an extr
 
 English uses *for* for something still going on (*I have lived here for three years*), something finished (*I lived there for three years*) and something planned (*I'm leaving for two weeks*). French splits these into *depuis, pendant, pour*, and the verb tense usually goes along with the choice. Figure 2 puts six expressions on one timeline.
 
-![bv-12-les-prepositions-1-en](/vault-assets/bv-12-les-prepositions-1-en-2793babb.webp)
+![Time prepositions on one line](/vault-assets/bv-12-les-prepositions-1-en-2793babb.webp)
 
 *Figure 2. Time prepositions on one line. An illustrative diagram, not measured data: a dot is a point in time, a bar is a stretch, an arrow is a stretch still going on. The* en *bar on the top row shows only the length needed to finish; its position on the line does not mark a point in time.*
 

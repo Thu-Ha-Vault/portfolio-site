@@ -97,7 +97,7 @@ $$t = \frac{\bar d}{s_d / \sqrt{n}} = \frac{1{,}58}{1{,}230 / \sqrt{10}} \approx
 
 Vì sao $s_d$ nhỏ hơn hẳn? Phương sai của hiệu hai biến là $\operatorname{Var}(X_2 - X_1) = \sigma_1^2 + \sigma_2^2 - 2\rho\,\sigma_1\sigma_2$. Hai lần đo trên cùng một người tương quan rất mạnh ($r = 0{,}795$): người ngủ thêm nhiều với thuốc 1 cũng thường ngủ thêm nhiều với thuốc 2. Thay số, $1{,}789^2 + 2{,}002^2 - 2 \times 0{,}795 \times 1{,}789 \times 2{,}002 \approx 1{,}51$, tức $s_d \approx 1{,}23$. Hạng tử $-2\rho\sigma_1\sigma_2$ là phần biến thiên giữa người (between-subject variability) mà thiết kế ghép cặp loại bỏ; t-test độc lập không biết hai số đo nào thuộc cùng một người nên giữ nguyên nó trong sai số.
 
-![bv-03-bai-tap-r-co-ban-va-phan-tich-du-lieu-1](/vault-assets/bv-03-bai-tap-r-co-ban-va-phan-tich-du-lieu-1-fc59ccf7.webp)
+![Dữ liệu sleep nhìn theo đúng thiết kế](/vault-assets/bv-03-bai-tap-r-co-ban-va-phan-tich-du-lieu-1-fc59ccf7.webp)
 
 **Hình 1.** Dữ liệu `sleep` nhìn theo đúng thiết kế. (a) Mỗi đường nối số giờ ngủ tăng thêm của một bệnh nhân khi dùng thuốc 1 và thuốc 2. (b) Hiệu số trên từng người: 9/10 người ngủ thêm nhiều hơn với thuốc 2, người còn lại không đổi. Phần (b) phỏng theo ví dụ trong `?sleep`.
 
@@ -186,7 +186,7 @@ Những con mất số đo có giống những con còn lại không? Nếu gà 
 
 Ở chế độ 1, ngày 12, trung bình của mọi con còn được cân là 108,5 g; chỉ tính 16 con đủ số đo đến ngày 21 thì là 114,4 g. Trung bình ngày 21 của chế độ 1 vì vậy nhiều khả năng cao hơn mức mà cả 20 con ban đầu sẽ đạt, và vì đây là nhóm mất nhiều gà nhất, so sánh giữa các chế độ ở ngày 21 không hoàn toàn công bằng.
 
-![bv-03-bai-tap-r-co-ban-va-phan-tich-du-lieu-2](/vault-assets/bv-03-bai-tap-r-co-ban-va-phan-tich-du-lieu-2-53a4c69c.webp)
+![Đường tăng trưởng của 50 gà trong ChickWeight, chia theo chế độ ăn](/vault-assets/bv-03-bai-tap-r-co-ban-va-phan-tich-du-lieu-2-53a4c69c.webp)
 
 **Hình 2.** Đường tăng trưởng của 50 gà trong `ChickWeight`, chia theo chế độ ăn. Đường đen kết thúc bằng dấu x là gà không có số đo đến ngày 21; bốn trong năm con là con nhẹ nhất nhóm tại lần cân cuối.
 
@@ -325,7 +325,7 @@ Median 7.870 nằm dưới ngưỡng 10.000, nên cả 32 nước thiếu GNI đ
 
 Tuổi thọ trung bình của 32 nước thiếu GNI là 71,2 năm, cao hơn hẳn nhóm thấp (64,8), nên khi bị dồn vào đó chúng kéo trung bình nhóm lên 66,5. Thay median vừa xoá nhóm "không có số liệu", vừa làm lệch đặc điểm của nhóm nhận thêm thành viên.
 
-![bv-03-bai-tap-r-co-ban-va-phan-tich-du-lieu-3](/vault-assets/bv-03-bai-tap-r-co-ban-va-phan-tich-du-lieu-3-1bb63b37.webp)
+![GNI bình quân đầu người theo vùng WHO trong WHO1.csv](/vault-assets/bv-03-bai-tap-r-co-ban-va-phan-tich-du-lieu-3-1bb63b37.webp)
 
 **Hình 4.** GNI bình quân đầu người theo vùng WHO trong `WHO1.csv`. Điểm xanh là nước có số liệu; điểm đỏ hình thoi là 32 nước thiếu GNI, tất cả bị gán cùng giá trị median 7.870. Đường đứt là hai ngưỡng 10.000 và 20.000.
 

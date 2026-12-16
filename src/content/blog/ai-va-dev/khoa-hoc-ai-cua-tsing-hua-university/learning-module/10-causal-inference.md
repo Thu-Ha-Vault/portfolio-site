@@ -187,7 +187,7 @@ Bound, Jaeger và Baker (1993, 1995) chỉ ra một vấn đề nghiêm trọng:
 
 Hình 1 tái hiện hiện tượng này bằng mô phỏng (dữ liệu giả lập, không phải dữ liệu của bài báo gốc). Lợi suất thật được đặt là 0,10; năng lực ẩn làm OLS chệch lên khoảng 0,23. Với một công cụ mạnh, 2SLS dao động quanh giá trị thật. Với một công cụ yếu, phân phối của 2SLS rất rộng (khoảng 90% số lần lặp nằm giữa −2,3 và 3,0). Với 30 công cụ yếu, trong đó 29 công cụ hoàn toàn là nhiễu, trung vị của 2SLS là 0,226, gần như trùng OLS.
 
-![bv-10-causal-inference-1](/vault-assets/bv-10-causal-inference-1-7f9fe372.webp)
+![Mô phỏng 2.000 lần, mỗi lần n = 2.000: phân phối của OLS và 2SLS với công cụ mạnh, một công cụ yếu và 30 công cụ yếu (dữ liệu giả lập, seed 2026)](/vault-assets/bv-10-causal-inference-1-7f9fe372.webp)
 *Hình 1. Mô phỏng 2.000 lần, mỗi lần n = 2.000: phân phối của OLS và 2SLS với công cụ mạnh, một công cụ yếu và 30 công cụ yếu (dữ liệu giả lập, seed 2026).*
 
 Thực hành chẩn đoán đã thay đổi qua ba giai đoạn. Staiger và Stock (1997) đưa ra quy tắc kinh nghiệm F > 10 cho first stage. Stock và Yogo (2005) xây bảng giá trị tới hạn theo mức chệch hoặc mức méo kích thước kiểm định chấp nhận được. Andrews, Stock và Sun (2019) tổng quan thực hành hiện đại và khuyến nghị dùng suy luận vững với công cụ yếu (weak-IV-robust), như khoảng tin cậy Anderson–Rubin, thay vì chỉ sàng lọc bằng F. Lee và cộng sự (2022) chỉ ra kiểm định t 2SLS thông thường bị méo ngay cả khi F vượt 10 và đề xuất điều chỉnh theo F của first stage (thủ tục tF); áp vào 61 bài đăng trên *American Economic Review*, với 1/4 số đặc tả, sai số chuẩn đã hiệu chỉnh lớn hơn sai số 2SLS thông thường ít nhất 49% ở mức ý nghĩa 5% và ít nhất 136% ở mức 1%.
@@ -261,7 +261,7 @@ Thực hành phổ biến trong nhiều năm là ước lượng mô hình hiệ
 
 Hình 2 minh hoạ bằng mô phỏng. Hai nhóm đơn vị bắt đầu can thiệp ở kỳ 3 và kỳ 7, tác động tăng thêm 0,5 mỗi kỳ. ATT trung bình thật là 1,92, nhưng TWFE tĩnh cho −0,14. Ước lượng theo nhóm–thời điểm, chỉ dùng các đơn vị *chưa* được can thiệp làm đối chứng theo tinh thần Callaway và Sant'Anna (2021), bám sát đường tác động thật.
 
-![bv-10-causal-inference-2](/vault-assets/bv-10-causal-inference-2-9fee7428.webp)
+![Mô phỏng 400 đơn vị, 10 kỳ, hai nhóm can thiệp ở kỳ 3 và kỳ 7, không có nhóm không bao giờ can thiệp (seed 7)](/vault-assets/bv-10-causal-inference-2-9fee7428.webp)
 *Hình 2. Mô phỏng 400 đơn vị, 10 kỳ, hai nhóm can thiệp ở kỳ 3 và kỳ 7, không có nhóm không bao giờ can thiệp (seed 7). TWFE tĩnh cho dấu sai dù mọi tác động thật đều dương.*
 
 Các ước lượng thay thế đã có sẵn trong phần mềm: Callaway và Sant'Anna (2021) tính tác động theo nhóm–thời điểm rồi gộp lại; Sun và Abraham (2021) sửa event study khi tác động khác nhau giữa các nhóm; de Chaisemartin và D'Haultfœuille (2020) đề xuất ước lượng dựa trên các thay đổi trạng thái. Roth và cộng sự (2023) tổng hợp toàn bộ dòng tài liệu này, còn Rambachan và Roth (2023) đề xuất phân tích độ nhạy khi xu hướng song song chỉ đúng gần đúng.
@@ -311,7 +311,7 @@ Hai thập kỷ sau, Angrist, Lavy, Leder-Luis và Shany (2019) quay lại với
 
 Ba chẩn đoán cần báo cáo: kiểm định mật độ của biến chạy tại ngưỡng để phát hiện thao túng (McCrary, 2008); tính liên tục của các hiệp biến xác định trước tại ngưỡng; và ngưỡng giả (placebo cutoff), nơi không được có bước nhảy. Thêm vào đó là bảng hoặc hình độ nhạy theo bandwidth, ví dụ với một nửa, đúng bằng và gấp đôi bandwidth tối ưu.
 
-![bv-10-causal-inference-3](/vault-assets/bv-10-causal-inference-3-eff746e5.webp)
+![Trên: RD sắc nét mô phỏng (n = 1.000, bước nhảy thật = 2, seed 11) với đường local linear kernel tam giác](/vault-assets/bv-10-causal-inference-3-eff746e5.webp)
 *Hình 3. Trên: RD sắc nét mô phỏng (n = 1.000, bước nhảy thật = 2, seed 11) với đường local linear kernel tam giác. Dưới: ước lượng và khoảng tin cậy 95% theo bandwidth.*
 
 Trong Hình 3, các ước lượng dao động từ 1,96 tới 2,15 khi bandwidth đi từ 0,25 tới 2; khoảng tin cậy rộng hơn khi bandwidth hẹp (ít quan sát hơn) và hẹp lại khi bandwidth rộng (nhiều quan sát hơn nhưng rủi ro chệch do dạng hàm tăng lên). Một kết quả ổn định trên dải bandwidth hợp lý đáng tin hơn một con số duy nhất.
@@ -352,7 +352,7 @@ Bảng 6 chạy bốn phương pháp trên bộ dữ liệu ví dụ `cattaneo2`
 
 Ba phương pháp RA, IPW, AIPW gần như trùng nhau ở khoảng −233 g; điều chỉnh theo hiệp biến làm khoảng chênh nhỏ đi khoảng 40 g so với chênh lệch thô. PSM cho con số nhỏ hơn và sai số chuẩn gần gấp đôi, đúng như phê bình về tính kém hiệu quả của ghép một-một. Hình 4 cho thấy cân bằng hiệp biến: trước điều chỉnh, chênh lệch chuẩn hoá của tình trạng hôn nhân và học vấn của mẹ lên tới 0,60 và 0,55; sau trọng số IPW, học vấn của mẹ vẫn còn 0,14, vượt mốc 0,1.
 
-![bv-10-causal-inference-4](/vault-assets/bv-10-causal-inference-4-562931f4.webp)
+![Chênh lệch chuẩn hoá tuyệt đối của sáu hiệp biến trước điều chỉnh, sau trọng số IPW và sau ghép 1-1 theo điểm xu hướng, dữ liệu cattaneo2 (tự chạy)](/vault-assets/bv-10-causal-inference-4-562931f4.webp)
 *Hình 4. Chênh lệch chuẩn hoá tuyệt đối của sáu hiệp biến trước điều chỉnh, sau trọng số IPW và sau ghép 1-1 theo điểm xu hướng, dữ liệu `cattaneo2` (tự chạy).*
 
 ### 7.5. Độ nhạy với biến ẩn

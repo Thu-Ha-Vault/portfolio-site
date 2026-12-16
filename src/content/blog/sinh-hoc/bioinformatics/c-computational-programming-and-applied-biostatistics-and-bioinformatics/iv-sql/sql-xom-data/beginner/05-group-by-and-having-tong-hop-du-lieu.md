@@ -435,7 +435,7 @@ Ngưỡng 10 loại nhóm cái sống sót (n = 9). Ngưỡng là một quyết 
 
 Phần này chỉ dùng thống kê mô tả để minh hoạ kỹ thuật; kiểm định sự khác biệt giữa hai nhóm là việc của bài chim sẻ Darwin.
 
-![bv-05-group-by-having-tong-hop-du-lieu-1](/vault-assets/bv-05-group-by-having-tong-hop-du-lieu-1-dfe7f5e7.webp)
+![Độ sâu mỏ của 100 chim sẻ G](/vault-assets/bv-05-group-by-having-tong-hop-du-lieu-1-dfe7f5e7.webp)
 
 **Hình 1.** Độ sâu mỏ của 100 chim sẻ *G. fortis* theo nhóm sống sót × giới tính. Gạch đen là trung bình nhóm; dấu × xám là nhóm bị loại bởi `HAVING COUNT(*) >= 10`. Dữ liệu: HHMI BioInteractive (2021).
 

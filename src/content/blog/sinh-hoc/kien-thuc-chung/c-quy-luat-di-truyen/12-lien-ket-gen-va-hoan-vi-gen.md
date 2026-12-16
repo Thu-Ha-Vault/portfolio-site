@@ -225,7 +225,7 @@ print("A-B- mô phỏng:", round(np.mean([s["A-B-"] for s in sims]), 4),
 
 Với (AB/ab, f = 0,3) × (Ab/aB, f = 0,1), tỉ lệ lý thuyết là 0,5175 : 0,2325 : 0,2325 : 0,0175. Trung bình 10 lần mô phỏng (seed 1–10, mỗi lần 200 000 con) cho A-B- = 0,5174 với độ lệch chuẩn giữa các lần là 0,0014. Kịch bản phản ví dụ, AB/ab (f = 0) × Ab/aB (f = 0,25), cho trung bình 0,5625 : 0,1872 : 0,1877 : 0,0626, khớp 9 : 3 : 3 : 1 trong sai số Monte Carlo.
 
-![bv-12-lien-ket-gen-va-hoan-vi-gen-2](/vault-assets/bv-12-lien-ket-gen-va-hoan-vi-gen-2-55b57b30.webp)
+![Lý thuyết theo Định lý 1 so với mô phỏng cho 40 phép lai chọn ngẫu nhiên pha và f (mỗi phép lai 2 000 con, seed 2026)](/vault-assets/bv-12-lien-ket-gen-va-hoan-vi-gen-2-55b57b30.webp)
 *Hình 1. Lý thuyết theo Định lý 1 so với mô phỏng cho 40 phép lai chọn ngẫu nhiên pha và f (mỗi phép lai 2 000 con, seed 2026). Các điểm nằm quanh đường chéo; độ phân tán là sai số lấy mẫu.*
 
 Mô phỏng còn trả lời một câu hỏi thực tế: với bao nhiêu con lai thì tỉ lệ quan sát đáng tin? Lặp 2 000 lần kịch bản phản ví dụ với 50 con mỗi lần, 95% giá trị aabb quan sát nằm trong khoảng 0 đến 0,14, dù giá trị thật là 0,0625. Với 1 000 con, khoảng này thu hẹp còn 0,047–0,078. Với phép lai phân tích 50 con và f quanh 0,25, SE của $\hat f$ khoảng $\sqrt{0,25 \times 0,75/50} \approx 0,061$, nên khoảng tin cậy rộng khoảng ±0,12: một thí nghiệm 50 con không đủ để phân biệt f = 20% với f = 30%.
@@ -284,7 +284,7 @@ R = 206 + 185 = 391, N = 2300, nên $\hat f$ = 0,170 và SE ≈ 0,0078.
 
 **LOD score.** Điểm LOD (logarithm of the odds) so sánh likelihood tại $\hat f$ với likelihood khi không liên kết (f = 0,5): LOD = log₁₀[L($\hat f$)/L(0,5)] ≈ 237. Morton (1955) đề xuất ngưỡng LOD ≥ 3, tức tỉ số likelihood 1 000 : 1, làm tiêu chuẩn kết luận có liên kết trong phân tích phả hệ ở người. Số liệu ruồi giấm vượt xa ngưỡng này.
 
-![bv-12-lien-ket-gen-va-hoan-vi-gen-3](/vault-assets/bv-12-lien-ket-gen-va-hoan-vi-gen-3-c1dbeb95.webp)
+![Log-likelihood theo f (đã trừ giá trị cực đại)](/vault-assets/bv-12-lien-ket-gen-va-hoan-vi-gen-3-c1dbeb95.webp)
 *Hình 2. Log-likelihood theo f (đã trừ giá trị cực đại). Vùng tô là khoảng tin cậy 95% dựa trên likelihood (log-likelihood giảm không quá 1,92), xấp xỉ 0,155–0,186.*
 
 | Đại lượng | Giá trị |
@@ -317,7 +317,7 @@ Nếu được chọn thiết kế thí nghiệm, hãy chọn lai phân tích. N
 
 Đầu thế kỷ 20, các nhà di truyền học đã thấy có những tổ hợp tính trạng đi cùng nhau thường xuyên hơn kỳ vọng. Morgan (1911) đề xuất giải thích hiện tượng "coupling" này bằng vị trí vật lý của các nhân tố di truyền trên NST: nhân tố nằm càng gần nhau thì càng ít bị tách ra. Năm sau, Morgan (1912) báo cáo liên kết hoàn toàn của các gen trên NST số 2 ở ruồi giấm đực.
 
-![bv-12-lien-ket-gen-va-hoan-vi-gen-1](/vault-assets/bv-12-lien-ket-gen-va-hoan-vi-gen-1-d0bb3de5.webp)
+![Các mốc chính trong lý thuyết liên kết và bản đồ di truyền được dẫn trong bài](/vault-assets/bv-12-lien-ket-gen-va-hoan-vi-gen-1-d0bb3de5.webp)
 *Hình 3. Các mốc chính trong lý thuyết liên kết và bản đồ di truyền được dẫn trong bài.*
 
 Thí nghiệm kinh điển trình bày trong SGK có hai phép lai phân tích. Lai ruồi đực F1 thân xám, cánh dài với ruồi cái thân đen, cánh cụt cho đời con 1 xám, dài : 1 đen, cụt, tức liên kết hoàn toàn. Lai ruồi cái F1 với ruồi đực thân đen, cánh cụt cho bốn lớp như Bảng 2 (Bộ GD&ĐT, n.d.). Sự khác nhau giữa hai phép lai không phải ngẫu nhiên: ruồi giấm đực không có trao đổi chéo (mục 8).
@@ -404,7 +404,7 @@ $$d = \tfrac14 \ln\frac{1 + 2r}{1 - 2r}, \qquad r = \tfrac12 \tanh(2d).$$
 
 *Bảng 5. Đổi tần số hoán vị r sang khoảng cách bản đồ theo hai hàm.*
 
-![bv-12-lien-ket-gen-va-hoan-vi-gen-4](/vault-assets/bv-12-lien-ket-gen-va-hoan-vi-gen-4-d6a9cb6c.webp)
+![Tần số hoán vị r theo khoảng cách bản đồ d](/vault-assets/bv-12-lien-ket-gen-va-hoan-vi-gen-4-d6a9cb6c.webp)
 *Hình 4. Tần số hoán vị r theo khoảng cách bản đồ d. Đường chấm r = d chỉ trùng hai đường cong ở đoạn gần gốc; cả hai hàm tiệm cận 0,5.*
 
 Với r dưới khoảng 10%, cả hai hàm cho d ≈ r, nên quy tắc "1% hoán vị = 1 cM" là xấp xỉ tốt cho khoảng cách ngắn. Với r = 17% (số liệu ruồi giấm), Haldane cho 20,8 cM và Kosambi cho 17,7 cM. Từ r = 30% trở lên, chênh lệch rất lớn, và tần số hoán vị đo trực tiếp luôn **nhỏ hơn** khoảng cách thật vì bỏ sót các trao đổi chéo chẵn.

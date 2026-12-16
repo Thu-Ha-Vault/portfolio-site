@@ -132,7 +132,7 @@ CATTCTTCACGTAGTTCTCGAGCCTTGGTTTTCAGC
 
 Phần mềm gọi base PHRED gán cho mỗi base một xác suất gọi sai ước lượng P, và điểm chất lượng được định nghĩa là Q = −10 log10 P (Ewing & Green, 1998; Ewing et al., 1998; Cock et al., 2010). Thang này là thang log: Q10, Q20, Q30, Q40 tương ứng P = 0,1; 0,01; 0,001; 0,0001. Q30 tức là trung bình 1 lỗi trên 1.000 base. Cứ tăng 10 điểm Q thì P giảm 10 lần (→ [bài 03 về thang log](/blog/toan-va-thong-ke-cho-sinh-hoc/)).
 
-![bv-04-inh-dang-du-lieu-va-co-so-du-lieu-sin-1](/vault-assets/bv-04-inh-dang-du-lieu-va-co-so-du-lieu-sin-1-294edfbb.webp)
+![Quan hệ giữa điểm Phred Q và xác suất gọi sai P, vẽ từ công thức Q = −10 log10 P](/vault-assets/bv-04-inh-dang-du-lieu-va-co-so-du-lieu-sin-1-294edfbb.webp)
 *Hình 1. Quan hệ giữa điểm Phred Q và xác suất gọi sai P, vẽ từ công thức Q = −10 log10 P. Trục tung theo thang log nên đường thẳng.*
 
 ### 4.3. Ba kiểu mã hoá không tương thích
@@ -266,7 +266,7 @@ Theo BEDv1, BED dùng hệ **0-based, nửa mở** (half-open): base đầu tiê
 
 BED có từ 3 đến 12 trường; 3 trường đầu (chrom, chromStart, chromEnd) là bắt buộc, còn BED10 và BED11 bị cấm (§1.5). Khi chromStart bằng chromEnd, dòng BED biểu diễn một điểm chèn nằm giữa hai base (§1.6). Hệ này có lợi thế: độ dài vùng đúng bằng end − start, và hai vùng liền nhau có end của vùng trước bằng start của vùng sau.
 
-![bv-04-inh-dang-du-lieu-va-co-so-du-lieu-sin-2](/vault-assets/bv-04-inh-dang-du-lieu-va-co-so-du-lieu-sin-2-08bb3d32.webp)
+![Đoạn chr17:7675083–7675093 (GRCh38, mạch +)](/vault-assets/bv-04-inh-dang-du-lieu-va-co-so-du-lieu-sin-2-08bb3d32.webp)
 *Hình 2. Đoạn chr17:7675083–7675093 (GRCh38, mạch +). Hàng trên là chỉ số khe 0-based, hàng dưới là chỉ số base 1-based (ghi bốn chữ số cuối). Base xanh là vị trí R175H (7675088); base đỏ là base bạn lấy được khi đặt nhầm VCF POS làm BED start. Trình tự lấy từ Ensembl REST (release 116, 26/11/2026).*
 
 ### 7.2. GFF3, GTF, Wiggle và bedGraph
@@ -330,7 +330,7 @@ MANE Select là bộ transcript chung do NCBI và EMBL-EBI chọn, mỗi gen mã
 
 Như vậy "vùng TP53" có thể là 25.768 bp (gen theo Ensembl, gồm mọi transcript) hoặc 19.070 bp (riêng transcript MANE). Khác biệt này đến từ chú giải, không phải từ hệ đếm, và chỉ tránh được bằng cách ghi rõ bạn dùng vùng nào.
 
-![bv-04-inh-dang-du-lieu-va-co-so-du-lieu-sin-3](/vault-assets/bv-04-inh-dang-du-lieu-va-co-so-du-lieu-sin-3-bd28db9d.webp)
+![Locus TP53 trên chr17 (GRCh38): gen ENSG00000141510 theo Ensembl 116, transcript MANE ENST00000269305.9 với 11 exon (phần xanh đậm là CDS) và vị trí R175H](/vault-assets/bv-04-inh-dang-du-lieu-va-co-so-du-lieu-sin-3-bd28db9d.webp)
 *Hình 3. Locus TP53 trên chr17 (GRCh38): gen ENSG00000141510 theo Ensembl 116, transcript MANE ENST00000269305.9 với 11 exon (phần xanh đậm là CDS) và vị trí R175H. Dữ liệu từ Ensembl REST, 26/11/2026.*
 
 ### 8.3. Biến thể R175H trong bảy cách ghi

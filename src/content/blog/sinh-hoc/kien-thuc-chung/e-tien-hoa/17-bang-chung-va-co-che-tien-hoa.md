@@ -171,7 +171,7 @@ Biến đổi đại số cho công thức tính m từ tần số quan sát: $m
 
 **Phiêu bạt di truyền (genetic drift)** là thay đổi ngẫu nhiên tần số alen do lấy mẫu giao tử ở mỗi thế hệ. Thiên tai, dịch bệnh làm quần thể giảm đột ngột là hiệu ứng thắt cổ chai (bottleneck effect); một nhóm nhỏ rời đi lập quần thể mới là hiệu ứng kẻ sáng lập (founder effect) (Campbell et al., n.d.). Cả hai là trường hợp đặc biệt. Phiêu bạt xảy ra ở mọi thế hệ của mọi quần thể hữu hạn, và cường độ của nó tăng khi kích thước quần thể giảm (Wright, 1931).
 
-![bv-17-bang-chung-va-co-che-tien-hoa-1](/vault-assets/bv-17-bang-chung-va-co-che-tien-hoa-1-8b0ba250.webp)
+![Dữ liệu mô phỏng theo mô hình Wright–Fisher: 10 dòng lặp, tần số ban đầu 0,5, không có chọn lọc](/vault-assets/bv-17-bang-chung-va-co-che-tien-hoa-1-8b0ba250.webp)
 *Hình 1. Dữ liệu mô phỏng theo mô hình Wright–Fisher: 10 dòng lặp, tần số ban đầu 0,5, không có chọn lọc. Ở N = 20, phần lớn dòng mất hẳn hoặc cố định alen trong 100 thế hệ; ở N = 500, tần số chỉ trôi chậm quanh giá trị ban đầu.*
 
 Mô hình ở Hình 1 không có chọn lọc, chỉ có lấy mẫu ngẫu nhiên 2N bản sao gene mỗi thế hệ. Dị hợp kỳ vọng giảm theo công thức $H_t = H_0 \left(1 - \frac{1}{2N}\right)^t$, nên quần thể nhỏ mất biến dị nhanh hơn nhiều. Nei et al. (1975) phân tích hiệu ứng thắt cổ chai lên biến dị di truyền theo hướng này. Mức thiệt hại phụ thuộc vào quần thể bị thu nhỏ đến đâu và giữ ở kích thước nhỏ bao lâu: theo công thức trên, mỗi thế hệ ở kích thước nhỏ là thêm một lần nhân với hệ số $(1 - 1/2N)$.
@@ -247,7 +247,7 @@ flowchart TB
 
 Đa bội phổ biến đến đâu? Wood et al. (2009) kết hợp cơ sở dữ liệu tế bào học và phát sinh chủng loại, ước lượng khoảng 15% sự kiện hình thành loài ở thực vật hạt kín và 31% ở dương xỉ đi kèm tăng mức bội; trung bình 35% loài trong một chi là đa bội. Họ không thấy bằng chứng dòng đa bội đa dạng hoá nhanh hơn sau khi hình thành. Otto và Whitton (2000) tổng quan tần suất và tiến hoá của đa bội.
 
-![bv-17-bang-chung-va-co-che-tien-hoa-2](/vault-assets/bv-17-bang-chung-va-co-che-tien-hoa-2-7474179b.webp)
+![Tỉ lệ sự kiện hình thành loài đi kèm tăng mức bội ở thực vật hạt kín và dương xỉ, và tỉ lệ loài đa bội trung bình trong một chi](/vault-assets/bv-17-bang-chung-va-co-che-tien-hoa-2-7474179b.webp)
 *Hình 2. Tỉ lệ sự kiện hình thành loài đi kèm tăng mức bội ở thực vật hạt kín và dương xỉ, và tỉ lệ loài đa bội trung bình trong một chi. Số liệu: Wood et al. (2009).*
 
 Như vậy, đa bội là con đường quan trọng, nhất là cho hình thành loài cùng khu ở thực vật, nhưng không phải con đường chủ yếu của mọi sự hình thành loài ở cây có hoa: khoảng 85% sự kiện còn lại ở hạt kín không đi kèm tăng mức bội.

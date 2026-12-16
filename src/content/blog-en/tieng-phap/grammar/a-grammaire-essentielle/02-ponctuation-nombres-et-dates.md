@@ -173,7 +173,7 @@ print(french_number(1000000, 0)) # 1 000 000
 
 On its own, *vingt* is pronounced [vɛ̃], with a silent t. In compounds it changes. The 189,863-entry pronunciation table used in [article 01](/en/blog/alphabet-accents-et-prononciation-bang-chu-cai-dau-va-phat-am/) (IPA symbols as described by Fougeron & Smith, 1993) shows the t pronounced in all 10 entries from 21 to 29 (including *vingt-et-une*): *vingt-deux* [vɛ̃tdø]. But in all 19 entries from 81 to 99, the t is silent: *quatre-vingt-deux* [katʁəvɛ̃dø], *quatre-vingt-un* [katʁəvɛ̃œ̃].
 
-![bv-02-ponctuation-nombres-et-dates-1-en](/vault-assets/bv-02-ponctuation-nombres-et-dates-1-en-45495250.webp)
+![Whether the t in vingt is pronounced: in all 10 numbers from 21 to 29, in none of the 19 from 81 to 99](/vault-assets/bv-02-ponctuation-nombres-et-dates-1-en-45495250.webp)
 
 This figure has two limits. The table only gives the pronunciation of each word in isolation, not in connected speech. The table also doesn't state its source, so it serves only as an illustration and does not replace a pronunciation standard.
 
@@ -292,7 +292,7 @@ So how do you know a country's gender? The usual tip is "ends in -e, so it's fem
 - Of the 179 singular names, 87 end in -e, and 81 of those are feminine (93%). The six masculine exceptions: *Bélize, Cambodge, Mexique, Mozambique, Suriname, Zimbabwe* (*au Mexique, au Cambodge*).
 - 92 names end in another letter; 83 of them are masculine (90%).
 
-![bv-02-ponctuation-nombres-et-dates-2-en](/vault-assets/bv-02-ponctuation-nombres-et-dates-2-en-74b9b310.webp)
+![Gender of 179 singular country names by final letter, and the destination preposition (en, au, à, aux) for 194 countries](/vault-assets/bv-02-ponctuation-nombres-et-dates-2-en-74b9b310.webp)
 
 So the "-e → feminine" tip holds for roughly 9 out of 10 country names. That's good enough for everyday use, but it doesn't replace looking things up. *En* is the most common preposition (92 countries) because it covers both feminine countries and masculine countries starting with a vowel, such as *en Irak, en Uruguay*. The group that rarely gets taught is *à* with no article, used for 19 countries, mostly islands or small states: *à Cuba, à Madagascar, à Singapour, à Monaco*. The OQLF list gives *Vietnam* (or *Viet Nam*) as masculine, with the model sentence *J'irai au Vietnam*.
 
@@ -310,7 +310,7 @@ Ten rules to remember, with the standard they come from:
 
 1. A non-breaking space before a colon, inside « » and before % (OQLF).
 2. Before ; ? !: Québec uses no space or a thin space; print in France usually has a thin space.
-3. # is *croisillon*; the trait d'union (-) is not the tiret (–).
+3. \# is *croisillon*; the trait d'union (-) is not the tiret (–).
 4. 70 = 60 + 10, 80 = 4 × 20, 90 = 4 × 20 + 10; Belgium and Switzerland use *septante, nonante*.
 5. *Et* only in 21–71, never in 81, 91, 101.
 6. Hyphens: traditional spelling joins only below 100; 1990 spelling joins everything.

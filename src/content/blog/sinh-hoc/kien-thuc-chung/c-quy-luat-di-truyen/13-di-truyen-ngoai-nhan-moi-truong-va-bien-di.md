@@ -123,7 +123,7 @@ for lan, xanh, bac, hon_hop in mo_phong():
 
 Với 10 plastid mỗi tế bào và tỉ lệ ban đầu 5 xanh : 5 bạc, sau 10 lần phân bào có 12,0% dòng thuần xanh, 12,0% thuần bạc và 76,1% còn hỗn hợp; sau 30 lần, các con số là 37,0%, 36,4% và 26,7%. Tế bào càng có nhiều plastid thì quá trình thuần hoá càng chậm (Hình 1).
 
-![bv-13-di-truyen-ngoai-nhan-moi-truong-va-bi-1](/vault-assets/bv-13-di-truyen-ngoai-nhan-moi-truong-va-bi-1-f73623ee.webp)
+![Mô phỏng phân li sinh dưỡng: tỉ lệ dòng tế bào còn mang cả plastid xanh lẫn bạc giảm dần qua các lần phân bào](/vault-assets/bv-13-di-truyen-ngoai-nhan-moi-truong-va-bi-1-f73623ee.webp)
 *Hình 1. Mô phỏng phân li sinh dưỡng: tỉ lệ dòng tế bào còn mang cả plastid xanh lẫn bạc giảm dần qua các lần phân bào; tế bào có 20 plastid thuần hoá chậm hơn tế bào có 10 plastid. Số liệu mô phỏng, không phải số đo trên cây thật.*
 
 <div class="callout callout-warning">
@@ -241,7 +241,7 @@ Khái niệm *Reaktionsnorm* xuất hiện năm 1909 trong nghiên cứu của R
 
 Sách giáo khoa minh hoạ bằng hai kiểu gen cỏ thi *Achillea millefolium* trồng ở các độ cao khác nhau: chiều cao cây của mỗi kiểu gen thay đổi theo độ cao, và hai kiểu gen thay đổi theo cách khác nhau (Bộ GD&ĐT, n.d.). Khi vẽ kiểu hình theo môi trường cho từng kiểu gen, ta được các đường mức phản ứng (Hình 2).
 
-![bv-13-di-truyen-ngoai-nhan-moi-truong-va-bi-2](/vault-assets/bv-13-di-truyen-ngoai-nhan-moi-truong-va-bi-2-42d3d6fb.webp)
+![Ba dạng đường mức phản ứng: (a) rộng, (b) hẹp, (c) hai đường cắt nhau (tương tác kiểu gen × môi trường)](/vault-assets/bv-13-di-truyen-ngoai-nhan-moi-truong-va-bi-2-42d3d6fb.webp)
 *Hình 2. Ba dạng đường mức phản ứng: (a) rộng, (b) hẹp, (c) hai đường cắt nhau (tương tác kiểu gen × môi trường). Sơ đồ minh hoạ, không phải số liệu đo.*
 
 Panel (c) đáng xem kỹ nhất. Khi đường của hai kiểu gen cắt nhau, kiểu gen A tốt hơn ở môi trường 1 nhưng kém hơn ở môi trường 3. Không có kiểu gen "tốt nhất" nói chung; chỉ có kiểu gen tốt nhất ở một môi trường. Đó là tương tác kiểu gen × môi trường (G×E). Via và Lande (1985) dùng chính G×E để mô hình hoá sự tiến hoá của mềm dẻo kiểu hình: nếu các kiểu gen khác nhau về độ dốc của đường mức phản ứng, độ dốc đó là một tính trạng có biến dị di truyền và chọn lọc có thể tác động lên nó. Pigliucci (2005) nhận xét rằng biến dị về mềm dẻo, từng bị xem là "nhiễu" trong nghiên cứu tiến hoá, nay đã thành đối tượng nghiên cứu chính.

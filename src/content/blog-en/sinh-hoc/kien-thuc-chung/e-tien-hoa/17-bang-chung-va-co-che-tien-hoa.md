@@ -172,7 +172,7 @@ Rearranging gives m from observed frequencies: $m = \dfrac{p' - p_{recipient}}{p
 
 **Genetic drift** is the random change in allele frequencies caused by sampling gametes each generation. When a disaster or epidemic shrinks a population suddenly, that is the bottleneck effect; when a small group leaves to found a new population, that is the founder effect (Campbell et al., n.d.). Both are special cases. Drift happens in every generation of every finite population, and it gets stronger as population size shrinks (Wright, 1931).
 
-![bv-17-bang-chung-va-co-che-tien-hoa-1-en](/vault-assets/bv-17-bang-chung-va-co-che-tien-hoa-1-en-72e3c17c.webp)
+![Simulated data from a Wright–Fisher model: 10 replicate lines, starting frequency 0.5, no selection](/vault-assets/bv-17-bang-chung-va-co-che-tien-hoa-1-en-72e3c17c.webp)
 *Figure 1. Simulated data from a Wright–Fisher model: 10 replicate lines, starting frequency 0.5, no selection. At N = 20, most lines lose or fix the allele within 100 generations; at N = 500, the frequency only wanders slowly around its starting value.*
 
 The model in Figure 1 has no selection, only random sampling of 2N gene copies each generation. Expected heterozygosity declines as $H_t = H_0 \left(1 - \frac{1}{2N}\right)^t$, so small populations lose variation much faster. Nei et al. (1975) analyzed how bottlenecks affect genetic variability along these lines. The damage depends on how far the population shrinks and how long it stays small: by the formula above, each generation at small size multiplies heterozygosity by another factor of $(1 - 1/2N)$.
@@ -248,7 +248,7 @@ flowchart TB
 
 How common is polyploidy? Wood et al. (2009) combined cytological and phylogenetic databases and estimated that about 15% of speciation events in flowering plants and 31% in ferns are accompanied by an increase in ploidy; on average, 35% of species in a genus are polyploid. They found no evidence that polyploid lineages diversify faster after they form. Otto and Whitton (2000) review the frequency and evolution of polyploidy.
 
-![bv-17-bang-chung-va-co-che-tien-hoa-2-en](/vault-assets/bv-17-bang-chung-va-co-che-tien-hoa-2-en-4bb404b5.webp)
+![Share of speciation events accompanied by an increase in ploidy in flowering plants and ferns, and the average share of polyploid species within a genus](/vault-assets/bv-17-bang-chung-va-co-che-tien-hoa-2-en-4bb404b5.webp)
 *Figure 2. Share of speciation events accompanied by an increase in ploidy in flowering plants and ferns, and the average share of polyploid species within a genus. Data: Wood et al. (2009).*
 
 Polyploidy is therefore an important route, especially for sympatric speciation in plants, but it is not the main route for all speciation in flowering plants: the remaining roughly 85% of speciation events in angiosperms involve no change in ploidy.

@@ -49,7 +49,7 @@ Multi-omics promises to connect molecular layers, from DNA, chromatin, RNA and p
 
 **Example 1: a "blooming" species.** A stool sample holds four bacterial species, A, B, C and D, with 100 cells each, so each makes up 25%. A week later, species A has grown to 1,000 cells while the other three are still at 100. A sequencer does not count cells; it returns a roughly fixed number of reads per sample. In the proportion table, A now accounts for 1,000/1,300 ≈ 76.9%, while B, C and D all fall to 100/1,300 ≈ 7.7%. Anyone reading the table would write "three species fell more than threefold," even though their cell counts did not change (Figure 1). This is not far-fetched. When cells are counted alongside sequencing, microbial load in stool from healthy people turns out to vary by as much as tenfold (Vandeputte et al., 2017).
 
-![bv-09-epigenomics-metagenomics-va-a-omics-1-en](/vault-assets/bv-09-epigenomics-metagenomics-va-a-omics-1-en-f7c55586.webp)
+![The "bloom" example: only taxon A grows tenfold, but on the proportion scale B, C and D drop from 25% to 7.7%](/vault-assets/bv-09-epigenomics-metagenomics-va-a-omics-1-en-f7c55586.webp)
 *Figure 1. The "bloom" example: only taxon A grows tenfold, but on the proportion scale B, C and D drop from 25% to 7.7%. Numbers computed by hand.*
 
 **Example 2: the median that flips.** In The Cancer Genome Atlas (TCGA) data on hepatocellular carcinoma (HCC), median overall survival in the TP53-mutant group is 81.7 months, longer than in the TP53 wild-type group (58.9 months). A quick read suggests a TP53 mutation is "protective." Yet at 12, 24, 36 and 48 months, the mutant group's survival probability is lower every time (Section 6). The mutant group's median falls in the tail of the curve, where only a handful of patients are still being followed (7 at 60 months).
@@ -137,7 +137,7 @@ beta_back = 2**M / (2**M + 1)           # convert back to β
 print(M.round(2), beta_back.round(2))
 ```
 
-![bv-09-epigenomics-metagenomics-va-a-omics-2-en](/vault-assets/bv-09-epigenomics-metagenomics-va-a-omics-2-en-2a8c36e4.webp)
+![β versus M: near 0 and 1, a small change in β corresponds to a large change in M](/vault-assets/bv-09-epigenomics-metagenomics-va-a-omics-2-en-2a8c36e4.webp)
 *Figure 2. β versus M: near 0 and 1, a small change in β corresponds to a large change in M.*
 
 **Table 1. Epigenomic techniques: what they measure and relative to what**
@@ -213,7 +213,7 @@ $$\bar r = -\frac{1}{D-1}.$$
 
 With 3 taxa, the average correlation is −0.5 even though there is no biological interaction at all. A simulation of 1,000 lognormal samples (σ = 1, seed 42) reproduces this exactly: correlations on absolute counts are near 0 (0.005; −0.008; 0.000), and on proportions they are −0.500 for D = 3, −0.250 for D = 5 and −0.052 for D = 20 (Figure 3). The centred log-ratio (CLR) transform does not fix the average correlation either (−0.500; −0.250; −0.053), because CLR values sum to zero across each row, a similar constraint. Lovell et al. (2015) conclude that correlation is not valid for relative data and propose proportionality instead, measured with the ϕ statistic based on the variance of the log-ratio between two components.
 
-![bv-09-epigenomics-metagenomics-va-a-omics-3-en](/vault-assets/bv-09-epigenomics-metagenomics-va-a-omics-3-en-03e45bdf.webp)
+![Distribution of correlations between pairs of independent taxa (simulated data)](/vault-assets/bv-09-epigenomics-metagenomics-va-a-omics-3-en-03e45bdf.webp)
 *Figure 3. Distribution of correlations between pairs of independent taxa (simulated data). Dashed line: −1/(D−1).*
 
 ```python
@@ -311,7 +311,7 @@ In practice, a simple sequence of questions helps you choose a strategy:
 
 The `lihc_tcga_pan_can_atlas_2018` study on cBioPortal has 372 samples: 366 with mutation data, 366 with RNA-seq, 372 with HM450 methylation, but only 179 with RPPA (protein). Intersecting mutations with RNA leaves 361 samples, adding methylation still leaves 361, and adding RPPA leaves only 173, meaning more than half are lost (Figure 4). Compared with the 361 samples that have mutations, RNA and methylation, early integration of all four layers forces you to drop 188 samples (199 if you count from 372). MOFA tolerates missing layers, so it keeps those samples in the model (Argelaguet et al., 2018).
 
-![bv-09-epigenomics-metagenomics-va-a-omics-4-en](/vault-assets/bv-09-epigenomics-metagenomics-va-a-omics-4-en-a68a30a4.webp)
+![TCGA-LIHC: samples per layer and their overlap (cBioPortal REST API, queried November 27, 2026)](/vault-assets/bv-09-epigenomics-metagenomics-va-a-omics-4-en-a68a30a4.webp)
 *Figure 4. TCGA-LIHC: samples per layer and their overlap (cBioPortal REST API, queried November 27, 2026).*
 
 The original TCGA integrative analysis of HCC sequenced the exomes of 363 cases, 196 of which also had methylation, RNA, miRNA and proteomic data; clustering across 5 platforms produced 3 subtypes, one with worse prognosis, and an expression signature of p53 target genes correlated with poor survival (Cancer Genome Atlas Research Network, 2017). The next section tests a simple version of that question on public data.
@@ -353,7 +353,7 @@ All numbers below were computed with the Python package lifelines 0.30.3 (Davids
 
 For OS, survival probability in the mutant versus WT group is 0.745 and 0.866 at 12 months; 0.626 and 0.732 at 24 months; 0.567 and 0.653 at 36 months; 0.505 and 0.590 at 48 months; 0.505 and 0.500 at 60 months. The numbers still at risk at 60 months are 7 and 33. At 12 months the two groups are 12 percentage points apart (74.5% vs. 86.6%), a clinically meaningful gap. Log-rank still misses the 0.05 threshold because it weighs the whole curve, and the two curves converge later on. Median follow-up, computed with the reverse Kaplan–Meier method, is only about 26.9 months (Figure 5), so most of the information sits in the first two years and anything said about year five and beyond rests on very few patients.
 
-![bv-09-epigenomics-metagenomics-va-a-omics-5-en](/vault-assets/bv-09-epigenomics-metagenomics-va-a-omics-5-en-93d7a6e6.webp)
+![Kaplan–Meier OS by TP53 status, with 95% confidence intervals and numbers at risk (TCGA-LIHC via cBioPortal, computed with lifelines)](/vault-assets/bv-09-epigenomics-metagenomics-va-a-omics-5-en-93d7a6e6.webp)
 *Figure 5. Kaplan–Meier OS by TP53 status, with 95% confidence intervals and numbers at risk (TCGA-LIHC via cBioPortal, computed with lifelines).*
 
 Cox model for OS adjusted for stage and age (n = 346, 117 deaths): TP53 mutant HR 1.51 (1.02–2.25), p = 0.040; stage III–IV vs. I–II HR 2.47 (1.70–3.58); age, per 10 years, HR 1.16 (1.00–1.34).

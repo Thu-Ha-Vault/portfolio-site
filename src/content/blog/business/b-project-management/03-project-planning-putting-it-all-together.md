@@ -89,7 +89,7 @@ Nghiên cứu được dẫn nhiều nhất về planning fallacy gồm năm th�
 
 **Study 1** khảo sát 37 sinh viên tâm lý học năm cuối ở University of Waterloo đang viết luận văn tốt nghiệp. Mỗi người đưa ba dự đoán: dự đoán "tốt nhất", kịch bản mọi thứ suôn sẻ, và kịch bản mọi thứ tệ nhất. Tính trên 33 người đã nộp bài, dự đoán trung bình là 33,9 ngày, thực tế là 55,5 ngày; chỉ 29,7% nộp kịp mốc tự dự đoán. Kịch bản suôn sẻ trung bình 27,4 ngày (10,8% kịp). Kịch bản tệ nhất trung bình 48,6 ngày, **vẫn sớm hơn thực tế**, và chỉ 48,7% kịp mốc đó (Hình 1).
 
-![bv-03-project-planning-putting-it-all-toget-1](/vault-assets/bv-03-project-planning-putting-it-all-toget-1-d00d3c6b.webp)
+![Dự đoán và thực tế thời gian hoàn thành luận văn trong Study 1](/vault-assets/bv-03-project-planning-putting-it-all-toget-1-d00d3c6b.webp)
 *Hình 1. Dự đoán và thực tế thời gian hoàn thành luận văn trong Study 1. Số liệu: Buehler et al. (1994); giá trị thực tế tính trên 33 người đã nộp.*
 
 Ngay cả "kịch bản xấu nhất" mà một người tự nghĩ ra cũng được dựng từ bên trong, từ chính kế hoạch của họ. Vì vậy nó chưa đủ xấu.
@@ -304,7 +304,7 @@ flowchart TB
   I --> J["J Flooring · 7<br/>ES 40 · EF 47"]
 ```
 
-![bv-03-project-planning-putting-it-all-toget-2](/vault-assets/bv-03-project-planning-putting-it-all-toget-2-69cdeb0d.webp)
+![Lịch theo ES/EF của 10 công việc](/vault-assets/bv-03-project-planning-putting-it-all-toget-2-69cdeb0d.webp)
 *Hình 2. Lịch theo ES/EF của 10 công việc. Thanh đậm: đường găng; thanh nhạt sọc: float của D, F, G.*
 
 ### 5.3. Ba lỗi hay gặp khi dựng mạng
@@ -359,7 +359,7 @@ Một dự án cải tạo nhà có 8 hạng mục, ngân sách 390 triệu đ�
 
 </div>
 
-![bv-03-project-planning-putting-it-all-toget-3](/vault-assets/bv-03-project-planning-putting-it-all-toget-3-4e1f9849.webp)
+![Chênh lệch thực chi so với ngân sách theo hạng mục](/vault-assets/bv-03-project-planning-putting-it-all-toget-3-4e1f9849.webp)
 *Hình 3. Chênh lệch thực chi so với ngân sách theo hạng mục. Số liệu giả định, dùng để minh hoạ.*
 
 ```python

@@ -85,7 +85,7 @@ French accents do three jobs: they record sound (é [e] is not è [ɛ]), they se
 | Tréma (¨) | ë, ï, ü, ÿ | the vowel is pronounced separately |
 | Cédille (¸) | ç | c is read [s] before a, o, u |
 
-![bv-01-alphabet-accents-et-prononciation-1-en](/vault-assets/bv-01-alphabet-accents-et-prononciation-1-en-9bcc2ffc.webp)
+![Number of entries containing each accented letter in the 189,863-entry pronunciation table (log scale)](/vault-assets/bv-01-alphabet-accents-et-prononciation-1-en-9bcc2ffc.webp)
 *Figure 1. Number of entries containing each accented letter in the 189,863-entry pronunciation table (log scale). é appears in 58,591 entries, ù in only 3.*
 
 The **accent aigu** sits only on e and marks [e]: *café*, *été*, *école*. It is by far the most common accent, found in 58,591 entries, almost 11 times as many as è (5,349 entries), partly because of the past-participle endings *-é, -ée, -és, -ées* of first-group verbs. The table has no entries at all with á, í or ú, and just one with ó.
@@ -175,7 +175,7 @@ The numbers have three limits. First, the origin of the pronunciation table hasn
 
 There are 3,889 entries with exactly one x that is not word-final. Taken together, x is read [ks] in 3,023 of them (77.7%), [gz] in 833 (21.4%) and some other way in 33. Split by position (Figure 2), the pattern becomes clear.
 
-![bv-01-alphabet-accents-et-prononciation-2-en](/vault-assets/bv-01-alphabet-accents-et-prononciation-2-en-3841e777.webp)
+![How x is read by position in the word: 3,889 entries with one non-final x and 1,365 entries ending in x](/vault-assets/bv-01-alphabet-accents-et-prononciation-2-en-3841e777.webp)
 *Figure 2. How x is read by position in the word: 3,889 entries with one non-final x and 1,365 entries ending in x.*
 
 When a word begins with ex followed by a vowel or h, x is read [gz] in 685 of 696 entries (98.4%): *exemple*, *exact* [ɛgzakt], *examen*, *exhiber*. Of the 11 exceptions, 6 belong to the exo- family, and the rest are technical terms like *exérèse* [ɛkseʁɛz]. Elsewhere inside a word, x is read [ks] in 3,013 of 3,193 entries (94.4%): *taxi*, *luxe*, *excuse* [ɛkskyz]. Of the 148 remaining [gz] entries, 97 have ex + vowel sitting after a prefix: *inexact* [inɛgzakt], *coexister* [koɛgziste].
@@ -209,7 +209,7 @@ h is almost never pronounced: of 3,621 entries beginning with h, only 8 have [h]
 
 The CaReFuL rule says final consonants are usually silent, except c, r, f and l.
 
-![bv-01-alphabet-accents-et-prononciation-3-en](/vault-assets/bv-01-alphabet-accents-et-prononciation-3-en-9b38fb4a.webp)
+![Share of entries whose final consonant is pronounced, by final letter](/vault-assets/bv-01-alphabet-accents-et-prononciation-3-en-9b38fb4a.webp)
 *Figure 3. Share of entries whose final consonant is pronounced, by final letter. Blue: c, r, f, l; gray: other letters and the -er ending.*
 
 Final c, r, f and l are pronounced in 84.5% to 99.9% of entries: *lac* [lak], *finir* [finiʁ], *neuf* [nœf], *sel* [sɛl]. The big exception is the -er ending: its r is pronounced in only 4.6% of 6,917 entries, because the group contains thousands of infinitives like *parler* [paʁle]; words such as *mer*, *fer*, *cher* and *hiver* still sound the r. At the other end, t (3.4%), s (3.2%) and z (0.3%, mostly the verb ending -ez) are almost always silent; d and g are usually silent too. p is pronounced in 78.4% of entries, but that rests on just 134 entries, mostly loanwords, which is too few to support a rule. A few common exceptions need learning one by one: *sept* [sɛt], *net* [nɛt], *ours* [uʁs], *fils* [fis], *gaz* [gaz].

@@ -170,7 +170,7 @@ The author chose this threshold to create an MNAR mechanism. It is not a real de
 
 The mean of the 2,000 `AVG` values is 102.97 mg/L under MCAR (bias +0.01; on average 69 values remain per run) and 105.45 mg/L under MNAR (bias +2.48 mg/L; on average 84 values remain). Figure 2 shows the two distributions barely overlap.
 
-![bv-04-ham-tong-hop-aggregate-1-en](/vault-assets/bv-04-ham-tong-hop-aggregate-1-en-80262b68.webp)
+![Distribution of 2,000 AVG(calcium) values under MCAR and MNAR](/vault-assets/bv-04-ham-tong-hop-aggregate-1-en-80262b68.webp)
 
 **Figure 2.** Distribution of 2,000 `AVG(calcium)` values under MCAR and MNAR; the dashed line is the true mean of the 99 values. Data: serum calcium practice dataset, simulated missingness, seed 2026.
 

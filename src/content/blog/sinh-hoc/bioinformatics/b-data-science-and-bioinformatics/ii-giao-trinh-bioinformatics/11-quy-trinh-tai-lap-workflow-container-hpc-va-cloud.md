@@ -99,7 +99,7 @@ Ca của Kim et al. (2018) cho thấy các nguồn này cộng dồn ra sao. Nh�
 
 Với một pipeline gọi biến thể của sinh viên, năm nhóm này hiện ra rất cụ thể. Nhóm (a) là khi README chỉ ghi "dữ liệu lấy từ SRA" mà không có mã run. Nhóm (b) là khi một công cụ chỉ có trên trang cá nhân của tác giả và trang đó đã đóng. Nhóm (c) là khi script dùng đường dẫn tuyệt đối `...` hoặc cần một bước sửa tay trong Excel giữa chừng. Nhóm (d) là khi file môi trường ghi `bcftools` không kèm số phiên bản. Nhóm (e) là khi chạy lại với số thread khác và một vài read ở vùng lặp đổi chỗ. Bảng 1 gom năm nhóm, bằng chứng và lớp công cụ tương ứng; mục 3 đi qua từng lớp.
 
-![bv-11-quy-trinh-tai-lap-workflow-container--1](/vault-assets/bv-11-quy-trinh-tai-lap-workflow-container-1-d58e05a0.webp)
+![Tỷ lệ thất bại trong ba nghiên cứu đo khả năng chạy lại phân tích](/vault-assets/bv-11-quy-trinh-tai-lap-workflow-container-1-d58e05a0.webp)
 *Hình 1. Tỷ lệ thất bại trong ba nghiên cứu đo khả năng chạy lại phân tích. Số liệu lấy từ tóm tắt của Ioannidis et al. (2009), Mangul et al. (2019) và Trisovic et al. (2022); ba nghiên cứu đo những thứ khác nhau nên không so sánh trực tiếp các cột với nhau.*
 
 | Nguồn sai lệch | Bằng chứng | Lớp giải quyết | Chưa giải quyết |

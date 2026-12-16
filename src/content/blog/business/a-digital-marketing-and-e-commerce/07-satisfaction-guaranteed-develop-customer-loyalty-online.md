@@ -164,7 +164,7 @@ print(scores.value_counts().sort_index().to_dict())   # luôn báo cáo kèm ph�
 
 Gộp 11 mức điểm thành ba nhóm làm mất thông tin. Hình 1 dựng hai phân phối giả định cùng NPS +45: Shop A có 60% promoter, 25% passive, 15% detractor; Shop B có 45% promoter, 55% passive, không có detractor.
 
-![bv-07-satisfaction-guaranteed-develop-custo-1](/vault-assets/bv-07-satisfaction-guaranteed-develop-custo-1-996676cc.webp)
+![Hai phân phối điểm 0–10 tự dựng có cùng NPS +45](/vault-assets/bv-07-satisfaction-guaranteed-develop-custo-1-996676cc.webp)
 *Hình 1. Hai phân phối điểm 0–10 tự dựng có cùng NPS +45. Vùng đỏ: detractor (0–6); xám: passive (7–8); xanh: promoter (9–10).*
 
 Shop A cần tìm nguyên nhân khiến 15% khách bất mãn; Shop B cần tìm điều khiến hơn nửa khách chỉ thấy "tạm được". Con số +45 không cho biết shop đang ở tình huống nào.
@@ -216,7 +216,7 @@ Xét một ví dụ minh hoạ hay gặp: shop chi $75 để có một khách, k
 
 Khách "lãi $115" thực ra làm shop lỗ khoảng $6 (Hình 2).
 
-![bv-07-satisfaction-guaranteed-develop-custo-2](/vault-assets/bv-07-satisfaction-guaranteed-develop-custo-2-9d0de1ad.webp)
+![Từ doanh thu 190 đến lợi nhuận sau CAC: trừ giá vốn (biên 40%), chiết khấu 10%/năm và CAC 75](/vault-assets/bv-07-satisfaction-guaranteed-develop-custo-2-9d0de1ad.webp)
 *Hình 2. Từ doanh thu $190 đến lợi nhuận sau CAC: trừ giá vốn (biên 40%), chiết khấu 10%/năm và CAC $75. Số liệu minh hoạ.*
 
 ```python
@@ -297,12 +297,12 @@ print(clv_margin.describe().round(2))   # 946 khách; trung vị 11.57, trung b�
 
 Code đã chạy trên Python 3.12 với `lifetimes` 0.11.3, setuptools 80.10.2 và pandas 3.1.2. Ba điểm dễ sai: tham số `freq` phải khớp đơn vị thời gian của dữ liệu (dữ liệu theo tuần mà để mặc định theo ngày thì CLV sai hoàn toàn); `discount_rate` là lãi suất **theo tháng**, 0,01/tháng tương đương khoảng 12,7%/năm; và kết quả của `customer_lifetime_value` là **doanh thu** có chiết khấu, phải nhân biên lợi nhuận trước khi so với CAC.
 
-![bv-07-satisfaction-guaranteed-develop-custo-3](/vault-assets/bv-07-satisfaction-guaranteed-develop-custo-3-02ce085e.webp)
+![Xác suất khách còn hoạt động theo BG/NBD trên dữ liệu CDNOW, T = 38,9 tuần](/vault-assets/bv-07-satisfaction-guaranteed-develop-custo-3-02ce085e.webp)
 *Hình 3. Xác suất khách còn hoạt động theo BG/NBD trên dữ liệu CDNOW, T = 38,9 tuần. Dòng dưới cùng là khách chưa mua lặp lần nào.*
 
 Hình 3 cho thấy cách mô hình "nghĩ". Khách mua lặp 10 lần, lần cuối ở tuần 37, có P(alive) khoảng 0,90; khách cũng mua 10 lần nhưng lần cuối ở tuần 10 rồi im lặng gần 29 tuần có P(alive) gần 0, vì với nhịp mua dày như vậy, khoảng im lặng dài là tín hiệu mạnh rằng khách đã rời đi. Khách chỉ mua lặp một lần ở tuần 5 có P(alive) khoảng 0,32. Cùng một khoảng im lặng mang nghĩa khác nhau tuỳ nhịp mua trước đó. Quy tắc cứng kiểu "6 tháng không mua là mất khách" bỏ qua chuyện này. Hình cũng cho thấy một giới hạn của BG/NBD: khách chưa mua lặp luôn có P(alive) = 1, vì mô hình chỉ cho khách ngừng hoạt động ngay sau một lần mua lặp.
 
-![bv-07-satisfaction-guaranteed-develop-custo-4](/vault-assets/bv-07-satisfaction-guaranteed-develop-custo-4-584f7f8f.webp)
+![Phân phối CLV 12 tháng (lợi nhuận gộp, biên 40% giả định, chiết khấu 1%/tháng) của 946 khách CDNOW có mua lặp](/vault-assets/bv-07-satisfaction-guaranteed-develop-custo-4-584f7f8f.webp)
 *Hình 4. Phân phối CLV 12 tháng (lợi nhuận gộp, biên 40% giả định, chiết khấu 1%/tháng) của 946 khách CDNOW có mua lặp. Đường đứt: CAC giả định $20.*
 
 Phân phối CLV lệch phải mạnh: trung vị khoảng $11,57, trung bình $24,50, gấp khoảng 2,1 lần; 10% khách có CLV cao nhất chiếm khoảng 46,8% tổng CLV dự báo của nhóm. Với CAC giả định $20, khoảng 32,7% khách mua lặp có CLV 12 tháng vượt CAC. Đây là dữ liệu bán nhạc cuối thập niên 1990 với biên lợi nhuận giả định, không phải chuẩn cho shop của bạn. Điều đáng mang về là hình dạng phân phối: lập ngân sách acquisition theo CLV trung bình sẽ đánh giá quá cao giá trị của một khách điển hình.

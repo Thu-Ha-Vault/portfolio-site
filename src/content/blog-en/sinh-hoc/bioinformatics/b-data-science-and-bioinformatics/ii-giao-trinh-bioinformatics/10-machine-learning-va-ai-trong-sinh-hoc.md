@@ -51,7 +51,7 @@ Kaufman et al. (2012) define leakage in data mining as introducing information i
 
 The following experiment runs on a laptop in a few minutes. Create 100 samples, each with 10,000 "genes" drawn at random from a normal distribution, then assign disease/healthy labels at random, 50/50. No gene is related to the label. The first approach picks the 20 genes with the strongest F statistic on **all** 100 samples, and only then runs 5-fold cross-validation (CV) with L1-penalized logistic regression (→ Classification). The second approach puts gene selection **inside** a `Pipeline`, so each fold picks its own 20 genes from that fold's training portion only. Repeat 100 times with 100 different datasets:
 
-![bv-10-machine-learning-va-ai-trong-sinh-hoc-1-en](/vault-assets/bv-10-machine-learning-va-ai-trong-sinh-hoc-1-en-36197afe.webp)
+![Mean 5-fold AUROC on pure-noise data, 100 repeats](/vault-assets/bv-10-machine-learning-va-ai-trong-sinh-hoc-1-en-36197afe.webp)
 *Figure 1. Mean 5-fold AUROC on pure-noise data, 100 repeats. Genes selected before CV: mean 0.760 (range 0.632–0.886). Genes selected inside the Pipeline: mean 0.488 (0.330–0.700). Simulated data; script run on November 28, 2026, with scikit-learn 1.9.0.*
 
 Not one repeat of the first approach gave an AUROC below 0.63, even though the model had nothing to learn. Those 20 genes were chosen because they *happened* to separate the two groups well on the very samples that later served as the test set. With 10,000 genes and 100 samples, there are always a few dozen such genes.
@@ -143,7 +143,7 @@ One patient can contribute many samples: biopsies from several regions of a tumo
 
 The second simulation uses 30 patients × 4 samples, 200 features; labels are assigned per patient, and each person's own expression fingerprint is **unrelated** to the label. A random forest with `StratifiedKFold` reaches a mean AUROC of 0.996; with `StratifiedGroupKFold` by patient it drops to 0.491 (Figure 2, left).
 
-![bv-10-machine-learning-va-ai-trong-sinh-hoc-2-en](/vault-assets/bv-10-machine-learning-va-ai-trong-sinh-hoc-2-en-69f3c26d.webp)
+![Same data, only the train/test split differs, 30 repeats](/vault-assets/bv-10-machine-learning-va-ai-trong-sinh-hoc-2-en-69f3c26d.webp)
 *Figure 2. Same data, only the train/test split differs, 30 repeats. Left: 30 patients × 4 samples, AUROC 0.996 when splitting by sample and 0.491 when splitting by patient. Right: 60 simulated protein families × 10 members, accuracy 0.960 with a random split and 0.572 when splitting by family. Simulated data.*
 
 To check that a split is correct, test it directly: no group may appear on both sides.
@@ -266,7 +266,7 @@ The zero-shot summary table across 217 substitution assays includes 97 models (O
 | Site-Independent | 76 | 0.359 | 0.012 | 0.375 | 0.427 | 0.317 |
 | ESM2 (8M) | 93 | 0.226 | 0.015 | 0.090 | 0.200 | 0.262 |
 
-![bv-10-machine-learning-va-ai-trong-sinh-hoc-3-en](/vault-assets/bv-10-machine-learning-va-ai-trong-sinh-hoc-3-en-c4d92f49.webp)
+![Mean zero-shot Spearman by subgroup for six models, redrawn from the ProteinGym table (OATML-Markslab, n.d.-b), accessed November 28, 2026](/vault-assets/bv-10-machine-learning-va-ai-trong-sinh-hoc-3-en-c4d92f49.webp)
 *Figure 3. Mean zero-shot Spearman by subgroup for six models, redrawn from the ProteinGym table (OATML-Markslab, n.d.-b), accessed November 28, 2026.*
 
 The table holds three lessons.
@@ -293,7 +293,7 @@ print(table.loc[table["Model_name"].isin(models), cols].to_string(index=False))
 
 TP53 is the tumor suppressor gene discussed in the sequence analysis article (→ [Sequence analysis](/en/blog/phan-tich-trinh-tu/)). ProteinGym has four DMS assays for TP53: three labeled `Giacomelli_2018`, corresponding to three different selection conditions (Null_Etoposide, Null_Nutlin, WT_Nutlin), and one labeled `Kotler_2018`, following the names in ProteinGym's table.
 
-![bv-10-machine-learning-va-ai-trong-sinh-hoc-4-en](/vault-assets/bv-10-machine-learning-va-ai-trong-sinh-hoc-4-en-a2cf6ddf.webp)
+![Zero-shot Spearman on four TP53 assays, redrawn from ProteinGym's per-assay table (OATML-Markslab, n.d.-c), accessed November 28, 2026](/vault-assets/bv-10-machine-learning-va-ai-trong-sinh-hoc-4-en-a2cf6ddf.webp)
 *Figure 4. Zero-shot Spearman on four TP53 assays, redrawn from ProteinGym's per-assay table (OATML-Markslab, n.d.-c), accessed November 28, 2026.*
 
 ESM2 650M scores 0.432 (Null_Etoposide), 0.404 (Null_Nutlin), 0.400 (WT_Nutlin), and 0.678 (Kotler). On WT_Nutlin, ESM2 650M is **lower** than Site-Independent (0.445); on Kotler it is higher (0.678 vs. 0.629). Against the average trend in Section 3.3, the 15B version beats the 650M on all four TP53 assays, for example 0.497 vs. 0.432 on Null_Etoposide (OATML-Markslab, n.d.-c). Ask "which model is better for TP53?" and the answer depends on the assay you pick.

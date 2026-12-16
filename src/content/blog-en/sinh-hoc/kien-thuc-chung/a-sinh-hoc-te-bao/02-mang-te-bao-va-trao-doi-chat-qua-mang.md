@@ -53,7 +53,7 @@ The plasma membrane has four groups of components (Singer & Nicolson, 1972; Albe
 3. **Cholesterol** lies between phospholipid molecules in animal cell membranes and affects fluidity and permeability.
 4. **Carbohydrates** occur only on the outer face, bound to lipids as glycolipids or to proteins as glycoproteins.
 
-![bv-02-mang-te-bao-va-trao-oi-chat-qua-mang-3-en](/vault-assets/bv-02-mang-te-bao-va-trao-oi-chat-qua-mang-3-en-aba15355.svg)
+![The fluid mosaic model of the plasma membrane: a phospholipid bilayer, integral and peripheral proteins, cholesterol, and carbohydrates on the outer face](/vault-assets/bv-02-mang-te-bao-va-trao-oi-chat-qua-mang-3-en-aba15355.svg)
 
 *Figure 1. The fluid mosaic model of the plasma membrane: a phospholipid bilayer, integral and peripheral proteins, cholesterol, and carbohydrates on the outer face.*
 
@@ -109,7 +109,7 @@ The table answers how substances cross. The next section takes up a harder quest
 
 ## 3. How the model was built: 1925–1972
 
-![bv-02-mang-te-bao-va-trao-oi-chat-qua-mang-1-en](/vault-assets/bv-02-mang-te-bao-va-trao-oi-chat-qua-mang-1-en-b4a631e4.webp)
+![Research milestones mentioned in this article, 1925–2018](/vault-assets/bv-02-mang-te-bao-va-trao-oi-chat-qua-mang-1-en-b4a631e4.webp)
 
 *Figure 3. Research milestones mentioned in this article, 1925–2018.*
 
@@ -221,7 +221,7 @@ The statement "active transport uses ATP" is fully true only for the primary for
 
 Rolfe and Brown (1997) estimated the energy budget of mammals at standard metabolic rate. About 90% of the body's O₂ consumption takes place in mitochondria; of that, about 80% is coupled to ATP synthesis, and the rest is lost to proton leak across the inner mitochondrial membrane. Of the O₂ consumption coupled to ATP synthesis, Na⁺/K⁺-ATPase accounts for about 19–28%, second only to protein synthesis (25–30%).
 
-![bv-02-mang-te-bao-va-trao-oi-chat-qua-mang-2-en](/vault-assets/bv-02-mang-te-bao-va-trao-oi-chat-qua-mang-2-en-cd65fec1.webp)
+![Share of the O₂ consumption coupled to ATP synthesis used by each process in mammals at standard metabolic rate](/vault-assets/bv-02-mang-te-bao-va-trao-oi-chat-qua-mang-2-en-cd65fec1.webp)
 
 *Figure 5. Share of the O₂ consumption coupled to ATP synthesis used by each process in mammals at standard metabolic rate. Data: Rolfe and Brown (1997), summarized; each bar is an estimated range, not a measurement on a single individual.*
 

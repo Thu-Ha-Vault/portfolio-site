@@ -111,7 +111,7 @@ print(table.drop(columns="molecules").sum().rename("Total ATP per glucose"))
 # Old: 36 and 38; measured: 30 and 32
 ```
 
-![bv-23-quang-hop-va-ho-hap-o-thuc-vat-1-en](/vault-assets/bv-23-quang-hop-va-ho-hap-o-thuc-vat-1-en-475cb376.webp)
+![Sources of ATP from one glucose under four scenarios](/vault-assets/bv-23-quang-hop-va-ho-hap-o-thuc-vat-1-en-475cb376.webp)
 *Figure 1. Sources of ATP from one glucose under four scenarios. The biggest gap sits in the 8 mitochondrial NADH (24 versus 20 ATP).*
 
 Whether you get 30 or 32 depends on the route electrons from the 2 cytosolic NADH take. The inner mitochondrial membrane doesn't let NADH through, and the different shuttles have different yields. Taiz and Zeiger's (2010) plant physiology textbook gives about 60 ATP per sucrose molecule, or about 30 ATP per hexose, which matches the lower end of Table 1.

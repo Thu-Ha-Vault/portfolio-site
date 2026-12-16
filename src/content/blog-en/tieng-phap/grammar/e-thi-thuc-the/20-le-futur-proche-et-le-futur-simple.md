@@ -130,7 +130,7 @@ Futur proche for near events, futur simple for distant ones. Comeau and Villeneu
 
 Boularès and Frérot (1997, p. 48) write that the futur proche shows **continuity with the present**, while the futur simple shows **a break**. The OQLF says the same thing when it puts the difference in the link to the moment of speaking (OQLF, n.d.-b). On this reading, *Il va neiger demain* uses the futur proche because the speaker sees signs right now, while *Il neigera demain* presents tomorrow's event as a forecast detached from the present. The plan to learn Japanese next year also exists already, so the futur proche is natural.
 
-![bv-20-le-futur-proche-et-le-futur-simple-1-en](/vault-assets/bv-20-le-futur-proche-et-le-futur-simple-1-en-b21be33c.webp)
+![Three ways to talk about an upcoming event](/vault-assets/bv-20-le-futur-proche-et-le-futur-simple-1-en-b21be33c.webp)
 *Figure 1. Three ways to talk about an upcoming event. A conceptual sketch based on the explanation in Boularès and Frérot (1997, p. 48), not data.*
 
 This hypothesis handles near and far examples alike: near events are usually tied to the present, but so are distant events that have already become plans.
@@ -194,7 +194,7 @@ print("Total tokens:", forms["total"].sum())
 
 The futur proche makes up 41.3% of ESLO1 and 72.4% of ESLO2. The authors summarize this as a rise from 42% to 72% (Abouda & Skrovec, 2017); the small gap for ESLO1 may come from rounding, so this article gives both. Either way, in about 40 years the futur proche went from minority form to nearly three-quarters of all tokens.
 
-![bv-20-le-futur-proche-et-le-futur-simple-2-en](/vault-assets/bv-20-le-futur-proche-et-le-futur-simple-2-en-19d2792b.webp)
+![Futur simple and futur proche in ESLO1 and ESLO2](/vault-assets/bv-20-le-futur-proche-et-le-futur-simple-2-en-19d2792b.webp)
 *Figure 2. Futur simple and futur proche in ESLO1 and ESLO2. Redrawn from Table 2 of Abouda and Skrovec (2017).*
 
 ### Distance still matters, as a tendency

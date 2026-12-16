@@ -60,7 +60,7 @@ Pedigree analysis follows a trait through several generations of one family to l
 
 Pedigree symbols follow an international standard recommended by the National Society of Genetic Counselors (NSGC) since 1995. A 2008 review concluded that it is the only consistently recognized standard for recording family history (Bennett et al., 2008). The 2022 update added no new symbols; it clarified how to record sex assigned at birth and gender identity and adjusted how carriers are shown. If you draw clinical pedigrees, check that version directly (Bennett et al., 2022).
 
-![bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-1-en](/vault-assets/bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-1-en-4073898f.webp)
+![Basic pedigree symbols and a sample pedigree, drawn after University of Iowa (n.d.) based on NSGC recommendations](/vault-assets/bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-1-en-4073898f.webp)
 *Figure 1. Basic pedigree symbols and a sample pedigree, drawn after University of Iowa (n.d.) based on NSGC recommendations.*
 
 Two details are easy to forget: monozygotic twins get an extra horizontal bar joining their two branches, and the proband, the first affected person who brings the family to medical attention, is marked with an arrow (University of Iowa, n.d.). Generations are numbered with Roman numerals and individuals with Arabic numerals from left to right, so "II-2" is the second person in the second generation.
@@ -155,7 +155,7 @@ for name, father, mother in [("Aa x Aa", Aa, Aa),
 # (1/3:2/3) x (1/3:2/3)      P(dom)=8/9  AA=1/2  Aa=1/2
 ```
 
-![bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-2-en](/vault-assets/bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-2-en-8493d061.webp)
+![Genotype probabilities of a child with the dominant phenotype in three crosses, computed with the code above](/vault-assets/bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-2-en-8493d061.webp)
 *Figure 2. Genotype probabilities of a child with the dominant phenotype in three crosses, computed with the code above.*
 
 <div class="callout callout-warning">
@@ -223,7 +223,7 @@ The largest meta-analysis on the subject pooled 17,804 traits from 2,748 twin pu
 
 Height is a clear case. Silventoinen and colleagues analyzed 30,111 complete twin pairs in eight countries. The heritability of adult height in men was 0.87–0.93 and barely differed across countries; in women it was lower and more variable, 0.68–0.84 under a model with a shared-environment component (Silventoinen et al., 2003). Mean male height still ranged from 177 cm (Italy) to 184 cm (the Netherlands), with heights mostly self-reported (seven of the eight populations). The two findings do not conflict: heritability describes variation *within* each population, while differences *between* populations can be environmental.
 
-![bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-3-en](/vault-assets/bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-3-en-31df233e.webp)
+![Heritability of height by sex in eight countries (Silventoinen et al., 2003), compared with the mean across all traits (Polderman et al., 2015)](/vault-assets/bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-3-en-31df233e.webp)
 *Figure 3. Heritability of height by sex in eight countries (Silventoinen et al., 2003), compared with the mean across all traits (Polderman et al., 2015).*
 
 Eye color, by contrast, used to be taught as a one-gene dominance series. A genome-wide association study (GWAS) of almost 195,000 people found 61 associated loci, 50 of them new; common variants explained 53.2% of the variation in eye color (Simcoe et al., 2021). Eye color is polygenic. The ABO blood group remains a good example of one gene with multiple alleles ([the article on Mendel's laws](/en/blog/quy-luat-mendel/)).
@@ -338,7 +338,7 @@ The third question has changed the most: gene therapy now has phase 3 results al
 
 Editing BCL11A does not fix the HBB mutation; it reactivates a gene that is already there. That is why it helps to distinguish at least **gene addition**, **gene replacement or correction**, and **editing to change gene regulation**, rather than only "adding a healthy gene" and "replacing the disease gene."
 
-![bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-4-en](/vault-assets/bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-4-en-59c30185.webp)
+![Selected milestones in medical genetics mentioned in this article, 1934–2024 (drawn from the sources cited)](/vault-assets/bv-15-di-truyen-hoc-nguoi-va-di-truyen-y-ho-4-en-59c30185.webp)
 *Figure 4. Selected milestones in medical genetics mentioned in this article, 1934–2024 (drawn from the sources cited).*
 
 ## 8. Conclusion and quick-reference table

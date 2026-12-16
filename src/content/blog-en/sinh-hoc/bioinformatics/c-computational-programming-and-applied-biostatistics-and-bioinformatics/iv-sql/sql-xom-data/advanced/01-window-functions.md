@@ -243,7 +243,7 @@ The frame is the easiest part to get wrong because it is usually not written out
 - `RANGE BETWEEN 1 PRECEDING AND CURRENT ROW`: every row whose sort value lies in [x − 1, x], including all peers of the current row.
 - `GROUPS BETWEEN 1 PRECEDING AND CURRENT ROW`: the current peer group and one peer group before it (SQLite, n.d.; Oracle, n.d.).
 
-![bv-01-window-functions-1-en](/vault-assets/bv-01-window-functions-1-en-a3d3ea55.webp)
+![The frame of row 5 (x = 5) under the three units, on the sequence x = 1, 2, 2, 3, 5, 5](/vault-assets/bv-01-window-functions-1-en-a3d3ea55.webp)
 *Figure 1. The frame of row 5 (x = 5) under the three units, on the sequence x = 1, 2, 2, 3, 5, 5. Blue cells are rows inside the frame; gray bars above mark peer groups. The frames were taken directly from SQLite with `json_group_array`.*
 
 In Figure 1, the same clause, "1 PRECEDING AND CURRENT ROW", gives three different frames. `ROWS` takes rows 4 and 5 but leaves out row 6, even though row 6 has the same value x = 5. `RANGE` takes the rows with x in [4, 5], that is rows 5 and 6; row 4 (x = 3) is outside the range. `GROUPS` takes the current peer group {5, 6} and the peer group just before it, {4}.
@@ -334,7 +334,7 @@ FROM cov;
 
 At position 105, `ROWS` mixes in positions 101 and 102, which are 3–4 bp away; `RANGE` keeps only the positions that really lie within 3 bp. `PARTITION BY chrom` stops the window from spilling from chr1 into chr2. If the table already contains every position, zero-depth ones included (for example, exported with `samtools depth -a`), the two frames give the same result. The `ma_c5` column (a centered ±2 bp window, not shown) is 31.0 at position 105; this window shrinks on its own at the edges.
 
-![bv-01-window-functions-2-en](/vault-assets/bv-01-window-functions-2-en-982c1ca4.webp)
+![Simulated data: depth around 30 over 1–80 bp and around 12 over 121–200 bp](/vault-assets/bv-01-window-functions-2-en-982c1ca4.webp)
 *Figure 2. Simulated data: depth around 30 over 1–80 bp and around 12 over 121–200 bp; the region 81–120 bp has zero depth and is absent from the table. Solid line: 10-row average; dashed line: 10-bp average.*
 
 Just after the gap in Figure 2, at position 121, the 10-row average is 28.0 because the nine rows before it belong to the high-depth stretch at 72–80 bp, while the 10-bp average is 9.0, in line with the actual depth there. The `ROWS` line does not catch up with the `RANGE` line until position 130. If you use a moving average to call deletions or low-coverage regions, `ROWS` will shift the region boundaries by a few dozen bp.

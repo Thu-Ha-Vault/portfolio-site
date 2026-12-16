@@ -64,7 +64,7 @@ The year work on R began is often recounted in talks on R's history; the sources
 
 R is **free software** under the GNU General Public License and runs on UNIX platforms (including Linux), Windows and macOS (R Foundation, n.d.). "Free as in freedom" matters more than "free of charge": the GPL lets anyone read, modify and redistribute the source code, so a group of statisticians working in biology could build all of Bioconductor on top of R without asking anyone's permission.
 
-![bv-01-introduction-1-en](/vault-assets/bv-01-introduction-1-en-afd3dd3b.webp)
+![Key milestones from S to R and Bioconductor](/vault-assets/bv-01-introduction-1-en-afd3dd3b.webp)
 
 **Figure 1.** Key milestones from S to R and Bioconductor. Sources: Becker et al. (1988), Ihaka and Gentleman (1996), Hornik and R Core Team (n.d.), CRAN (n.d.-a), Gentleman et al. (2004), Huber et al. (2015), Bioconductor (n.d.-a).
 
@@ -132,7 +132,7 @@ To replace the phrase "a large community" with numbers, packages in both reposit
 
 Besides software packages, Bioconductor has experiment data packages (example data sets for vignettes and teaching), annotation packages (mappings between probe IDs, gene IDs and genome coordinates) and workflow packages (complete end-to-end analysis guides).
 
-![bv-01-introduction-2-en](/vault-assets/bv-01-introduction-2-en-7c62c204.webp)
+![Number of Bioconductor software packages across 49 releases, from release 1.0 (May 1, 2002) to release 3.23 (April 29, 2026)](/vault-assets/bv-01-introduction-2-en-7c62c204.webp)
 
 **Figure 3.** Number of Bioconductor software packages across 49 releases, from release 1.0 (May 1, 2002) to release 3.23 (April 29, 2026). Data: Bioconductor release announcements table, accessed November 19, 2026.
 

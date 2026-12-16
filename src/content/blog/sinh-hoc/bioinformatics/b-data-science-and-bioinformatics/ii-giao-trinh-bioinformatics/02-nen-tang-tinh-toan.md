@@ -424,7 +424,7 @@ File tải về có md5 trùng giá trị ENA. Ba cách tính cho cùng kết qu
 
 Mọi read đều dài đúng 150 bp. Có 8.480 base N trên 166.063.500 base. GC theo từng read có trung bình 50,54%, độ lệch chuẩn 6,49 điểm phần trăm, trung vị 51,33% (Hình 3).
 
-![bv-02-nen-tang-tinh-toan-1](/vault-assets/bv-02-nen-tang-tinh-toan-1-e33bcb42.webp)
+![Phân bố GC theo read của SRR2589044_1](/vault-assets/bv-02-nen-tang-tinh-toan-1-e33bcb42.webp)
 *Hình 3. Phân bố GC theo read của SRR2589044_1. Màu cam là read chứa chuỗi cắt adapter. Vạch liền: GC genome REL606; vạch đứt: GC gộp của mọi read.*
 
 Hai phép đếm "nhanh" cho kết quả khác. `gzip -dc SRR2589044_1.fastq.gz | grep -c '^@'` trả về 1.367.821, dư 260.731 dòng, nghĩa là 23,55% số read có dòng chất lượng bắt đầu bằng `@`. Không có thông báo lỗi nào; con số chỉ lộ ra khi so với ENA. Thêm tiền tố, `grep -c '^@SRR'` cho đúng 1.107.090. Tổng số dòng (`wc -l`) là 4.428.360, đúng bằng 4 × 1.107.090.

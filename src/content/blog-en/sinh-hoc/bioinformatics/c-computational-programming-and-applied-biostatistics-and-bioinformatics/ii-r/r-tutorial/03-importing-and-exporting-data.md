@@ -393,7 +393,7 @@ class(b$length); class(d$length)
 | `NA` in `paternal.age` | 4 | 4 | 4 |
 | Median time, 210,000 rows | 0.980 s | 0.379 s | 0.057 s |
 
-![bv-03-importing-and-exporting-data-1-en](/vault-assets/bv-03-importing-and-exporting-data-1-en-1eda30fe.webp)
+![Time to read a 210,000-row CSV file with three functions](/vault-assets/bv-03-importing-and-exporting-data-1-en-1eda30fe.webp)
 *Figure 1. Time to read a 210,000-row CSV file with three functions; bars are medians, dots are individual runs (10 per function). Measured on November 23, 2026, on a single machine.*
 
 There are two main results. All three functions return the same values and the same number of `NA`s, but `read_csv()` reads the 13 integer columns as double: readr guesses every number as double by default (`guess_parser("52")` returns `"double"`). `fread()` was about 17 times faster than `read.csv()`, and `read_csv()` about 2.6 times faster.

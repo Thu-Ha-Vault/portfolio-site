@@ -71,7 +71,7 @@ It is also worth separating bar charts from histograms, two kinds of figures tha
 
 Figure 1 shows the six chart types in the table, drawn from the article's two datasets.
 
-![bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-1-en](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-1-en-44dca8d6.webp)
+![Six common base R chart types, drawn from the 45 simulated students and mtcars](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-1-en-44dca8d6.webp)
 *Figure 1. Six common base R chart types, drawn from the 45 simulated students and `mtcars`.*
 
 The process of choosing a chart can be summarized in the following diagram.
@@ -121,7 +121,7 @@ barplot(bang, legend.text = TRUE)                 # stacked bars
 barplot(bang, beside = TRUE, legend.text = TRUE)  # grouped bars
 ```
 
-![bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-2-en](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-2-en-b0caa348.webp)
+![The same sex × grade contingency table (n = 45) drawn as stacked bars (left) and grouped bars (right)](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-2-en-b0caa348.webp)
 *Figure 2. The same sex × grade contingency table (n = 45) drawn as stacked bars (left) and grouped bars (right).*
 
 In Figure 2, the question "in the Good grade, are there more boys or girls?" is answered at a glance on the right: three girls, no boys. On the left you have to estimate the length of the upper segment. Stacked bars still have their uses: when the **total** of each bar is the main message (total students per grade), when the bottom segment is the group that matters most, or when there are only two subgroups.
@@ -136,7 +136,7 @@ dotchart(as.vector(tab), labels = names(tab), xlab = "Number of students")
 pie(table(du_lieu$xep_loai))
 ```
 
-![bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-3-en](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-3-en-8e947fa7.webp)
+![Grade distribution of the 45 simulated students: pie chart (left) and dot chart sorted by count (right)](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-3-en-8e947fa7.webp)
 *Figure 3. Grade distribution of the 45 simulated students: pie chart (left) and dot chart sorted by count (right).*
 
 In the pie in Figure 3 it is hard to tell whether "Average" (4 students) or "Good" (3) is larger; in the dot chart it is obvious. Bruce and Bruce (2017) note that statisticians generally avoid pie charts because they are less visually informative than bar charts.
@@ -163,7 +163,7 @@ t.test(can_nang ~ gioi_tinh, data = du_lieu)   # Welch t-test by default
 
 The boys' group has 22 students with a mean of 52.33 kg (SD 4.73); the girls' group has 23 students with a mean of 48.61 kg (SD 5.89). Welch's t-test gives t = 2.34, df ≈ 41.8, p = 0.024. If you plot only mean ± SD bars (left panel of Figure 4), readers see two bars almost 4 kg apart, plus p < 0.05, and can easily conclude that "boys are heavier."
 
-![bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-4-en](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-4-en-3b83bc78.webp)
+![Weight by sex for the 45 simulated students, drawn three ways](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-4-en-3b83bc78.webp)
 *Figure 4. Weight by sex for the 45 simulated students, drawn three ways. The horizontal lines in the middle panel are group means. All 45 values come from the same distribution.*
 
 The middle and right panels tell a different story. The two clouds of points overlap almost completely, roughly between 41 and 59 kg. The girls' group has a single value of 32.04 kg, well below all the others; in a boxplot of all 45 values, it is the only point beyond the whiskers. Removing it raises the girls' mean from 48.61 to 49.36 kg and p is still 0.044, so the result is not driven by one point alone. The simpler explanation: this is a **false positive**. When there is no real difference, about 5% of repeated experiments will give p < 0.05 purely by chance, and `set.seed(42)` happens to land in that group.
@@ -180,7 +180,7 @@ p <- replicate(10000, {
 mean(p < 0.05)   # 0.0461
 ```
 
-![bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-5-en](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-5-en-0f8c8332.webp)
+![Distribution of p-values from 10,000 simulated datasets with no true difference](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-5-en-0f8c8332.webp)
 *Figure 5. Distribution of p-values from 10,000 simulated datasets with no true difference. Red bar: p < 0.05.*
 
 The result is that 4.61% of runs give p < 0.05, close to the theoretical 5%, and the p-values are spread almost uniformly from 0 to 1 (Figure 5). The lesson is not that the t-test is wrong, but that a summary number plus a p-value is not enough for readers to judge the data. Showing every data point lets readers see for themselves how much the two groups overlap, in the spirit of "reveal, don't conceal" (Weissgerber et al., 2019).
@@ -219,7 +219,7 @@ hist(du_lieu$can_nang, breaks = seq(30, 60, by = 10))  # exactly 3 bins
 hist(du_lieu$can_nang, breaks = 15)                    # 14 bins, 2 kg wide
 ```
 
-![bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-6-en](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-6-en-e2e708ba.webp)
+![The same 45 weights; three binning choices give three different shapes.](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-6-en-e2e708ba.webp)
 *Figure 6. The same 45 weights; three binning choices give three different shapes.*
 
 Three bins nearly erase the shape, six bins show a mildly left-skewed distribution, and fourteen bins give a noisy, jagged outline. With a few dozen observations, histograms are unstable; draw a strip chart alongside, or try several `breaks` values.
@@ -251,7 +251,7 @@ The simulated data contain one student with a score of 0, one with 5.0, two with
 
 Under the second convention, each grade reads "from … up to but not including …": 5.0 up to 6.5 is Average, 8.0 and above is Excellent (the score of 10 is kept thanks to `include.lowest = TRUE`). The Excellent group goes from 9 to 12 students purely because of how the intervals are closed. Which convention is correct depends on the grading rule you are applying, so state that rule explicitly in your methods. Figure 7 shows which grade each student falls into under each convention.
 
-![bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-7-en](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-7-en-168953b9.webp)
+![Math scores of the 45 simulated students, colored by grade](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-7-en-168953b9.webp)
 *Figure 7. Math scores of the 45 simulated students, colored by grade. Top: default convention, the score of 0 becomes `NA` (gray). Bottom: intervals closed on the left. Dashed lines mark the cut points 5, 6.5 and 8.*
 
 <div class="callout callout-warning">
@@ -301,7 +301,7 @@ with(mtcars, plot(wt, mpg,
 with(mtcars, cor(wt, mpg))   # -0.868
 ```
 
-![bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-8-en](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-8-en-d5182c80.webp)
+![Weight and fuel economy of the 32 car models in mtcars, with units on both axes](/vault-assets/bv-01-trinh-bay-va-mo-ta-du-lieu-bang-r-8-en-d5182c80.webp)
 *Figure 8. Weight and fuel economy of the 32 car models in `mtcars`, with units on both axes. The Pearson correlation r = −0.87 is descriptive only.*
 
 ## 7. Reproducibility: from `set.seed(42)` to R Markdown

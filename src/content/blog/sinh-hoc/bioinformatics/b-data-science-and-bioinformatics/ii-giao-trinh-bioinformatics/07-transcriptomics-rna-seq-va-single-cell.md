@@ -212,7 +212,7 @@ Ba đối tượng có ba vai trò. `lfcShrink` chỉ thay đổi log2FC và sai
 
 Chỗ quan trọng hơn là câu hỏi thống kê. Lệnh `subset(res, padj < 0.05 & abs(log2FoldChange) > 1)` kiểm định giả thuyết H0: LFC = 0, rồi mới lọc theo độ lớn ước lượng. Một gen có LFC thật là 0,8 nhưng ước lượng nhiễu ra 1,2 vẫn lọt qua. Muốn kết luận "thay đổi hơn 2 lần" có kiểm soát FDR, hãy kiểm định thẳng H0: |LFC| ≤ 1 bằng `lfcThreshold = 1` (Love et al., 2014). Ý tưởng này tương tự TREAT của McCarthy và Smyth (2009) cho microarray.
 
-![bv-07-transcriptomics-rna-seq-va-single-cel-1](/vault-assets/bv-07-transcriptomics-rna-seq-va-single-cel-1-c6701079.webp)
+![Mô phỏng 10.000 gen (3.000 gen có LFC thật theo phân phối chuẩn, sai số chuẩn 0,15–0,6)](/vault-assets/bv-07-transcriptomics-rna-seq-va-single-cel-1-c6701079.webp)
 *Hình 2. Mô phỏng 10.000 gen (3.000 gen có LFC thật theo phân phối chuẩn, sai số chuẩn 0,15–0,6). Lọc |LFC| > 1 sau kiểm định gọi 812 gen, trong đó 146 gen thật ra thay đổi không quá 2 lần. Kiểm định có ngưỡng gọi 116 gen và không gen nào thuộc loại này. Dữ liệu mô phỏng, không phải kết quả thực nghiệm.*
 
 Hình 2 cho thấy cái giá của mỗi lựa chọn. Lọc sau kiểm định cho danh sách dài hơn nhiều, nhưng khoảng 18% số gen trong đó không thật sự thay đổi quá 2 lần. Kiểm định có ngưỡng chặt hơn hẳn: nó chỉ gọi gen mà dữ liệu đủ chắc chắn rằng LFC vượt ngưỡng, nên bỏ sót nhiều gen thật. Không có lựa chọn "đúng" cho mọi trường hợp; điều bắt buộc là phần phương pháp nói rõ đã kiểm định giả thuyết nào.
@@ -318,7 +318,7 @@ Có hai câu hỏi khác nhau dưới cùng cái tên "biểu hiện khác biệ
 
 Câu thứ hai là so sánh giữa điều kiện: trong tế bào T CD4, gen nào khác giữa người bệnh và người khoẻ? Năm 2019, Luecken và Theis khuyến nghị MAST hoặc limma. Năm 2021, Squair et al. so sánh 14 phương pháp trên 18 bộ dữ liệu có chuẩn đối chiếu và thấy cả 6 phương pháp tốt nhất đều gộp tế bào theo mẫu lặp sinh học, tức **pseudobulk**. Các phương pháp phổ biến nhất, coi từng tế bào là một quan sát độc lập, có thể "phát hiện" hàng trăm gen khác biệt khi không có khác biệt sinh học nào. Bản 2023 kết luận pseudoreplication làm tăng FDR, và pseudobulk dạng tổng cùng mô hình hỗn hợp tốt hơn Wilcoxon (Heumos et al., 2023). Khung muscat thực hiện pseudobulk theo từng loại tế bào (Crowell et al., 2020).
 
-![bv-07-transcriptomics-rna-seq-va-single-cel-2](/vault-assets/bv-07-transcriptomics-rna-seq-va-single-cel-2-4f5f85ae.webp)
+![Mô phỏng 1.000 gen, 3 người hiến mỗi điều kiện, 200 tế bào mỗi người](/vault-assets/bv-07-transcriptomics-rna-seq-va-single-cel-2-4f5f85ae.webp)
 *Hình 3. Mô phỏng 1.000 gen, 3 người hiến mỗi điều kiện, 200 tế bào mỗi người; giữa các người hiến có biến thiên ngẫu nhiên nhưng không có khác biệt giữa hai điều kiện. Kiểm định từng tế bào cho 70,5% gen có p < 0,05; pseudobulk cho 5,3%. Cho đơn giản, mô phỏng lấy trung bình theo người hiến; trong thực tế pseudobulk cộng số đếm rồi dùng DESeq2 hoặc edgeR. Dữ liệu mô phỏng.*
 
 Hình 3 cho thấy lý do. Khi coi 600 tế bào mỗi bên là 600 quan sát độc lập, kiểm định nhầm khác biệt giữa người hiến thành khác biệt giữa điều kiện. Đơn vị độc lập thật là người hiến: mỗi bên chỉ có 3. Pseudobulk đưa phân tích về đúng đơn vị đó, và tỷ lệ dương tính giả trở về quanh mức 5% kỳ vọng.

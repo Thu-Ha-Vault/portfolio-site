@@ -206,7 +206,7 @@ Yang et al. (2015) produced retrospective estimates for March 29, 2009, to July 
 | AR(3) | 0.957 | 0.813 | 1.191 |
 | Naive (absolute RMSE) | 1 (0.348) | 1 (0.600) | 1 (0.499) |
 
-![bv-01-data-mining-1-en](/vault-assets/bv-01-data-mining-1-en-c818f10f.webp)
+![Relative RMSE of four models by period](/vault-assets/bv-01-data-mining-1-en-c818f10f.webp)
 
 *Figure 2. Relative RMSE of four models by period; values copied from Table 1 of Yang et al. (2015). Bars below the dashed line beat the naive model.*
 
@@ -305,7 +305,7 @@ Table 4 shows results for the four seasons 2011/12–2014/15 (week 40 through we
 | AR(3) | 0.410 | 0.423 | 0.594 | 0.618 |
 | LASSO 52 lags | 0.358 | 0.372 | 0.475 | 0.505 |
 
-![bv-01-data-mining-2-en](/vault-assets/bv-01-data-mining-2-en-aabbc0d7.webp)
+![The 2012/13 US flu season: final wILI, first-release wILI and the as-of estimate from LASSO on 52 lags](/vault-assets/bv-01-data-mining-2-en-aabbc0d7.webp)
 
 *Figure 3. The 2012/13 US flu season: final wILI, first-release wILI and the as-of estimate from LASSO on 52 lags. CDC ILINet data via Delphi Epidata, retrieved November 28, 2026.*
 

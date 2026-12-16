@@ -214,7 +214,7 @@ In (a), SQLite chooses on its own to start from `gene` (the smallest table), the
 
 In (b), with automatic indexing turned off, the plan is two nested `SCAN`s: every `variant` row triggers a full scan of `go_annot`. At 200,000 variants that comes to roughly 12 billion pairs, so this condition was only measured on smaller data. Figure 3 measures all three conditions at several data sizes (the number of genes is one tenth of the number of variants), with each point the median of 5 runs.
 
-![bv-01-join-ket-hop-nhieu-bang-1-en](/vault-assets/bv-01-join-ket-hop-nhieu-bang-1-en-79db2c43.webp)
+![Three-table query time by data size](/vault-assets/bv-01-join-ket-hop-nhieu-bang-1-en-79db2c43.webp)
 *Figure 3. Three-table query time by data size. Condition (b) was measured only up to 20,000 variants.*
 
 At 20,000 variants, (b) takes 6.18 seconds, (a) 0.033 seconds and (c) 0.022 seconds. The time for (b) grows about fourfold each time the data doubles (1.60 seconds at 10,000 variants, 6.18 seconds at 20,000), which is the signature of growth with the product of row counts: when both tables double, the number of pairs quadruples. Lines (a) and (c) grow almost linearly, and (c) is always faster than (a) because it does not have to build temporary indexes. Automatic indexing is a good safety net, but for a table you query again and again, an index on the foreign key column is still worth creating, because the cost of building the temporary index is paid again on every run.
@@ -242,7 +242,7 @@ The correct figure is 8,437,067.6 from 167,568 variants. The direct join gives a
 
 The query runs fast and the number looks plausible. Unless you already have the correct figure to compare against, you have no reason to be suspicious.
 
-![bv-01-join-ket-hop-nhieu-bang-2-en](/vault-assets/bv-01-join-ket-hop-nhieu-bang-2-en-535e0a83.webp)
+![The same question gives four different numbers depending on how the tables are joined](/vault-assets/bv-01-join-ket-hop-nhieu-bang-2-en-535e0a83.webp)
 *Figure 4. The same question gives four different numbers depending on how the tables are joined.*
 
 ```sql

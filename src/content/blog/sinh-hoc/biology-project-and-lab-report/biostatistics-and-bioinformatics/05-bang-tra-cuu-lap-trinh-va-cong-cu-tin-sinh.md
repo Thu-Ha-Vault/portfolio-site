@@ -201,7 +201,7 @@ Mirror `useast.ensembl.org` là trường hợp khác. DNS của nó giờ trỏ
 
 Hai lỗi đo cần biết khi tự kiểm tra: OLIGO trả mã 406 với `curl` mặc định nhưng trả 200 khi gửi header giống trình duyệt (máy chủ chặn bot); UCSC báo lỗi chứng chỉ trên máy kiểm tra chạy macOS cũ nhưng trả 200 từ dịch vụ bên ngoài. Một mã lỗi nên được kiểm tra lại từ môi trường khác trước khi kết luận.
 
-![bv-05-bang-tra-cuu-lap-trinh-va-cong-cu-tin-2](/vault-assets/bv-05-bang-tra-cuu-lap-trinh-va-cong-cu-tin-2-3c43d185.webp)
+![Phân loại 19 công cụ theo năm tầng, tách theo nhãn ban đầu](/vault-assets/bv-05-bang-tra-cuu-lap-trinh-va-cong-cu-tin-2-3c43d185.webp)
 
 **Hình 2.** Phân loại 19 công cụ theo năm tầng, tách theo nhãn ban đầu. Nguồn: kiểm tra ngày 18/11/2026.
 
@@ -246,7 +246,7 @@ MAVID công bố năm 2004; bản lưu 200 cuối trên Wayback là ngày 2/1/20
 
 </div>
 
-![bv-05-bang-tra-cuu-lap-trinh-va-cong-cu-tin-1](/vault-assets/bv-05-bang-tra-cuu-lap-trinh-va-cong-cu-tin-1-c452cae6.webp)
+![Năm công bố bài gốc và khoảng thời gian có bản lưu HTTP 200 trên Wayback Machine cho bảy công cụ nhãn X](/vault-assets/bv-05-bang-tra-cuu-lap-trinh-va-cong-cu-tin-1-c452cae6.webp)
 
 **Hình 3.** Năm công bố bài gốc và khoảng thời gian có bản lưu HTTP 200 trên Wayback Machine cho bảy công cụ nhãn X. Nguồn: Wayback CDX API, truy vấn ngày 18/11/2026; năm công bố theo DOI.
 

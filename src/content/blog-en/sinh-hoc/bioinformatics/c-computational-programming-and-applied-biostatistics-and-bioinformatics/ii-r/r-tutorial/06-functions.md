@@ -293,7 +293,7 @@ On 100,000 dates of birth (Table 3, Figure 1), `matrix(unlist())` is the fastest
 | `matrix(unlist())` | 0.07 | 0.066 |
 | `as.Date()` + `format()` | 0.86 | 0.97 |
 
-![bv-06-functions-1-en](/vault-assets/bv-06-functions-1-en-f30a7f00.webp)
+![Time to split 100,000 dates of birth with six approaches (log scale)](/vault-assets/bv-06-functions-1-en-f30a7f00.webp)
 *Figure 1. Time to split 100,000 dates of birth with six approaches (log scale). Timings come from a single machine, so read the ranking rather than the absolute numbers.*
 
 A `for` loop that grows its result with `rbind()` takes 0.61 seconds for 10,000 dates, versus 0.035 seconds with preallocation, about 17 times slower. For group means of 12 groups over 10⁶ numbers: `for` loop 0.074 seconds, `tapply()` 0.053 seconds, `rowsum()` 0.023 seconds.
@@ -304,7 +304,7 @@ With 42 rows, every approach takes under 1 millisecond per call, and approach B 
 
 **Are preterm babies lighter?** Yes. This is the strongest association in the dataset. The five babies born before 37 weeks (33 to 35 weeks) weighed 2.44 kg on average, versus 3.43 kg for the 37 full-term babies. Four of the five preterm babies carry the low birth weight code, compared with 2 of the 37 full-term babies. The correlation between gestational age and birth weight is r = 0.71 (95% CI 0.52–0.83; p = 1.5 × 10⁻⁷). Figure 2 shows a nearly linear relationship, with the babies of smoking mothers sitting lower at the same gestational age.
 
-![bv-06-functions-2-en](/vault-assets/bv-06-functions-2-en-1b7c2584.webp)
+![Gestational age and birth weight of the 42 babies, by the mother's smoking status](/vault-assets/bv-06-functions-2-en-1b7c2584.webp)
 *Figure 2. Gestational age and birth weight of the 42 babies, by the mother's smoking status. Dotted line: 37 weeks; dashed line: 2.5 kg.*
 
 **Maternal and paternal smoking rates at each hospital.** The two rates are shown side by side rather than combined into a single ratio. Paternal smoking is derived from `paternal.cigarettes > 0`, which has 5 missing values:
@@ -336,7 +336,7 @@ round(do.call(rbind, tapply(bw$birthweight, bw$smoker, desc)), 3)
 
 Figure 3 shows a lot of overlap between the two distributions, yet all three babies under 2.5 kg belong to the smoking group. Shapiro–Wilk gives p = 0.70 and 0.95, with no clear sign of non-normality.
 
-![bv-06-functions-3-en](/vault-assets/bv-06-functions-3-en-3e994e0e.webp)
+![Birth weight by the mother's smoking status](/vault-assets/bv-06-functions-3-en-3e994e0e.webp)
 *Figure 3. Birth weight by the mother's smoking status. Box: quartiles; diamond: mean; dashed line: WHO low birth weight cutoff of 2.5 kg.*
 
 ```r
@@ -406,7 +406,7 @@ power.prop.test(p1 = 0.10, p2 = 0.1735537, power = 0.8)$n
 
 The direction of every result matches the two meta-analyses: babies of smoking mothers are lighter, and low birth weight is more common (Di et al., 2022; Pereira et al., 2017). The sample OR of about 5.4 is much higher than the pooled ORs of 1.89–2.00, but its confidence interval of 0.53–277.5 contains both pooled values and the value 1 (Figure 4). The point estimate rests on 6 low birth weight cases, only 1 of them in the non-smoking group; recode that one case and the OR changes completely.
 
-![bv-06-functions-4-en](/vault-assets/bv-06-functions-4-en-bde9691d.webp)
+![Odds ratios for low birth weight in babies of smoking mothers: two meta-analyses (figures from the abstracts of Di et al., 2022 and Pereira et al., 2017) and…](/vault-assets/bv-06-functions-4-en-bde9691d.webp)
 *Figure 4. Odds ratios for low birth weight in babies of smoking mothers: two meta-analyses (figures from the abstracts of Di et al., 2022 and Pereira et al., 2017) and the `birthweight` data (Fisher's exact test). Log axis; dashed line: OR = 1.*
 
 There are two reasons not to trust the figure of 5.4. First, odds ratio estimates from small samples tend to drift away from 1: in simulations, Nemes et al. (2009) showed that logistic regression overestimates ORs at small to moderate sample sizes, and that the bias is systematic, pointing away from the null. Fisher's OR is not a logistic OR, but it rests on the same six cases, so it is likely subject to the same kind of instability. Second, Button et al. (2013) showed that low-powered studies are prone to missing real effects, and that when they do find a "significant" result, the effect size tends to be inflated. The effect on continuous birth weight in this article (0.375 kg, p = 0.041) may also be larger than the true value for this reason.

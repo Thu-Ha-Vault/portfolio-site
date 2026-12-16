@@ -161,7 +161,7 @@ $$\widehat{\text{FDR}}(s) = \frac{N_{\text{decoy}}(\geq s)}{N_{\text{target}}(\g
 
 Elias và Gygi (2007) cho thấy giả định này hợp lý, việc tra **gộp** target với decoy tốt hơn tra riêng, sai số của ước lượng tính được, và các cách dựng decoy khác nhau cho kết quả tương tự nếu làm đúng. Hình 1 minh hoạ trên dữ liệu mô phỏng.
 
-![bv-08-proteomics-va-cau-truc-protein-1](/vault-assets/bv-08-proteomics-va-cau-truc-protein-1-a20566a5.webp)
+![Mô phỏng 60.000 PSM target (15.000 đúng, 45.000 sai) và 45.000 PSM decoy](/vault-assets/bv-08-proteomics-va-cau-truc-protein-1-a20566a5.webp)
 
 *Hình 1. Mô phỏng 60.000 PSM target (15.000 đúng, 45.000 sai) và 45.000 PSM decoy. Ngưỡng nhỏ nhất cho FDR ước lượng ≤ 1% là điểm 49,5; trong mô phỏng biết đáp án, FDR thật trên ngưỡng đó là 1,10%. Dữ liệu mô phỏng, không phải dữ liệu đo.*
 
@@ -277,7 +277,7 @@ Nhóm khám phá có 21 bệnh nhân HCC và 15 người đối chứng, nhưng 
 
 Chỗ đầu tiên cần đọc kỹ là hiệu chỉnh nhiều lần. Phần phương pháp chỉ nêu Benjamini–Hochberg cho phân tích làm giàu GO và KEGG; với protein khác biệt, bài chỉ nêu t-test và p < 0,05, không nhắc đến hiệu chỉnh (Dong et al., 2022). Nếu kiểm định cả 281 protein và mọi giả thuyết không đều đúng, kỳ vọng số dương tính giả ở p < 0,05 là 281 × 0,05 ≈ 14; nếu chỉ kiểm định 54 protein đã lọc theo fold change, kỳ vọng khoảng 2,7. Hình 2 mô phỏng tình huống thứ nhất.
 
-![bv-08-proteomics-va-cau-truc-protein-2](/vault-assets/bv-08-proteomics-va-cau-truc-protein-2-ed2d375e.webp)
+![Mô phỏng 2.000 lần: 281 protein không đổi giữa hai nhóm, mỗi nhóm 3 mẫu, t-test hai mẫu](/vault-assets/bv-08-proteomics-va-cau-truc-protein-2-ed2d375e.webp)
 
 *Hình 2. Mô phỏng 2.000 lần: 281 protein không đổi giữa hai nhóm, mỗi nhóm 3 mẫu, t-test hai mẫu. Trung bình 13,97 protein có p < 0,05 chưa hiệu chỉnh; sau BH ở mức 0,05, trung bình 0,06 protein và 94,7% số lần mô phỏng không còn protein nào. Dữ liệu mô phỏng.*
 
@@ -322,7 +322,7 @@ pLDDT dưới 50 là chỉ báo khá mạnh cho vùng mất trật tự (EMBL-EB
 
 Hai protein thật cho thấy vì sao không nên đọc pLDDT trung bình. Mô hình AlphaFold DB v6 của p53 (P04637, 393 amino acid) có pLDDT trung bình 75,06, với 52,7% residue rất cao và 29,8% rất thấp. ABL1 (P00519, 1.130 amino acid) có pLDDT trung bình 63,38 và 49,2% residue rất thấp (EMBL-EBI, n.d.-b). Hình 3 vẽ pLDDT theo vị trí, tô nền theo chú giải của UniProt.
 
-![bv-08-proteomics-va-cau-truc-protein-3](/vault-assets/bv-08-proteomics-va-cau-truc-protein-3-801622a5.webp)
+![pLDDT theo residue của p53 và ABL1 (AlphaFold DB, mô hình v6)](/vault-assets/bv-08-proteomics-va-cau-truc-protein-3-801622a5.webp)
 
 *Hình 3. pLDDT theo residue của p53 và ABL1 (AlphaFold DB, mô hình v6). Nền xám: vùng mất trật tự theo UniProt; nền xanh lá: miền gắn DNA của p53 (102–292) và miền kinase của ABL1 (242–493); nền tím: vùng oligomer hoá của p53 (325–356). Đường chấm: ngưỡng 90, 70, 50.*
 
@@ -350,7 +350,7 @@ for name, (a, b) in regions.items():
 
 pLDDT cho biết từng vùng có được dự đoán tốt không, nhưng không cho biết hai vùng có được đặt đúng chỗ so với nhau không. Việc đó thuộc về PAE (predicted aligned error). Ô (x, y) của ma trận PAE là sai số vị trí kỳ vọng, tính bằng ångström, ở residue x khi chồng cấu trúc dự đoán lên cấu trúc thật theo residue y (EMBL-EBI, n.d.-a). PAE thấp giữa hai miền nghĩa là vị trí tương đối của chúng được dự đoán chắc chắn. PAE cao nghĩa là đừng diễn giải hướng tương đối giữa hai miền.
 
-![bv-08-proteomics-va-cau-truc-protein-4](/vault-assets/bv-08-proteomics-va-cau-truc-protein-4-14511d5d.webp)
+![Ma trận PAE của ABL1 (AlphaFold DB, mô hình v6)](/vault-assets/bv-08-proteomics-va-cau-truc-protein-4-14511d5d.webp)
 
 *Hình 4. Ma trận PAE của ABL1 (AlphaFold DB, mô hình v6). Màu đậm là sai số thấp. Đường đỏ đánh dấu miền kinase 242–493.*
 

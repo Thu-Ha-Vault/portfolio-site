@@ -133,7 +133,7 @@ Cộng ba tỷ lệ: 3,16 + 0,12 + 5,8 = 9,08%, lớn hơn tổng 8,87%. Vì m�
 
 Mô phỏng ở mục 8 cho thấy cùng hiện tượng (Hình 1). Code đặt xác suất 5% cho straight-liner và 3% cho phiếu trả lời ngẫu nhiên; trong 5.000 phiếu mô phỏng, thực tế ra 285 straight-liner (5,7%) và 160 phiếu ngẫu nhiên (3,2%), tổng cộng 8,90% phiếu cẩu thả. Ba chỉ số gắn cờ lần lượt 6,14%, 1,82% và 3,08% số phiếu; tổng là 11,04% nhưng chỉ 10,36% phiếu bị gắn cờ bởi ít nhất một chỉ số.
 
-![bv-05-statistic-and-regression-1](/vault-assets/bv-05-statistic-and-regression-1-2f551237.webp)
+![Tỷ lệ phiếu bị gắn cờ theo từng chỉ số trên dữ liệu mô phỏng (n = 5.000, seed 2026)](/vault-assets/bv-05-statistic-and-regression-1-2f551237.webp)
 *Hình 1. Tỷ lệ phiếu bị gắn cờ theo từng chỉ số trên dữ liệu mô phỏng (n = 5.000, seed 2026). Nguồn: mô phỏng của bài, code ở mục 8.*
 
 Bộ ba chỉ số bắt được toàn bộ 285 straight-liner và 151 trên 160 phiếu ngẫu nhiên, nhưng cũng gắn cờ nhầm 82 trên 4.555 phiếu bình thường (1,8%). Long-string bắt straight-liner, Mahalanobis bắt phần lớn phiếu ngẫu nhiên; mỗi chỉ số một mình đều bỏ sót.
@@ -208,7 +208,7 @@ $$\alpha_{std} = \frac{k\bar r}{1 + (k-1)\bar r}$$
 | 30 | 0,77 | 0,91 |
 | 145 | 0,94 | 0,98 |
 
-![bv-05-statistic-and-regression-2](/vault-assets/bv-05-statistic-and-regression-2-9167c4bd.webp)
+![Alpha chuẩn hoá theo số item với bốn mức tương quan trung bình](/vault-assets/bv-05-statistic-and-regression-2-9167c4bd.webp)
 *Hình 2. Alpha chuẩn hoá theo số item với bốn mức tương quan trung bình; đường đứng tại k = 145, đường ngang tại 0,70. Nguồn: tính từ công thức.*
 
 Với khoảng 145 item, tương quan trung bình chỉ 0,25, mức tương quan yếu, đã đủ cho alpha 0,98. Cortina (1993) minh hoạ chính hiện tượng này: alpha cao có thể đến từ số item lớn chứ không từ các item gắn kết chặt.
@@ -251,7 +251,7 @@ $$n_0 = \frac{z^2 p(1-p)}{e^2}, \qquad n = \frac{n_0}{1 + \frac{n_0 - 1}{N}}$$
 
 Với z = 1,96 (độ tin cậy 95%), p = 0,5 và sai số e = 0,05, $n_0$ ≈ 384. Hiệu chỉnh tổng thể hữu hạn cho N = 1.000 ra n ≈ 278, N = 10.000 ra 370; dạng bảng này giống bảng của Krejcie và Morgan (1970).
 
-![bv-05-statistic-and-regression-3](/vault-assets/bv-05-statistic-and-regression-3-b8c651d8.webp)
+![Cỡ mẫu tối thiểu theo quy mô tổng thể](/vault-assets/bv-05-statistic-and-regression-3-b8c651d8.webp)
 *Hình 3. Cỡ mẫu tối thiểu theo quy mô tổng thể. Nguồn: tính từ công thức của Cochran (1977).*
 
 Con số "khoảng 400 là đủ" chỉ đúng cho đúng một việc: ước lượng một tỷ lệ với sai số ±5% trong mẫu ngẫu nhiên đơn. So sánh nhóm con, hồi quy nhiều biến hay mẫu cụm đều cần cỡ mẫu lớn hơn.
@@ -299,7 +299,7 @@ Với biến phụ thuộc nhị phân, mô hình xác suất tuyến tính (lin
 
 Trên dữ liệu mô phỏng ở mục 8 (5.000 sinh viên, xác suất vào trường tinh hoa tăng theo điểm thi chuẩn hoá z): hệ số LPM là 0,198; hệ số logit 2,055, odds ratio 7,81. Hiệu ứng biên của logit tại giá trị trung bình (MEM) là 0,148, còn hiệu ứng biên trung bình trên toàn mẫu (AME) là 0,197.
 
-![bv-05-statistic-and-regression-4](/vault-assets/bv-05-statistic-and-regression-4-668675aa.webp)
+![Xác suất dự báo của LPM và logit trên dữ liệu mô phỏng](/vault-assets/bv-05-statistic-and-regression-4-668675aa.webp)
 *Hình 4. Xác suất dự báo của LPM và logit trên dữ liệu mô phỏng. Nguồn: mô phỏng của bài.*
 
 0,198 và 0,148 không mâu thuẫn: chúng là hai estimand khác nhau. Hệ số LPM xấp xỉ thay đổi xác suất trung bình trên toàn mẫu, nên so với AME (0,197), không so với MEM. Trong mô phỏng, 17,7% xác suất dự báo của LPM nằm ngoài [0, 1], đúng ở hai đuôi của Hình 4.

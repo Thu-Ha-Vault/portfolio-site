@@ -124,12 +124,12 @@ Nhận định "hầu hết trạng từ tiếng Pháp tận cùng bằng *-ment
 
 Đếm theo **số từ khác nhau** (type), 1.272 trạng từ, tức 69,2%, có đuôi *-ment*. Đếm theo **số lần xuất hiện** (token), nhóm này chỉ chiếm 8,7% lượt dùng trạng từ trong sách và 5,1% trong phụ đề phim (Hình 1). Lexique cũng gắn nhãn trạng từ cho *ne, n', pas*, nên bỏ ba từ phủ định này và *comment* (đuôi *-ment* nhưng không tạo từ tính từ) đi thì tỉ lệ tăng lên 12,6% và 7,2%, vẫn là thiểu số.
 
-![bv-05-les-adverbes-1](/vault-assets/bv-05-les-adverbes-1-79263fff.webp)
+![Tỉ lệ trạng từ đuôi -ment trong Lexique 3.83, đếm theo type và theo token](/vault-assets/bv-05-les-adverbes-1-79263fff.webp)
 *Hình 1. Tỉ lệ trạng từ đuôi -ment trong Lexique 3.83, đếm theo type và theo token. Dữ liệu: Open Lexicon (n.d.), tải ngày 10/12/2026.*
 
 Hình 2 cho thấy lý do: trong 30 trạng từ gặp nhiều nhất trong sách (đã bỏ *ne, n', pas*), chỉ *seulement* có đuôi *-ment*, đứng cuối với khoảng 398 lần trên một triệu từ. Đứng đầu là *plus* (khoảng 5.015) và *bien* (khoảng 2.535).
 
-![bv-05-les-adverbes-2](/vault-assets/bv-05-les-adverbes-2-cea1a0f6.webp)
+![30 trạng từ thường gặp nhất trong kho sách của Lexique 3.83, không tính ne, n', pas](/vault-assets/bv-05-les-adverbes-2-cea1a0f6.webp)
 *Hình 2. 30 trạng từ thường gặp nhất trong kho sách của Lexique 3.83, không tính ne, n', pas. Màu cam: đuôi -ment.*
 
 Code để tự tính lại từ file `Lexique383.tsv`:

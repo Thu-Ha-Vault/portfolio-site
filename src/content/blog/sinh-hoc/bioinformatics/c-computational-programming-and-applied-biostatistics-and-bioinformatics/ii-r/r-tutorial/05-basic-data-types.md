@@ -137,7 +137,7 @@ typeof(c(1, list(2)))   #> "list"
 
 `?c` viết từ thấp đến cao bằng dấu `<`, còn Wickham (2019) viết ngược lại bằng mũi tên: character → double → integer → logical. Hai cách cùng nói rằng chuỗi ký tự "thắng" mọi kiểu số và logical. Gặp một bảng thứ bậc lạ, bạn kiểm tra chiều bằng một phép thử: `typeof(c(TRUE, "a"))` cho `"character"`.
 
-![bv-05-basic-data-types-1](/vault-assets/bv-05-basic-data-types-1-70b947d7.webp)
+![Bậc thang coercion của c() theo ?c](/vault-assets/bv-05-basic-data-types-1-70b947d7.webp)
 *Hình 1. Bậc thang coercion của `c()` theo `?c`. Ép lên luôn chạy; ép xuống bằng `as.*()` có thể ra `NA` hoặc mất thông tin.*
 
 ### Khi coercion làm mất thông tin
@@ -357,7 +357,7 @@ round(colMeans(res), 2)
 #> 0.00 1.26 1.68
 ```
 
-![bv-05-basic-data-types-2](/vault-assets/bv-05-basic-data-types-2-303f4a62.webp)
+![Sai lệch của trung bình ca đầy đủ trong 1.000 lần mô phỏng (dữ liệu mô phỏng, seed 2026)](/vault-assets/bv-05-basic-data-types-2-303f4a62.webp)
 *Hình 2. Sai lệch của trung bình ca đầy đủ trong 1.000 lần mô phỏng (dữ liệu mô phỏng, seed 2026).*
 
 Với MCAR, trung bình ca đầy đủ không lệch; chỉ mất độ chính xác vì cỡ mẫu nhỏ đi. Với MAR, trung bình lệch lên khoảng 1,26 năm vì người cha trẻ (đi cùng bà mẹ trẻ) bị loại nhiều hơn. Với MNAR, lệch khoảng 1,68 năm. Khác biệt nằm ở chỗ: trong trường hợp MAR, thông tin để sửa sai lệch (tuổi mẹ) có sẵn trong dữ liệu, nên các phương pháp như multiple imputation có thể dùng nó (Sterne et al., 2009); trong trường hợp MNAR, thông tin đó nằm chính ở giá trị đã mất. Nhìn vào dữ liệu quan sát được, hai kịch bản này trông giống nhau, đúng như Sterne et al. (2009) cảnh báo.

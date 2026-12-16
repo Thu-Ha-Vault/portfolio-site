@@ -77,7 +77,7 @@ Sắp gióng toàn cục hợp khi hai trình tự tương đồng trên toàn b
 
 Hình 1 là ma trận $F$ cho cặp GATTACA/GCATGCT với khớp +1, lệch −1, gap −1. Điểm tối ưu là 0, và Biopython trả về ba sắp gióng cùng đạt điểm này. Hệ quả thực hành: khi kiểm thử code tự viết với một thư viện, phải so **điểm**, không so chuỗi sắp gióng, vì hai chương trình đúng có thể chọn hai đường truy ngược khác nhau.
 
-![bv-05-phan-tich-trinh-tu-1](/vault-assets/bv-05-phan-tich-trinh-tu-1-59e1823a.webp)
+![Ma trận F của Needleman–Wunsch cho GATTACA (hàng) và GCATGCT (cột)](/vault-assets/bv-05-phan-tich-trinh-tu-1-59e1823a.webp)
 *Hình 1. Ma trận F của Needleman–Wunsch cho GATTACA (hàng) và GCATGCT (cột); số đỏ là một đường truy ngược tối ưu. Vẽ từ code ở mục 2.6.*
 
 ### 2.3. Smith–Waterman: sắp gióng cục bộ
@@ -197,7 +197,7 @@ Kết quả chạy ngày 26/11/2026 với Biopython 1.87: không cặp nào lệ
 
 Hình 2 đo thời gian trên cặp DNA ngẫu nhiên dài 100 đến 1.600. Từ 800 lên 1.600, thời gian của bản Python thuần tăng từ 0,29 s lên 1,33 s, khoảng 4,5 lần, gần với mức gấp bốn mà lý thuyết dự đoán. Biopython (lõi viết bằng C) nhanh hơn khoảng 130–210 lần trên cùng máy, nhưng độ dốc giống nhau: viết bằng ngôn ngữ nhanh hơn không đổi được bậc của thuật toán.
 
-![bv-05-phan-tich-trinh-tu-2](/vault-assets/bv-05-phan-tich-trinh-tu-2-fb336eb5.webp)
+![Thời gian tính điểm Needleman–Wunsch theo độ dài, thang log–log](/vault-assets/bv-05-phan-tich-trinh-tu-2-fb336eb5.webp)
 *Hình 2. Thời gian tính điểm Needleman–Wunsch theo độ dài, thang log–log. Đo ngày 26/11/2026, Python 3.13, Biopython 1.87.*
 
 | | Needleman–Wunsch | Smith–Waterman | Gotoh (affine, toàn cục) |
@@ -392,7 +392,7 @@ Nên đặt câu hỏi kiểm tra trước khi chạy để không đọc kết 
 
 Câu hỏi 1: DBD có bảo tồn hơn phần còn lại không? Có, với mọi loài: ở chuột 0,88 so với 0,79 trên toàn chiều dài, ở cá ngựa vằn 0,71 so với 0,57. Hình 3 cho thấy cùng điều đó theo từng vị trí: trung bình, một residue của DBD giữ nguyên ở 62% số loài, so với 39% ở miền hoạt hoá phiên mã (1–44) và 51% ở miền tetramer hoá (325–356). 35 trên 191 vị trí của DBD giữ nguyên ở cả bảy loài. Miền hoạt hoá phiên mã có một đỉnh nhỏ quanh residue 17–25, đúng vùng motif TADI theo UniProt, còn phần còn lại của miền này thay đổi nhiều.
 
-![bv-05-phan-tich-trinh-tu-3](/vault-assets/bv-05-phan-tich-trinh-tu-3-b331bfbe.webp)
+![Số loài (trên 7) giữ nguyên residue của p53 người tại mỗi vị trí, tính từ sắp gióng cặp](/vault-assets/bv-05-phan-tich-trinh-tu-3-b331bfbe.webp)
 *Hình 3. Số loài (trên 7) giữ nguyên residue của p53 người tại mỗi vị trí, tính từ sắp gióng cặp; đường liền là trung bình trượt 9 vị trí. Hộp màu: miền theo UniProt; vạch xanh: residue gắn kẽm; vạch đỏ: R175, Y220, R248, R273.*
 
 Câu hỏi 2: residue gắn kẽm và residue hotspot có giữ nguyên không?
@@ -419,7 +419,7 @@ Câu hỏi 4: paralog có "lọt" như ortholog không? TP73 và TP63 người g
 
 Câu hỏi 5: cây có tách được ortholog khỏi paralog? Hình 4 là cây NJ từ khoảng cách p (1 − identity) của mọi cặp, đặt gốc ở ruồi giấm. Sáu TP53 tụ thành một nhánh, TP63 và TP73 thành nhánh riêng, Ciona nằm ngoài cả hai. Bên trong nhánh TP53, thứ tự phân nhánh không khớp quan hệ loài thường được chấp nhận (cá ngựa vằn đứng cạnh nhóm có người, chuột, gà). Theo TimeTree (Kumar et al., 2022), cá ngựa vằn tách ra trước nhóm động vật bốn chân (ếch, gà, chuột, người). Đây là giới hạn của khoảng cách p không hiệu chỉnh, không có độ hỗ trợ nhánh. Cây ML với ModelFinder và UFBoot từ MSA của MAFFT là bước thay thế đúng. Kết quả đáng tin của Hình 4 là ở mức nhóm gen (TP53 tách khỏi TP63/TP73), không phải ở thứ tự loài bên trong.
 
-![bv-05-phan-tich-trinh-tu-4](/vault-assets/bv-05-phan-tich-trinh-tu-4-d2bcdca5.webp)
+![Cây NJ minh hoạ từ khoảng cách p của sắp gióng cặp (10 trình tự, không có CEP-1)](/vault-assets/bv-05-phan-tich-trinh-tu-4-d2bcdca5.webp)
 *Hình 4. Cây NJ minh hoạ từ khoảng cách p của sắp gióng cặp (10 trình tự, không có CEP-1). Chỉ dùng để minh hoạ việc tách ortholog và paralog, không thay cây ML.*
 
 ## 8. Thảo luận và giới hạn

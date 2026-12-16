@@ -335,7 +335,7 @@ The last column is the one to read carefully. With 100 indels, the recall interv
 | DeepVariant 1.9.0 exome case study (Google, n.d.-b) | HG003, IDT exome, ~100x, benchmark v4.2.1 | DeepVariant | Recall 0.9883; precision 0.9976; F1 0.9929 | Recall 0.9743; precision 0.9924; F1 0.9833 |
 | Supernat et al. (2018) | NA12878, WGS 30x | DeepVariant / GATK / SpeedSeq | F 0.98 for all three | F 0.94 / 0.90 / 0.84 |
 
-![bv-06-giai-trinh-tu-the-he-moi-ngs-va-genom-1-en](/vault-assets/bv-06-giai-trinh-tu-the-he-moi-ngs-va-genom-1-en-38f5b933.webp)
+![Published F1, split by SNV and indel](/vault-assets/bv-06-giai-trinh-tu-the-he-moi-ngs-va-genom-1-en-38f5b933.webp)
 *Figure 2. Published F1, split by SNV and indel. Left: 30x WGS of NA12878 (Supernat et al., 2018). Right: the HG003 exome with DeepVariant 1.9.0 (Google, n.d.-b). The y-axis starts at 0.80 to make the differences visible.*
 
 Two hypotheses follow from the literature. **H1**: for SNVs, the three callers' F1 scores are close; on 30x WGS all three reach 0.98 (Supernat et al., 2018), and on GIAB data SNV accuracy is comparable between WES and WGS (Barbitoff et al., 2022). **H2**: the differences are larger for indels, with DeepVariant in the lead; across 14 GIAB WES and WGS data sets DeepVariant performed best, and indels are harder to call from exomes (Barbitoff et al., 2022).
@@ -344,7 +344,7 @@ Two hypotheses follow from the literature. **H1**: for SNVs, the three callers' 
 
 Figure 3 shows how the width of the 95% Wilson interval for recall shrinks as the number of true variants in the evaluation region grows. At a true recall of 0.95, the interval is about 0.09 wide with n = 100, 0.027 with n = 1,000 and 0.009 with n = 10,000.
 
-![bv-06-giai-trinh-tu-the-he-moi-ngs-va-genom-2-en](/vault-assets/bv-06-giai-trinh-tu-the-he-moi-ngs-va-genom-2-en-878e0d27.webp)
+![Width of the 95% Wilson interval for recall as a function of the number of true variants n (computed from the formula, not measured data)](/vault-assets/bv-06-giai-trinh-tu-the-he-moi-ngs-va-genom-2-en-878e0d27.webp)
 *Figure 3. Width of the 95% Wilson interval for recall as a function of the number of true variants n (computed from the formula, not measured data).*
 
 On one chromosome of one exome there are far fewer indels than SNVs, so indel recall always has a wide confidence interval. An indel F1 reported to four decimal places without a confidence interval only creates a false sense of precision.

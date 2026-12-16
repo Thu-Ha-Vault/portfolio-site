@@ -196,7 +196,7 @@ Một câu hỏi hay bị nhầm với trên là số kiểu gen **trong quần 
 
 Hai mẹo đi kèm. "Số nhóm gen liên kết bằng số nhiễm sắc thể trong giao tử ($n$)" đúng với giới đồng giao tử; ở giới dị giao tử XY, X và Y mang những bộ gen phần lớn khác nhau, nên khi đếm nhóm liên kết cần xét riêng hai nhiễm sắc thể này (**ĐG**). "Một tế bào sinh tinh AB/ab có trao đổi chéo giữa hai locus cho 4 loại giao tử 1:1:1:1" là **Đ**: trao đổi chéo xảy ra giữa hai trong bốn chromatid, nên bốn tinh trùng gồm hai giao tử liên kết và hai giao tử hoán vị.
 
-![Hình - Hai cách sắp xếp NST ở giảm phân tế bào AaBb](/vault-assets/hinh-hai-cach-sap-xep-nst-o-giam-phan-te-bao-aabb-d3477658.svg)
+![Hai cách sắp xếp NST ở giảm phân tế bào AaBb](/vault-assets/hinh-hai-cach-sap-xep-nst-o-giam-phan-te-bao-aabb-d3477658.svg)
 
 ## 6. Đột biến và biến dị
 
@@ -220,7 +220,7 @@ Alen lặn ẩn trong thể dị hợp, không biểu hiện nên không bị ch
 
 Hình 1 mô phỏng điều đó bằng một mô hình tất định: alen trội có hại làm giảm 50% khả năng sinh sản ($s = 0{,}5$) ở cả thể đồng hợp và dị hợp, tần số ban đầu 0,1. Không có đột biến mới, tần số còn khoảng $10^{-13}$ sau 40 thế hệ. Có đột biến mới với $\mu = 10^{-5}$ mỗi thế hệ, tần số dừng quanh $2 \times 10^{-5}$, đúng bằng $\mu/s$.
 
-![bv-26-tong-on-va-meo-lam-bai-1](/vault-assets/bv-26-tong-on-va-meo-lam-bai-1-0f3063e5.webp)
+![Tần số alen trội có hại qua 40 thế hệ, có và không có đột biến tái phát sinh](/vault-assets/bv-26-tong-on-va-meo-lam-bai-1-0f3063e5.webp)
 *Hình 1. Tần số alen trội có hại qua 40 thế hệ, có và không có đột biến tái phát sinh. Mô phỏng tất định, tham số minh hoạ (s = 0,5; μ = 10⁻⁵; tần số ban đầu 0,1), không phải dữ liệu quần thể thật.*
 
 Ví dụ thật là chứng loạn sản sụn (achondroplasia), một bệnh trội. Theo Horton et al. (2007), hơn 95% bệnh nhân mang cùng một đột biến điểm ở gen *FGFR3*, và hơn 80% trường hợp là đột biến mới: bố mẹ không mang bệnh. Bệnh xuất hiện ở mỗi thế hệ không phải vì chọn lọc "bỏ sót" mà vì đột biến liên tục tạo alen mới. Rộng hơn, Agrawal và Whitlock (2012) tổng quan khái niệm gánh nặng đột biến (mutation load): quần thể luôn mang nhiều alen có hại ở tần số thấp, phần lớn hiệu ứng nhỏ, do cân bằng giữa đột biến và chọn lọc.
@@ -279,7 +279,7 @@ Nội dung nền: [tuần hoàn và cân bằng nội môi](/blog/tuan-hoan-va-c
 
 Mẹo duy trì huyết áp: huyết áp tăng → thụ thể áp lực ở mạch máu → trung khu điều hoà tim mạch ở hành não → tim và mạch máu → tim giảm nhịp và lực co, mạch dãn → huyết áp trở lại bình thường. **Xếp mức: Đ.** Đây là sơ đồ của phản xạ áp thụ quan động mạch (arterial baroreflex), một vòng điều hoà ngược âm được tổng quan từ lâu (Kirchheim, 1976; Benarroch, 2008). Đề thi hay kiểm tra thứ tự bốn khâu: thụ thể, trung khu, cơ quan đáp ứng, hiệu quả.
 
-![Hình - Vòng điều hoà ngược duy trì huyết áp](/vault-assets/hinh-vong-dieu-hoa-nguoc-duy-tri-huyet-ap-c0b35cee.svg)
+![Vòng điều hoà ngược duy trì huyết áp](/vault-assets/hinh-vong-dieu-hoa-nguoc-duy-tri-huyet-ap-c0b35cee.svg)
 
 Mẹo "hở van nhĩ thất → máu dồn ngược về tâm nhĩ → máu vào động mạch giảm → tim đập nhanh để bù → suy tim" là **ĐG**: chuỗi nhân quả đúng hướng, nhưng rút gọn nhiều cơ chế bù trừ diễn ra trong thời gian dài.
 
@@ -297,7 +297,7 @@ Nội dung nền: [hệ sinh thái và sinh quyển](/blog/he-sinh-thai-va-sinh-
 
 Với thuỷ ngân, Lavoie et al. (2013) tổng hợp 69 nghiên cứu về 205 lưới thức ăn thuỷ sinh và đo mức khuếch đại bằng độ dốc khuếch đại dinh dưỡng (trophic magnification slope, TMS): độ dốc hồi quy giữa log₁₀ nồng độ thuỷ ngân và δ¹⁵N, một chỉ số đồng vị tăng theo bậc dinh dưỡng. TMS của methylmercury trung bình 0,24 ± 0,08 (dao động 0,08–0,53), cao gấp khoảng 1,5 lần thuỷ ngân tổng (0,16 ± 0,11).
 
-![bv-26-tong-on-va-meo-lam-bai-2](/vault-assets/bv-26-tong-on-va-meo-lam-bai-2-511a2961.webp)
+![Nồng độ tương đối dự đoán từ độ dốc trung bình của Lavoie et al](/vault-assets/bv-26-tong-on-va-meo-lam-bai-2-511a2961.webp)
 *Hình 2. Nồng độ tương đối dự đoán từ độ dốc trung bình của Lavoie et al. (2013): với TMS = 0,24, nồng độ methylmercury tăng khoảng 83 lần khi δ¹⁵N tăng 8‰; với TMS = 0,16 của thuỷ ngân tổng, khoảng 19 lần. Đường minh hoạ phương trình, không phải dữ liệu đo.*
 
 Điều kiện ngầm của mẹo là chất phải bền và khó đào thải. Kelly et al. (2007) cho thấy một số chất kị nước vừa phải không khuếch đại trong lưới thức ăn thuỷ sinh nhưng khuếch đại mạnh trong lưới thức ăn có động vật thở khí, kể cả người, vì chúng khó thải qua hơi thở. Khuếch đại sinh học vì vậy phụ thuộc cả tính chất của chất lẫn cấu trúc lưới thức ăn.

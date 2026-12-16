@@ -67,7 +67,7 @@ Dixon and Joly (1895) proposed that water in the xylem forms a continuous column
 
 Two different forces hold the column together. **Cohesion** is the attraction between water molecules through hydrogen bonds, and it lets the column withstand large tensions. **Adhesion** is the attraction between water and the conduit wall, and it keeps the column attached to the wall. When a water column in a plant does break, cohesion is usually not what fails. Instead, air from a neighboring conduit gets pulled through a pore in the pit membrane between the two conduits, a process called air-seeding (Tyree, 1997; Venturas et al., 2017).
 
-![bv-22-trao-oi-nuoc-va-khoang-o-thuc-vat-1-en](/vault-assets/bv-22-trao-oi-nuoc-va-khoang-o-thuc-vat-1-en-644b8b08.webp)
+![Milestones in testing the cohesion–tension theory, compiled from the sources cited in this article](/vault-assets/bv-22-trao-oi-nuoc-va-khoang-o-thuc-vat-1-en-644b8b08.webp)
 *Figure 1. Milestones in testing the cohesion–tension theory, compiled from the sources cited in this article.*
 
 ### 3.2. The tests
@@ -90,7 +90,7 @@ for h in [1, 10, 30, 60, 100]:          # height, m
 
 The result is 0.098 MPa at 10 m and 0.981 MPa at 100 m, roughly 0.1 MPa for every 10 m. That is only the gravity term. Flowing water also meets friction inside the conduits, so the real tension is higher.
 
-![bv-22-trao-oi-nuoc-va-khoang-o-thuc-vat-2-en](/vault-assets/bv-22-trao-oi-nuoc-va-khoang-o-thuc-vat-2-en-cd832119.webp)
+![(a) The gravitational component ρgh versus height, calculated from the formula](/vault-assets/bv-22-trao-oi-nuoc-va-khoang-o-thuc-vat-2-en-cd832119.webp)
 *Figure 2. (a) The gravitational component ρgh versus height, calculated from the formula. (b) Xylem sap pressure measured with a pressure chamber (Scholander et al., 1965), converted from atm to MPa (1 atm = 0.101325 MPa).*
 
 ### 3.3. The debate: cavitation and embolism

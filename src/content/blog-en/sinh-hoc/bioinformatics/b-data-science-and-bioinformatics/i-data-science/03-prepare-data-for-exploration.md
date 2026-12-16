@@ -93,7 +93,7 @@ SRS n = 2,000: mean error = 0.0085
 
 More than 100,000 self-selected records, with a correlation of only 0.006, give the same error as a random sample of 2,000 people. Figure 2 repeats the comparison across many sample sizes: the error of the random sample falls steadily, while the error of the self-selected sample levels off at around 1 percentage point.
 
-![bv-03-prepare-data-for-exploration-1-en](/vault-assets/bv-03-prepare-data-for-exploration-1-en-07949c45.webp)
+![Error in an estimated proportion by sample size: simple random sample versus a slightly biased self-selected sample (simulated data, same model as the code…](/vault-assets/bv-03-prepare-data-for-exploration-1-en-07949c45.webp)
 
 **Figure 2.** Error in an estimated proportion by sample size: simple random sample versus a slightly biased self-selected sample (simulated data, same model as the code above).
 
@@ -244,7 +244,7 @@ sex + birth_date               10.2%
 sex + birth_date + district    92.7%
 ```
 
-![bv-03-prepare-data-for-exploration-2-en](/vault-assets/bv-03-prepare-data-for-exploration-2-en-b28b82a5.webp)
+![Share of people with a unique combination of attributes in a simulated population of 100,000 (output of the code above, not real data)](/vault-assets/bv-03-prepare-data-for-exploration-2-en-b28b82a5.webp)
 
 **Figure 3.** Share of people with a unique combination of attributes in a simulated population of 100,000 (output of the code above, not real data).
 

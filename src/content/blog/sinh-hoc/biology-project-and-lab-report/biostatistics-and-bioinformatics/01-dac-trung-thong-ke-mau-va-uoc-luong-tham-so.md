@@ -158,7 +158,7 @@ Tỷ số t/z chỉ phụ thuộc vào n và mức tin cậy (Bảng 3); cột c
 | 36 giá trị | 99% | 6,566 | 6,660 | 7,042 | 1,072 | 1,057 |
 | 18 giá trị | 99% | 8,350 | 8,592 | 9,667 | 1,158 | 1,125 |
 
-![bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-1](/vault-assets/bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-1-26b0907d.webp)
+![Khoảng tin cậy cho trung bình của bốn bộ số liệu, tính theo ba cách](/vault-assets/bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-1-26b0907d.webp)
 
 **Hình 1.** Khoảng tin cậy cho trung bình của bốn bộ số liệu, tính theo ba cách; số bên phải là tỷ số độ rộng giữa cách (c) và cách (a).
 
@@ -314,7 +314,7 @@ for k, n in [(60, 100), (120, 400), (2, 30)]:
 
 Xác suất bao phủ thật của một khoảng cho tỷ lệ tính được chính xác bằng cách cộng xác suất nhị thức của mọi k mà khoảng tạo ra chứa p. Hình 2 vẽ đại lượng này cho n = 30 và n = 100, theo hướng phân tích của Brown et al. (2001).
 
-![bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-2](/vault-assets/bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-2-018ebd64.webp)
+![Xác suất bao phủ thực tế của khoảng 95% Wald và Wilson theo tỷ lệ thật p, tính chính xác từ phân phối nhị thức (trục tung cắt ở 0,5)](/vault-assets/bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-2-018ebd64.webp)
 
 **Hình 2.** Xác suất bao phủ thực tế của khoảng 95% Wald và Wilson theo tỷ lệ thật p, tính chính xác từ phân phối nhị thức (trục tung cắt ở 0,5).
 
@@ -337,7 +337,7 @@ Thêm một điểm về thiết kế: tỷ lệ bẫy có chuột là chỉ s�
 
 Trong bộ 100 giá trị calcium, 99 giá trị nằm trong khoảng 79,9–130,2 mg/L, còn một giá trị là 6,0 (Hình 3).
 
-![bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-3](/vault-assets/bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-3-42be20b0.webp)
+![Phân bố 100 giá trị calcium: từng điểm, boxplot, hai hàng rào Tukey (đường chấm) và khoảng tham chiếu 2,2–2,6 mmol/L quy đổi sang mg/L (vùng xanh)](/vault-assets/bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-3-42be20b0.webp)
 
 **Hình 3.** Phân bố 100 giá trị calcium: từng điểm, boxplot, hai hàng rào Tukey (đường chấm) và khoảng tham chiếu 2,2–2,6 mmol/L quy đổi sang mg/L (vùng xanh).
 
@@ -359,7 +359,7 @@ Bảng 6 so sánh các đặc trưng mẫu theo bốn kịch bản.
 
 Một giá trị, 1% mẫu, làm SD tăng 35%, đổi skewness từ 0,12 thành −2,90, đẩy kurtosis từ −0,10 lên 19,11, và biến một mẫu trông rất chuẩn (Shapiro–Wilk p = 0,78) thành mẫu bị bác bỏ tính chuẩn ở mọi mức ý nghĩa thông thường. CI rộng thêm khoảng một phần ba và lệch xuống. Trung vị và MAD chỉ đổi 0,15. Ba kịch bản không có 6,0 cho kết quả gần như nhau, nên kết luận không phụ thuộc vào việc "sửa" thành số nào.
 
-![bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-4](/vault-assets/bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-4-68a77454.webp)
+![Histogram của bộ số liệu calcium trước và sau khi loại giá trị 6,0](/vault-assets/bv-01-ac-trung-thong-ke-mau-va-uoc-luong-th-4-68a77454.webp)
 
 **Hình 4.** Histogram của bộ số liệu calcium trước và sau khi loại giá trị 6,0.
 
