@@ -136,7 +136,7 @@ Bỏ chữ *de* là đổi nghĩa. *Il vient manger* nghĩa là anh ấy đến 
 
 Boularès và Frérot (1997, tr. 44–45) nêu hai giá trị chính. Thứ nhất, passé composé kể một sự việc đã xong, ở một thời điểm xác định hoặc xác định được trong quá khứ: *Ils sont arrivés à 8 heures*. Ở giá trị này, passé composé thay cho passé simple trong lời nói, báo chí và văn học hiện đại (Boularès & Frérot, 1997, tr. 40–41). Thứ hai, passé composé nói về một sự việc vừa xong mà kết quả còn ở hiện tại: *Il a trop mangé; il a mal à l'estomac*. Ở giá trị thứ hai, passé composé không thay được bằng passé simple (Boularès & Frérot, 1997, tr. 44–45).
 
-Ngoài hai giá trị đó, passé composé còn dùng sau *si* để nêu một điều kiện: *Si tu as mangé trop de chocolat, tu seras malade* (Boularès & Frérot, 1997, tr. 44–45). Các kiểu câu với *si* có trong bài câu với si và conditionnel.
+Ngoài hai giá trị đó, passé composé còn dùng sau *si* để nêu một điều kiện: *Si tu as mangé trop de chocolat, tu seras malade* (Boularès & Frérot, 1997, tr. 44–45). Các kiểu câu với *si* có trong bài [câu với si và conditionnel](/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/).
 
 ### Câu đố present perfect
 

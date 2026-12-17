@@ -107,7 +107,7 @@ After *vouloir, pouvoir, devoir*, as well as *savoir* and *falloir*, the infinit
 
 **Pouvoir.** Three common meanings: ability (*Je peux porter ce sac*), permission (*Est-ce que je peux entrer ?*) and possibility (*Il peut pleuvoir ce soir*). *Savoir* + infinitive means knowing how, as a learned skill; *pouvoir* means being able to in a specific situation: *Je sais nager* (I know how to swim), *Je peux nager aujourd'hui* (I can swim today, because the injury has healed). English uses *can* for both.
 
-**Vouloir.** *Je veux* states a wish directly and is grammatically correct. But when making a request, in a café or in an email, using *je veux* instead of *je voudrais* (conditional) comes across as impolite (Gymglish, n.d.). The conditional is conjugated in the article on conditional sentences. And *Je veux bien* means "I'd be glad to," a soft way of saying yes.
+**Vouloir.** *Je veux* states a wish directly and is grammatically correct. But when making a request, in a café or in an email, using *je veux* instead of *je voudrais* (conditional) comes across as impolite (Gymglish, n.d.). The conditional is conjugated in the article on [conditional sentences](/en/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/). And *Je veux bien* means "I'd be glad to," a soft way of saying yes.
 
 **Table 3.** Modal verbs and their equivalents
 

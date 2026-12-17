@@ -119,7 +119,7 @@ English has a dedicated form for actions in progress (*was doing*), but it does 
 
 **States and description.** People, places, weather, feelings and circumstances in the past all take the imparfait (COERLL, n.d.-f). For example: *Il faisait beau. C'était un dimanche…*, or something that existed at a past point: *Il y a 2000 ans, la France s'appelait la Gaule* (Boularès & Frérot, 1997). Because they express states, *être, avoir, vouloir, pouvoir* show up in the imparfait very often in narration (COERLL, n.d.-f). Andersen and Shirai (1994) argue that native speakers, too, tend to pair stative verbs with imperfective aspect. That is a statistical tendency, not a rule.
 
-**Habits.** *Il sortait toujours après le déjeuner…* (Boularès & Frérot, 1997). English renders habits with *used to*, with *would*, or with the *simple past* when the context is already clear (COERLL, n.d.-f): *Quand j'avais 15 ans, j'habitais à Fort Worth* = *When I was 15, I used to live in Fort Worth* (COERLL, n.d.-d). The easiest place to slip is the word *would*. Habitual *would* means "usually, used to" (*Every summer we would go to the beach* → *nous allions*); only conditional *would* corresponds to Vietnamese "sẽ" (*If I won, I would buy a house* → conditionnel *j'achèterais*). COERLL (n.d.-f) warns that the two must be told apart. Conditional sentences are covered in the article on *si* clauses and the conditionnel.
+**Habits.** *Il sortait toujours après le déjeuner…* (Boularès & Frérot, 1997). English renders habits with *used to*, with *would*, or with the *simple past* when the context is already clear (COERLL, n.d.-f): *Quand j'avais 15 ans, j'habitais à Fort Worth* = *When I was 15, I used to live in Fort Worth* (COERLL, n.d.-d). The easiest place to slip is the word *would*. Habitual *would* means "usually, used to" (*Every summer we would go to the beach* → *nous allions*); only conditional *would* corresponds to Vietnamese "sẽ" (*If I won, I would buy a house* → conditionnel *j'achèterais*). COERLL (n.d.-f) warns that the two must be told apart. Conditional sentences are covered in the article on [*si* clauses and the conditionnel](/en/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/).
 
 | Use | French | English | Vietnamese |
 | --- | --- | --- | --- |
@@ -205,7 +205,7 @@ The imparfait is also used for things that are not real or have not happened yet
 *Si seulement je pouvais avoir une moto!* (COERLL, n.d.-b): "if only…!"; *seulement* is optional. A "?" marks a suggestion and a "!" marks a wish; in speech, context and intonation do the work of the punctuation (COERLL, n.d.-b).
 
 ### *Si* + imparfait, conditionnel présent
-A hypothesis contrary to the present: *Si je gagnais au loto, je serais très heureuse*, with the *si* clause in the imparfait and the main clause in the conditionnel présent (Boularès & Frérot, 1997; OQLF, n.d.-a). Details are in the article on *si* clauses.
+A hypothesis contrary to the present: *Si je gagnais au loto, je serais très heureuse*, with the *si* clause in the imparfait and the main clause in the conditionnel présent (Boularès & Frérot, 1997; OQLF, n.d.-a). Details are in the article on [*si* clauses](/en/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/).
 
 ### Near misses
 *Une minute de plus et la salle de bains était inondée* (Boularès & Frérot, 1997): in reality, the bathroom did not flood. Same pattern: *Un peu plus et il acceptait* (OQLF, n.d.-a).

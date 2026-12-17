@@ -292,7 +292,7 @@ Theo nhãn của Lexique, trợ động từ *eut* có 54,3 lượt trên một 
 
 ### Chỉ khác một dấu mũ
 
-*Eut, fut* (không mũ) là passé simple, thuộc indicatif. *Eût, fût* (có mũ) là subjonctif imparfait. *Eût/fût* + participe passé là subjonctif plus-que-parfait, cũng là conditionnel passé dạng thứ hai: *il eût aimé* ≈ *il aurait aimé* (xem câu điều kiện).
+*Eut, fut* (không mũ) là passé simple, thuộc indicatif. *Eût, fût* (có mũ) là subjonctif imparfait. *Eût/fût* + participe passé là subjonctif plus-que-parfait, cũng là conditionnel passé dạng thứ hai: *il eût aimé* ≈ *il aurait aimé* (xem [câu điều kiện](/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/)).
 
 *Bảng 7. Bốn dạng dễ nhầm.*
 

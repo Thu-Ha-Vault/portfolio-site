@@ -73,7 +73,7 @@ Chia *aller* ở imparfait (*Il allait partir*) cho một việc sắp xảy ra 
 
 Futur simple chỉ có một từ. Gốc của động từ *-er*, *-ir* là nguyên thể (*parler-, finir-*); động từ *-re* bỏ *-e* cuối (*prendr-, lir-*). Đuôi giống nhau cho mọi động từ: *je parlerai, tu parleras, il parlera, nous parlerons, vous parlerez, ils parleront*.
 
-Dù đều hay bất quy tắc, gốc futur luôn kết thúc bằng âm *-r-*, dấu hiệu nhận diện nhanh nhất khi đọc. Conditionnel présent dùng lại đúng gốc này với đuôi imparfait (Boularès & Frérot, 1997, tr. 66–67), nên *je parlerai* (futur) và *je parlerais* (conditionnel) chỉ khác một chữ *s*. Thuộc gốc futur là gần như thuộc conditionnel; xem bài về câu điều kiện.
+Dù đều hay bất quy tắc, gốc futur luôn kết thúc bằng âm *-r-*, dấu hiệu nhận diện nhanh nhất khi đọc. Conditionnel présent dùng lại đúng gốc này với đuôi imparfait (Boularès & Frérot, 1997, tr. 66–67), nên *je parlerai* (futur) và *je parlerais* (conditionnel) chỉ khác một chữ *s*. Thuộc gốc futur là gần như thuộc conditionnel; xem [bài về câu điều kiện](/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/).
 
 Bộ đuôi trông giống thì hiện tại của *avoir* (*ai, as, a, avons, avez, ont*) vì một lý do lịch sử: futur simple hình thành từ cấu trúc nguyên thể + *habere* ("có") của tiếng Latin, cấu trúc từng diễn đạt cả khả năng, bổn phận lẫn tương lai (Hertzenberg, 2012).
 
@@ -306,7 +306,7 @@ Việc sắp xảy ra trong vài giây, vài phút có thể dùng *être sur le
 
 Futur proche và futur simple thay được cho nhau trong phần lớn câu nói hằng ngày, nhưng không phải mọi câu. Ở Orléans, tỉ lệ futur proche tăng từ khoảng 41–42 % lên 72 % trong khoảng 40 năm (Abouda & Skrovec, 2017); futur simple giữ các vị trí riêng: sau *quand*, lịch trình, dự báo, lời hứa, mệnh lệnh, văn viết, việc ở xa và, ở một số vùng, câu phủ định. Câu hỏi "việc này còn nối với hiện tại không" dùng được nhiều hơn "gần hay xa", vì giải thích được cả *Il va pleuvoir* lẫn *Il va neiger demain*.
 
-Kết quả ngữ liệu khác nhau theo vùng và thời điểm, và chưa có dữ liệu về người Việt; ba rủi ro ở mục 5 vẫn là giả thuyết. Bài tập nên làm tiếp: viết một đoạn về kế hoạch cuối tuần bằng futur proche, rồi viết lại thành thông báo chính thức bằng futur simple. Đọc tiếp: câu điều kiện và conditionnel, câu tường thuật, thức và trục thời gian.
+Kết quả ngữ liệu khác nhau theo vùng và thời điểm, và chưa có dữ liệu về người Việt; ba rủi ro ở mục 5 vẫn là giả thuyết. Bài tập nên làm tiếp: viết một đoạn về kế hoạch cuối tuần bằng futur proche, rồi viết lại thành thông báo chính thức bằng futur simple. Đọc tiếp: [câu điều kiện và conditionnel](/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/), câu tường thuật, thức và trục thời gian.
 
 ## Câu hỏi thường gặp
 

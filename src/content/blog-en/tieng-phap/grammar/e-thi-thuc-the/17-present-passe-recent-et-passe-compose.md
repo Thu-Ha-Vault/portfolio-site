@@ -137,7 +137,7 @@ Drop the *de* and the meaning changes. *Il vient manger* means he's coming (in o
 
 Boularès and Frérot (1997, pp. 44–45) give two main values. First, the passé composé reports a completed event at a definite, or definable, point in the past: *Ils sont arrivés à 8 heures*. In this use it replaces the passé simple in speech, journalism and modern literature (Boularès & Frérot, 1997, pp. 40–41). Second, it describes something just finished whose result is still present: *Il a trop mangé; il a mal à l'estomac*. In this second use the passé composé cannot be swapped for the passé simple (Boularès & Frérot, 1997, pp. 44–45).
 
-Beyond those two, the passé composé also appears after *si* to state a condition: *Si tu as mangé trop de chocolat, tu seras malade* (Boularès & Frérot, 1997, pp. 44–45). Sentence patterns with *si* are covered in the article on si clauses and the conditional.
+Beyond those two, the passé composé also appears after *si* to state a condition: *Si tu as mangé trop de chocolat, tu seras malade* (Boularès & Frérot, 1997, pp. 44–45). Sentence patterns with *si* are covered in the article on [si clauses and the conditional](/en/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/).
 
 ### The present perfect puzzle
 

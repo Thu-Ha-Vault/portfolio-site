@@ -182,7 +182,7 @@ Not every negative command is a prohibition. *N'hésitez pas à me contacter* ("
 
 **The infinitive.** Signs, safety labels and instructions for a general audience often use the infinitive: *Ne pas mettre en marche*, *Éteindre et débrancher l'appareil après usage* (OQLF, n.d.-a). According to OQLF, the infinitive is neutral and less commanding than the imperative, and a single text should stick to one form.
 
-**The polite conditional.** The conditional softens advice, requests and orders because it presents the action as a possibility rather than a demand (OQLF, n.d.-e). The same sentence in the present or future sounds more forceful. Examples: *Pourriez-vous me prêter un crayon, je vous prie ?*, *Je vous conseillerais de vous adresser à madame Poulin*, *Il faudrait repeindre cette pièce* (compared with *Il faut…*). Conditional conjugation is covered in si clauses and the conditional.
+**The polite conditional.** The conditional softens advice, requests and orders because it presents the action as a possibility rather than a demand (OQLF, n.d.-e). The same sentence in the present or future sounds more forceful. Examples: *Pourriez-vous me prêter un crayon, je vous prie ?*, *Je vous conseillerais de vous adresser à madame Poulin*, *Il faudrait repeindre cette pièce* (compared with *Il faut…*). Conditional conjugation is covered in [si clauses and the conditional](/en/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/).
 
 **The simple future.** The future can assign tasks too: *Vous ferez pour demain l'exercice 40* (Boularès & Frérot, 1997, p. 48). See [the near future and the simple future](/en/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/).
 

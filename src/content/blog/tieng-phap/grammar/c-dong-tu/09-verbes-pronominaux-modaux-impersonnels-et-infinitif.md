@@ -106,7 +106,7 @@ Sau *vouloir, pouvoir, devoir*, cũng như *savoir* và *falloir*, nguyên thể
 
 **Pouvoir.** Ba nghĩa thường gặp: khả năng (*Je peux porter ce sac*), sự cho phép (*Est-ce que je peux entrer ?*), khả năng xảy ra (*Il peut pleuvoir ce soir*). *Savoir* + nguyên thể là "biết cách" do đã học, *pouvoir* là "làm được" trong hoàn cảnh cụ thể: *Je sais nager* (tôi biết bơi), *Je peux nager aujourd'hui* (hôm nay tôi bơi được, vì vết thương đã lành). Tiếng Anh dùng *can* cho cả hai.
 
-**Vouloir.** *Je veux* nói thẳng ý muốn và đúng ngữ pháp. Nhưng khi đề nghị, ở quán cà phê hay trong email, dùng *je veux* thay cho *je voudrais* (conditionnel) bị coi là thiếu lịch sự (Gymglish, n.d.). Cách chia conditionnel có trong bài câu điều kiện. Còn *Je veux bien* là "tôi sẵn lòng", một cách nhận lời nhẹ nhàng.
+**Vouloir.** *Je veux* nói thẳng ý muốn và đúng ngữ pháp. Nhưng khi đề nghị, ở quán cà phê hay trong email, dùng *je veux* thay cho *je voudrais* (conditionnel) bị coi là thiếu lịch sự (Gymglish, n.d.). Cách chia conditionnel có trong bài [câu điều kiện](/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/). Còn *Je veux bien* là "tôi sẵn lòng", một cách nhận lời nhẹ nhàng.
 
 **Bảng 3.** Động từ khuyết thiếu và cách nói tương ứng
 

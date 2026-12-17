@@ -51,7 +51,7 @@ isIndex: true
 - [20 - Le futur proche et le futur simple](/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/)
 - [21 - L'impératif](/blog/l-imperatif-thuc-menh-lenh/)
 - [22 - Le subjonctif](/blog/le-subjonctif-thuc-gia-dinh/)
-- 23 - Les phrases avec si et le conditionnel
+- [23 - Les phrases avec si et le conditionnel](/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/)
 - 24 - Le discours rapporté
 - 25 - La voix passive
 

@@ -181,7 +181,7 @@ Không phải câu phủ định nào cũng là lời cấm. *N'hésitez pas à 
 
 **Động từ nguyên thể.** Biển báo, nhãn an toàn và hướng dẫn cho người đọc chung chung hay dùng nguyên thể: *Ne pas mettre en marche*, *Éteindre et débrancher l'appareil après usage* (OQLF, n.d.-a). Theo OQLF, nguyên thể trung tính, ít tính ra lệnh hơn impératif, và một văn bản nên giữ một kiểu.
 
-**Conditionnel lịch sự.** Conditionnel làm mềm lời khuyên, lời yêu cầu hay mệnh lệnh vì nó trình bày việc cần làm như một khả năng, không như một đòi hỏi (OQLF, n.d.-e). Cùng câu đó ở présent hay futur nghe dứt khoát hơn. Ví dụ: *Pourriez-vous me prêter un crayon, je vous prie ?*, *Je vous conseillerais de vous adresser à madame Poulin*, *Il faudrait repeindre cette pièce* (so với *Il faut…*). Cách chia conditionnel có ở bài câu điều kiện.
+**Conditionnel lịch sự.** Conditionnel làm mềm lời khuyên, lời yêu cầu hay mệnh lệnh vì nó trình bày việc cần làm như một khả năng, không như một đòi hỏi (OQLF, n.d.-e). Cùng câu đó ở présent hay futur nghe dứt khoát hơn. Ví dụ: *Pourriez-vous me prêter un crayon, je vous prie ?*, *Je vous conseillerais de vous adresser à madame Poulin*, *Il faudrait repeindre cette pièce* (so với *Il faut…*). Cách chia conditionnel có ở bài [câu điều kiện](/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/).
 
 **Futur simple.** Thì tương lai cũng giao việc được: *Vous ferez pour demain l'exercice 40* (Boularès & Frérot, 1997, tr. 48). Xem [futur proche và futur simple](/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/).
 

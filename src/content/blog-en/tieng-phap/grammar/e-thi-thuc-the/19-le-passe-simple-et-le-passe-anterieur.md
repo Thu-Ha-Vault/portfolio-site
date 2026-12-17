@@ -294,7 +294,7 @@ According to Lexique's tags, the auxiliary *eut* has 54.3 tokens per million wor
 
 ### One circumflex apart
 
-*Eut, fut* (no circumflex) are passé simple, in the indicative. *Eût, fût* (with circumflex) are the imperfect subjunctive. *Eût/fût* + past participle is the pluperfect subjunctive, which also serves as the second form of the past conditional: *il eût aimé* ≈ *il aurait aimé* (see conditional sentences).
+*Eut, fut* (no circumflex) are passé simple, in the indicative. *Eût, fût* (with circumflex) are the imperfect subjunctive. *Eût/fût* + past participle is the pluperfect subjunctive, which also serves as the second form of the past conditional: *il eût aimé* ≈ *il aurait aimé* (see [conditional sentences](/en/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/)).
 
 *Table 7. Four easily confused forms.*
 

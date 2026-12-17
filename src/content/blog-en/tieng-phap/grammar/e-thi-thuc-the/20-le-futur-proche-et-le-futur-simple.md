@@ -74,7 +74,7 @@ With *aller* in the imparfait (*Il allait partir*), you get an event that was ab
 
 The futur simple is a single word. For *-er* and *-ir* verbs, the stem is the infinitive (*parler-, finir-*); *-re* verbs drop the final *-e* (*prendr-, lir-*). The endings are the same for every verb: *je parlerai, tu parleras, il parlera, nous parlerons, vous parlerez, ils parleront*.
 
-Regular or irregular, the future stem always ends in an *-r-* sound, which is the quickest way to spot it when reading. The conditionnel présent reuses exactly this stem with imparfait endings (Boularès & Frérot, 1997, pp. 66–67), so *je parlerai* (future) and *je parlerais* (conditional) differ by a single *s*. Learn the future stems and you've nearly learned the conditional; see the article on conditional sentences.
+Regular or irregular, the future stem always ends in an *-r-* sound, which is the quickest way to spot it when reading. The conditionnel présent reuses exactly this stem with imparfait endings (Boularès & Frérot, 1997, pp. 66–67), so *je parlerai* (future) and *je parlerais* (conditional) differ by a single *s*. Learn the future stems and you've nearly learned the conditional; see [the article on conditional sentences](/en/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/).
 
 The endings look like the present tense of *avoir* (*ai, as, a, avons, avez, ont*) for a historical reason. The futur simple grew out of the Latin construction infinitive + *habere* ("to have"), which once expressed ability, obligation, and future alike (Hertzenberg, 2012).
 
@@ -307,7 +307,7 @@ For something happening within seconds or minutes, you can use *être sur le poi
 
 The futur proche and the futur simple are interchangeable in most everyday sentences, but not in all of them. In Orléans, the futur proche's share rose from about 41–42% to 72% in roughly 40 years (Abouda & Skrovec, 2017). The futur simple keeps its own territory: after *quand*, in schedules, forecasts, promises, instructions, writing, distant events, and, in some regions, negative sentences. Asking "is this still tied to the present?" gets you further than "near or far?", because it accounts for both *Il va pleuvoir* and *Il va neiger demain*.
 
-Corpus results vary by region and period, and there's no data on Vietnamese learners yet; the three risks in section 5 remain hypotheses. A good next exercise: write a paragraph about your weekend plans in the futur proche, then rewrite it as an official announcement in the futur simple. Further reading: conditional sentences and the conditionnel, reported speech, moods and the timeline.
+Corpus results vary by region and period, and there's no data on Vietnamese learners yet; the three risks in section 5 remain hypotheses. A good next exercise: write a paragraph about your weekend plans in the futur proche, then rewrite it as an official announcement in the futur simple. Further reading: [conditional sentences and the conditionnel](/en/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/), reported speech, moods and the timeline.
 
 ## Frequently asked questions
 

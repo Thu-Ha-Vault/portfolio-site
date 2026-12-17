@@ -153,7 +153,7 @@ Theo OQLF (2025), tiếng Pháp có năm thức. Ba thức **có ngôi** (*modes
 <div class="callout callout-note">
 <p class="callout-title">Conditionnel là thì hay thức?</p>
 
-Ngữ pháp truyền thống coi conditionnel là thức; nhiều nhà ngữ pháp hiện nay xếp nó vào các thì của indicatif (Académie française, 2015). OQLF (n.d.-a) viết rằng conditionnel được đa số nhà ngôn ngữ học và nhà ngữ pháp coi là một thì của thức indicatif, vì hai lẽ. Về hình thái, đuôi conditionnel gồm âm -r- của futur cộng các đuôi của imparfait (*-ais, -ais, -ait, -ions, -iez, -aient*): *je finirais* = *finir-* + *-ais*. Về nghĩa, việc conditionnel có giá trị tình thái chưa đủ để tách nó thành thức, vì futur và imparfait cũng có giá trị tình thái (OQLF, n.d.-a). Bài này cũng xếp conditionnel vào indicatif. Cách dùng conditionnel ở bài câu với si và conditionnel.
+Ngữ pháp truyền thống coi conditionnel là thức; nhiều nhà ngữ pháp hiện nay xếp nó vào các thì của indicatif (Académie française, 2015). OQLF (n.d.-a) viết rằng conditionnel được đa số nhà ngôn ngữ học và nhà ngữ pháp coi là một thì của thức indicatif, vì hai lẽ. Về hình thái, đuôi conditionnel gồm âm -r- của futur cộng các đuôi của imparfait (*-ais, -ais, -ait, -ions, -iez, -aient*): *je finirais* = *finir-* + *-ais*. Về nghĩa, việc conditionnel có giá trị tình thái chưa đủ để tách nó thành thức, vì futur và imparfait cũng có giá trị tình thái (OQLF, n.d.-a). Bài này cũng xếp conditionnel vào indicatif. Cách dùng conditionnel ở bài [câu với si và conditionnel](/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/).
 
 </div>
 
@@ -273,7 +273,7 @@ Chia động từ trong ngoặc. Câu 10–12: chuyển sang bị động nếu 
 
 Với người Việt, lỗi hay gặp nhất nằm ở câu hỏi thứ hai và thứ ba: imparfait hay passé composé, indicatif hay subjonctif sau động từ ý kiến. Bài tập nên làm tiếp: lấy một trang truyện tiếng Pháp, xếp các động từ imparfait và passé composé vào hai cột "nền" và "sự kiện".
 
-Các bài tiếp theo đi sâu từng câu hỏi. Thì và thể: [présent, passé récent và passé composé](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/), [imparfait và plus-que-parfait](/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/); tương lai: [futur proche và futur simple](/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/). Thức: [impératif](/blog/l-imperatif-thuc-menh-lenh/), [subjonctif](/blog/le-subjonctif-thuc-gia-dinh/), câu với si và conditionnel. Dạng: dạng bị động.
+Các bài tiếp theo đi sâu từng câu hỏi. Thì và thể: [présent, passé récent và passé composé](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/), [imparfait và plus-que-parfait](/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/); tương lai: [futur proche và futur simple](/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/). Thức: [impératif](/blog/l-imperatif-thuc-menh-lenh/), [subjonctif](/blog/le-subjonctif-thuc-gia-dinh/), [câu với si và conditionnel](/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/). Dạng: dạng bị động.
 
 ## Tài liệu tham khảo
 

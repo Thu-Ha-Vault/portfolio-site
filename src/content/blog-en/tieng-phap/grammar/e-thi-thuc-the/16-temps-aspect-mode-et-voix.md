@@ -154,7 +154,7 @@ According to OQLF (2025), French has five moods. Three are **personal** (*modes 
 <div class="callout callout-note">
 <p class="callout-title">Is the conditionnel a tense or a mood?</p>
 
-Traditional grammar treats the conditionnel as a mood; many grammarians today place it among the tenses of the indicative (Académie française, 2015). OQLF (n.d.-a) states that most linguists and grammarians regard the conditionnel as a tense of the indicative mood, for two reasons. In form, the conditionnel ending combines the -r- of the future with the imparfait endings (*-ais, -ais, -ait, -ions, -iez, -aient*): *je finirais* = *finir-* + *-ais*. In meaning, the fact that the conditionnel carries modal value is not enough to make it a separate mood, since the future and the imparfait carry modal values too (OQLF, n.d.-a). This article also places the conditionnel inside the indicative. For its uses, see si clauses and the conditionnel.
+Traditional grammar treats the conditionnel as a mood; many grammarians today place it among the tenses of the indicative (Académie française, 2015). OQLF (n.d.-a) states that most linguists and grammarians regard the conditionnel as a tense of the indicative mood, for two reasons. In form, the conditionnel ending combines the -r- of the future with the imparfait endings (*-ais, -ais, -ait, -ions, -iez, -aient*): *je finirais* = *finir-* + *-ais*. In meaning, the fact that the conditionnel carries modal value is not enough to make it a separate mood, since the future and the imparfait carry modal values too (OQLF, n.d.-a). This article also places the conditionnel inside the indicative. For its uses, see [si clauses and the conditionnel](/en/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/).
 
 </div>
 
@@ -274,7 +274,7 @@ Conjugate the verbs in parentheses. Items 10–12: make the sentence passive if 
 
 For Vietnamese learners, most errors come from the second and third questions: imparfait or passé composé, and indicatif or subjonctif after a verb of opinion. A good next exercise: take one page of a French story and sort its imparfait and passé composé verbs into two columns, "background" and "events."
 
-The next articles take each question in turn. Tense and aspect: [present, recent past and passé composé](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/), [imparfait and plus-que-parfait](/en/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/); the future: [futur proche and futur simple](/en/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/). Mood: [the imperative](/en/blog/l-imperatif-thuc-menh-lenh/), [the subjunctive](/en/blog/le-subjonctif-thuc-gia-dinh/), si clauses and the conditionnel. Voice: the passive voice.
+The next articles take each question in turn. Tense and aspect: [present, recent past and passé composé](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/), [imparfait and plus-que-parfait](/en/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/); the future: [futur proche and futur simple](/en/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/). Mood: [the imperative](/en/blog/l-imperatif-thuc-menh-lenh/), [the subjunctive](/en/blog/le-subjonctif-thuc-gia-dinh/), [si clauses and the conditionnel](/en/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/). Voice: the passive voice.
 
 ## References
 

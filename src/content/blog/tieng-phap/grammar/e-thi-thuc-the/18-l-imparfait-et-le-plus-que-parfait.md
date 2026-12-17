@@ -118,7 +118,7 @@ Tiếng Anh có hình thái riêng cho việc đang diễn ra (*was doing*), nh�
 
 **Trạng thái và miêu tả.** Người, nơi chốn, thời tiết, cảm xúc, tình cảnh trong quá khứ đều dùng imparfait (COERLL, n.d.-f). Ví dụ: *Il faisait beau. C'était un dimanche…*, hay một sự việc tồn tại vào một thời điểm quá khứ: *Il y a 2000 ans, la France s'appelait la Gaule* (Boularès & Frérot, 1997). Vì chỉ trạng thái, *être, avoir, vouloir, pouvoir* rất hay xuất hiện ở imparfait khi kể chuyện (COERLL, n.d.-f). Andersen và Shirai (1994) cho rằng cả người bản ngữ cũng có xu hướng để động từ trạng thái đi với thể chưa hoàn thành. Đó là xu hướng thống kê, không phải quy tắc.
 
-**Thói quen.** *Il sortait toujours après le déjeuner…* (Boularès & Frérot, 1997). Tiếng Anh dịch thói quen bằng *used to*, bằng *would* hoặc bằng *simple past* khi ngữ cảnh đã rõ (COERLL, n.d.-f): *Quand j'avais 15 ans, j'habitais à Fort Worth* = *When I was 15, I used to live in Fort Worth* (COERLL, n.d.-d). Chỗ dễ dịch sai nhất là chữ *would*. *Would* chỉ thói quen nghĩa là "thường, hay" (*Every summer we would go to the beach* → *nous allions*); *would* điều kiện mới gần với "sẽ" (*If I won, I would buy a house* → conditionnel *j'achèterais*). COERLL (n.d.-f) lưu ý phải phân biệt hai loại này. Câu điều kiện có trong bài câu với *si* và conditionnel.
+**Thói quen.** *Il sortait toujours après le déjeuner…* (Boularès & Frérot, 1997). Tiếng Anh dịch thói quen bằng *used to*, bằng *would* hoặc bằng *simple past* khi ngữ cảnh đã rõ (COERLL, n.d.-f): *Quand j'avais 15 ans, j'habitais à Fort Worth* = *When I was 15, I used to live in Fort Worth* (COERLL, n.d.-d). Chỗ dễ dịch sai nhất là chữ *would*. *Would* chỉ thói quen nghĩa là "thường, hay" (*Every summer we would go to the beach* → *nous allions*); *would* điều kiện mới gần với "sẽ" (*If I won, I would buy a house* → conditionnel *j'achèterais*). COERLL (n.d.-f) lưu ý phải phân biệt hai loại này. Câu điều kiện có trong bài [câu với *si* và conditionnel](/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/).
 
 | Công dụng | Tiếng Pháp | Tiếng Anh | Tiếng Việt |
 | --- | --- | --- | --- |
@@ -204,7 +204,7 @@ Imparfait còn dùng cho những điều không có thật hoặc chưa xảy ra
 *Si seulement je pouvais avoir une moto!* (COERLL, n.d.-b): "giá mà…!"; *seulement* không bắt buộc. Dấu "?" cho biết đây là gợi ý, dấu "!" cho biết đây là mong ước; khi nói, ngữ cảnh và ngữ điệu làm thay việc của dấu câu (COERLL, n.d.-b).
 
 ### *Si* + imparfait, conditionnel présent
-Giả định trái với hiện tại: *Si je gagnais au loto, je serais très heureuse*, mệnh đề *si* ở imparfait, mệnh đề chính ở conditionnel présent (Boularès & Frérot, 1997; OQLF, n.d.-a). Chi tiết ở bài câu với *si*.
+Giả định trái với hiện tại: *Si je gagnais au loto, je serais très heureuse*, mệnh đề *si* ở imparfait, mệnh đề chính ở conditionnel présent (Boularès & Frérot, 1997; OQLF, n.d.-a). Chi tiết ở bài [câu với *si*](/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/).
 
 ### Suýt xảy ra
 *Une minute de plus et la salle de bains était inondée* (Boularès & Frérot, 1997): thực tế phòng tắm không ngập. Cùng kiểu: *Un peu plus et il acceptait* (OQLF, n.d.-a).
