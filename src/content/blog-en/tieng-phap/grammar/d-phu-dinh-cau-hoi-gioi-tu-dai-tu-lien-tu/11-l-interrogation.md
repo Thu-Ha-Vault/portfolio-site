@@ -273,7 +273,7 @@ From these sources, one can suggest a learning order for Vietnamese speakers. Th
 
 ## Conclusion
 
-Before worrying about rules, pick the question form that fits the situation. When speaking, *est-ce que* is the safe choice. When writing an email or an exam, use inversion and then check the three common trouble spots from Table 3: *-t-*, *je*, and the auxiliary. When listening, expect the question word at the end. This article has two limits: there is no data yet on Vietnamese learners of French questions, and the question system varies by region and period (Elsig, 2009). The next article covers [prepositions](/en/blog/les-prepositions-gioi-tu/), where *à quoi* and *auquel* come up again; indirect questions belong to the article on reported speech.
+Before worrying about rules, pick the question form that fits the situation. When speaking, *est-ce que* is the safe choice. When writing an email or an exam, use inversion and then check the three common trouble spots from Table 3: *-t-*, *je*, and the auxiliary. When listening, expect the question word at the end. This article has two limits: there is no data yet on Vietnamese learners of French questions, and the question system varies by region and period (Elsig, 2009). The next article covers [prepositions](/en/blog/les-prepositions-gioi-tu/), where *à quoi* and *auquel* come up again; indirect questions belong to the article on [reported speech](/en/blog/le-discours-rapporte-cau-tuong-thuat/).
 
 ## References
 

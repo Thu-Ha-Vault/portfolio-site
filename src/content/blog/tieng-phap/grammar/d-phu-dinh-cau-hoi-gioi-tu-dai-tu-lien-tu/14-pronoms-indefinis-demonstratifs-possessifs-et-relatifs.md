@@ -126,7 +126,7 @@ Khi bạn muốn nói "điều mà", "cái mà" mà không có danh từ cụ th
 
 *ce qui* và *ce que* còn dùng để nhắc lại cả một mệnh đề vừa nói: *Il a réussi son examen, **ce qui** a fait plaisir à ses parents.* Trong câu này, tiền ngữ không phải một danh từ mà là cả sự việc "anh ấy thi đỗ".
 
-Hai cách dùng hay gặp: câu nhấn mạnh *Ce qui m'intéresse, c'est la grammaire* (đưa thông tin quan trọng ra cuối), và câu hỏi gián tiếp *Il ne sait pas ce qui s'est passé* (xem thêm phần câu tường thuật). Le Goffic (2020) phân tích riêng các cách dùng không hồi chỉ này của *ce qui / ce que* về cú pháp và ngữ nghĩa.
+Hai cách dùng hay gặp: câu nhấn mạnh *Ce qui m'intéresse, c'est la grammaire* (đưa thông tin quan trọng ra cuối), và câu hỏi gián tiếp *Il ne sait pas ce qui s'est passé* (xem thêm phần [câu tường thuật](/blog/le-discours-rapporte-cau-tuong-thuat/)). Le Goffic (2020) phân tích riêng các cách dùng không hồi chỉ này của *ce qui / ce que* về cú pháp và ngữ nghĩa.
 
 ### *ce qui* hay *ce qu'il*?
 

@@ -187,7 +187,7 @@ Không phải câu phủ định nào cũng là lời cấm. *N'hésitez pas à 
 
 **Impératif mang nghĩa điều kiện.** Nối bằng *et* với một câu ở futur, impératif mang nghĩa "nếu": *Mange un peu moins de sucre et de gras, et tu verras…* tương đương *Si tu manges…* (OQLF, n.d.-c).
 
-**Câu tường thuật.** Kể lại một mệnh lệnh thì impératif chuyển thành *de* + nguyên thể: *Il a dit de parler moins fort* (Boularès & Frérot, 1997, tr. 94–95), hoặc *que* + subjonctif sau *vouloir, demander*. Xem câu tường thuật.
+**Câu tường thuật.** Kể lại một mệnh lệnh thì impératif chuyển thành *de* + nguyên thể: *Il a dit de parler moins fort* (Boularès & Frérot, 1997, tr. 94–95), hoặc *que* + subjonctif sau *vouloir, demander*. Xem [câu tường thuật](/blog/le-discours-rapporte-cau-tuong-thuat/).
 
 | Hình thức | Ví dụ | Hợp khi nào |
 | --- | --- | --- |

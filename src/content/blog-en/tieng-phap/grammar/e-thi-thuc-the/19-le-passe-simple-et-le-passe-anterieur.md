@@ -370,7 +370,7 @@ If you can rewrite the clause after *après que* with *après avoir* or *après 
 
 The passé simple is the storytelling tense of written French. In novels from 1950–2000, its unambiguous forms make up about 7.13% of verb tokens, against 0.36% in subtitles; per million words, books have about 15 times as many. About 90% of tokens are third person, so learn to recognize the forms first and write them later. The passé antérieur pairs with the passé simple after time conjunctions; after *après que*, write *eut*, with no circumflex.
 
-Next step: pick a page from a French novel, underline every *-a, -it, -ut, -int* ending, and check the forms you're unsure of against Table 3 and Table 4. The figures in this article are lower bounds, computed on a subtitle corpus mostly translated from English. Further reading: [the imparfait and plus-que-parfait](/en/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/), [the subjunctive](/en/blog/le-subjonctif-thuc-gia-dinh/), reported speech.
+Next step: pick a page from a French novel, underline every *-a, -it, -ut, -int* ending, and check the forms you're unsure of against Table 3 and Table 4. The figures in this article are lower bounds, computed on a subtitle corpus mostly translated from English. Further reading: [the imparfait and plus-que-parfait](/en/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/), [the subjunctive](/en/blog/le-subjonctif-thuc-gia-dinh/), [reported speech](/en/blog/le-discours-rapporte-cau-tuong-thuat/).
 
 <div class="callout callout-note">
 <p class="callout-title">Source of examples</p>

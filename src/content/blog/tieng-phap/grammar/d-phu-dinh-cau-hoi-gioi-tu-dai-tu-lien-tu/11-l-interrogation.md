@@ -270,7 +270,7 @@ Từ các nguồn trên có thể đề xuất một thứ tự học cho ngư�
 
 ## Kết luận
 
-Trước khi lo quy tắc, hãy chọn cách hỏi theo hoàn cảnh. Khi nói, *est-ce que* là lựa chọn an toàn. Khi viết email hay bài thi, dùng đảo ngữ rồi soát ba chỗ hay sai trong Bảng 3: *-t-*, *je* và trợ động từ. Khi nghe, chờ từ để hỏi ở cuối câu. Bài này có hai giới hạn: chưa có dữ liệu về người Việt học câu hỏi tiếng Pháp, và hệ câu hỏi thay đổi theo vùng và thời kỳ (Elsig, 2009). Bài tiếp theo là [giới từ](/blog/les-prepositions-gioi-tu/), nơi *à quoi, auquel* xuất hiện lại; câu hỏi gián tiếp thuộc bài lời nói gián tiếp.
+Trước khi lo quy tắc, hãy chọn cách hỏi theo hoàn cảnh. Khi nói, *est-ce que* là lựa chọn an toàn. Khi viết email hay bài thi, dùng đảo ngữ rồi soát ba chỗ hay sai trong Bảng 3: *-t-*, *je* và trợ động từ. Khi nghe, chờ từ để hỏi ở cuối câu. Bài này có hai giới hạn: chưa có dữ liệu về người Việt học câu hỏi tiếng Pháp, và hệ câu hỏi thay đổi theo vùng và thời kỳ (Elsig, 2009). Bài tiếp theo là [giới từ](/blog/les-prepositions-gioi-tu/), nơi *à quoi, auquel* xuất hiện lại; câu hỏi gián tiếp thuộc bài [lời nói gián tiếp](/blog/le-discours-rapporte-cau-tuong-thuat/).
 
 ## Tài liệu tham khảo
 

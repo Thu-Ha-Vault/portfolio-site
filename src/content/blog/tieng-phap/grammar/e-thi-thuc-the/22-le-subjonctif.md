@@ -157,7 +157,7 @@ Khi ôn thi, có ích nhất là những cặp chỉ khác một chữ mà đổ
 
 Bảng 4. Mười cặp indicatif / subjonctif. Ví dụ ở dòng 6, 7, 8, 10 do người viết đặt theo quy tắc của nguồn (Boularès & Frérot, 1997, tr. 56–64, 152).
 
-Ở cặp 6, mệnh lệnh trong câu tường thuật thường chuyển thành *dire de* + nguyên thể (*Dites-lui de venir*; xem câu tường thuật). *Admettre* đổi thức giống *comprendre* ở cặp 7: *J'admets que j'ai eu tort* (thừa nhận sự thật), *J'admets qu'on puisse ne pas être d'accord* (thấy chấp nhận được). Cặp 9 là bẫy loại suy: *avant que* + subjonctif vì việc chưa xảy ra, *après que* + indicatif vì việc đã hoặc chắc chắn sẽ xảy ra (Académie française, n.d.-a). Cặp 10 là quy ước, không phải nghĩa: cùng một cơn mưa có thật mà hai liên từ đòi hai thức.
+Ở cặp 6, mệnh lệnh trong câu tường thuật thường chuyển thành *dire de* + nguyên thể (*Dites-lui de venir*; xem [câu tường thuật](/blog/le-discours-rapporte-cau-tuong-thuat/)). *Admettre* đổi thức giống *comprendre* ở cặp 7: *J'admets que j'ai eu tort* (thừa nhận sự thật), *J'admets qu'on puisse ne pas être d'accord* (thấy chấp nhận được). Cặp 9 là bẫy loại suy: *avant que* + subjonctif vì việc chưa xảy ra, *après que* + indicatif vì việc đã hoặc chắc chắn sẽ xảy ra (Académie française, n.d.-a). Cặp 10 là quy ước, không phải nghĩa: cùng một cơn mưa có thật mà hai liên từ đòi hai thức.
 
 ## 7. Liên từ: phần tóm tắt
 
@@ -188,7 +188,7 @@ Hình 2. Chọn subjonctif présent hay passé (ví dụ của Boularès & Frér
 
 Subjonctif passé còn dùng cho việc sẽ xong trước một mốc tương lai: *Il faut que vous soyez rentrés avant minuit* (Boularès & Frérot, 1997, tr. 60). Nói gọn: subjonctif présent chỉ việc xảy ra đồng thời hoặc sau mốc của mệnh đề chính, kể cả trong tương lai; subjonctif passé chỉ việc xảy ra trước, hoặc hoàn tất trước một mốc.
 
-Thì của mệnh đề chính **không** quyết định thì của subjonctif (OQLF, n.d.-a): *J'insiste / J'insistais pour qu'il vienne* ở mục 2 dùng cùng một dạng. Vì vậy, khi chuyển câu sang quá khứ, subjonctif présent vẫn giữ nguyên (xem bảng hoà hợp thì ở bài về câu tường thuật).
+Thì của mệnh đề chính **không** quyết định thì của subjonctif (OQLF, n.d.-a): *J'insiste / J'insistais pour qu'il vienne* ở mục 2 dùng cùng một dạng. Vì vậy, khi chuyển câu sang quá khứ, subjonctif présent vẫn giữ nguyên (xem bảng hoà hợp thì ở [bài về câu tường thuật](/blog/le-discours-rapporte-cau-tuong-thuat/)).
 
 <div class="callout callout-warning">
 <p class="callout-title">Hai thì văn chương</p>

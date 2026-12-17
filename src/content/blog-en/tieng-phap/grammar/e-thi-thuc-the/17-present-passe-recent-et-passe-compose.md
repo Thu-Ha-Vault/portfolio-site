@@ -116,7 +116,7 @@ Negative sentences are an exception worth remembering. When *depuis* measures ho
 
 With *venir* in the imparfait, the meaning shifts to *had just done*: *Tex et Tammy venaient de s'embrasser quand Bette est arrivée* (COERLL, n.d.-b). The reference point is no longer the moment of speech but another past event (Bette's arrival). Learning materials such as COERLL (n.d.-b) present only these two forms, présent and imparfait, and for a learner those two are enough. If you want to go deeper, Havu (2005) is a dedicated study of how the *venir de* + infinitive construction is used.
 
-In reported speech in the past, *vient de* becomes *venait de*: *Il dit: « Je viens d'arriver »* → *Il a dit qu'il venait d'arriver* (Boularès & Frérot, 1997, pp. 96–97). The full set of tense shifts is in the article on reported speech.
+In reported speech in the past, *vient de* becomes *venait de*: *Il dit: « Je viens d'arriver »* → *Il a dit qu'il venait d'arriver* (Boularès & Frérot, 1997, pp. 96–97). The full set of tense shifts is in the article on [reported speech](/en/blog/le-discours-rapporte-cau-tuong-thuat/).
 
 ### *Venir* + infinitive is not *venir de*
 

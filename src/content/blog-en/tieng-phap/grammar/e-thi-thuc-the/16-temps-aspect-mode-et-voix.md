@@ -81,7 +81,7 @@ S–R–E is an illustration, not a complete theory of tense. It says nothing ab
 
 The *plus-que-parfait* places an action before a past anchor, usually given by an imparfait, passé composé or passé simple: *Elle lisait un livre qu'elle avait acheté le matin même* (Boularès & Frérot, 1997). Buying the book (E) happens before the reading (R), and both precede the moment of speaking (S). The *futur antérieur* does the same job in the future. In *Quand tu arriveras, j'aurai fini*, the finishing comes before your arrival.
 
-The *conditionnel présent* has a temporal use that often goes unnoticed: the future seen from the past. When the main verb shifts to the past, *Il dit qu'il téléphonera* becomes *Il a dit qu'il téléphonerait* (Boularès & Frérot, 1997). The Académie française (2015) calls the conditionnel présent and the conditionnel passé (first form) "futurs du passé." This rule sits at the core of reported speech.
+The *conditionnel présent* has a temporal use that often goes unnoticed: the future seen from the past. When the main verb shifts to the past, *Il dit qu'il téléphonera* becomes *Il a dit qu'il téléphonerait* (Boularès & Frérot, 1997). The Académie française (2015) calls the conditionnel présent and the conditionnel passé (first form) "futurs du passé." This rule sits at the core of [reported speech](/en/blog/le-discours-rapporte-cau-tuong-thuat/).
 
 Each simple tense (*je finis*) has a compound partner (*avoir* or *être* + past participle: *j'ai fini*) that places the event before the anchor the simple tense sets: imparfait ↔ plus-que-parfait, futur simple ↔ futur antérieur, conditionnel présent ↔ conditionnel passé. The full tables are in moods and the time line and tense summary table.
 

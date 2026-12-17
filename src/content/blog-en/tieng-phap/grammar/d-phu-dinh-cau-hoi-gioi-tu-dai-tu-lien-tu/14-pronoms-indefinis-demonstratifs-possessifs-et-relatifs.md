@@ -127,7 +127,7 @@ When you want to say "what" or "the thing that" with no specific noun in front, 
 
 *ce qui* and *ce que* can also pick up an entire clause that was just said: *Il a réussi son examen, **ce qui** a fait plaisir à ses parents.* The antecedent here isn't a noun but the whole event, "he passed his exam."
 
-Two common uses: the cleft sentence *Ce qui m'intéresse, c'est la grammaire* (which moves the key information to the end), and the indirect question *Il ne sait pas ce qui s'est passé* (see also the section on reported speech). Le Goffic (2020) analyzes these non-anaphoric uses of *ce qui / ce que* in terms of syntax and meaning.
+Two common uses: the cleft sentence *Ce qui m'intéresse, c'est la grammaire* (which moves the key information to the end), and the indirect question *Il ne sait pas ce qui s'est passé* (see also the section on [reported speech](/en/blog/le-discours-rapporte-cau-tuong-thuat/)). Le Goffic (2020) analyzes these non-anaphoric uses of *ce qui / ce que* in terms of syntax and meaning.
 
 ### *ce qui* or *ce qu'il*?
 

@@ -80,7 +80,7 @@ S–R–E là công cụ minh hoạ, không phải toàn bộ lý thuyết về 
 
 *Plus-que-parfait* đặt hành động trước một mốc quá khứ, mốc này thường được nêu bằng imparfait, passé composé hoặc passé simple: *Elle lisait un livre qu'elle avait acheté le matin même* (Boularès & Frérot, 1997). Việc mua sách (E) xảy ra trước việc đọc (R), và cả hai ở trước lúc nói (S). *Futur antérieur* làm việc tương tự ở tương lai. Trong *Quand tu arriveras, j'aurai fini*, việc xong đến trước lúc bạn đến.
 
-*Conditionnel présent* còn một giá trị thời gian ít được để ý: tương lai nhìn từ quá khứ. Khi động từ chính chuyển sang quá khứ, *Il dit qu'il téléphonera* thành *Il a dit qu'il téléphonerait* (Boularès & Frérot, 1997). Académie française (2015) gọi conditionnel présent và conditionnel passé (dạng thứ nhất) là những "futurs du passé". Quy tắc này là phần cốt lõi của bài lời nói gián tiếp.
+*Conditionnel présent* còn một giá trị thời gian ít được để ý: tương lai nhìn từ quá khứ. Khi động từ chính chuyển sang quá khứ, *Il dit qu'il téléphonera* thành *Il a dit qu'il téléphonerait* (Boularès & Frérot, 1997). Académie française (2015) gọi conditionnel présent và conditionnel passé (dạng thứ nhất) là những "futurs du passé". Quy tắc này là phần cốt lõi của bài [lời nói gián tiếp](/blog/le-discours-rapporte-cau-tuong-thuat/).
 
 Mỗi thì đơn (*je finis*) có một thì ghép đi cặp (*avoir* hoặc *être* + participe passé: *j'ai fini*), đặt sự việc trước mốc mà thì đơn chỉ ra: imparfait ↔ plus-que-parfait, futur simple ↔ futur antérieur, conditionnel présent ↔ conditionnel passé. Bảng đầy đủ ở bài các thức và trục thời gian và bảng tổng hợp các thì.
 

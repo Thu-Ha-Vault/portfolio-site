@@ -115,7 +115,7 @@ Câu phủ định là ngoại lệ nên nhớ. Khi *depuis* đo khoảng thời
 
 Khi *venir* chia ở imparfait, nghĩa chuyển thành *had just done*: *Tex et Tammy venaient de s'embrasser quand Bette est arrivée* (COERLL, n.d.-b). Mốc lúc này không còn là lúc nói mà là một sự việc khác trong quá khứ (Bette đến). Tài liệu học như COERLL (n.d.-b) chỉ trình bày hai dạng này, présent và imparfait, và với người học thì nắm hai dạng đó là đủ. Ai muốn đi sâu có thể đọc Havu (2005), một nghiên cứu riêng về cách dùng cấu trúc *venir de* + nguyên thể.
 
-Trong lời nói gián tiếp ở quá khứ, *vient de* chuyển thành *venait de*: *Il dit: « Je viens d'arriver »* → *Il a dit qu'il venait d'arriver* (Boularès & Frérot, 1997, tr. 96–97). Quy tắc lùi thì đầy đủ có ở bài lời nói gián tiếp.
+Trong lời nói gián tiếp ở quá khứ, *vient de* chuyển thành *venait de*: *Il dit: « Je viens d'arriver »* → *Il a dit qu'il venait d'arriver* (Boularès & Frérot, 1997, tr. 96–97). Quy tắc lùi thì đầy đủ có ở bài [lời nói gián tiếp](/blog/le-discours-rapporte-cau-tuong-thuat/).
 
 ### *Venir* + nguyên thể không phải *venir de*
 

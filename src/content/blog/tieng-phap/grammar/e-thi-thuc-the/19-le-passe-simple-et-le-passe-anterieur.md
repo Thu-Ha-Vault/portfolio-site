@@ -368,7 +368,7 @@ Nếu viết lại được vế sau *après que* bằng *après avoir* hoặc *
 
 Passé simple là thì kể chuyện của văn viết. Trong tiểu thuyết 1950–2000, các dạng chắc chắn của nó chiếm khoảng 7,13% số lượt động từ, so với 0,36% trong phụ đề; tính theo lượt trên một triệu từ, sách gấp phụ đề khoảng 15 lần. Khoảng 90% số lượt ở ngôi thứ ba, nên học nhận diện trước, viết sau. Passé antérieur đi cặp với passé simple sau liên từ thời gian; sau *après que*, viết *eut*, không dấu mũ.
 
-Việc nên làm tiếp: chọn một trang tiểu thuyết tiếng Pháp, gạch chân mọi đuôi *-a, -it, -ut, -int*, rồi tra những dạng chưa chắc bằng Bảng 3 và Bảng 4. Các con số trong bài là cận dưới, tính trên kho phụ đề phần lớn dịch từ tiếng Anh. Đọc tiếp: [imparfait và plus-que-parfait](/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/), [subjonctif](/blog/le-subjonctif-thuc-gia-dinh/), câu tường thuật.
+Việc nên làm tiếp: chọn một trang tiểu thuyết tiếng Pháp, gạch chân mọi đuôi *-a, -it, -ut, -int*, rồi tra những dạng chưa chắc bằng Bảng 3 và Bảng 4. Các con số trong bài là cận dưới, tính trên kho phụ đề phần lớn dịch từ tiếng Anh. Đọc tiếp: [imparfait và plus-que-parfait](/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/), [subjonctif](/blog/le-subjonctif-thuc-gia-dinh/), [câu tường thuật](/blog/le-discours-rapporte-cau-tuong-thuat/).
 
 <div class="callout callout-note">
 <p class="callout-title">Nguồn ví dụ</p>

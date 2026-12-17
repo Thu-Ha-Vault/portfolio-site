@@ -298,7 +298,7 @@ Boularès and Frérot (1997) describe the imparfait in indirect speech as "un pr
 
 *Table 8. Tense shifts in indirect speech (compiled from Boularès & Frérot, 1997).*
 
-Details are in the article on reported speech. Berthonneau and Kleiber (1996) propose a reading of the imparfait in indirect speech that does not rest on the sequence-of-tenses rule.
+Details are in the article on [reported speech](/en/blog/le-discours-rapporte-cau-tuong-thuat/). Berthonneau and Kleiber (1996) propose a reading of the imparfait in indirect speech that does not rest on the sequence-of-tenses rule.
 
 ## 10. How to study it, and a self-check
 
@@ -341,7 +341,7 @@ Here is an exercise based on Hopper's (1979) foreground/background idea and Vũ'
 
 These three tenses don't split the past into three stretches of time; they answer three different questions about the same past. The forms are fairly compact. The hard part is the habit of seeing a story as background and events, and you can practice that habit in your own language before writing a single French sentence.
 
-One limitation: there is no data yet on Vietnamese learners' errors with these tenses, so every remark about Vietnamese learners here is an observation. Next up is the written narrative tense, in the article on [passé simple and passé antérieur](/en/blog/le-passe-simple-et-le-passe-anterieur-qua-khu-don-va-qua-khu-truoc/), and how tenses shift when you report what someone else said, in the article on reported speech.
+One limitation: there is no data yet on Vietnamese learners' errors with these tenses, so every remark about Vietnamese learners here is an observation. Next up is the written narrative tense, in the article on [passé simple and passé antérieur](/en/blog/le-passe-simple-et-le-passe-anterieur-qua-khu-don-va-qua-khu-truoc/), and how tenses shift when you report what someone else said, in the article on [reported speech](/en/blog/le-discours-rapporte-cau-tuong-thuat/).
 
 ## References
 

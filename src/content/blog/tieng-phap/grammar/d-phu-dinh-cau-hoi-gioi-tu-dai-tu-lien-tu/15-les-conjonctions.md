@@ -57,7 +57,7 @@ flowchart TB
 ```
 *Hình 1. Ba lớp từ nối câu trong tiếng Pháp.*
 
-Bài không bàn *si* và câu điều kiện (xem [câu điều kiện với si](/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/)) và *que* trong câu tường thuật (xem câu tường thuật).
+Bài không bàn *si* và câu điều kiện (xem [câu điều kiện với si](/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/)) và *que* trong câu tường thuật (xem [câu tường thuật](/blog/le-discours-rapporte-cau-tuong-thuat/)).
 
 <div class="callout callout-note">
 <p class="callout-title">Đọc thêm: hai *mais* và các "tiểu từ"</p>

@@ -52,7 +52,7 @@ isIndex: true
 - [21 - L'impératif](/blog/l-imperatif-thuc-menh-lenh/)
 - [22 - Le subjonctif](/blog/le-subjonctif-thuc-gia-dinh/)
 - [23 - Les phrases avec si et le conditionnel](/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/)
-- 24 - Le discours rapporté
+- [24 - Le discours rapporté](/blog/le-discours-rapporte-cau-tuong-thuat/)
 - 25 - La voix passive
 
 ### F - Trang tổng hợp cuối sổ

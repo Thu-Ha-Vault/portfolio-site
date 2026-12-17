@@ -297,7 +297,7 @@ Boularès và Frérot (1997) mô tả imparfait trong lời gián tiếp là "un
 
 *Bảng 8. Chuyển thì trong lời gián tiếp (soạn theo Boularès & Frérot, 1997).*
 
-Chi tiết có trong bài lời nói được kể lại. Berthonneau và Kleiber (1996) đề xuất một cách hiểu imparfait trong lời gián tiếp không dựa vào quy tắc hoà hợp thì.
+Chi tiết có trong bài [lời nói được kể lại](/blog/le-discours-rapporte-cau-tuong-thuat/). Berthonneau và Kleiber (1996) đề xuất một cách hiểu imparfait trong lời gián tiếp không dựa vào quy tắc hoà hợp thì.
 
 ## 10. Học thế nào và tự kiểm tra
 
@@ -340,7 +340,7 @@ Một bài tập dựa trên ý tiền cảnh và hậu cảnh của Hopper (197
 
 Ba thì này không chia quá khứ thành ba đoạn thời gian; chúng trả lời ba câu hỏi khác nhau về cùng một quá khứ. Phần hình thái khá gọn. Cái khó là thói quen nhìn một câu chuyện thành nền và sự kiện, và bạn tập được thói quen đó ngay bằng tiếng Việt, trước khi viết câu tiếng Pháp nào.
 
-Giới hạn của bài: chưa có số liệu về lỗi của người Việt với các thì này, nên mọi nhận xét về người học Việt ở đây chỉ là quan sát. Bước tiếp theo là thì kể chuyện của văn viết trong bài [passé simple và passé antérieur](/blog/le-passe-simple-et-le-passe-anterieur-qua-khu-don-va-qua-khu-truoc/), và cách các thì đổi khi kể lại lời người khác trong bài lời nói được kể lại.
+Giới hạn của bài: chưa có số liệu về lỗi của người Việt với các thì này, nên mọi nhận xét về người học Việt ở đây chỉ là quan sát. Bước tiếp theo là thì kể chuyện của văn viết trong bài [passé simple và passé antérieur](/blog/le-passe-simple-et-le-passe-anterieur-qua-khu-don-va-qua-khu-truoc/), và cách các thì đổi khi kể lại lời người khác trong bài [lời nói được kể lại](/blog/le-discours-rapporte-cau-tuong-thuat/).
 
 ## Tài liệu tham khảo
 

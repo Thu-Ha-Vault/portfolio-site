@@ -68,7 +68,7 @@ The futur proche is *aller* in the present tense plus an infinitive: *je vais pa
 
 A common mistake is putting the pronoun before *aller* out of present-tense habit: *\*Je le vais faire*. The full rules are in [the article on personal pronouns](/en/blog/les-pronoms-personnels-y-et-en-dai-tu-nhan-xung-y-va-en/) and [the article on adverbs](/en/blog/les-adverbes-trang-tu/).
 
-With *aller* in the imparfait (*Il allait partir*), you get an event that was about to happen **as seen from a point in the past** (Boularès & Frérot, 1997, pp. 52–53), as in *Il allait sortir quand le téléphone a sonné*. This form shows up a lot in storytelling and in reported speech; see also [the article on the imparfait](/en/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/).
+With *aller* in the imparfait (*Il allait partir*), you get an event that was about to happen **as seen from a point in the past** (Boularès & Frérot, 1997, pp. 52–53), as in *Il allait sortir quand le téléphone a sonné*. This form shows up a lot in storytelling and in [reported speech](/en/blog/le-discours-rapporte-cau-tuong-thuat/); see also [the article on the imparfait](/en/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/).
 
 ### Futur simple
 
@@ -307,7 +307,7 @@ For something happening within seconds or minutes, you can use *être sur le poi
 
 The futur proche and the futur simple are interchangeable in most everyday sentences, but not in all of them. In Orléans, the futur proche's share rose from about 41–42% to 72% in roughly 40 years (Abouda & Skrovec, 2017). The futur simple keeps its own territory: after *quand*, in schedules, forecasts, promises, instructions, writing, distant events, and, in some regions, negative sentences. Asking "is this still tied to the present?" gets you further than "near or far?", because it accounts for both *Il va pleuvoir* and *Il va neiger demain*.
 
-Corpus results vary by region and period, and there's no data on Vietnamese learners yet; the three risks in section 5 remain hypotheses. A good next exercise: write a paragraph about your weekend plans in the futur proche, then rewrite it as an official announcement in the futur simple. Further reading: [conditional sentences and the conditionnel](/en/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/), reported speech, moods and the timeline.
+Corpus results vary by region and period, and there's no data on Vietnamese learners yet; the three risks in section 5 remain hypotheses. A good next exercise: write a paragraph about your weekend plans in the futur proche, then rewrite it as an official announcement in the futur simple. Further reading: [conditional sentences and the conditionnel](/en/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/), [reported speech](/en/blog/le-discours-rapporte-cau-tuong-thuat/), moods and the timeline.
 
 ## Frequently asked questions
 

@@ -188,7 +188,7 @@ Not every negative command is a prohibition. *N'hésitez pas à me contacter* ("
 
 **The imperative with conditional meaning.** Joined by *et* to a clause in the future, the imperative means "if": *Mange un peu moins de sucre et de gras, et tu verras…* is equivalent to *Si tu manges…* (OQLF, n.d.-c).
 
-**Reported speech.** When an order is reported, the imperative becomes *de* + infinitive: *Il a dit de parler moins fort* (Boularès & Frérot, 1997, pp. 94–95), or *que* + subjunctive after *vouloir, demander*. See reported speech.
+**Reported speech.** When an order is reported, the imperative becomes *de* + infinitive: *Il a dit de parler moins fort* (Boularès & Frérot, 1997, pp. 94–95), or *que* + subjunctive after *vouloir, demander*. See [reported speech](/en/blog/le-discours-rapporte-cau-tuong-thuat/).
 
 | Form | Example | When it fits |
 | --- | --- | --- |

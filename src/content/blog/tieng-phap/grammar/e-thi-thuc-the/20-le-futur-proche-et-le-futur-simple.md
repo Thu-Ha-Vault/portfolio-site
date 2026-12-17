@@ -67,7 +67,7 @@ Futur proche gồm *aller* chia ở thì hiện tại và một động từ ngu
 
 Lỗi hay gặp là đặt đại từ trước *aller* theo thói quen của thì hiện tại: *\*Je le vais faire*. Quy tắc đầy đủ có ở [bài về đại từ nhân xưng](/blog/les-pronoms-personnels-y-et-en-dai-tu-nhan-xung-y-va-en/) và [bài về trạng từ](/blog/les-adverbes-trang-tu/).
 
-Chia *aller* ở imparfait (*Il allait partir*) cho một việc sắp xảy ra **nhìn từ một mốc quá khứ** (Boularès & Frérot, 1997, tr. 52–53), như *Il allait sortir quand le téléphone a sonné*. Dạng này hay gặp trong kể chuyện và câu tường thuật; xem thêm [bài về imparfait](/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/).
+Chia *aller* ở imparfait (*Il allait partir*) cho một việc sắp xảy ra **nhìn từ một mốc quá khứ** (Boularès & Frérot, 1997, tr. 52–53), như *Il allait sortir quand le téléphone a sonné*. Dạng này hay gặp trong kể chuyện và [câu tường thuật](/blog/le-discours-rapporte-cau-tuong-thuat/); xem thêm [bài về imparfait](/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/).
 
 ### Futur simple
 
@@ -306,7 +306,7 @@ Việc sắp xảy ra trong vài giây, vài phút có thể dùng *être sur le
 
 Futur proche và futur simple thay được cho nhau trong phần lớn câu nói hằng ngày, nhưng không phải mọi câu. Ở Orléans, tỉ lệ futur proche tăng từ khoảng 41–42 % lên 72 % trong khoảng 40 năm (Abouda & Skrovec, 2017); futur simple giữ các vị trí riêng: sau *quand*, lịch trình, dự báo, lời hứa, mệnh lệnh, văn viết, việc ở xa và, ở một số vùng, câu phủ định. Câu hỏi "việc này còn nối với hiện tại không" dùng được nhiều hơn "gần hay xa", vì giải thích được cả *Il va pleuvoir* lẫn *Il va neiger demain*.
 
-Kết quả ngữ liệu khác nhau theo vùng và thời điểm, và chưa có dữ liệu về người Việt; ba rủi ro ở mục 5 vẫn là giả thuyết. Bài tập nên làm tiếp: viết một đoạn về kế hoạch cuối tuần bằng futur proche, rồi viết lại thành thông báo chính thức bằng futur simple. Đọc tiếp: [câu điều kiện và conditionnel](/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/), câu tường thuật, thức và trục thời gian.
+Kết quả ngữ liệu khác nhau theo vùng và thời điểm, và chưa có dữ liệu về người Việt; ba rủi ro ở mục 5 vẫn là giả thuyết. Bài tập nên làm tiếp: viết một đoạn về kế hoạch cuối tuần bằng futur proche, rồi viết lại thành thông báo chính thức bằng futur simple. Đọc tiếp: [câu điều kiện và conditionnel](/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/), [câu tường thuật](/blog/le-discours-rapporte-cau-tuong-thuat/), thức và trục thời gian.
 
 ## Câu hỏi thường gặp
 

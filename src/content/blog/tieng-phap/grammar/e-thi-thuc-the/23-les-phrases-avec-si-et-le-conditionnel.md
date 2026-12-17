@@ -162,7 +162,7 @@ Câu vần học trò *les scies n'aiment pas les raies* ("si" không ưa "-rais
 
 Nhưng OQLF cũng nói thẳng câu vần ấy không phải lúc nào cũng đúng (OQLF, 2014). Có hai ngoại lệ chuẩn:
 
-- ***Si* nghi vấn** (câu hỏi gián tiếp, "liệu… có… không"): *Je lui ai demandé si elle voudrait me remplacer*. Câu này đúng vì *si* không đặt điều kiện. Dạng này gặp nhiều trong lời gián tiếp và trong thư từ lịch sự: *Nous aimerions savoir si vous seriez disposé à entrer en fonction le mois prochain* (OQLF, 2014). Mẹo kiểm tra: thay *si* bằng "liệu… có… không"; nếu câu tiếng Việt vẫn trôi chảy thì đó là *si* nghi vấn.
+- ***Si* nghi vấn** (câu hỏi gián tiếp, "liệu… có… không"): *Je lui ai demandé si elle voudrait me remplacer*. Câu này đúng vì *si* không đặt điều kiện. Dạng này gặp nhiều trong [lời gián tiếp](/blog/le-discours-rapporte-cau-tuong-thuat/) và trong thư từ lịch sự: *Nous aimerions savoir si vous seriez disposé à entrer en fonction le mois prochain* (OQLF, 2014). Mẹo kiểm tra: thay *si* bằng "liệu… có… không"; nếu câu tiếng Việt vẫn trôi chảy thì đó là *si* nghi vấn.
 - ***Si* nhượng bộ** (= *s'il est vrai que*, "nếu quả thật là"): conditionnel hoặc futur được chấp nhận, ví dụ *Si le texte dans son entier serait trop long, …* (OQLF, 2014).
 
 ```mermaid
@@ -332,7 +332,7 @@ Hai lưu ý ngoài sơ đồ: *au cas où* đi với conditionnel, còn *à cond
 
 ## 8. Kết luận
 
-Bảng ba loại câu *si* là điểm xuất phát, không phải toàn bộ hệ thống. Mỗi lần viết một câu *si*, bạn chỉ cần hỏi hai câu: việc sau *si* có thật hay tưởng tượng, và hệ quả nằm ở lúc nào. Nếu còn phân vân, làm lại 10 câu ở mục 7 sau vài ngày và so với đáp án. Quy tắc "không conditionnel sau *si*" là chuẩn của văn viết và chỉ áp dụng cho *si* điều kiện. Dữ liệu về biến thể trong lời nói chủ yếu đến từ Canada, và chưa có nghiên cứu đã kiểm chứng về người Việt học chủ đề này. Đọc tiếp: [subjonctif](/blog/le-subjonctif-thuc-gia-dinh/), lời gián tiếp, [imparfait và plus-que-parfait](/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/).
+Bảng ba loại câu *si* là điểm xuất phát, không phải toàn bộ hệ thống. Mỗi lần viết một câu *si*, bạn chỉ cần hỏi hai câu: việc sau *si* có thật hay tưởng tượng, và hệ quả nằm ở lúc nào. Nếu còn phân vân, làm lại 10 câu ở mục 7 sau vài ngày và so với đáp án. Quy tắc "không conditionnel sau *si*" là chuẩn của văn viết và chỉ áp dụng cho *si* điều kiện. Dữ liệu về biến thể trong lời nói chủ yếu đến từ Canada, và chưa có nghiên cứu đã kiểm chứng về người Việt học chủ đề này. Đọc tiếp: [subjonctif](/blog/le-subjonctif-thuc-gia-dinh/), [lời gián tiếp](/blog/le-discours-rapporte-cau-tuong-thuat/), [imparfait và plus-que-parfait](/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/).
 
 ## Câu hỏi thường gặp
 

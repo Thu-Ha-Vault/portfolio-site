@@ -60,7 +60,7 @@ flowchart TB
 ```
 *Figure 1. Three layers of linking words in French.*
 
-This article doesn't cover *si* and conditional sentences (see [conditional sentences with si](/en/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/)) or *que* in reported speech (see reported speech).
+This article doesn't cover *si* and conditional sentences (see [conditional sentences with si](/en/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/)) or *que* in reported speech (see [reported speech](/en/blog/le-discours-rapporte-cau-tuong-thuat/)).
 
 <div class="callout callout-note">
 <p class="callout-title">Further reading: two *mais* and "particles"</p>

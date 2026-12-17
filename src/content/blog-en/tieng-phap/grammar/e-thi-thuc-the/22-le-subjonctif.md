@@ -158,7 +158,7 @@ When studying for an exam, the most useful items are pairs that differ by a sing
 
 Table 4. Ten indicative/subjunctive pairs. The examples in rows 6, 7, 8, and 10 were written by the author following the rules in the sources (Boularès & Frérot, 1997, pp. 56–64, 152).
 
-In pair 6, a command in reported speech is usually turned into *dire de* + infinitive (*Dites-lui de venir*; see reported speech). *Admettre* switches mood just like *comprendre* in pair 7: *J'admets que j'ai eu tort* (acknowledging a fact), *J'admets qu'on puisse ne pas être d'accord* (finding something acceptable). Pair 9 is an analogy trap: *avant que* + subjunctive because the event has not happened yet, *après que* + indicative because the event has happened or certainly will (Académie française, n.d.-a). Pair 10 is a convention, not a matter of meaning: the same real rain, yet the two conjunctions demand two different moods.
+In pair 6, a command in reported speech is usually turned into *dire de* + infinitive (*Dites-lui de venir*; see [reported speech](/en/blog/le-discours-rapporte-cau-tuong-thuat/)). *Admettre* switches mood just like *comprendre* in pair 7: *J'admets que j'ai eu tort* (acknowledging a fact), *J'admets qu'on puisse ne pas être d'accord* (finding something acceptable). Pair 9 is an analogy trap: *avant que* + subjunctive because the event has not happened yet, *après que* + indicative because the event has happened or certainly will (Académie française, n.d.-a). Pair 10 is a convention, not a matter of meaning: the same real rain, yet the two conjunctions demand two different moods.
 
 ## 7. Conjunctions: a summary
 
@@ -189,7 +189,7 @@ Figure 2. Choosing the present or past subjunctive (examples from Boularès & Fr
 
 The past subjunctive is also used for something that will be completed before a future point: *Il faut que vous soyez rentrés avant minuit* (Boularès & Frérot, 1997, p. 60). In short: the present subjunctive marks an event simultaneous with or later than the main clause's reference point, including in the future; the past subjunctive marks an event that happened earlier, or that will be finished before a given point.
 
-The tense of the main clause does **not** determine the tense of the subjunctive (OQLF, n.d.-a): *J'insiste / J'insistais pour qu'il vienne* in section 2 use the same form. So when you shift a sentence into the past, the present subjunctive stays as it is (see the sequence-of-tenses table in the article on reported speech).
+The tense of the main clause does **not** determine the tense of the subjunctive (OQLF, n.d.-a): *J'insiste / J'insistais pour qu'il vienne* in section 2 use the same form. So when you shift a sentence into the past, the present subjunctive stays as it is (see the sequence-of-tenses table in [the article on reported speech](/en/blog/le-discours-rapporte-cau-tuong-thuat/)).
 
 <div class="callout callout-warning">
 <p class="callout-title">Two literary tenses</p>

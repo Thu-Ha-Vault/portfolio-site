@@ -163,7 +163,7 @@ The schoolroom rhyme *les scies n'aiment pas les raies* ("*si* doesn't like *-ra
 
 But OQLF also says plainly that the rhyme is not always right (OQLF, 2014). There are two standard exceptions:
 
-- **Interrogative *si*** (indirect questions, "whether"): *Je lui ai demandé si elle voudrait me remplacer*. This is correct because *si* sets no condition. The form is common in reported speech and in polite letters: *Nous aimerions savoir si vous seriez disposé à entrer en fonction le mois prochain* (OQLF, 2014). A quick test: replace *si* with "whether." If the English still reads naturally, it is interrogative *si*. (For Vietnamese speakers, the equivalent test is "liệu… có… không.")
+- **Interrogative *si*** (indirect questions, "whether"): *Je lui ai demandé si elle voudrait me remplacer*. This is correct because *si* sets no condition. The form is common in [reported speech](/en/blog/le-discours-rapporte-cau-tuong-thuat/) and in polite letters: *Nous aimerions savoir si vous seriez disposé à entrer en fonction le mois prochain* (OQLF, 2014). A quick test: replace *si* with "whether." If the English still reads naturally, it is interrogative *si*. (For Vietnamese speakers, the equivalent test is "liệu… có… không.")
 - **Concessive *si*** (= *s'il est vrai que*, "if it is indeed true that"): the conditionnel or the future is accepted, for example *Si le texte dans son entier serait trop long, …* (OQLF, 2014).
 
 ```mermaid
@@ -333,7 +333,7 @@ Two notes outside the chart: *au cas où* takes the conditionnel, while *à cond
 
 ## 8. Conclusion
 
-The three-type *si* table is a starting point, not the whole system. Each time you write a *si* sentence, you only need two questions: is the event after *si* real or imagined, and when does the result happen? The "no conditionnel after *si*" rule is the norm of written French and applies only to conditional *si*. Data on spoken variation come mostly from Canada, and no verified study yet covers Vietnamese learners on this topic. If you are still unsure, redo the 10 items in section 7 in a few days and check them against the answers. Read next: [the subjunctive](/en/blog/le-subjonctif-thuc-gia-dinh/), reported speech, [the imparfait and plus-que-parfait](/en/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/).
+The three-type *si* table is a starting point, not the whole system. Each time you write a *si* sentence, you only need two questions: is the event after *si* real or imagined, and when does the result happen? The "no conditionnel after *si*" rule is the norm of written French and applies only to conditional *si*. Data on spoken variation come mostly from Canada, and no verified study yet covers Vietnamese learners on this topic. If you are still unsure, redo the 10 items in section 7 in a few days and check them against the answers. Read next: [the subjunctive](/en/blog/le-subjonctif-thuc-gia-dinh/), [reported speech](/en/blog/le-discours-rapporte-cau-tuong-thuat/), [the imparfait and plus-que-parfait](/en/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/).
 
 ## Frequently asked questions
 
