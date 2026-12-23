@@ -42,10 +42,13 @@ const share = (p: { done: number; total: number }) => (p.total ? Math.min(1, Mat
       },
       { threshold: 0.4 },
     );
-    for (const t of tracks) {
-      // Only animate tracks that start below the fold; ones already on screen stay full (no flash on load).
+    // Only animate tracks that start below the fold; ones already on screen stay full (no flash on load).
+    // Read every position first, then write classes, so the loop does not force a layout per track.
+    const below = [...tracks].filter((t) => {
       const r = t.getBoundingClientRect();
-      if (r.top < innerHeight && r.bottom > 0) continue;
+      return !(r.top < innerHeight && r.bottom > 0);
+    });
+    for (const t of below) {
       t.classList.add('will-fill');
       io.observe(t);
     }

@@ -386,7 +386,7 @@ Project Management Institute. (2017a). *Pulse of the profession 2017: Success ra
 
 Project Management Institute. (2017b). *Project management job growth and talent gap 2017–2027*. https://www.pmi.org/-/media/pmi/documents/public/pdf/learning/job-growth-report.pdf
 
-Project Management Institute. (2018). *Success in disruptive times: Expanding the value delivery landscape to address the high cost of low performance* (Pulse of the Profession 2018). https://www.pmi.org/-/media/pmi/documents/public/pdf/learning/thought-leadership/pulse/pulse-of-the-profession-2018.pdf
+Project Management Institute. (2018). *Success in disruptive times: Expanding the value delivery landscape to address the high cost of low performance* (Pulse of the Profession 2018). https://www.pmi.org/learning/thought-leadership/pulse/pulse-of-the-profession-2018
 
 Project Management Institute. (2021). *A guide to the project management body of knowledge (PMBOK guide) – Seventh edition and The standard for project management*. Project Management Institute.
 
