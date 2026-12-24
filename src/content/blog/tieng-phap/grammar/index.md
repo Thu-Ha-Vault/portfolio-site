@@ -66,6 +66,6 @@ isIndex: true
 - [31 - Parties du discours - noms et articles](/blog/parties-du-discours-noms-et-articles-tu-loai-danh-tu-va-mao-tu/)
 - [32 - Parties du discours - pronoms et déterminants](/blog/parties-du-discours-pronoms-et-determinants-tu-loai-dai-tu-va-tu-han-dinh/)
 - [33 - Parties du discours - adjectifs et adverbes](/blog/parties-du-discours-adjectifs-et-adverbes-tu-loai-tinh-tu-va-trang-tu/)
-- 34 - Parties du discours - prépositions
+- [34 - Parties du discours - prépositions](/blog/parties-du-discours-prepositions-tu-loai-gioi-tu/)
 
 ## Cần kiểm tra

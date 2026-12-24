@@ -241,7 +241,7 @@ C₄ không có một nguồn gốc duy nhất. Sage (2004) ước tính C₄ ti
 
 Giải phẫu Kranz (từ tiếng Đức, nghĩa là "vòng hoa") là dấu hiệu hình thái của phần lớn cây C₄: mỗi bó mạch được bao bởi một vòng tế bào bao bó mạch lớn, giàu lục lạp, bên ngoài là tế bào thịt lá xếp toả tròn. Các bó mạch nằm gần nhau, nên giữa hai bó mạch liền kề chỉ có ít tế bào thịt lá. Dự án đưa C₄ vào lúa cũng coi việc tăng mật độ gân lá là bước cần thiết để có lúa C₄ hiệu quả cao (Ermakova et al., 2020).
 
-Để thấy các đặc điểm này, lát cắt ngang lá Ngô cần mỏng, không nhuộm (giữ màu lục lạp), chụp ở 10× (khoảng cách gân) và 40× (vòng bao bó mạch); giải phẫu lá Ngô và lá Lúa ở mức tổng quát có trong bài về giải phẫu lá, thân, rễ. Muốn biến quan sát thành số liệu, bạn có thể đếm số tế bào thịt lá giữa hai bó mạch liền kề, khoảng 10 cặp bó mạch mỗi lá, ở Ngô (C₄) và Lúa (C₃), rồi so sánh hai nhóm bằng Mann–Whitney U hoặc t-test (xem [Kiểm định giả thiết thống kê](/blog/kiem-dinh-gia-thiet-thong-ke-trong-nghien-cuu-sinh-hoc/)).
+Để thấy các đặc điểm này, lát cắt ngang lá Ngô cần mỏng, không nhuộm (giữ màu lục lạp), chụp ở 10× (khoảng cách gân) và 40× (vòng bao bó mạch); giải phẫu lá Ngô và lá Lúa ở mức tổng quát có trong [bài về giải phẫu lá, thân, rễ](/blog/giai-phau-la-than-re-cay-mot-la-mam-va-hai-la-mam/). Muốn biến quan sát thành số liệu, bạn có thể đếm số tế bào thịt lá giữa hai bó mạch liền kề, khoảng 10 cặp bó mạch mỗi lá, ở Ngô (C₄) và Lúa (C₃), rồi so sánh hai nhóm bằng Mann–Whitney U hoặc t-test (xem [Kiểm định giả thiết thống kê](/blog/kiem-dinh-gia-thiet-thong-ke-trong-nghien-cuu-sinh-hoc/)).
 
 ## 8. Bảng C₃–C₄–CAM: dòng nào là dữ liệu, dòng nào là đơn giản hoá
 

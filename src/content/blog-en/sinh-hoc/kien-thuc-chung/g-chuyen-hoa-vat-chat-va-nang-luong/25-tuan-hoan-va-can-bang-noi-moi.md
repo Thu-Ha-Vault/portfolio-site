@@ -64,7 +64,7 @@ Closed systems come in two kinds: single in fish, and double from amphibians onw
 
 According to the review by Jensen and colleagues (2013), every vertebrate heart develops from the same building plan: a primitive heart tube loops and forms chambers under the control of T-box transcription factors that are conserved from lampreys to humans. The electrocardiograms of different groups are also similar, even though the number of chambers differs.
 
-"Two-chambered fish heart" counts the two main chambers: one atrium and one ventricle. Upstream of the atrium sits the sinus venosus, which Jensen and colleagues (2014) treat as the first cardiac chamber. Dissect a carp (carp anatomy) and you will see more than two parts.
+"Two-chambered fish heart" counts the two main chambers: one atrium and one ventricle. Upstream of the atrium sits the sinus venosus, which Jensen and colleagues (2014) treat as the first cardiac chamber. Dissect a carp ([carp anatomy](/en/blog/giai-phau-ca-chep-va-ca-ro-phi/)) and you will see more than two parts.
 
 The fully divided four-chambered hearts of birds and mammals (such as the heart of the laboratory mouse) are not successive steps on one path. The two groups evolved four chambers **independently**, from different three-chambered ancestors, an example of convergent evolution (Clark et al., 2018; Jensen et al., 2014).
 

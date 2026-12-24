@@ -242,7 +242,7 @@ One last spelling trap: *plus tôt* (earlier) and *plutôt* (rather) sound the s
 - *pendant*: for the whole of a period that is over: *J'ai travaillé pendant trois heures*;
 - *dans*: after a period, in the future: *Le train part dans dix minutes*.
 
-See also [il y a and depuis](/en/blog/fiches-de-synthese-pour-l-expression-tong-hop-cho-bai-viet/) and prepositions of time.
+See also [il y a and depuis](/en/blog/fiches-de-synthese-pour-l-expression-tong-hop-cho-bai-viet/) and [prepositions of time](/en/blog/parties-du-discours-prepositions-tu-loai-gioi-tu/).
 
 *Tôt* (early) and *tard* (late) are simple adverbs with no *-ment* ending. They refer to a point in time in general, not measured against any appointment: early in the day, in life, in a career (COERLL, n.d.-d). *Il est tard. On y va?* By contrast, *en avance* (early), *en retard* (late) and *à l'heure* (on time) are invariable phrases that are always measured against a schedule (COERLL, n.d.-d): *Il est en retard. Il n'est jamais à l'heure.* These phrases often go with *être* and with verbs of movement such as *arriver, partir, rentrer, revenir*, usually at the end of the sentence (COERLL, n.d.-d). All four of those verbs take *être* in the passé composé; see [verbs that take être](/en/blog/verbes-pronominaux-modaux-impersonnels-et-infinitif-dong-tu-phan-than-khuyet-thi/).
 

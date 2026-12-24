@@ -202,7 +202,7 @@ Vì vậy câu "chất dinh dưỡng đơn giản được hấp thụ qua manh 
 
 ### Ở cá: chiều dài ruột và dạ dày
 
-Cá chép thuộc họ Cyprinidae, một nhóm không có dạ dày thật; đoạn ruột trước phình ra nhưng không tiết acid và pepsin. Dạ dày đã mất nhiều lần độc lập ở động vật có hàm, và việc mất dạ dày đi kèm mất các gene của dạ dày như pepsinogen (Castro et al., 2014). Chiều dài ruột của cá liên quan đến chế độ ăn và môi trường sống: loài ăn thực vật và tảo thường có ruột dài hơn loài ăn thịt, nhưng các nhóm dinh dưỡng chồng lấn nhiều (Duque-Correa et al., 2024). Đặt ruột cá rô phi cạnh ruột cá chép khi mổ, ruột cá rô phi thường cuộn nhiều vòng hơn. Một cặp mẫu như vậy chỉ gợi ý, không đủ để kết luận (xem giải phẫu cá chép và cá rô phi).
+Cá chép thuộc họ Cyprinidae, một nhóm không có dạ dày thật; đoạn ruột trước phình ra nhưng không tiết acid và pepsin. Dạ dày đã mất nhiều lần độc lập ở động vật có hàm, và việc mất dạ dày đi kèm mất các gene của dạ dày như pepsinogen (Castro et al., 2014). Chiều dài ruột của cá liên quan đến chế độ ăn và môi trường sống: loài ăn thực vật và tảo thường có ruột dài hơn loài ăn thịt, nhưng các nhóm dinh dưỡng chồng lấn nhiều (Duque-Correa et al., 2024). Đặt ruột cá rô phi cạnh ruột cá chép khi mổ, ruột cá rô phi thường cuộn nhiều vòng hơn. Một cặp mẫu như vậy chỉ gợi ý, không đủ để kết luận (xem [giải phẫu cá chép và cá rô phi](/blog/giai-phau-ca-chep-va-ca-ro-phi/)).
 
 ## Phần B – Hô hấp
 
@@ -218,7 +218,7 @@ Côn trùng đi đường khác hẳn: thay vì đưa máu đến bề mặt, ch
 
 Cá phải lấy O₂ từ một môi trường khó hơn nhiều so với không khí: không khí có khoảng 21% O₂, còn nồng độ O₂ hoà tan trong nước thấp hơn rất nhiều (Clark et al., 2018).
 
-Mổ cá chép sẽ thấy bốn đôi mang nằm dưới xương nắp mang, mỗi mang có cung mang, lược mang và sợi mang (xem giải phẫu cá chép và cá rô phi). Nước vào miệng, qua sợi mang, ra khe mang. Miệng và nắp mang phối hợp như hai cái bơm, tạo dòng **nước** (không phải dòng khí) đi gần như liên tục và một chiều qua mang.
+Mổ cá chép sẽ thấy bốn đôi mang nằm dưới xương nắp mang, mỗi mang có cung mang, lược mang và sợi mang (xem [giải phẫu cá chép và cá rô phi](/blog/giai-phau-ca-chep-va-ca-ro-phi/)). Nước vào miệng, qua sợi mang, ra khe mang. Miệng và nắp mang phối hợp như hai cái bơm, tạo dòng **nước** (không phải dòng khí) đi gần như liên tục và một chiều qua mang.
 
 Dòng một chiều cho phép bước tiếp theo: trong các phiến mang, máu chảy ngược chiều nước. Piiper và Scheid (1975) xếp mang cá vào hệ ngược dòng và phân tích số liệu trao đổi khí của một loài cá nhám. Hình 3 cho thấy điều đó có nghĩa gì.
 

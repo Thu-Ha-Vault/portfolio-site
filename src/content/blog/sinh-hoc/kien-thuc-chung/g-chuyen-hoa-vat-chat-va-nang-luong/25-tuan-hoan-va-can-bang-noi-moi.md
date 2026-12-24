@@ -62,7 +62,7 @@ Hệ kín có hai kiểu: đơn ở cá, kép từ lưỡng cư trở đi với 
 
 Theo tổng quan của Jensen và cộng sự (2013), tim mọi động vật có xương sống phát triển theo cùng một bản thiết kế: ống tim nguyên thuỷ gập lại và hình thành các buồng, dưới sự điều khiển của các yếu tố phiên mã họ T-box được bảo tồn từ cá mút đá tới người. Điện tâm đồ của các nhóm cũng giống nhau dù số buồng khác.
 
-"Tim cá hai ngăn" là cách đếm hai buồng chính: một tâm nhĩ và một tâm thất. Trước tâm nhĩ còn có xoang tĩnh mạch, được Jensen và cộng sự (2014) coi là buồng tim thứ nhất. Mổ một con cá chép (giải phẫu cá chép), bạn sẽ thấy nhiều hơn hai phần.
+"Tim cá hai ngăn" là cách đếm hai buồng chính: một tâm nhĩ và một tâm thất. Trước tâm nhĩ còn có xoang tĩnh mạch, được Jensen và cộng sự (2014) coi là buồng tim thứ nhất. Mổ một con cá chép ([giải phẫu cá chép](/blog/giai-phau-ca-chep-va-ca-ro-phi/)), bạn sẽ thấy nhiều hơn hai phần.
 
 Tim bốn ngăn chia hoàn toàn của chim và của thú (như tim chuột bạch) không phải một bước trên cùng một con đường. Hai nhóm này tiến hoá tim bốn ngăn **độc lập**, từ những tổ tiên có tim ba ngăn khác nhau, một ví dụ của tiến hoá hội tụ (Clark et al., 2018; Jensen et al., 2014).
 

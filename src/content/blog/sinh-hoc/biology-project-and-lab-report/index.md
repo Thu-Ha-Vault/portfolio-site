@@ -30,9 +30,9 @@ isIndex: true
 - [Introduction to Data Analysis (Phân tích dữ liệu với R)](/topics/introduction-to-data-analysis/)
 - Genetics (Di truyền học)
 - Microbiology (Vi sinh vật học)
-- Botany (Thực vật học)
+- [Botany (Thực vật học)](/topics/botany/)
 - Invertebrate Zoology (Động vật không xương sống)
-- Vertebrate Zoology (Động vật có xương sống)
+- [Vertebrate Zoology (Động vật có xương sống)](/topics/vertebrate-zoology/)
 - Ecology (Cơ sở sinh thái học)
 
 ## Tất cả bài thực hành

@@ -204,7 +204,7 @@ So the statement "simple nutrients are absorbed through the cecum" holds for SCF
 
 ### In fish: gut length and the stomach
 
-The common carp belongs to the Cyprinidae, a group without a true stomach; the front of the intestine is enlarged but secretes neither acid nor pepsin. The stomach has been lost many times independently in jawed vertebrates, and stomach loss goes along with loss of stomach genes such as pepsinogen (Castro et al., 2014). Gut length in fish is linked to diet and habitat: species that eat plants and algae tend to have longer guts than carnivores, though the dietary groups overlap a lot (Duque-Correa et al., 2024). When the guts of a tilapia and a carp are laid side by side at dissection, the tilapia gut usually has more coils. A single pair of specimens like this is only a hint, not enough to draw a conclusion (see carp and tilapia anatomy).
+The common carp belongs to the Cyprinidae, a group without a true stomach; the front of the intestine is enlarged but secretes neither acid nor pepsin. The stomach has been lost many times independently in jawed vertebrates, and stomach loss goes along with loss of stomach genes such as pepsinogen (Castro et al., 2014). Gut length in fish is linked to diet and habitat: species that eat plants and algae tend to have longer guts than carnivores, though the dietary groups overlap a lot (Duque-Correa et al., 2024). When the guts of a tilapia and a carp are laid side by side at dissection, the tilapia gut usually has more coils. A single pair of specimens like this is only a hint, not enough to draw a conclusion (see [carp and tilapia anatomy](/en/blog/giai-phau-ca-chep-va-ca-ro-phi/)).
 
 ## Part B – Respiration
 
@@ -220,7 +220,7 @@ Insects take a completely different route. Instead of bringing blood to a surfac
 
 Fish have to pull O₂ from a much harder medium than air: air is about 21% O₂, while the concentration of O₂ dissolved in water is far lower (Clark et al., 2018).
 
-Dissect a carp and you will find four pairs of gills under the operculum, each with a gill arch, gill rakers and gill filaments (see carp and tilapia anatomy). Water enters the mouth, passes over the filaments and leaves through the gill slits. The mouth and operculum work together like two pumps, driving a nearly continuous, one-way flow of **water** (not air) across the gills.
+Dissect a carp and you will find four pairs of gills under the operculum, each with a gill arch, gill rakers and gill filaments (see [carp and tilapia anatomy](/en/blog/giai-phau-ca-chep-va-ca-ro-phi/)). Water enters the mouth, passes over the filaments and leaves through the gill slits. The mouth and operculum work together like two pumps, driving a nearly continuous, one-way flow of **water** (not air) across the gills.
 
 One-way flow makes the next step possible: inside the gill lamellae, blood flows opposite to the water. Piiper and Scheid (1975) classified fish gills as a countercurrent system and analyzed gas exchange data from a dogfish. Figure 3 shows what that means.
 

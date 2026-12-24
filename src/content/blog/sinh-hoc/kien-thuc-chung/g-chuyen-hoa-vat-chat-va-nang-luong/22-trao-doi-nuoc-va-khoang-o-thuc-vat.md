@@ -154,7 +154,7 @@ flowchart TB
 
 Đai Caspari (Casparian strip) là dải vách biến đổi chạy vòng quanh mỗi tế bào nội bì, trên vách xuyên tâm và vách ngang, chặn khuếch tán tự do của chất tan từ đất vào trụ; nội bì có đai này đã có ở rễ dương xỉ và thực vật hạt kín khoảng 400 triệu năm (Geldner, 2013). Roppolo et al. (2011) tìm ra họ protein CASP đánh dấu vùng màng nơi đai sẽ hình thành; thể đột biến kép CASP có đai mất tổ chức. Nội bì vì thế giống một biểu mô phân cực, với đai Caspari tương tự mối nối chặt ở biểu mô động vật (Barberon & Geldner, 2014).
 
-Giá trị của đai nằm ở chỗ chất tan muốn vào trụ phải qua màng sinh chất tế bào nội bì, nơi ion được chọn lọc, và ion đã nạp vào trụ khó rò ra ngoài (Steudle & Peterson, 1998). Ở rễ già, nội bì có thêm suberin, gần như không còn đường apoplast và aquaporin trở thành nơi điều chỉnh dòng nước. Câu hay gặp "apoplast nhanh, symplast chậm" chỉ là so sánh định tính, đúng sai tuỳ điều kiện. Hình ảnh nội bì trên lát cắt rễ có trong Giải phẫu lá, thân, rễ.
+Giá trị của đai nằm ở chỗ chất tan muốn vào trụ phải qua màng sinh chất tế bào nội bì, nơi ion được chọn lọc, và ion đã nạp vào trụ khó rò ra ngoài (Steudle & Peterson, 1998). Ở rễ già, nội bì có thêm suberin, gần như không còn đường apoplast và aquaporin trở thành nơi điều chỉnh dòng nước. Câu hay gặp "apoplast nhanh, symplast chậm" chỉ là so sánh định tính, đúng sai tuỳ điều kiện. Hình ảnh nội bì trên lát cắt rễ có trong [Giải phẫu lá, thân, rễ](/blog/giai-phau-la-than-re-cay-mot-la-mam-va-hai-la-mam/).
 
 ## 7. Ion khoáng: gradient điện hoá
 

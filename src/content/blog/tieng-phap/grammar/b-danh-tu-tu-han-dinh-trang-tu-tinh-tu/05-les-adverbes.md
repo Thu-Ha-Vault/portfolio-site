@@ -241,7 +241,7 @@ Bẫy chính tả cuối cùng: *plus tôt* (sớm hơn) và *plutôt* (đúng h
 - *pendant*: trong suốt một khoảng, việc đã kết thúc: *J'ai travaillé pendant trois heures*;
 - *dans*: sau một khoảng, ở tương lai: *Le train part dans dix minutes*.
 
-Xem thêm [il y a và depuis](/blog/fiches-de-synthese-pour-l-expression-tong-hop-cho-bai-viet/) và giới từ chỉ thời gian.
+Xem thêm [il y a và depuis](/blog/fiches-de-synthese-pour-l-expression-tong-hop-cho-bai-viet/) và [giới từ chỉ thời gian](/blog/parties-du-discours-prepositions-tu-loai-gioi-tu/).
 
 *Tôt* (sớm) và *tard* (muộn) là trạng từ đơn, không có đuôi *-ment*, chỉ thời điểm theo nghĩa chung, không so với lịch hẹn nào: sớm trong ngày, trong đời, trong sự nghiệp (COERLL, n.d.-d). *Il est tard. On y va?* Còn *en avance* (sớm), *en retard* (muộn), *à l'heure* (đúng giờ) là cụm không biến đổi và luôn so với một lịch hẹn (COERLL, n.d.-d): *Il est en retard. Il n'est jamais à l'heure.* Các cụm này hay đi với *être* và các động từ chuyển động như *arriver, partir, rentrer, revenir*, thường đứng cuối câu (COERLL, n.d.-d). Cả bốn động từ này chia với *être* ở passé composé; xem [nhóm động từ đi với être](/blog/verbes-pronominaux-modaux-impersonnels-et-infinitif-dong-tu-phan-than-khuyet-thi/).
 
