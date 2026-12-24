@@ -154,7 +154,7 @@ In *Personne n'a rien dit*, there are two negative words but only one negation i
 
 Since it isn't a negation, the article stays the same and does not become *de*. The OQLF (n.d.-d) example is *Nicole ne boira que du vin ce soir*. By the same rule, you say *Il ne boit que de l'eau*, and \**Il ne boit que d'eau* is incorrect.
 
-*Que* goes right before the part being restricted, so in compound tenses it comes after the past participle: *Je n'ai lu que deux pages*. Vietnamese puts *chỉ* ("only") before the verb (*tôi chỉ đọc hai trang*), and English uses *only*. Other ways to say "only," like *seulement*, are covered in the article on summary sheets for expression.
+*Que* goes right before the part being restricted, so in compound tenses it comes after the past participle: *Je n'ai lu que deux pages*. Vietnamese puts *chỉ* ("only") before the verb (*tôi chỉ đọc hai trang*), and English uses *only*. Other ways to say "only," like *seulement*, are covered in the article on [summary sheets for expression](/en/blog/fiches-de-synthese-pour-l-expression-tong-hop-cho-bai-viet/).
 
 ## 6. Articles after a negative: *pas de*, but *ce n'est pas un*
 

@@ -251,7 +251,7 @@ The Académie française offers a test. If it is preceded by *ne* or takes a com
 
 Your ear won't help here: in Lexique 3.83, *fatigant* and *fatiguant* share the same transcription [fatiɡɑ̃].
 
-Past participles used as adjectives agree like ordinary adjectives: *une porte fermée*. For an agent introduced by *par* or *de*, see the article on the passive voice.
+Past participles used as adjectives agree like ordinary adjectives: *une porte fermée*. For an agent introduced by *par* or *de*, see the article on the [passive voice](/en/blog/la-voix-passive-the-bi-dong/).
 
 ## 7. Vietnamese learners and French adjectives: advantages, risks, and a cheat sheet
 

@@ -70,7 +70,7 @@ Sách ngữ pháp cho người học chia động từ có đại từ thành b�
 
 **Chỉ có dạng có đại từ.** Một số động từ không tồn tại nếu bỏ *se*: *se souvenir de, s'enfuir, se méfier de, s'en aller*. Nhóm này có khoảng sáu mươi động từ ("une soixantaine") (Boulares & Frérot, n.d., tr. 88–89). Ở đây *se* không thay cho vai nào, nó là một phần của từ.
 
-**Nghĩa bị động.** Chủ ngữ thường là vật, và câu nói về cách sự vật thường được dùng: *Cette langue se lit et s'écrit de droite à gauche* (Boulares & Frérot, n.d., tr. 86–87), *Ce vin se boit frais*. Nhóm này nối sang bài thể bị động.
+**Nghĩa bị động.** Chủ ngữ thường là vật, và câu nói về cách sự vật thường được dùng: *Cette langue se lit et s'écrit de droite à gauche* (Boulares & Frérot, n.d., tr. 86–87), *Ce vin se boit frais*. Nhóm này nối sang bài [thể bị động](/blog/la-voix-passive-the-bi-dong/).
 
 **Bảng 2.** Bốn nhóm động từ có *se*
 

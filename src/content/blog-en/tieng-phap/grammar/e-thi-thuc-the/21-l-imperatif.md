@@ -85,7 +85,7 @@ The general rule fits in one sentence: take the *présent de l'indicatif* (prese
 
 A quick test: if the *tu* form ends in *-es* or is *vas*, drop the *-s*; otherwise (*finis, prends, fais, viens*) leave it alone. *Tu chantes* and *chante* sound exactly the same, so this mistake only shows up in writing.
 
-Each person has its own use. *Tu* is for one family member, friend or child. *Vous* is for several people, or for one person you keep at a polite distance. *Nous* is a suggestion to do something together, the equivalent of English *Let's*: *Allons au cinéma !* ("Let's go to the movies."). The textbook *Le Nouveau Taxi ! 1* puts the two forms side by side in its lesson on directions: *Tourne à gauche* to someone you know, *Tournez à droite* to a stranger (Capelle & Menand, 2009, p. 36). Phrases for making suggestions with *nous* are collected in expression summary sheets.
+Each person has its own use. *Tu* is for one family member, friend or child. *Vous* is for several people, or for one person you keep at a polite distance. *Nous* is a suggestion to do something together, the equivalent of English *Let's*: *Allons au cinéma !* ("Let's go to the movies."). The textbook *Le Nouveau Taxi ! 1* puts the two forms side by side in its lesson on directions: *Tourne à gauche* to someone you know, *Tournez à droite* to a stranger (Capelle & Menand, 2009, p. 36). Phrases for making suggestions with *nous* are collected in [expression summary sheets](/en/blog/fiches-de-synthese-pour-l-expression-tong-hop-cho-bai-viet/).
 
 ## 3. Four verbs that borrow from the subjunctive
 

@@ -153,7 +153,7 @@ Trong *Personne n'a rien dit*, có hai từ phủ định nhưng nghĩa chỉ ph
 
 Vì không phải phủ định, mạo từ giữ nguyên, không đổi thành *de*. Ví dụ của OQLF (n.d.-d) là *Nicole ne boira que du vin ce soir*. Theo cùng quy tắc, nói *Il ne boit que de l'eau*, còn \**Il ne boit que d'eau* là sai.
 
-*Que* đứng ngay trước phần bị giới hạn, nên ở thì ghép nó đứng sau quá khứ phân từ: *Je n'ai lu que deux pages*. Tiếng Việt đặt "chỉ" trước động từ ("tôi chỉ đọc hai trang"), tiếng Anh dùng *only*. Cách diễn đạt "chỉ" khác như *seulement* được bàn ở bài tổng hợp cách diễn đạt.
+*Que* đứng ngay trước phần bị giới hạn, nên ở thì ghép nó đứng sau quá khứ phân từ: *Je n'ai lu que deux pages*. Tiếng Việt đặt "chỉ" trước động từ ("tôi chỉ đọc hai trang"), tiếng Anh dùng *only*. Cách diễn đạt "chỉ" khác như *seulement* được bàn ở bài [tổng hợp cách diễn đạt](/blog/fiches-de-synthese-pour-l-expression-tong-hop-cho-bai-viet/).
 
 ## 6. Mạo từ sau phủ định: *pas de*, nhưng *ce n'est pas un*
 

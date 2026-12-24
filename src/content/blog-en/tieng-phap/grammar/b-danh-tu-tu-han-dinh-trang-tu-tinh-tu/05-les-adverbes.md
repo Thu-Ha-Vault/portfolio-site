@@ -219,7 +219,7 @@ Three special cases:
 - *mal → plus mal*. The form *pis* is considered old or literary and is usually replaced by *plus mal*; it survives in expressions such as *tant pis* and *de mal en pis* (OQLF, n.d.-e).
 - *beaucoup → plus*. *Davantage* means the same as *plus* but only modifies verbs: *Il faut travailler davantage*, never "davantage tôt" (OQLF, n.d.-c).
 
-The superlative of an adverb uses *le* (always masculine singular) + *plus/moins* + adverb, and it has only one form (COERLL, n.d.-c): *C'est elle qui court le plus vite*. Adjectives are different: they have to agree as *le/la/les* with the noun (*la plus rapide*); see [French adjectives](/en/blog/les-adjectifs-tinh-tu/) and superlatives. The superlative forms of *bien* are *le mieux* and *le moins bien*.
+The superlative of an adverb uses *le* (always masculine singular) + *plus/moins* + adverb, and it has only one form (COERLL, n.d.-c): *C'est elle qui court le plus vite*. Adjectives are different: they have to agree as *le/la/les* with the noun (*la plus rapide*); see [French adjectives](/en/blog/les-adjectifs-tinh-tu/) and [superlatives](/en/blog/fiches-de-synthese-pour-l-expression-tong-hop-cho-bai-viet/). The superlative forms of *bien* are *le mieux* and *le moins bien*.
 
 **Table 5.** Comparatives and superlatives
 
@@ -242,7 +242,7 @@ One last spelling trap: *plus tôt* (earlier) and *plutôt* (rather) sound the s
 - *pendant*: for the whole of a period that is over: *J'ai travaillé pendant trois heures*;
 - *dans*: after a period, in the future: *Le train part dans dix minutes*.
 
-See also il y a and depuis and prepositions of time.
+See also [il y a and depuis](/en/blog/fiches-de-synthese-pour-l-expression-tong-hop-cho-bai-viet/) and prepositions of time.
 
 *Tôt* (early) and *tard* (late) are simple adverbs with no *-ment* ending. They refer to a point in time in general, not measured against any appointment: early in the day, in life, in a career (COERLL, n.d.-d). *Il est tard. On y va?* By contrast, *en avance* (early), *en retard* (late) and *à l'heure* (on time) are invariable phrases that are always measured against a schedule (COERLL, n.d.-d): *Il est en retard. Il n'est jamais à l'heure.* These phrases often go with *être* and with verbs of movement such as *arriver, partir, rentrer, revenir*, usually at the end of the sentence (COERLL, n.d.-d). All four of those verbs take *être* in the passé composé; see [verbs that take être](/en/blog/verbes-pronominaux-modaux-impersonnels-et-infinitif-dong-tu-phan-than-khuyet-thi/).
 

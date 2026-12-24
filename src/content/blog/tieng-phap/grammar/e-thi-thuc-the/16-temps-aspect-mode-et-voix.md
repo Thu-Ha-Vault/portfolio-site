@@ -82,7 +82,7 @@ S–R–E là công cụ minh hoạ, không phải toàn bộ lý thuyết về 
 
 *Conditionnel présent* còn một giá trị thời gian ít được để ý: tương lai nhìn từ quá khứ. Khi động từ chính chuyển sang quá khứ, *Il dit qu'il téléphonera* thành *Il a dit qu'il téléphonerait* (Boularès & Frérot, 1997). Académie française (2015) gọi conditionnel présent và conditionnel passé (dạng thứ nhất) là những "futurs du passé". Quy tắc này là phần cốt lõi của bài [lời nói gián tiếp](/blog/le-discours-rapporte-cau-tuong-thuat/).
 
-Mỗi thì đơn (*je finis*) có một thì ghép đi cặp (*avoir* hoặc *être* + participe passé: *j'ai fini*), đặt sự việc trước mốc mà thì đơn chỉ ra: imparfait ↔ plus-que-parfait, futur simple ↔ futur antérieur, conditionnel présent ↔ conditionnel passé. Bảng đầy đủ ở bài các thức và trục thời gian và bảng tổng hợp các thì.
+Mỗi thì đơn (*je finis*) có một thì ghép đi cặp (*avoir* hoặc *être* + participe passé: *j'ai fini*), đặt sự việc trước mốc mà thì đơn chỉ ra: imparfait ↔ plus-que-parfait, futur simple ↔ futur antérieur, conditionnel présent ↔ conditionnel passé. Bảng đầy đủ ở bài [các thức và trục thời gian](/blog/les-modes-et-la-ligne-du-temps-cac-thuc-va-truc-thoi-gian/) và bảng tổng hợp các thì.
 
 Tiếng Việt không bắt buộc đánh dấu thì: "Hôm qua tôi đi Hà Nội" là quá khứ dù không có "đã", vì "hôm qua" đã cho mốc. Người học vì thế hay chọn thì Pháp theo trạng từ. Nhưng trạng từ không chọn thay được giữa imparfait và passé composé: *Hier, il pleuvait* và *Hier, il a plu* đều đúng, chỉ khác cách nhìn.
 
@@ -197,7 +197,7 @@ Bị động không có tác nhân phổ biến trong báo chí, văn bản phá
 
 ### Dạng pronominal mang nghĩa bị động
 
-Tiếng Pháp còn hai cấu trúc có nghĩa gần bị động. *Ce livre se vend bien* (cuốn sách này bán chạy) dùng động từ pronominal với chủ ngữ là vật chịu hành động. *Il s'est fait voler son portefeuille* (anh ấy bị móc ví) dùng *se faire* + infinitif, nhấn vào người chịu ảnh hưởng. Xem thêm Gaatone (1998) và các bài dạng bị động, [động từ pronominal](/blog/verbes-pronominaux-modaux-impersonnels-et-infinitif-dong-tu-phan-than-khuyet-thi/).
+Tiếng Pháp còn hai cấu trúc có nghĩa gần bị động. *Ce livre se vend bien* (cuốn sách này bán chạy) dùng động từ pronominal với chủ ngữ là vật chịu hành động. *Il s'est fait voler son portefeuille* (anh ấy bị móc ví) dùng *se faire* + infinitif, nhấn vào người chịu ảnh hưởng. Xem thêm Gaatone (1998) và các bài [dạng bị động](/blog/la-voix-passive-the-bi-dong/), [động từ pronominal](/blog/verbes-pronominaux-modaux-impersonnels-et-infinitif-dong-tu-phan-than-khuyet-thi/).
 
 | Cách nói | Câu | Ghi chú |
 | --- | --- | --- |
@@ -273,7 +273,7 @@ Chia động từ trong ngoặc. Câu 10–12: chuyển sang bị động nếu 
 
 Với người Việt, lỗi hay gặp nhất nằm ở câu hỏi thứ hai và thứ ba: imparfait hay passé composé, indicatif hay subjonctif sau động từ ý kiến. Bài tập nên làm tiếp: lấy một trang truyện tiếng Pháp, xếp các động từ imparfait và passé composé vào hai cột "nền" và "sự kiện".
 
-Các bài tiếp theo đi sâu từng câu hỏi. Thì và thể: [présent, passé récent và passé composé](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/), [imparfait và plus-que-parfait](/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/); tương lai: [futur proche và futur simple](/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/). Thức: [impératif](/blog/l-imperatif-thuc-menh-lenh/), [subjonctif](/blog/le-subjonctif-thuc-gia-dinh/), [câu với si và conditionnel](/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/). Dạng: dạng bị động.
+Các bài tiếp theo đi sâu từng câu hỏi. Thì và thể: [présent, passé récent và passé composé](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/), [imparfait và plus-que-parfait](/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/); tương lai: [futur proche và futur simple](/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/). Thức: [impératif](/blog/l-imperatif-thuc-menh-lenh/), [subjonctif](/blog/le-subjonctif-thuc-gia-dinh/), [câu với si và conditionnel](/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/). Dạng: [dạng bị động](/blog/la-voix-passive-the-bi-dong/).
 
 ## Tài liệu tham khảo
 

@@ -228,7 +228,7 @@ Ví dụ: *Elle s'est couchée tard* (có *se*); *Il a descendu les valises* (c�
 
 ### Với *être*: hợp với chủ ngữ
 
-Với *être* (không có *se*), quá khứ phân từ hợp giống và số với chủ ngữ, thêm *-e*, *-s*, *-es*: *Il est parti*, *Elle est partie*, *Ils sont partis*, *Elles sont parties* (COERLL, n.d.-d). Câu bị động theo đúng quy tắc này (*La lettre a été envoyée*); xem dạng bị động.
+Với *être* (không có *se*), quá khứ phân từ hợp giống và số với chủ ngữ, thêm *-e*, *-s*, *-es*: *Il est parti*, *Elle est partie*, *Ils sont partis*, *Elles sont parties* (COERLL, n.d.-d). Câu bị động theo đúng quy tắc này (*La lettre a été envoyée*); xem [dạng bị động](/blog/la-voix-passive-the-bi-dong/).
 
 ### Với *avoir*: hợp với COD đứng trước
 
@@ -322,7 +322,7 @@ Chia động từ trong ngoặc hoặc chọn dạng đúng.
 
 Ba dạng trong bài không phải ba quy tắc rời nhau. Chúng cho thấy tiếng Pháp gộp những phân biệt về thể mà tiếng Anh tách bằng hình thái (*-ing*, *have* + quá khứ phân từ, *do*). Trước mỗi động từ, bạn chỉ cần hỏi hai câu: sự việc đã xong hay đang diễn ra? Và cần thêm từ nào để người nghe hiểu đúng: *en train de*, *depuis*, *déjà*, *venir de*? Phần còn lại là hình thái đi kèm, và nó dễ nhớ hơn khi đi theo sơ đồ thay vì thuộc lòng danh sách: *se* trước, rồi tân ngữ trực tiếp, rồi nhóm đến/đi (Hình 2); để hợp giống số, hỏi COD ở đâu (Hình 3).
 
-Bài còn một giới hạn: chưa có số liệu về lỗi của người Việt với các dạng này, nên ba lỗi ở mục 9 chỉ là quan sát. Bước tiếp theo là đối lập passé composé với [imparfait](/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/), rồi đặt tất cả lên trục thời gian của các thức.
+Bài còn một giới hạn: chưa có số liệu về lỗi của người Việt với các dạng này, nên ba lỗi ở mục 9 chỉ là quan sát. Bước tiếp theo là đối lập passé composé với [imparfait](/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/), rồi đặt tất cả lên [trục thời gian của các thức](/blog/les-modes-et-la-ligne-du-temps-cac-thuc-va-truc-thoi-gian/).
 
 ## Tài liệu tham khảo
 

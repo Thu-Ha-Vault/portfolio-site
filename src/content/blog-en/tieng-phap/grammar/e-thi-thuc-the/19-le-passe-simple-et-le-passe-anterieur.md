@@ -267,7 +267,7 @@ Boularès and Frérot (1997) place the passé antérieur in a system of four pai
 | **passé antérieur** | **passé simple** | ***Quand il eut fini, il sortit.*** |
 | futur antérieur | futur simple | *Quand il aura fini, il sortira.* |
 
-COERLL's Cinderella story (n.d.-b) has *Quand elle eut fini de nettoyer les fenêtres, elle fit les lits* ("When she had finished cleaning the windows, she made the beds"), exactly the third pair. See also moods and the timeline and the tense summary table.
+COERLL's Cinderella story (n.d.-b) has *Quand elle eut fini de nettoyer les fenêtres, elle fit les lits* ("When she had finished cleaning the windows, she made the beds"), exactly the third pair. See also [moods and the timeline](/en/blog/les-modes-et-la-ligne-du-temps-cac-thuc-va-truc-thoi-gian/) and the tense summary table.
 
 ### Conjunctions: "usually," not "always"
 

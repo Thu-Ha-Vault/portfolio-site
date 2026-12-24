@@ -108,7 +108,7 @@ Công cụ thứ hai là **thời điểm tham chiếu**. Reichenbach (1947) tá
 
 *Hình 1. Ba lớp của một câu chuyện quá khứ: imparfait là dải nền, passé composé là điểm sự kiện trên dải, plus-que-parfait là điểm nằm trước mốc. Tự vẽ, phỏng theo ý tưởng của Reichenbach (1947).*
 
-Tiếng Anh có hình thái riêng cho việc đang diễn ra (*was doing*), nhưng không bắt buộc đánh dấu thói quen: *used to* và *would* là tuỳ chọn, còn *simple past* vẫn dịch được imparfait chỉ thói quen khi ngữ cảnh rõ (COERLL, n.d.-f). Tiếng Việt không chia động từ theo thì. Vũ (2021) nhận xét tiếng Việt xa lạ với khái niệm thì của động từ và đề xuất dạy thì tiếng Pháp cho người Việt bằng ngữ pháp đối chiếu. Khi cần, người nói thêm "đang", "thường", "đã… rồi", và thường bỏ luôn khi ngữ cảnh đủ rõ. Không có sẵn cảm giác chọn thì từ tiếng mẹ đẻ, người Việt cần một quy trình làm theo được từng bước. Trục thời gian chung của các thức có trong bài các thức và trục thời gian.
+Tiếng Anh có hình thái riêng cho việc đang diễn ra (*was doing*), nhưng không bắt buộc đánh dấu thói quen: *used to* và *would* là tuỳ chọn, còn *simple past* vẫn dịch được imparfait chỉ thói quen khi ngữ cảnh rõ (COERLL, n.d.-f). Tiếng Việt không chia động từ theo thì. Vũ (2021) nhận xét tiếng Việt xa lạ với khái niệm thì của động từ và đề xuất dạy thì tiếng Pháp cho người Việt bằng ngữ pháp đối chiếu. Khi cần, người nói thêm "đang", "thường", "đã… rồi", và thường bỏ luôn khi ngữ cảnh đủ rõ. Không có sẵn cảm giác chọn thì từ tiếng mẹ đẻ, người Việt cần một quy trình làm theo được từng bước. Trục thời gian chung của các thức có trong bài [các thức và trục thời gian](/blog/les-modes-et-la-ligne-du-temps-cac-thuc-va-truc-thoi-gian/).
 
 ## 4. Ba công dụng cốt lõi: đang diễn ra, trạng thái, thói quen
 

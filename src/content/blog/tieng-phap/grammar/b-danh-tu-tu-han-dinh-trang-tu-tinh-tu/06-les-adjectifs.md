@@ -249,7 +249,7 @@ Académie française đưa ra phép thử: có *ne* đứng trước hoặc có 
 
 Tai không giúp được ở đây: trong Lexique 3.83, *fatigant* và *fatiguant* cùng phiên âm [fatiɡɑ̃].
 
-Phân từ quá khứ dùng như tính từ hợp giống, số như tính từ thường: *une porte fermée*. Khi có tác nhân với *par* hoặc *de*, xem bài thể bị động.
+Phân từ quá khứ dùng như tính từ hợp giống, số như tính từ thường: *une porte fermée*. Khi có tác nhân với *par* hoặc *de*, xem bài [thể bị động](/blog/la-voix-passive-the-bi-dong/).
 
 ## 7. Người Việt học tính từ tiếng Pháp: lợi thế, rủi ro và bảng tra
 

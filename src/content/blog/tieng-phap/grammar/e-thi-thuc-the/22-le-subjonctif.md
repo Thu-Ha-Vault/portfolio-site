@@ -48,7 +48,7 @@ Cần tách **thức** khỏi **thì**. Thì cho biết sự việc xảy ra khi
 | OQLF (2025a)                                 | 5             | 3 thức có ngôi (indicatif, subjonctif, impératif), 2 thức không ngôi (infinitif, participe); conditionnel là một thì của indicatif |
 | Viện Hàn lâm Pháp (Académie française, 2015) | tuỳ quan điểm | conditionnel là thức theo ngữ pháp truyền thống, là thì của indicatif hoặc subjonctif theo nhiều nhà ngữ pháp hiện nay |
 
-Bảng 1. Ba cách đếm thức (xem thêm sơ đồ các thức và [conditionnel](/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/)). Dù đếm theo cách nào, subjonctif vẫn là một thức có ngôi.
+Bảng 1. Ba cách đếm thức (xem thêm [sơ đồ các thức](/blog/les-modes-et-la-ligne-du-temps-cac-thuc-va-truc-thoi-gian/) và [conditionnel](/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/)). Dù đếm theo cách nào, subjonctif vẫn là một thức có ngôi.
 
 Trong tiếng Pháp thông dụng, subjonctif chỉ còn dùng hai thì: présent và passé. Về hệ thống có bốn thì, nhưng imparfait và plus-que-parfait "pratiquement sortis de l'usage" (OQLF, n.d.-a); chỉ cần nhận ra khi đọc, như *Qu'il mourût* của Corneille (Académie française, n.d.-a). Subjonctif tự nó không chỉ thời gian: *J'insiste pour qu'il vienne* và *J'insistais pour qu'il vienne* dùng cùng dạng *vienne* (OQLF, n.d.-a). Nó cũng có thể đứng một mình để ra lệnh hay cầu mong: *Qu'il parte !* (Académie française, n.d.-a), *Pourvu qu'il fasse beau pendant mes vacances* (OQLF, n.d.-d), *Vive la France !* ([động từ -er](/blog/les-verbes-introduction-et-verbes-reguliers-au-present-dong-tu-gioi-thieu-va-chi/)).
 

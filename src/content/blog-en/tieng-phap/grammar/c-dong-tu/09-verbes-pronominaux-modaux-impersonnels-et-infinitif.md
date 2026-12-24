@@ -71,7 +71,7 @@ Learner grammars split pronominal verbs into four groups by meaning (Boulares & 
 
 **Inherently pronominal.** Some verbs do not exist without *se*: *se souvenir de, s'enfuir, se méfier de, s'en aller*. This group has about sixty verbs ("une soixantaine") (Boulares & Frérot, n.d., pp. 88–89). Here *se* stands in for no role at all; it is part of the word.
 
-**Passive meaning.** The subject is usually a thing, and the sentence describes how that thing is normally used: *Cette langue se lit et s'écrit de droite à gauche* (Boulares & Frérot, n.d., pp. 86–87), *Ce vin se boit frais*. This group links to the article on the passive voice.
+**Passive meaning.** The subject is usually a thing, and the sentence describes how that thing is normally used: *Cette langue se lit et s'écrit de droite à gauche* (Boulares & Frérot, n.d., pp. 86–87), *Ce vin se boit frais*. This group links to the article on the [passive voice](/en/blog/la-voix-passive-the-bi-dong/).
 
 **Table 2.** The four groups of verbs with *se*
 

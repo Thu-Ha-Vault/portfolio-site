@@ -260,7 +260,7 @@ Bảng D. Khuôn mệnh lệnh khẳng định so với khuôn thường.
 
 ## 8. Hợp giống quá khứ phân từ với COD đứng trước
 
-Với trợ động từ *avoir*, quá khứ phân từ hợp giống và số với COD **đứng trước**, mà đại từ COD luôn đứng trước: *Ces lettres, je les ai écrites.* Phân từ không hợp với COI, *y*, *en*: *Je leur ai parlé*. Khi *en* là COD, phân từ thường bất biến: *Des fraises ? J'en ai mangé* (OQLF, n.d.-a). Với *être*, phân từ hợp với chủ ngữ (*Elles sont parties*), xem [Passé composé](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/) và La voix passive. *Fait* trước nguyên thể luôn bất biến (OQLF, n.d.-b).
+Với trợ động từ *avoir*, quá khứ phân từ hợp giống và số với COD **đứng trước**, mà đại từ COD luôn đứng trước: *Ces lettres, je les ai écrites.* Phân từ không hợp với COI, *y*, *en*: *Je leur ai parlé*. Khi *en* là COD, phân từ thường bất biến: *Des fraises ? J'en ai mangé* (OQLF, n.d.-a). Với *être*, phân từ hợp với chủ ngữ (*Elles sont parties*), xem [Passé composé](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/) và [La voix passive](/blog/la-voix-passive-the-bi-dong/). *Fait* trước nguyên thể luôn bất biến (OQLF, n.d.-b).
 
 Người Pháp có hợp giống khi nói không? Audibert-Gibier (1992) phân tích ngữ liệu nói (hội thoại, nói trước công chúng, lời nói ở trường) và cho thấy, trái với ý kiến phổ biến, là **có**, kể cả với *avoir* khi tân ngữ đứng trước; tác giả phân biệt quy tắc học ở trường với cách hợp "tự phát" khi nói.
 

@@ -83,7 +83,7 @@ The *plus-que-parfait* places an action before a past anchor, usually given by a
 
 The *conditionnel présent* has a temporal use that often goes unnoticed: the future seen from the past. When the main verb shifts to the past, *Il dit qu'il téléphonera* becomes *Il a dit qu'il téléphonerait* (Boularès & Frérot, 1997). The Académie française (2015) calls the conditionnel présent and the conditionnel passé (first form) "futurs du passé." This rule sits at the core of [reported speech](/en/blog/le-discours-rapporte-cau-tuong-thuat/).
 
-Each simple tense (*je finis*) has a compound partner (*avoir* or *être* + past participle: *j'ai fini*) that places the event before the anchor the simple tense sets: imparfait ↔ plus-que-parfait, futur simple ↔ futur antérieur, conditionnel présent ↔ conditionnel passé. The full tables are in moods and the time line and tense summary table.
+Each simple tense (*je finis*) has a compound partner (*avoir* or *être* + past participle: *j'ai fini*) that places the event before the anchor the simple tense sets: imparfait ↔ plus-que-parfait, futur simple ↔ futur antérieur, conditionnel présent ↔ conditionnel passé. The full tables are in [moods and the time line](/en/blog/les-modes-et-la-ligne-du-temps-cac-thuc-va-truc-thoi-gian/) and tense summary table.
 
 Vietnamese does not require tense marking: "Hôm qua tôi đi Hà Nội" ("Yesterday I go to Hanoi") is past without the past marker "đã," because "hôm qua" (yesterday) supplies the anchor. Vietnamese learners therefore tend to pick a French tense from the time adverb. But the adverb cannot choose between imparfait and passé composé for you: *Hier, il pleuvait* and *Hier, il a plu* are both correct, and they differ only in viewpoint.
 
@@ -198,7 +198,7 @@ The agentless passive is common in journalism, legal texts and administrative wr
 
 ### Pronominal verbs with a passive meaning
 
-French has two more structures close to the passive in meaning. *Ce livre se vend bien* (this book sells well) uses a pronominal verb whose subject is the thing acted upon. *Il s'est fait voler son portefeuille* (he had his wallet stolen) uses *se faire* + infinitive and puts the focus on the person affected. See also Gaatone (1998) and the articles on the passive voice and [pronominal verbs](/en/blog/verbes-pronominaux-modaux-impersonnels-et-infinitif-dong-tu-phan-than-khuyet-thi/).
+French has two more structures close to the passive in meaning. *Ce livre se vend bien* (this book sells well) uses a pronominal verb whose subject is the thing acted upon. *Il s'est fait voler son portefeuille* (he had his wallet stolen) uses *se faire* + infinitive and puts the focus on the person affected. See also Gaatone (1998) and the articles on [the passive voice](/en/blog/la-voix-passive-the-bi-dong/) and [pronominal verbs](/en/blog/verbes-pronominaux-modaux-impersonnels-et-infinitif-dong-tu-phan-than-khuyet-thi/).
 
 | Construction | Sentence | Note |
 | --- | --- | --- |
@@ -274,7 +274,7 @@ Conjugate the verbs in parentheses. Items 10–12: make the sentence passive if 
 
 For Vietnamese learners, most errors come from the second and third questions: imparfait or passé composé, and indicatif or subjonctif after a verb of opinion. A good next exercise: take one page of a French story and sort its imparfait and passé composé verbs into two columns, "background" and "events."
 
-The next articles take each question in turn. Tense and aspect: [present, recent past and passé composé](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/), [imparfait and plus-que-parfait](/en/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/); the future: [futur proche and futur simple](/en/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/). Mood: [the imperative](/en/blog/l-imperatif-thuc-menh-lenh/), [the subjunctive](/en/blog/le-subjonctif-thuc-gia-dinh/), [si clauses and the conditionnel](/en/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/). Voice: the passive voice.
+The next articles take each question in turn. Tense and aspect: [present, recent past and passé composé](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/), [imparfait and plus-que-parfait](/en/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/); the future: [futur proche and futur simple](/en/blog/le-futur-proche-et-le-futur-simple-tuong-lai-gan-va-tuong-lai-don/). Mood: [the imperative](/en/blog/l-imperatif-thuc-menh-lenh/), [the subjunctive](/en/blog/le-subjonctif-thuc-gia-dinh/), [si clauses and the conditionnel](/en/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/). Voice: [the passive voice](/en/blog/la-voix-passive-the-bi-dong/).
 
 ## References
 

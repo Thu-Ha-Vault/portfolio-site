@@ -229,7 +229,7 @@ Examples: *Elle s'est couchée tard* (has *se*); *Il a descendu les valises* (ha
 
 ### With *être*: agree with the subject
 
-With *être* (no *se*), the past participle agrees in gender and number with the subject, adding *-e*, *-s* or *-es*: *Il est parti*, *Elle est partie*, *Ils sont partis*, *Elles sont parties* (COERLL, n.d.-d). The passive follows the same rule (*La lettre a été envoyée*); see the passive voice.
+With *être* (no *se*), the past participle agrees in gender and number with the subject, adding *-e*, *-s* or *-es*: *Il est parti*, *Elle est partie*, *Ils sont partis*, *Elles sont parties* (COERLL, n.d.-d). The passive follows the same rule (*La lettre a été envoyée*); see [the passive voice](/en/blog/la-voix-passive-the-bi-dong/).
 
 ### With *avoir*: agree with a preceding direct object
 
@@ -323,7 +323,7 @@ Conjugate the verb in parentheses or pick the correct form.
 
 The three forms here aren't three separate rules. Together they show French folding into one form the aspect distinctions that English marks on the verb (*-ing*, *have* + past participle, *do*). Before each verb, you only need two questions. Is the event finished or still in progress? And which helper word does the listener need to get it right: *en train de*, *depuis*, *déjà*, *venir de*? The rest is form, and it sticks better as a diagram than as a memorized list: *se* first, then the direct object, then the coming/going group (Figure 2); for agreement, ask where the COD is (Figure 3).
 
-One limit remains: there is no data yet on Vietnamese learners' errors with these forms, so the three errors in section 9 are observations only. The next step is to set the passé composé against the [imparfait](/en/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/), then place everything on the timeline of the moods.
+One limit remains: there is no data yet on Vietnamese learners' errors with these forms, so the three errors in section 9 are observations only. The next step is to set the passé composé against the [imparfait](/en/blog/l-imparfait-et-le-plus-que-parfait-qua-khu-chua-hoan-thanh-va-qua-khu-hoan-thanh/), then place everything on the [timeline of the moods](/en/blog/les-modes-et-la-ligne-du-temps-cac-thuc-va-truc-thoi-gian/).
 
 ## References
 

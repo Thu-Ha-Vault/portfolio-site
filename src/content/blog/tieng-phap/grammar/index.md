@@ -53,11 +53,11 @@ isIndex: true
 - [22 - Le subjonctif](/blog/le-subjonctif-thuc-gia-dinh/)
 - [23 - Les phrases avec si et le conditionnel](/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/)
 - [24 - Le discours rapporté](/blog/le-discours-rapporte-cau-tuong-thuat/)
-- 25 - La voix passive
+- [25 - La voix passive](/blog/la-voix-passive-the-bi-dong/)
 
 ### F - Trang tổng hợp cuối sổ
-- 26 - Les modes et la ligne du temps: sơ đồ French Moods, trục thời gian
-- 27 - Fiches de synthèse pour l'expression: cause, conséquence, opposition, plan… (dùng cho Writing)
+- [26 - Les modes et la ligne du temps](/blog/les-modes-et-la-ligne-du-temps-cac-thuc-va-truc-thoi-gian/): sơ đồ French Moods, trục thời gian
+- [27 - Fiches de synthèse pour l'expression](/blog/fiches-de-synthese-pour-l-expression-tong-hop-cho-bai-viet/): cause, conséquence, opposition, plan… (dùng cho Writing)
 
 ### G - Từ spreadsheet
 - 28 - Tableau récapitulatif des temps: sheet Các thì

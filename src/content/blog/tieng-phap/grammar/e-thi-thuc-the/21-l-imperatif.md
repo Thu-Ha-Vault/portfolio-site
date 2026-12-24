@@ -84,7 +84,7 @@ Quy tắc chung gói trong một câu: lấy dạng *présent de l'indicatif* (t
 
 Cách nhớ: ngôi *tu* tận cùng bằng *-es* hoặc là *vas* thì bỏ *-s*; còn lại (*finis, prends, fais, viens*) giữ nguyên. *Tu chantes* và *chante* đọc giống hệt nhau, nên lỗi này chỉ lộ ra trên giấy.
 
-Mỗi ngôi có chỗ dùng riêng. *Tu* dùng với một người thân, bạn bè, trẻ em. *Vous* dùng với nhiều người, hoặc với một người cần giữ khoảng cách lịch sự. *Nous* là lời rủ cùng làm, tương đương *Let's* trong tiếng Anh: *Allons au cinéma !* ("Đi xem phim đi."). Trong giáo trình *Le Nouveau Taxi ! 1*, bài chỉ đường đặt hai ngôi cạnh nhau: *Tourne à gauche* với người quen, *Tournez à droite* với người lạ (Capelle & Menand, 2009, tr. 36). Mẫu câu đề xuất với *nous* có ở các mẫu câu diễn đạt.
+Mỗi ngôi có chỗ dùng riêng. *Tu* dùng với một người thân, bạn bè, trẻ em. *Vous* dùng với nhiều người, hoặc với một người cần giữ khoảng cách lịch sự. *Nous* là lời rủ cùng làm, tương đương *Let's* trong tiếng Anh: *Allons au cinéma !* ("Đi xem phim đi."). Trong giáo trình *Le Nouveau Taxi ! 1*, bài chỉ đường đặt hai ngôi cạnh nhau: *Tourne à gauche* với người quen, *Tournez à droite* với người lạ (Capelle & Menand, 2009, tr. 36). Mẫu câu đề xuất với *nous* có ở [các mẫu câu diễn đạt](/blog/fiches-de-synthese-pour-l-expression-tong-hop-cho-bai-viet/).
 
 ## 3. Bốn động từ mượn dạng của subjonctif
 

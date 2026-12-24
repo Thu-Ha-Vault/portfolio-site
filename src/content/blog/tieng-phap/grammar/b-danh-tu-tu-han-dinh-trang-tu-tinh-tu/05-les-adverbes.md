@@ -218,7 +218,7 @@ Ba trường hợp đặc biệt:
 - *mal → plus mal*. Dạng *pis* được coi là cũ hoặc văn chương và thường được thay bằng *plus mal*; nó còn trong thành ngữ như *tant pis*, *de mal en pis* (OQLF, n.d.-e).
 - *beaucoup → plus*. *Davantage* đồng nghĩa với *plus* nhưng chỉ bổ nghĩa cho động từ: *Il faut travailler davantage*, không nói "davantage tôt" (OQLF, n.d.-c).
 
-So sánh nhất của trạng từ dùng *le* (luôn ở dạng giống đực số ít) + *plus/moins* + trạng từ, và chỉ có một dạng (COERLL, n.d.-c): *C'est elle qui court le plus vite*. Tính từ thì khác, phải hợp *le/la/les* theo danh từ (*la plus rapide*); xem [tính từ tiếng Pháp](/blog/les-adjectifs-tinh-tu/) và so sánh nhất. Dạng so sánh nhất của *bien* là *le mieux* và *le moins bien*.
+So sánh nhất của trạng từ dùng *le* (luôn ở dạng giống đực số ít) + *plus/moins* + trạng từ, và chỉ có một dạng (COERLL, n.d.-c): *C'est elle qui court le plus vite*. Tính từ thì khác, phải hợp *le/la/les* theo danh từ (*la plus rapide*); xem [tính từ tiếng Pháp](/blog/les-adjectifs-tinh-tu/) và [so sánh nhất](/blog/fiches-de-synthese-pour-l-expression-tong-hop-cho-bai-viet/). Dạng so sánh nhất của *bien* là *le mieux* và *le moins bien*.
 
 **Bảng 5.** So sánh hơn và so sánh nhất
 
@@ -241,7 +241,7 @@ Bẫy chính tả cuối cùng: *plus tôt* (sớm hơn) và *plutôt* (đúng h
 - *pendant*: trong suốt một khoảng, việc đã kết thúc: *J'ai travaillé pendant trois heures*;
 - *dans*: sau một khoảng, ở tương lai: *Le train part dans dix minutes*.
 
-Xem thêm il y a và depuis và giới từ chỉ thời gian.
+Xem thêm [il y a và depuis](/blog/fiches-de-synthese-pour-l-expression-tong-hop-cho-bai-viet/) và giới từ chỉ thời gian.
 
 *Tôt* (sớm) và *tard* (muộn) là trạng từ đơn, không có đuôi *-ment*, chỉ thời điểm theo nghĩa chung, không so với lịch hẹn nào: sớm trong ngày, trong đời, trong sự nghiệp (COERLL, n.d.-d). *Il est tard. On y va?* Còn *en avance* (sớm), *en retard* (muộn), *à l'heure* (đúng giờ) là cụm không biến đổi và luôn so với một lịch hẹn (COERLL, n.d.-d): *Il est en retard. Il n'est jamais à l'heure.* Các cụm này hay đi với *être* và các động từ chuyển động như *arriver, partir, rentrer, revenir*, thường đứng cuối câu (COERLL, n.d.-d). Cả bốn động từ này chia với *être* ở passé composé; xem [nhóm động từ đi với être](/blog/verbes-pronominaux-modaux-impersonnels-et-infinitif-dong-tu-phan-than-khuyet-thi/).
 

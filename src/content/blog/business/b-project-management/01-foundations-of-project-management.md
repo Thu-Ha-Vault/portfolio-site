@@ -14,7 +14,7 @@ vaultPath: >-
   Project Management.md
 url: /blog/foundations-of-project-management/
 topic: business
-updated: '2026-11-29'
+updated: '2026-12-23'
 date: '2026-11-29'
 status: draft
 order: 1

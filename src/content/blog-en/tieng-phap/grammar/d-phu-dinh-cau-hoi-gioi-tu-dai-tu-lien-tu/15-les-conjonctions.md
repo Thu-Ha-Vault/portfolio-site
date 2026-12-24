@@ -126,7 +126,7 @@ In English you say *When I grow up*, with the verb after *when* in the present. 
 
 If the action in the subordinate clause finishes before the action in the future, use the *futur antérieur* (future perfect) after *quand, après que, dès que, une fois que, aussitôt que* (Boularès & Frérot, 1997, pp. 50–51): *Dès que j'aurai fini, je t'appellerai*; *Une fois que tu auras reçu le dossier, envoie-le-moi.*
 
-*Pendant que, tandis que* + indicative mark two things happening at the same time (Boularès & Frérot, 1997, p. 64). *Tandis que* and *alors que* are also the two most common conjunctions of contrast, and sometimes keep a hint of time (Boularès & Frérot, 1997, p. 150). See also summary sheets for expression.
+*Pendant que, tandis que* + indicative mark two things happening at the same time (Boularès & Frérot, 1997, p. 64). *Tandis que* and *alors que* are also the two most common conjunctions of contrast, and sometimes keep a hint of time (Boularès & Frérot, 1997, p. 150). See also [summary sheets for expression](/en/blog/fiches-de-synthese-pour-l-expression-tong-hop-cho-bai-viet/).
 
 *Depuis que* ("since," time) and *puisque* ("since," cause) are a trap aimed squarely at English speakers, because English uses one word, *since*, for both: *Depuis qu'il habite à Lyon, il parle mieux français* (time) is different from *Puisqu'il habite à Lyon, il peut t'aider* (cause).
 

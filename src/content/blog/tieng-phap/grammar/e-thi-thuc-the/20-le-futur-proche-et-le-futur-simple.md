@@ -154,7 +154,7 @@ Khi sự việc đã "bắt đầu" hoặc có dấu hiệu trước mắt, ch�
 
 1. **Lịch trình đã định**: *Nous décollerons à 10 heures* (Boularès & Frérot, 1997, tr. 54–55).
 2. **Dự báo, lời hứa, mệnh lệnh, hướng dẫn** (Boularès & Frérot, 1997, tr. 48).
-3. **Sau *quand, lorsque, dès que*** khi nói về tương lai: *Quand je serai grand, je serai pilote* (Boularès & Frérot, 1997, tr. 48). Việc trong mệnh đề *quand* xong trước thì dùng futur antérieur: *Dès que je serai arrivé, je vous téléphonerai* (tr. 50–51). Xem [bài về liên từ](/blog/les-conjonctions-lien-tu/) và bài về trục thời gian.
+3. **Sau *quand, lorsque, dès que*** khi nói về tương lai: *Quand je serai grand, je serai pilote* (Boularès & Frérot, 1997, tr. 48). Việc trong mệnh đề *quand* xong trước thì dùng futur antérieur: *Dès que je serai arrivé, je vous téléphonerai* (tr. 50–51). Xem [bài về liên từ](/blog/les-conjonctions-lien-tu/) và [bài về trục thời gian](/blog/les-modes-et-la-ligne-du-temps-cac-thuc-va-truc-thoi-gian/).
 4. **Các giá trị khác** (OQLF, n.d.-c): futur lịch sử; chân lý chung (*Il y aura toujours des gens très riches*); futur lịch sự (*Cela fera vingt dollars*); phỏng đoán (*Ce sera sans doute ton père*); hệ quả của điều kiện (*Si tu acceptes, tu ne le regretteras pas*).
 
 Về phỏng đoán, Celle (2005) cho thấy futur tiếng Pháp và *will* tiếng Anh đều diễn đạt được phỏng đoán nhưng hiếm khi dịch sang nhau, nên đừng dịch máy móc *will* thành futur simple. Trong câu phỏng đoán, *sans doute* nghĩa là "có lẽ": Académie française ghi nghĩa "assurément" là cách dùng cổ điển, nghĩa hiện đại là "probablement, vraisemblablement", như *Il viendra sans doute* (Académie française, n.d.-a). Muốn nói "chắc chắn", dùng *sans aucun doute*.
@@ -306,7 +306,7 @@ Việc sắp xảy ra trong vài giây, vài phút có thể dùng *être sur le
 
 Futur proche và futur simple thay được cho nhau trong phần lớn câu nói hằng ngày, nhưng không phải mọi câu. Ở Orléans, tỉ lệ futur proche tăng từ khoảng 41–42 % lên 72 % trong khoảng 40 năm (Abouda & Skrovec, 2017); futur simple giữ các vị trí riêng: sau *quand*, lịch trình, dự báo, lời hứa, mệnh lệnh, văn viết, việc ở xa và, ở một số vùng, câu phủ định. Câu hỏi "việc này còn nối với hiện tại không" dùng được nhiều hơn "gần hay xa", vì giải thích được cả *Il va pleuvoir* lẫn *Il va neiger demain*.
 
-Kết quả ngữ liệu khác nhau theo vùng và thời điểm, và chưa có dữ liệu về người Việt; ba rủi ro ở mục 5 vẫn là giả thuyết. Bài tập nên làm tiếp: viết một đoạn về kế hoạch cuối tuần bằng futur proche, rồi viết lại thành thông báo chính thức bằng futur simple. Đọc tiếp: [câu điều kiện và conditionnel](/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/), [câu tường thuật](/blog/le-discours-rapporte-cau-tuong-thuat/), thức và trục thời gian.
+Kết quả ngữ liệu khác nhau theo vùng và thời điểm, và chưa có dữ liệu về người Việt; ba rủi ro ở mục 5 vẫn là giả thuyết. Bài tập nên làm tiếp: viết một đoạn về kế hoạch cuối tuần bằng futur proche, rồi viết lại thành thông báo chính thức bằng futur simple. Đọc tiếp: [câu điều kiện và conditionnel](/blog/les-phrases-avec-si-et-le-conditionnel-cau-dieu-kien-si-va-thuc-dieu-kien/), [câu tường thuật](/blog/le-discours-rapporte-cau-tuong-thuat/), [thức và trục thời gian](/blog/les-modes-et-la-ligne-du-temps-cac-thuc-va-truc-thoi-gian/).
 
 ## Câu hỏi thường gặp
 

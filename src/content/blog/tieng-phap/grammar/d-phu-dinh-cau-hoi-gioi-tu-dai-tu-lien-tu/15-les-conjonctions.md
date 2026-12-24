@@ -123,7 +123,7 @@ Tiếng Anh nói *When I grow up*, động từ sau *when* ở hiện tại. Ti�
 
 Nếu hành động trong mệnh đề phụ xong trước hành động ở futur, dùng futur antérieur sau *quand, après que, dès que, une fois que, aussitôt que* (Boularès & Frérot, 1997, tr. 50–51): *Dès que j'aurai fini, je t'appellerai*; *Une fois que tu auras reçu le dossier, envoie-le-moi.*
 
-*Pendant que, tandis que* + indicatif chỉ hai việc diễn ra cùng lúc (Boularès & Frérot, 1997, tr. 64). *Tandis que* và *alors que* còn là hai liên từ đối lập thông dụng nhất, đôi khi vẫn giữ sắc thái thời gian (Boularès & Frérot, 1997, tr. 150). Xem thêm bảng tổng hợp diễn đạt.
+*Pendant que, tandis que* + indicatif chỉ hai việc diễn ra cùng lúc (Boularès & Frérot, 1997, tr. 64). *Tandis que* và *alors que* còn là hai liên từ đối lập thông dụng nhất, đôi khi vẫn giữ sắc thái thời gian (Boularès & Frérot, 1997, tr. 150). Xem thêm [bảng tổng hợp diễn đạt](/blog/fiches-de-synthese-pour-l-expression-tong-hop-cho-bai-viet/).
 
 *Depuis que* (từ khi) và *puisque* (vì) là một cặp bẫy riêng cho người biết tiếng Anh, vì tiếng Anh dùng chung một chữ *since*: *Depuis qu'il habite à Lyon, il parle mieux français* (thời gian) khác *Puisqu'il habite à Lyon, il peut t'aider* (nguyên nhân).
 
