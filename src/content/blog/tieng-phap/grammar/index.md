@@ -60,9 +60,9 @@ isIndex: true
 - [27 - Fiches de synthèse pour l'expression](/blog/fiches-de-synthese-pour-l-expression-tong-hop-cho-bai-viet/): cause, conséquence, opposition, plan… (dùng cho Writing)
 
 ### G - Từ spreadsheet
-- 28 - Tableau récapitulatif des temps: sheet Các thì
-- 29 - Modes et structure de la phrase: sheet Ngữ pháp
-- 30 - Parties du discours - les verbes: sheet Từ loại
+- [28 - Tableau récapitulatif des temps](/blog/tableau-recapitulatif-des-temps-bang-tong-hop-cac-thi/): sheet Các thì
+- [29 - Modes et structure de la phrase](/blog/modes-et-structure-de-la-phrase-thuc-va-cau-truc-cau/): sheet Ngữ pháp
+- [30 - Parties du discours - les verbes](/blog/parties-du-discours-les-verbes-tu-loai-dong-tu/): sheet Từ loại
 - 31 - Parties du discours - noms et articles
 - 32 - Parties du discours - pronoms et déterminants
 - 33 - Parties du discours - adjectifs et adverbes

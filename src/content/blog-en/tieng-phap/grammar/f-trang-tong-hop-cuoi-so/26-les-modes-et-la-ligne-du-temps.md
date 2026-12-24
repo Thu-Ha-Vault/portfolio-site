@@ -58,7 +58,7 @@ The OQLF's *Grand dictionnaire terminologique* defines mood as the property of a
 Sources disagree on three items: conditionnel, gérondif, and participe. Every source includes indicatif, subjonctif, impératif, and infinitif. A six-mood list is just another way of grouping those three disputed items.
 
 - **Five moods (OQLF)**: three personal moods (personnels), indicatif, subjonctif, and impératif; two impersonal moods (impersonnels), infinitif and participe (OQLF, 2025).
-- **Seven moods**: the count common in schools, which adds conditionnel to the personal group and gérondif to the impersonal group (see Moods and sentence structure).
+- **Seven moods**: the count common in schools, which adds conditionnel to the personal group and gérondif to the impersonal group (see [Moods and sentence structure](/en/blog/modes-et-structure-de-la-phrase-thuc-va-cau-truc-cau/)).
 
 The gérondif is *en* + participe présent (*en marchant*) (Boularès & Frérot, 1997, pp. 80–81). Since it is built from the participe présent, the tidiest option is to file it under participe; the OQLF's five-mood list has no separate entry for it. A list that drops participe but keeps gérondif leaves out the very form the gérondif is made from.
 
@@ -197,7 +197,7 @@ In Figure 1, simple tenses (circles) are the anchors; compound tenses (squares) 
 
 ### 5.3. Vietnamese: no verb conjugation
 
-Vietnamese has no inflectional tense: verbs never change form. Time is shown with words such as *đã* (already/past), *đang* (in progress), *sẽ* (will), *vừa* (just), *sắp* (about to), or simply by context. Phan (2023) argues that even without inflectional tense, Vietnamese still has tense at the syntactic level, and that *đã* can carry past or perfect meaning depending on context. The key point: *Hôm qua tôi đi Huế* ("Yesterday I go to Huế") is complete without *đã*, while French **requires** a tense choice for every finite verb. The Vietnamese column in Table 2 is a memory aid, not a one-to-one translation. For backshifting in reported speech, see [Reported speech](/en/blog/le-discours-rapporte-cau-tuong-thuat/); the full tense chart is in Summary table of tenses.
+Vietnamese has no inflectional tense: verbs never change form. Time is shown with words such as *đã* (already/past), *đang* (in progress), *sẽ* (will), *vừa* (just), *sắp* (about to), or simply by context. Phan (2023) argues that even without inflectional tense, Vietnamese still has tense at the syntactic level, and that *đã* can carry past or perfect meaning depending on context. The key point: *Hôm qua tôi đi Huế* ("Yesterday I go to Huế") is complete without *đã*, while French **requires** a tense choice for every finite verb. The Vietnamese column in Table 2 is a memory aid, not a one-to-one translation. For backshifting in reported speech, see [Reported speech](/en/blog/le-discours-rapporte-cau-tuong-thuat/); the full tense chart is in [Summary table of tenses](/en/blog/tableau-recapitulatif-des-temps-bang-tong-hop-cac-thi/).
 
 ## 6. How much of real text does each mood take up?
 

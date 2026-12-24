@@ -82,7 +82,7 @@ S–R–E là công cụ minh hoạ, không phải toàn bộ lý thuyết về 
 
 *Conditionnel présent* còn một giá trị thời gian ít được để ý: tương lai nhìn từ quá khứ. Khi động từ chính chuyển sang quá khứ, *Il dit qu'il téléphonera* thành *Il a dit qu'il téléphonerait* (Boularès & Frérot, 1997). Académie française (2015) gọi conditionnel présent và conditionnel passé (dạng thứ nhất) là những "futurs du passé". Quy tắc này là phần cốt lõi của bài [lời nói gián tiếp](/blog/le-discours-rapporte-cau-tuong-thuat/).
 
-Mỗi thì đơn (*je finis*) có một thì ghép đi cặp (*avoir* hoặc *être* + participe passé: *j'ai fini*), đặt sự việc trước mốc mà thì đơn chỉ ra: imparfait ↔ plus-que-parfait, futur simple ↔ futur antérieur, conditionnel présent ↔ conditionnel passé. Bảng đầy đủ ở bài [các thức và trục thời gian](/blog/les-modes-et-la-ligne-du-temps-cac-thuc-va-truc-thoi-gian/) và bảng tổng hợp các thì.
+Mỗi thì đơn (*je finis*) có một thì ghép đi cặp (*avoir* hoặc *être* + participe passé: *j'ai fini*), đặt sự việc trước mốc mà thì đơn chỉ ra: imparfait ↔ plus-que-parfait, futur simple ↔ futur antérieur, conditionnel présent ↔ conditionnel passé. Bảng đầy đủ ở bài [các thức và trục thời gian](/blog/les-modes-et-la-ligne-du-temps-cac-thuc-va-truc-thoi-gian/) và [bảng tổng hợp các thì](/blog/tableau-recapitulatif-des-temps-bang-tong-hop-cac-thi/).
 
 Tiếng Việt không bắt buộc đánh dấu thì: "Hôm qua tôi đi Hà Nội" là quá khứ dù không có "đã", vì "hôm qua" đã cho mốc. Người học vì thế hay chọn thì Pháp theo trạng từ. Nhưng trạng từ không chọn thay được giữa imparfait và passé composé: *Hier, il pleuvait* và *Hier, il a plu* đều đúng, chỉ khác cách nhìn.
 

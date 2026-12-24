@@ -127,7 +127,7 @@ Nhiều động từ có gốc passé simple trùng với participe passé: *bu 
 
 ### Dấu mũ ở *nous* và *vous*
 
-Ngôi *nous* và *vous* luôn có dấu mũ trên nguyên âm của khuôn (*-âmes, -îmes, -ûmes, -înmes*). Dấu này vẫn bắt buộc theo chính tả sửa đổi (xem [bảng chữ cái và dấu](/blog/alphabet-accents-et-prononciation-bang-chu-cai-dau-va-phat-am/)). Bảng chia đầy đủ có ở bảng động từ.
+Ngôi *nous* và *vous* luôn có dấu mũ trên nguyên âm của khuôn (*-âmes, -îmes, -ûmes, -înmes*). Dấu này vẫn bắt buộc theo chính tả sửa đổi (xem [bảng chữ cái và dấu](/blog/alphabet-accents-et-prononciation-bang-chu-cai-dau-va-phat-am/)). Bảng chia đầy đủ có ở [bảng động từ](/blog/parties-du-discours-les-verbes-tu-loai-dong-tu/).
 
 ## 3. Bẫy đồng hình và cách đọc
 
@@ -265,7 +265,7 @@ Boularès và Frérot (1997) đặt passé antérieur trong hệ thống bốn c
 | **passé antérieur** | **passé simple** | ***Quand il eut fini, il sortit.*** |
 | futur antérieur | futur simple | *Quand il aura fini, il sortira.* |
 
-Truyện Lọ Lem của COERLL (n.d.-b) có câu *Quand elle eut fini de nettoyer les fenêtres, elle fit les lits* ("Lau cửa sổ xong, cô dọn giường"), đúng cặp thứ ba. Xem thêm [thức và trục thời gian](/blog/les-modes-et-la-ligne-du-temps-cac-thuc-va-truc-thoi-gian/) và bảng tổng hợp các thì.
+Truyện Lọ Lem của COERLL (n.d.-b) có câu *Quand elle eut fini de nettoyer les fenêtres, elle fit les lits* ("Lau cửa sổ xong, cô dọn giường"), đúng cặp thứ ba. Xem thêm [thức và trục thời gian](/blog/les-modes-et-la-ligne-du-temps-cac-thuc-va-truc-thoi-gian/) và [bảng tổng hợp các thì](/blog/tableau-recapitulatif-des-temps-bang-tong-hop-cac-thi/).
 
 ### Liên từ: "thường", không phải "luôn"
 

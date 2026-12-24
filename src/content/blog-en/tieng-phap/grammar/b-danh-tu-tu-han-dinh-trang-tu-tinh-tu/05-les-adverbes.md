@@ -188,7 +188,7 @@ When the verb is negated, the adverb comes after the negation word (COERLL, n.d.
 
 An adverb that modifies an adjective or another adverb usually goes right before it: *vraiment bon, très vite, trop lentement* (COERLL, n.d.-a). That's a tendency rather than a hard rule: degree adverbs can appear either to the left or to the right of the word they modify (Abeillé & Godard, 2003). With a plain adjective, use *très*, not *beaucoup*: OQLF treats *beaucoup* meaning "very" before an adjective as an old usage. *Beaucoup* still sits naturally before a comparative: *beaucoup plus grande* (OQLF, n.d.-b).
 
-Sentence adverbs that comment on the whole statement (*malheureusement, heureusement*) usually come first, followed by a comma, or at the end (COERLL, n.d.-a): *Malheureusement, on n'a pas assez d'argent*. According to Bonami and Godard (2008), the content of an evaluative adverb is not part of the main content of the sentence. When you say *Malheureusement, il est parti*, you are asserting that he left; "unfortunately" is your attitude toward it. See also sentence structure.
+Sentence adverbs that comment on the whole statement (*malheureusement, heureusement*) usually come first, followed by a comma, or at the end (COERLL, n.d.-a): *Malheureusement, on n'a pas assez d'argent*. According to Bonami and Godard (2008), the content of an evaluative adverb is not part of the main content of the sentence. When you say *Malheureusement, il est parti*, you are asserting that he left; "unfortunately" is your attitude toward it. See also [sentence structure](/en/blog/modes-et-structure-de-la-phrase-thuc-va-cau-truc-cau/).
 
 **Table 4.** French, English and Vietnamese side by side
 

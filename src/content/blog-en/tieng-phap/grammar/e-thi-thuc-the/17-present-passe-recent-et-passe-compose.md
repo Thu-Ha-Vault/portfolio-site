@@ -164,7 +164,7 @@ When translating "đã + verb," ask whether the event is a completed block or ba
 
 ## 6. Forming the passé composé
 
-Passé composé = *avoir* or *être* in the présent + past participle (COERLL, n.d.-c). The same template, with only the auxiliary's tense changed, gives the other compound tenses: *avoir/être* in the imparfait for the plus-que-parfait (*il avait mangé*), in the subjunctive for the past subjunctive (*qu'il ait mangé*). See [the subjunctive](/en/blog/le-subjonctif-thuc-gia-dinh/) and the tense summary table.
+Passé composé = *avoir* or *être* in the présent + past participle (COERLL, n.d.-c). The same template, with only the auxiliary's tense changed, gives the other compound tenses: *avoir/être* in the imparfait for the plus-que-parfait (*il avait mangé*), in the subjunctive for the past subjunctive (*qu'il ait mangé*). See [the subjunctive](/en/blog/le-subjonctif-thuc-gia-dinh/) and the [tense summary table](/en/blog/tableau-recapitulatif-des-temps-bang-tong-hop-cac-thi/).
 
 ### Past participles
 

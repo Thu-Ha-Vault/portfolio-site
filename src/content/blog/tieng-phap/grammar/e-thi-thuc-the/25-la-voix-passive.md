@@ -77,7 +77,7 @@ flowchart TB
 
 Ví dụ tự đặt, theo quy tắc của Boularès và Frérot (1997).
 
-Ở thì ghép, *été* là participe passé của *être*, vốn chia với *avoir* (*j'ai été*). *Été* luôn bất biến; OQLF xếp nó vào nhóm participe passé không hợp (OQLF, n.d.-c). Chỉ participe passé của động từ chính đổi: *Les lignes ont été construites*, không bao giờ *étés*. Ôn cách chia ở bảng tổng hợp các thì và [bài passé composé](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/).
+Ở thì ghép, *été* là participe passé của *être*, vốn chia với *avoir* (*j'ai été*). *Été* luôn bất biến; OQLF xếp nó vào nhóm participe passé không hợp (OQLF, n.d.-c). Chỉ participe passé của động từ chính đổi: *Les lignes ont été construites*, không bao giờ *étés*. Ôn cách chia ở [bảng tổng hợp các thì](/blog/tableau-recapitulatif-des-temps-bang-tong-hop-cac-thi/) và [bài passé composé](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/).
 
 Với *devoir, pouvoir, sembler, paraître*, bị động nằm ở **động từ nguyên thể** đi sau: *Ils devront présenter leur projet* → *Leur projet devra être présenté* (Boularès & Frérot, 1997, tr. 84); đáp án bài tập của sách có *Un vaccin pourrait être mis au point*. Một lỗi dễ mắc là viết *Le projet doit présenté*: participe passé có rồi, nhưng thiếu *être* của nguyên thể bị động.
 
@@ -169,7 +169,7 @@ Với động từ có COI, *on* là lựa chọn duy nhất (mục 3). Với đ
 
 Động từ có *se* nghĩa bị động (*verbe pronominal de sens passif*) thường có chủ ngữ là vật, nói về điều chung, không nêu tác nhân (Boularès & Frérot, 1997, tr. 86): *Cette langue se lit et s'écrit de droite à gauche*; *C'est un vin qui se boit très frais*. *Se* ở đây không có nghĩa chủ ngữ tự tác động lên chính nó; Zribi-Hertz (1982) chỉ ra rằng người nghe vẫn hiểu có một tác nhân là người.
 
-Khác với *se* chỉ thay đổi tự diễn ra, không có tác nhân: *La porte s'est ouverte*, *Hanoï se développe*. Phép thử là thêm *volontairement*: theo Creissels (2006, dẫn theo da Cunha & Abeillé, 2020), *La porte a été ouverte volontairement* tự nhiên, *#La porte s'est ouverte volontairement* thì không. Xem [bài động từ có se](/blog/verbes-pronominaux-modaux-impersonnels-et-infinitif-dong-tu-phan-than-khuyet-thi/) và bài các loại động từ.
+Khác với *se* chỉ thay đổi tự diễn ra, không có tác nhân: *La porte s'est ouverte*, *Hanoï se développe*. Phép thử là thêm *volontairement*: theo Creissels (2006, dẫn theo da Cunha & Abeillé, 2020), *La porte a été ouverte volontairement* tự nhiên, *#La porte s'est ouverte volontairement* thì không. Xem [bài động từ có se](/blog/verbes-pronominaux-modaux-impersonnels-et-infinitif-dong-tu-phan-than-khuyet-thi/) và [bài các loại động từ](/blog/parties-du-discours-les-verbes-tu-loai-dong-tu/).
 
 ### *Se faire* và *se laisser* + nguyên thể
 

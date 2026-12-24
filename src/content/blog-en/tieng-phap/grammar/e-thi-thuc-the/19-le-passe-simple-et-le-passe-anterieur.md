@@ -129,7 +129,7 @@ Many verbs have a passé simple stem that matches the past participle: *bu → j
 
 ### The circumflex in *nous* and *vous*
 
-The *nous* and *vous* forms always carry a circumflex on the pattern vowel (*-âmes, -îmes, -ûmes, -înmes*). It is still required under the reformed spelling (see [the alphabet and accents](/en/blog/alphabet-accents-et-prononciation-bang-chu-cai-dau-va-phat-am/)). Full conjugation tables are in the verb tables.
+The *nous* and *vous* forms always carry a circumflex on the pattern vowel (*-âmes, -îmes, -ûmes, -înmes*). It is still required under the reformed spelling (see [the alphabet and accents](/en/blog/alphabet-accents-et-prononciation-bang-chu-cai-dau-va-phat-am/)). Full conjugation tables are in [the verb tables](/en/blog/parties-du-discours-les-verbes-tu-loai-dong-tu/).
 
 ## 3. Look-alike forms and how to read them
 
@@ -267,7 +267,7 @@ Boularès and Frérot (1997) place the passé antérieur in a system of four pai
 | **passé antérieur** | **passé simple** | ***Quand il eut fini, il sortit.*** |
 | futur antérieur | futur simple | *Quand il aura fini, il sortira.* |
 
-COERLL's Cinderella story (n.d.-b) has *Quand elle eut fini de nettoyer les fenêtres, elle fit les lits* ("When she had finished cleaning the windows, she made the beds"), exactly the third pair. See also [moods and the timeline](/en/blog/les-modes-et-la-ligne-du-temps-cac-thuc-va-truc-thoi-gian/) and the tense summary table.
+COERLL's Cinderella story (n.d.-b) has *Quand elle eut fini de nettoyer les fenêtres, elle fit les lits* ("When she had finished cleaning the windows, she made the beds"), exactly the third pair. See also [moods and the timeline](/en/blog/les-modes-et-la-ligne-du-temps-cac-thuc-va-truc-thoi-gian/) and [the tense summary table](/en/blog/tableau-recapitulatif-des-temps-bang-tong-hop-cac-thi/).
 
 ### Conjunctions: "usually," not "always"
 

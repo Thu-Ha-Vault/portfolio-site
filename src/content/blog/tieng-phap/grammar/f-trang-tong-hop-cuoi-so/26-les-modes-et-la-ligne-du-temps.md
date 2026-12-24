@@ -57,7 +57,7 @@ Theo *Grand dictionnaire terminologique* của OQLF, thức là đặc điểm c
 Các nguồn đếm khác nhau ở ba mục: conditionnel, gérondif và participe; indicatif, subjonctif, impératif và infinitif thì nguồn nào cũng có. Một danh sách sáu thức chỉ là một cách gộp khác của ba mục ấy.
 
 - **Năm thức (OQLF)**: ba thức có ngôi (personnels) là indicatif, subjonctif, impératif; hai thức không ngôi (impersonnels) là infinitif và participe (OQLF, 2025).
-- **Bảy thức**: cách đếm thường gặp ở trường, thêm conditionnel vào nhóm có ngôi và gérondif vào nhóm không ngôi (xem Modes et structure de la phrase).
+- **Bảy thức**: cách đếm thường gặp ở trường, thêm conditionnel vào nhóm có ngôi và gérondif vào nhóm không ngôi (xem [Modes et structure de la phrase](/blog/modes-et-structure-de-la-phrase-thuc-va-cau-truc-cau/)).
 
 Gérondif là *en* + participe présent (*en marchant*) (Boularès & Frérot, 1997, tr. 80–81). Vì được tạo từ participe présent, xếp nó dưới participe là cách gọn nhất; danh sách năm thức của OQLF không có mục riêng cho gérondif. Ngược lại, một danh sách bỏ participe nhưng giữ gérondif sẽ thiếu chính dạng mà gérondif được tạo ra.
 
@@ -196,7 +196,7 @@ Trong Hình 1, thì đơn (chấm tròn) là các mốc; thì kép (ô vuông) n
 
 ### 5.3. Tiếng Việt: không chia động từ
 
-Tiếng Việt không có thì biến tố: động từ không đổi hình. Thời gian được cho biết bằng các từ như *đã, đang, sẽ, vừa, sắp*, hoặc bằng ngữ cảnh. Phan (2023) lập luận rằng dù không có thì biến tố, tiếng Việt vẫn có thì ở cấp cú pháp, và *đã* có thể mang nghĩa quá khứ hoặc hoàn thành tuỳ ngữ cảnh. Điểm cần nhớ: *Hôm qua tôi đi Huế* vẫn trọn nghĩa mà không cần *đã*, còn tiếng Pháp **bắt buộc** chọn một thì cho mỗi động từ chia. Cột "tiếng Việt gần nhất" trong Bảng 2 chỉ là gợi ý để nhớ, không phải bản dịch một – một. Về lùi thì khi tường thuật, xem [Le discours rapporté](/blog/le-discours-rapporte-cau-tuong-thuat/); bảng đầy đủ các thì có ở Tableau récapitulatif des temps.
+Tiếng Việt không có thì biến tố: động từ không đổi hình. Thời gian được cho biết bằng các từ như *đã, đang, sẽ, vừa, sắp*, hoặc bằng ngữ cảnh. Phan (2023) lập luận rằng dù không có thì biến tố, tiếng Việt vẫn có thì ở cấp cú pháp, và *đã* có thể mang nghĩa quá khứ hoặc hoàn thành tuỳ ngữ cảnh. Điểm cần nhớ: *Hôm qua tôi đi Huế* vẫn trọn nghĩa mà không cần *đã*, còn tiếng Pháp **bắt buộc** chọn một thì cho mỗi động từ chia. Cột "tiếng Việt gần nhất" trong Bảng 2 chỉ là gợi ý để nhớ, không phải bản dịch một – một. Về lùi thì khi tường thuật, xem [Le discours rapporté](/blog/le-discours-rapporte-cau-tuong-thuat/); bảng đầy đủ các thì có ở [Tableau récapitulatif des temps](/blog/tableau-recapitulatif-des-temps-bang-tong-hop-cac-thi/).
 
 ## 6. Mỗi thức chiếm bao nhiêu trong văn bản thật?
 

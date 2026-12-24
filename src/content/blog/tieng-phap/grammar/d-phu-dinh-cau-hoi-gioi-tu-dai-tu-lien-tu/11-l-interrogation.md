@@ -126,7 +126,7 @@ Văn viết còn có kiểu đặt danh từ sau động từ mà không thêm �
 
 ### Thì ghép, phủ định, *est-ce* và *y a-t-il*
 
-Ở thì ghép, đại từ đảo với trợ động từ chứ không đảo với phân từ: *As-tu fini ?*, *A-t-il compris ?* (xem [passé composé](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/)). Trong câu phủ định, *ne* đứng trước khối động từ–đại từ, *pas* đứng sau: *N'as-tu pas compris ?* Dạng đảo của *c'est* là *est-ce* (*Est-ce ton livre ?*), của *il y a* là *y a-t-il* (*Y a-t-il un problème ?*); xem [c'est và il y a](/blog/les-verbes-irreguliers-au-present-dong-tu-bat-quy-tac-o-thi-hien-tai/). Đảo ngữ ngoài câu hỏi (sau *peut-être, à peine* ở đầu câu) thuộc phần cấu trúc câu.
+Ở thì ghép, đại từ đảo với trợ động từ chứ không đảo với phân từ: *As-tu fini ?*, *A-t-il compris ?* (xem [passé composé](/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/)). Trong câu phủ định, *ne* đứng trước khối động từ–đại từ, *pas* đứng sau: *N'as-tu pas compris ?* Dạng đảo của *c'est* là *est-ce* (*Est-ce ton livre ?*), của *il y a* là *y a-t-il* (*Y a-t-il un problème ?*); xem [c'est và il y a](/blog/les-verbes-irreguliers-au-present-dong-tu-bat-quy-tac-o-thi-hien-tai/). Đảo ngữ ngoài câu hỏi (sau *peut-être, à peine* ở đầu câu) thuộc phần [cấu trúc câu](/blog/modes-et-structure-de-la-phrase-thuc-va-cau-truc-cau/).
 
 **Bảng 3.** Đảo ngữ: được và không được
 

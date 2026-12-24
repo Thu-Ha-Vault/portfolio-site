@@ -129,7 +129,7 @@ Written French also has a pattern where the noun goes after the verb with no add
 
 ### Compound tenses, negation, *est-ce* and *y a-t-il*
 
-In compound tenses, the pronoun inverts with the auxiliary, not with the participle: *As-tu fini ?*, *A-t-il compris ?* (see [the passé composé](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/)). In a negative question, *ne* goes before the verb–pronoun block and *pas* after it: *N'as-tu pas compris ?* The inverted form of *c'est* is *est-ce* (*Est-ce ton livre ?*), and of *il y a* it is *y a-t-il* (*Y a-t-il un problème ?*); see [c'est and il y a](/en/blog/les-verbes-irreguliers-au-present-dong-tu-bat-quy-tac-o-thi-hien-tai/). Inversion outside questions (after *peut-être* or *à peine* at the start of a sentence) belongs to sentence structure.
+In compound tenses, the pronoun inverts with the auxiliary, not with the participle: *As-tu fini ?*, *A-t-il compris ?* (see [the passé composé](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/)). In a negative question, *ne* goes before the verb–pronoun block and *pas* after it: *N'as-tu pas compris ?* The inverted form of *c'est* is *est-ce* (*Est-ce ton livre ?*), and of *il y a* it is *y a-t-il* (*Y a-t-il un problème ?*); see [c'est and il y a](/en/blog/les-verbes-irreguliers-au-present-dong-tu-bat-quy-tac-o-thi-hien-tai/). Inversion outside questions (after *peut-être* or *à peine* at the start of a sentence) belongs to [sentence structure](/en/blog/modes-et-structure-de-la-phrase-thuc-va-cau-truc-cau/).
 
 **Table 3.** Inversion: right and wrong
 

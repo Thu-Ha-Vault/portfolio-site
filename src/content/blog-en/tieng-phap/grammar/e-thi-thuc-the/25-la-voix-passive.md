@@ -79,7 +79,7 @@ flowchart TB
 
 Constructed examples, following the rule in Boularès and Frérot (1997).
 
-In compound tenses, *été* is the past participle of *être*, which itself takes *avoir* (*j'ai été*). *Été* never changes; the OQLF lists it among the participles that do not agree (OQLF, n.d.-c). Only the main verb's participle changes: *Les lignes ont été construites*, never *étés*. To review the conjugations, see the tense summary table and the [passé composé article](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/).
+In compound tenses, *été* is the past participle of *être*, which itself takes *avoir* (*j'ai été*). *Été* never changes; the OQLF lists it among the participles that do not agree (OQLF, n.d.-c). Only the main verb's participle changes: *Les lignes ont été construites*, never *étés*. To review the conjugations, see the [tense summary table](/en/blog/tableau-recapitulatif-des-temps-bang-tong-hop-cac-thi/) and the [passé composé article](/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/).
 
 With *devoir, pouvoir, sembler, paraître*, the passive goes on the **infinitive** that follows: *Ils devront présenter leur projet* → *Leur projet devra être présenté* (Boularès & Frérot, 1997, p. 84); the book's answer key includes *Un vaccin pourrait être mis au point*. An easy mistake is writing *Le projet doit présenté*: the participle is there, but the *être* of the passive infinitive is missing.
 
@@ -171,7 +171,7 @@ With verbs that take a COI, *on* is the only option (section 3). With verbs that
 
 Verbs with *se* in a passive sense (*verbe pronominal de sens passif*) usually have a thing as subject, describe something general, and state no agent (Boularès & Frérot, 1997, p. 86): *Cette langue se lit et s'écrit de droite à gauche*; *C'est un vin qui se boit très frais*. Here *se* does not mean the subject acts on itself; Zribi-Hertz (1982) shows that listeners still understand there to be a human agent.
 
-This is different from the *se* of a change that happens on its own, with no agent: *La porte s'est ouverte*, *Hanoï se développe*. The test is to add *volontairement*: according to Creissels (2006, as cited in da Cunha & Abeillé, 2020), *La porte a été ouverte volontairement* is natural, while *#La porte s'est ouverte volontairement* is not. See the [pronominal verbs article](/en/blog/verbes-pronominaux-modaux-impersonnels-et-infinitif-dong-tu-phan-than-khuyet-thi/) and the article on verb types.
+This is different from the *se* of a change that happens on its own, with no agent: *La porte s'est ouverte*, *Hanoï se développe*. The test is to add *volontairement*: according to Creissels (2006, as cited in da Cunha & Abeillé, 2020), *La porte a été ouverte volontairement* is natural, while *#La porte s'est ouverte volontairement* is not. See the [pronominal verbs article](/en/blog/verbes-pronominaux-modaux-impersonnels-et-infinitif-dong-tu-phan-than-khuyet-thi/) and the [article on verb types](/en/blog/parties-du-discours-les-verbes-tu-loai-dong-tu/).
 
 ### *Se faire* and *se laisser* + infinitive
 

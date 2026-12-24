@@ -163,7 +163,7 @@ Khi dịch "đã + động từ", hãy hỏi sự việc là một khối đã x
 
 ## 6. Cách tạo passé composé
 
-Passé composé = *avoir* hoặc *être* chia ở présent + quá khứ phân từ (COERLL, n.d.-c). Cùng khuôn này, chỉ đổi thì của trợ động từ, cho các thì ghép khác: *avoir/être* ở imparfait cho plus-que-parfait (*il avait mangé*), ở subjonctif cho subjonctif passé (*qu'il ait mangé*). Xem [subjonctif](/blog/le-subjonctif-thuc-gia-dinh/) và bảng tổng hợp các thì.
+Passé composé = *avoir* hoặc *être* chia ở présent + quá khứ phân từ (COERLL, n.d.-c). Cùng khuôn này, chỉ đổi thì của trợ động từ, cho các thì ghép khác: *avoir/être* ở imparfait cho plus-que-parfait (*il avait mangé*), ở subjonctif cho subjonctif passé (*qu'il ait mangé*). Xem [subjonctif](/blog/le-subjonctif-thuc-gia-dinh/) và [bảng tổng hợp các thì](/blog/tableau-recapitulatif-des-temps-bang-tong-hop-cac-thi/).
 
 ### Quá khứ phân từ
 

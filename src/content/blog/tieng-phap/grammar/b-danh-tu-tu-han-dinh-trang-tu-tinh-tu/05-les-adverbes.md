@@ -187,7 +187,7 @@ Khi động từ bị phủ định, trạng từ đứng sau từ phủ định
 
 Trạng từ bổ nghĩa cho tính từ hoặc trạng từ khác thường đứng ngay trước từ đó: *vraiment bon, très vite, trop lentement* (COERLL, n.d.-a). Đó là xu hướng chứ không phải luật cứng: trạng từ mức độ đứng được cả bên trái lẫn bên phải từ nó bổ nghĩa (Abeillé & Godard, 2003). Với tính từ thường, dùng *très* chứ không dùng *beaucoup*: OQLF coi *beaucoup* theo nghĩa "rất" trước tính từ là cách dùng cũ. *Beaucoup* vẫn đứng tự nhiên trước dạng so sánh: *beaucoup plus grande* (OQLF, n.d.-b).
 
-Trạng từ bình luận cả câu (*malheureusement, heureusement*) thường đứng đầu câu, có dấu phẩy, hoặc cuối câu (COERLL, n.d.-a): *Malheureusement, on n'a pas assez d'argent*. Theo Bonami và Godard (2008), nội dung của trạng từ đánh giá không thuộc nội dung chính của câu. Nói *Malheureusement, il est parti*, bạn khẳng định việc anh ấy đã đi, còn lời đánh giá "tiếc là" là thái độ của bạn. Xem thêm cấu trúc câu.
+Trạng từ bình luận cả câu (*malheureusement, heureusement*) thường đứng đầu câu, có dấu phẩy, hoặc cuối câu (COERLL, n.d.-a): *Malheureusement, on n'a pas assez d'argent*. Theo Bonami và Godard (2008), nội dung của trạng từ đánh giá không thuộc nội dung chính của câu. Nói *Malheureusement, il est parti*, bạn khẳng định việc anh ấy đã đi, còn lời đánh giá "tiếc là" là thái độ của bạn. Xem thêm [cấu trúc câu](/blog/modes-et-structure-de-la-phrase-thuc-va-cau-truc-cau/).
 
 **Bảng 4.** Đối chiếu Pháp – Anh – Việt
 
