@@ -108,7 +108,7 @@ Besides water, cells contain mineral ions such as Na⁺, K⁺, Ca²⁺, Mg²⁺,
 
 ## 3. Carbohydrates: α or β decides storage or structure
 
-Monosaccharides (simple sugars) such as glucose, fructose, and galactose are the monomers of carbohydrates. Simple sugars joined by **glycosidic bonds** form disaccharides or polysaccharides (Campbell et al., n.d.). Tests for identifying simple sugars are described in the lab article on qualitative tests for monosaccharides. Ring-form glucose exists as **α** and **β** forms, which differ in the position of the –OH group on carbon 1; this difference sets the angle of the 1,4-glycosidic bond, and that angle sets the shape of the chain.
+Monosaccharides (simple sugars) such as glucose, fructose, and galactose are the monomers of carbohydrates. Simple sugars joined by **glycosidic bonds** form disaccharides or polysaccharides (Campbell et al., n.d.). Tests for identifying simple sugars are described in the [lab article on qualitative tests for monosaccharides](/en/blog/cac-phan-ung-dinh-tinh-monosaccharide/). Ring-form glucose exists as **α** and **β** forms, which differ in the position of the –OH group on carbon 1; this difference sets the angle of the 1,4-glycosidic bond, and that angle sets the shape of the chain.
 
 ### 3.1. α linkages: coiled chains for storage
 

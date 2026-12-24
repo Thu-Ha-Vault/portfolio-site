@@ -106,7 +106,7 @@ Ngoài nước, tế bào còn chứa ion khoáng như Na⁺, K⁺, Ca²⁺, Mg�
 
 ## 3. Carbohydrate: α hay β quyết định dự trữ hay xây dựng
 
-Monosaccharide (đường đơn) như glucose, fructose, galactose là đơn phân của carbohydrate. Đường đơn nối bằng **liên kết glycosidic** thành disaccharide hoặc polysaccharide (Campbell et al., n.d.). Phản ứng nhận biết đường đơn được trình bày trong bài thực hành định tính monosaccharide. Glucose dạng vòng có hai dạng **α** và **β**, khác nhau ở vị trí nhóm –OH tại carbon số 1; khác biệt này quyết định góc của liên kết glycosidic 1,4, và góc đó quyết định hình dạng chuỗi.
+Monosaccharide (đường đơn) như glucose, fructose, galactose là đơn phân của carbohydrate. Đường đơn nối bằng **liên kết glycosidic** thành disaccharide hoặc polysaccharide (Campbell et al., n.d.). Phản ứng nhận biết đường đơn được trình bày trong [bài thực hành định tính monosaccharide](/blog/cac-phan-ung-dinh-tinh-monosaccharide/). Glucose dạng vòng có hai dạng **α** và **β**, khác nhau ở vị trí nhóm –OH tại carbon số 1; khác biệt này quyết định góc của liên kết glycosidic 1,4, và góc đó quyết định hình dạng chuỗi.
 
 ### 3.1. Liên kết α: chuỗi cuộn xoắn để dự trữ
 
