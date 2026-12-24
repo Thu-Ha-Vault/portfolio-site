@@ -22,7 +22,7 @@ isIndex: true
 ## Map of Content
 - [Biochemistry and Molecular Biology (Hoá sinh & Sinh học phân tử)](/topics/biochemistry-and-molecular-biology/)
 - [Enzymology (Enzyme học)](/topics/enzymology/)
-- Proteomics and Structural Biology (Hệ protein & Sinh học cấu trúc)
+- [Proteomics and Structural Biology (Hệ protein & Sinh học cấu trúc)](/topics/proteomics-and-structural-biology/)
 - [Developmental Biology (Sinh học phát triển)](/topics/developmental-biology/)
 - Evolutionary Biology (Sinh học tiến hoá)
 - [Biological Field Study (Thực tập thiên nhiên)](/topics/biological-field-study/)
