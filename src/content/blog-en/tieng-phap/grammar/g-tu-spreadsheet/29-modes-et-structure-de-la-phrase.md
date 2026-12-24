@@ -177,7 +177,7 @@ Dislocation (dislocation, or détachement avec reprise pronominale) moves an ele
 
 ### Where do stressed pronouns go?
 
-Stressed pronouns (*moi, toi, lui, elle, nous, vous, eux, elles*) of **every person** can open a sentence, before the subject pronoun: *Moi, je préfère le train*, *Toi, tu restes ici*, *Lui, il habite à Lyon* (the article on pronouns and determiners has the example *Lui, il est très gentil*). When the subject is a noun, the stressed pronoun often comes right after the noun to mark a contrast: *Mes voisins, eux, prennent la voiture*. It can also go at the end: *Je ne sais pas, moi.*
+Stressed pronouns (*moi, toi, lui, elle, nous, vous, eux, elles*) of **every person** can open a sentence, before the subject pronoun: *Moi, je préfère le train*, *Toi, tu restes ici*, *Lui, il habite à Lyon* (the article on [pronouns and determiners](/en/blog/parties-du-discours-pronoms-et-determinants-tu-loai-dai-tu-va-tu-han-dinh/) has the example *Lui, il est très gentil*). When the subject is a noun, the stressed pronoun often comes right after the noun to mark a contrast: *Mes voisins, eux, prennent la voiture*. It can also go at the end: *Je ne sais pas, moi.*
 
 | Dislocated stressed pronoun | Sentence start | Sentence end |
 |---|---|---|

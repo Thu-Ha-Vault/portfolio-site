@@ -116,7 +116,7 @@ Các trường hợp khó hơn (*Il est important de…*, *c'est* thay cho một
 8. Với *-même*: *Je l'ai fait moi-même.*
 9. Sau *que* trong so sánh: *Il est plus grand que toi.*
 
-Đại từ mạnh nhấn mạnh còn có thể đứng cuối câu (*Il préfère les biscuits, lui.*) (Office québécois de la langue française [OQLF], n.d.-d). Xem thêm cách nhấn mạnh *c'est… qui* trong [Modes et structure de la phrase](/blog/modes-et-structure-de-la-phrase-thuc-va-cau-truc-cau/) và bảng *stressed pronouns* trong Parties du discours – pronoms.
+Đại từ mạnh nhấn mạnh còn có thể đứng cuối câu (*Il préfère les biscuits, lui.*) (Office québécois de la langue française [OQLF], n.d.-d). Xem thêm cách nhấn mạnh *c'est… qui* trong [Modes et structure de la phrase](/blog/modes-et-structure-de-la-phrase-thuc-va-cau-truc-cau/) và bảng *stressed pronouns* trong [Parties du discours – pronoms](/blog/parties-du-discours-pronoms-et-determinants-tu-loai-dai-tu-va-tu-han-dinh/).
 
 Điểm hay nhầm: với *à* + người, đa số động từ dùng *lui / leur* (*Je lui parle*), nhưng *penser à, s'intéresser à, faire attention à, être à* giữ *à* + đại từ mạnh: *Je pense à lui*, không phải *\*Je lui pense*. *Répondre à* thuộc nhóm thường: *Je lui réponds*.
 

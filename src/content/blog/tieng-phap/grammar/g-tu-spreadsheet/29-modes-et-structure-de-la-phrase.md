@@ -176,7 +176,7 @@ Câu tách (dislocation, hay détachement avec reprise pronominale) đưa một 
 
 ### Đại từ nhấn mạnh đứng đâu?
 
-Đại từ nhấn mạnh (*moi, toi, lui, elle, nous, vous, eux, elles*) ở **mọi ngôi** đều có thể đứng đầu câu, trước đại từ chủ ngữ: *Moi, je préfère le train*, *Toi, tu restes ici*, *Lui, il habite à Lyon* (bài đại từ và từ hạn định có ví dụ *Lui, il est très gentil*). Khi chủ ngữ là danh từ, đại từ nhấn mạnh thường đứng ngay sau danh từ để tạo đối lập: *Mes voisins, eux, prennent la voiture*. Nó cũng đứng được ở cuối câu: *Je ne sais pas, moi.*
+Đại từ nhấn mạnh (*moi, toi, lui, elle, nous, vous, eux, elles*) ở **mọi ngôi** đều có thể đứng đầu câu, trước đại từ chủ ngữ: *Moi, je préfère le train*, *Toi, tu restes ici*, *Lui, il habite à Lyon* (bài [đại từ và từ hạn định](/blog/parties-du-discours-pronoms-et-determinants-tu-loai-dai-tu-va-tu-han-dinh/) có ví dụ *Lui, il est très gentil*). Khi chủ ngữ là danh từ, đại từ nhấn mạnh thường đứng ngay sau danh từ để tạo đối lập: *Mes voisins, eux, prennent la voiture*. Nó cũng đứng được ở cuối câu: *Je ne sais pas, moi.*
 
 | Đại từ nhấn mạnh bị tách | Đầu câu | Cuối câu |
 |---|---|---|

@@ -198,7 +198,7 @@ Interrogative pronouns change form along two axes: whether you're asking about a
 
 A trick for the long forms: the first word (*qui / qu'*) tells you person or thing, and the last word (*qui / que*) tells you subject or object. A thing as subject has only the long form, *qu'est-ce qui*.
 
-*Que se passe-t-il ?* looks like an exception. In fact, *se passer* can be used either with a real subject or impersonally with *il* (OQLF, n.d.-a). In *Que se passe-t-il ?*, the grammatical subject is impersonal *il*, so *que* is not the subject. The version with a real subject is *Qu'est-ce qui se passe ?* Both mean "What's going on?" See also the table of pronouns and determiners.
+*Que se passe-t-il ?* looks like an exception. In fact, *se passer* can be used either with a real subject or impersonally with *il* (OQLF, n.d.-a). In *Que se passe-t-il ?*, the grammatical subject is impersonal *il*, so *que* is not the subject. The version with a real subject is *Qu'est-ce qui se passe ?* Both mean "What's going on?" See also the table of [pronouns and determiners](/en/blog/parties-du-discours-pronoms-et-determinants-tu-loai-dai-tu-va-tu-han-dinh/).
 
 *Que* becomes *quoi* in two places: after a preposition (*Avec quoi jouez-vous ?*) and when it stays in situ in casual speech (*Vous regardez quoi ?*) (Akyüz et al., 2000). A very common structure is *Qu'est-ce que… comme… ?*, used to ask about a kind of thing: *Qu'est-ce que tu fais comme sport ?* (What sport do you play?). The casual version is *Tu fais quoi comme sport ?*
 

@@ -63,9 +63,9 @@ isIndex: true
 - [28 - Tableau récapitulatif des temps](/blog/tableau-recapitulatif-des-temps-bang-tong-hop-cac-thi/): sheet Các thì
 - [29 - Modes et structure de la phrase](/blog/modes-et-structure-de-la-phrase-thuc-va-cau-truc-cau/): sheet Ngữ pháp
 - [30 - Parties du discours - les verbes](/blog/parties-du-discours-les-verbes-tu-loai-dong-tu/): sheet Từ loại
-- 31 - Parties du discours - noms et articles
-- 32 - Parties du discours - pronoms et déterminants
-- 33 - Parties du discours - adjectifs et adverbes
+- [31 - Parties du discours - noms et articles](/blog/parties-du-discours-noms-et-articles-tu-loai-danh-tu-va-mao-tu/)
+- [32 - Parties du discours - pronoms et déterminants](/blog/parties-du-discours-pronoms-et-determinants-tu-loai-dai-tu-va-tu-han-dinh/)
+- [33 - Parties du discours - adjectifs et adverbes](/blog/parties-du-discours-adjectifs-et-adverbes-tu-loai-tinh-tu-va-trang-tu/)
 - 34 - Parties du discours - prépositions
 
 ## Cần kiểm tra

@@ -63,7 +63,7 @@ OQLF sorts adverbs by meaning into groups such as time, place, quantity, affirma
 
 "Never changes form" has one familiar exception: *tout* used as an adverb (meaning "very, completely") becomes *toute, toutes* before a feminine adjective that starts with a consonant or an aspirated h: *Elle est toute petite* (OQLF, n.d.-g). That case is covered in the article on [determiners and tout](/en/blog/les-determinants-tu-han-dinh/).
 
-Some adjectives also work as adverbs, among them *bon, cher, fort, haut, court, droit* (OQLF, n.d.-a): *Ça sent bon* (That smells good), *Ça coûte cher* (It's expensive), *Parle plus fort* (Speak up). For the *bon/bien* pair, see adjectives and adverbs.
+Some adjectives also work as adverbs, among them *bon, cher, fort, haut, court, droit* (OQLF, n.d.-a): *Ça sent bon* (That smells good), *Ça coûte cher* (It's expensive), *Parle plus fort* (Speak up). For the *bon/bien* pair, see [adjectives and adverbs](/en/blog/parties-du-discours-adjectifs-et-adverbes-tu-loai-tinh-tu-va-trang-tu/).
 
 Adverbial phrases (locutions adverbiales) are several words long but work as a single adverb: *tout à fait, tout à coup, peu à peu, quelque part, en avance*.
 

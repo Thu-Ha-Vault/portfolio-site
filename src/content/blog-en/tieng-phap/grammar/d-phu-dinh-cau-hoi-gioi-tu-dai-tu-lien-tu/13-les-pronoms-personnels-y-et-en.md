@@ -117,7 +117,7 @@ Stressed pronouns (*pronoms toniques*, *disjoints*) come in nine forms: *moi, to
 8. With *-même*: *Je l'ai fait moi-même.*
 9. After *que* in comparisons: *Il est plus grand que toi.*
 
-An emphatic stressed pronoun can also go at the end of the sentence (*Il préfère les biscuits, lui.*) (Office québécois de la langue française [OQLF], n.d.-d). See also the *c'est… qui* emphasis pattern in [Modes and sentence structure](/en/blog/modes-et-structure-de-la-phrase-thuc-va-cau-truc-cau/) and the stressed pronoun table in Parts of speech – pronouns.
+An emphatic stressed pronoun can also go at the end of the sentence (*Il préfère les biscuits, lui.*) (Office québécois de la langue française [OQLF], n.d.-d). See also the *c'est… qui* emphasis pattern in [Modes and sentence structure](/en/blog/modes-et-structure-de-la-phrase-thuc-va-cau-truc-cau/) and the stressed pronoun table in [Parts of speech – pronouns](/en/blog/parties-du-discours-pronoms-et-determinants-tu-loai-dai-tu-va-tu-han-dinh/).
 
 A common mix-up: with *à* + a person, most verbs take *lui / leur* (*Je lui parle*), but *penser à, s'intéresser à, faire attention à, être à* keep *à* + stressed pronoun: *Je pense à lui*, not *\*Je lui pense*. *Répondre à* belongs to the ordinary group: *Je lui réponds*.
 

@@ -195,7 +195,7 @@ flowchart TB
 
 Mẹo nhớ dạng dài: chữ đầu (*qui / qu'*) cho biết hỏi người hay vật, chữ cuối (*qui / que*) cho biết chủ ngữ hay tân ngữ. Chủ ngữ chỉ vật chỉ có dạng dài *qu'est-ce qui*.
 
-*Que se passe-t-il ?* trông như ngoại lệ. Thực ra *se passer* dùng được cả kiểu có chủ ngữ thật lẫn kiểu không ngôi với *il* (OQLF, n.d.-a). Trong *Que se passe-t-il ?*, chủ ngữ ngữ pháp là *il* không ngôi, nên *que* không phải chủ ngữ. Kiểu có chủ ngữ thật là *Qu'est-ce qui se passe ?* Hai câu cùng nghĩa "chuyện gì vậy?". Xem thêm bảng đại từ và từ hạn định.
+*Que se passe-t-il ?* trông như ngoại lệ. Thực ra *se passer* dùng được cả kiểu có chủ ngữ thật lẫn kiểu không ngôi với *il* (OQLF, n.d.-a). Trong *Que se passe-t-il ?*, chủ ngữ ngữ pháp là *il* không ngôi, nên *que* không phải chủ ngữ. Kiểu có chủ ngữ thật là *Qu'est-ce qui se passe ?* Hai câu cùng nghĩa "chuyện gì vậy?". Xem thêm bảng [đại từ và từ hạn định](/blog/parties-du-discours-pronoms-et-determinants-tu-loai-dai-tu-va-tu-han-dinh/).
 
 *Que* thành *quoi* ở hai chỗ: sau giới từ (*Avec quoi jouez-vous ?*) và khi đứng tại chỗ trong văn nói thân mật (*Vous regardez quoi ?*) (Akyüz et al., 2000). Một cấu trúc rất hay gặp là *Qu'est-ce que… comme… ?*, dùng để hỏi về loại: *Qu'est-ce que tu fais comme sport ?* (bạn chơi môn thể thao nào?). Bản thân mật là *Tu fais quoi comme sport ?*
 

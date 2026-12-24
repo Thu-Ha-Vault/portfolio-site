@@ -52,7 +52,7 @@ An adjective describes a quality of a noun and takes that noun's gender and numb
 
 The last row is where Vietnamese speakers slip: *belle* belongs to the group that goes before the noun, so here French word order matches English, not Vietnamese.
 
-A small set of adjectives can work as adverbs after a verb, and then they do not change form: *bon, cher, fort, haut, court, droit* (Office québécois de la langue française [OQLF], n.d.-c). Think *Ces fleurs sentent bon*, *Ces chaussures coûtent cher*. Adverbs in *-ment* and the *bon/bien* pair are covered in the articles on [French adverbs](/en/blog/les-adverbes-trang-tu/) and adjectives and adverbs.
+A small set of adjectives can work as adverbs after a verb, and then they do not change form: *bon, cher, fort, haut, court, droit* (Office québécois de la langue française [OQLF], n.d.-c). Think *Ces fleurs sentent bon*, *Ces chaussures coûtent cher*. Adverbs in *-ment* and the *bon/bien* pair are covered in the articles on [French adverbs](/en/blog/les-adverbes-trang-tu/) and [adjectives and adverbs](/en/blog/parties-du-discours-adjectifs-et-adverbes-tu-loai-tinh-tu-va-trang-tu/).
 
 ## 2. Position: BANGS under the corpus microscope
 

@@ -50,7 +50,7 @@ Tính từ chỉ tính chất mô tả danh từ và mang giống, số của da
 
 Dòng cuối là chỗ người Việt dễ sai: *belle* thuộc nhóm tính từ đứng trước, nên trật tự Pháp lại giống tiếng Anh.
 
-Một nhóm nhỏ tính từ dùng được như trạng từ sau động từ và khi đó không biến đổi, như *bon, cher, fort, haut, court, droit* (Office québécois de la langue française [OQLF], n.d.-c): *Ces fleurs sentent bon*, *Ces chaussures coûtent cher*. Trạng từ đuôi *-ment* và cặp *bon/bien* được bàn trong bài [trạng từ tiếng Pháp](/blog/les-adverbes-trang-tu/) và tính từ và trạng từ.
+Một nhóm nhỏ tính từ dùng được như trạng từ sau động từ và khi đó không biến đổi, như *bon, cher, fort, haut, court, droit* (Office québécois de la langue française [OQLF], n.d.-c): *Ces fleurs sentent bon*, *Ces chaussures coûtent cher*. Trạng từ đuôi *-ment* và cặp *bon/bien* được bàn trong bài [trạng từ tiếng Pháp](/blog/les-adverbes-trang-tu/) và [tính từ và trạng từ](/blog/parties-du-discours-adjectifs-et-adverbes-tu-loai-tinh-tu-va-trang-tu/).
 
 ## 2. Vị trí: BANGS dưới kính lúp của corpus
 

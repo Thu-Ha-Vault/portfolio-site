@@ -62,7 +62,7 @@ OQLF xếp nghĩa của trạng từ thành các nhóm như thời gian, nơi ch
 
 "Không biến đổi" có một ngoại lệ quen thuộc: *tout* dùng như trạng từ (nghĩa "rất, hoàn toàn") đổi thành *toute, toutes* trước tính từ giống cái bắt đầu bằng phụ âm hoặc h câm không nối: *Elle est toute petite* (OQLF, n.d.-g). Phần này đã có trong bài [từ hạn định và tout](/blog/les-determinants-tu-han-dinh/).
 
-Một số tính từ cũng được dùng như trạng từ, trong đó có *bon, cher, fort, haut, court, droit* (OQLF, n.d.-a): *Ça sent bon* (Thơm quá), *Ça coûte cher* (Đắt lắm), *Parle plus fort* (Nói to lên). Với cặp *bon/bien*, xem tính từ và trạng từ.
+Một số tính từ cũng được dùng như trạng từ, trong đó có *bon, cher, fort, haut, court, droit* (OQLF, n.d.-a): *Ça sent bon* (Thơm quá), *Ça coûte cher* (Đắt lắm), *Parle plus fort* (Nói to lên). Với cặp *bon/bien*, xem [tính từ và trạng từ](/blog/parties-du-discours-adjectifs-et-adverbes-tu-loai-tinh-tu-va-trang-tu/).
 
 Cụm trạng từ (locutions adverbiales) nhiều chữ nhưng làm việc như một trạng từ: *tout à fait, tout à coup, peu à peu, quelque part, en avance*.
 
