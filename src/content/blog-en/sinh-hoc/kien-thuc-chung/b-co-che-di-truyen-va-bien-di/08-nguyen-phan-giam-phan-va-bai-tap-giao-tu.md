@@ -125,7 +125,7 @@ Every counting problem works at one of three levels, and confusing the level is 
 
 Take $a$ cells, each 2n, all dividing by mitosis $k$ times.
 
-**Number of daughter cells: $a \cdot 2^k$.** Each round of mitosis doubles the cell count; induction from the starting $a$ cells gives $a \cdot 2^k$. Assumptions: every cell divides, synchronously, and none die. Early embryonic cleavage (see Early embryonic development in birds) comes close to these assumptions.
+**Number of daughter cells: $a \cdot 2^k$.** Each round of mitosis doubles the cell count; induction from the starting $a$ cells gives $a \cdot 2^k$. Assumptions: every cell divides, synchronously, and none die. Early embryonic cleavage (see [Early embryonic development in birds](/en/blog/su-phat-trien-phoi-som-o-chim/)) comes close to these assumptions.
 
 **Number of spindles: $a(2^k-1)$.** Draw the process as a binary tree: the starting cell is the root, and each division is a node with two children. A full binary tree with $2^k$ leaves has $1 + 2 + \dots + 2^{k-1} = 2^k - 1$ internal nodes. Each division needs one spindle, so $a$ trees need $a(2^k-1)$ spindles.
 

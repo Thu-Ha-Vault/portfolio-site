@@ -116,7 +116,7 @@ Mọi đề đếm ở một trong ba mức, và nhầm mức là lỗi phổ bi
 
 Xét $a$ tế bào 2n cùng nguyên phân $k$ lần.
 
-**Số tế bào con: $a \cdot 2^k$.** Mỗi lần nguyên phân, số tế bào gấp đôi; quy nạp từ $a$ tế bào ban đầu cho $a \cdot 2^k$. Giả định: mọi tế bào đều phân chia, đồng bộ, không tế bào nào chết. Phân cắt phôi sớm (xem Sự phát triển phôi sớm ở chim) gần với giả định này.
+**Số tế bào con: $a \cdot 2^k$.** Mỗi lần nguyên phân, số tế bào gấp đôi; quy nạp từ $a$ tế bào ban đầu cho $a \cdot 2^k$. Giả định: mọi tế bào đều phân chia, đồng bộ, không tế bào nào chết. Phân cắt phôi sớm (xem [Sự phát triển phôi sớm ở chim](/blog/su-phat-trien-phoi-som-o-chim/)) gần với giả định này.
 
 **Số thoi phân bào: $a(2^k-1)$.** Vẽ quá trình như cây nhị phân: tế bào ban đầu là gốc, mỗi lần phân bào là một nút có hai con. Cây nhị phân đầy đủ có $2^k$ lá thì có $1 + 2 + \dots + 2^{k-1} = 2^k - 1$ nút trong. Mỗi lần phân bào cần một thoi, nên $a$ cây cần $a(2^k-1)$ thoi.
 

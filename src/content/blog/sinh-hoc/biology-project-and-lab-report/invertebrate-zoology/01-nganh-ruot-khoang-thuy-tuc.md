@@ -200,7 +200,7 @@ Năm 1909, Ethel Browne ghép những mảnh mô nhỏ vào thân cá thể khá
 
 Organizer ở đỉnh đầu phát tín hiệu hoạt hoá và ức chế theo gradient dọc thân, với canonical Wnt là con đường chính (Bode, 2011). Mạng Wnt3/β-catenin/TCF/Sp5/Zic4 quyết định nơi nào làm organizer: Wnt/β-catenin hoạt hoá đầu ở đỉnh hypostome, còn Sp5 giới hạn nó ở các vùng khác. Khi thân bị cắt, tế bào ngay dưới vết cắt chuyển từ trạng thái bị ức chế sang trạng thái organizer mới (Galliot & Wenger, 2025).
 
-Tái sinh đầu chủ yếu theo kiểu morphallaxis, tức sắp xếp lại mô sẵn có, và dùng chung bộ gene với việc duy trì đầu ở con trưởng thành (Bode, 2003). Khả năng này dựa trên tính gốc (stemness) của biểu mô thân, vốn liên tục tự phân chia (Bosch, 2007). Khái niệm organizer cũng có ở phôi động vật có xương sống, ví dụ nút Hensen ở phôi chim (xem sự phát triển phôi sớm ở chim); bài sau trong loạt chuyển sang ngành Giun dẹp.
+Tái sinh đầu chủ yếu theo kiểu morphallaxis, tức sắp xếp lại mô sẵn có, và dùng chung bộ gene với việc duy trì đầu ở con trưởng thành (Bode, 2003). Khả năng này dựa trên tính gốc (stemness) của biểu mô thân, vốn liên tục tự phân chia (Bosch, 2007). Khái niệm organizer cũng có ở phôi động vật có xương sống, ví dụ nút Hensen ở phôi chim (xem [sự phát triển phôi sớm ở chim](/blog/su-phat-trien-phoi-som-o-chim/)); bài sau trong loạt chuyển sang ngành Giun dẹp.
 
 ### 4.5. Ba dòng tế bào gốc và câu hỏi lão hoá
 

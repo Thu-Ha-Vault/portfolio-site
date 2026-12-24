@@ -128,7 +128,7 @@ Without O₂, the electron transport chain stops, and the Krebs cycle stops with
 
 Waterlogged roots are the textbook case. Water displaces air in the soil, O₂ diffuses slowly, and roots have to make ATP and regenerate NAD⁺ through anaerobic metabolism. Bailey-Serres and Voesenek (2008) review the adaptive responses that go with this, from metabolic changes to changes in cell and organ structure. A simple comparison shows the cost: to get 30 ATP, aerobic respiration needs 1 glucose and fermentation needs 15. Roots flooded for a long time therefore burn through their sugar reserves fast while ethanol or lactate builds up. Fermentation only gets a plant through a temporary O₂ shortage.
 
-You can watch ethanol, lactic and acetic fermentation in microbes directly through the experiments in Microbiology experiments.
+You can watch ethanol, lactic and acetic fermentation in microbes directly through the experiments in [Microbiology experiments](/en/blog/thi-nghiem-vi-sinh-vat-hoc-microbiology-laboratory-methods/).
 
 ## 3. Respiration is more than burning: intermediates as carbon skeletons
 

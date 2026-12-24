@@ -127,7 +127,7 @@ Khi thiếu O₂, chuỗi chuyền electron dừng, chu trình Krebs cũng dừn
 
 Rễ cây bị ngập úng là trường hợp điển hình. Nước chiếm chỗ không khí trong đất, O₂ khuếch tán chậm, và rễ buộc phải tạo ATP và tái tạo NAD⁺ bằng chuyển hoá kị khí. Bailey-Serres và Voesenek (2008) tổng quan các phản ứng thích nghi đi kèm, từ thay đổi chuyển hoá đến thay đổi cấu trúc tế bào và cơ quan. Phép so sánh đơn giản cho thấy cái giá: để có 30 ATP, hô hấp hiếu khí cần 1 glucose, còn lên men cần 15 glucose. Rễ ngập lâu vì vậy cạn đường dự trữ rất nhanh, trong khi ethanol hoặc lactate tích tụ; lên men chỉ giúp cây vượt qua thiếu O₂ tạm thời.
 
-Các kiểu lên men ethanol, lactic và acetic ở vi sinh vật có thể quan sát trực tiếp qua các thí nghiệm trong Thí nghiệm vi sinh vật học.
+Các kiểu lên men ethanol, lactic và acetic ở vi sinh vật có thể quan sát trực tiếp qua các thí nghiệm trong [Thí nghiệm vi sinh vật học](/blog/thi-nghiem-vi-sinh-vat-hoc-microbiology-laboratory-methods/).
 
 ## 3. Hô hấp không chỉ để đốt: chất trung gian là khung carbon
 
