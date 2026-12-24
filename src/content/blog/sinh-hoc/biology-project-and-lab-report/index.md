@@ -25,7 +25,7 @@ isIndex: true
 - Proteomics and Structural Biology (Hệ protein & Sinh học cấu trúc)
 - [Developmental Biology (Sinh học phát triển)](/topics/developmental-biology/)
 - Evolutionary Biology (Sinh học tiến hoá)
-- Biological Field Study (Thực tập thiên nhiên)
+- [Biological Field Study (Thực tập thiên nhiên)](/topics/biological-field-study/)
 - [Biostatistics and Bioinformatics (Thống kê sinh học)](/topics/biostatistics-and-bioinformatics/)
 - [Introduction to Data Analysis (Phân tích dữ liệu với R)](/topics/introduction-to-data-analysis/)
 - [Genetics (Di truyền học)](/topics/genetics/)
@@ -33,6 +33,6 @@ isIndex: true
 - [Botany (Thực vật học)](/topics/botany/)
 - [Invertebrate Zoology (Động vật không xương sống)](/topics/invertebrate-zoology/)
 - [Vertebrate Zoology (Động vật có xương sống)](/topics/vertebrate-zoology/)
-- Ecology (Cơ sở sinh thái học)
+- [Ecology (Cơ sở sinh thái học)](/topics/ecology/)
 
 ## Tất cả bài thực hành

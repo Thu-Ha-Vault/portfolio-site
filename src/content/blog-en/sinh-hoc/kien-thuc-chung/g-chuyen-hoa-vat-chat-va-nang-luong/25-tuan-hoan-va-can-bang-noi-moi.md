@@ -96,7 +96,7 @@ The 2–3–4 chamber classification is **correct** anatomically. Reading it as 
 
 ### Amphibians
 
-A frog heart (frog anatomy) has two atria and one ventricle, so O₂-rich blood from the lungs and O₂-poor blood from the body mix to some degree in the ventricle. A muscular ridge in the ventricle reduces that mixing (Clark et al., 2018). More important, amphibians exchange gases through their skin in a pulmocutaneous circuit, so blood heading to the lungs and skin has more than one place to pick up O₂.
+A frog heart ([frog anatomy](/en/blog/giai-phau-ech-dong/)) has two atria and one ventricle, so O₂-rich blood from the lungs and O₂-poor blood from the body mix to some degree in the ventricle. A muscular ridge in the ventricle reduces that mixing (Clark et al., 2018). More important, amphibians exchange gases through their skin in a pulmocutaneous circuit, so blood heading to the lungs and skin has more than one place to pick up O₂.
 
 ### Squamate reptiles
 

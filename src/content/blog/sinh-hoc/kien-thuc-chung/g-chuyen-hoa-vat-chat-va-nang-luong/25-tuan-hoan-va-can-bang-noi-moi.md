@@ -94,7 +94,7 @@ Phân loại 2 – 3 – 4 ngăn **đúng** về giải phẫu. Đọc nó thàn
 
 ### Lưỡng cư
 
-Tim ếch (ếch đồng) có hai tâm nhĩ và một tâm thất, nên máu giàu O₂ từ phổi và máu nghèo O₂ từ cơ thể có trộn lẫn phần nào trong tâm thất. Một gờ cơ trong tâm thất làm giảm mức trộn (Clark et al., 2018). Quan trọng hơn, lưỡng cư trao đổi khí qua da trong vòng phổi – da (pulmocutaneous circuit), nên máu đi lên phổi và da không chỉ có một nơi để lấy O₂.
+Tim ếch ([ếch đồng](/blog/giai-phau-ech-dong/)) có hai tâm nhĩ và một tâm thất, nên máu giàu O₂ từ phổi và máu nghèo O₂ từ cơ thể có trộn lẫn phần nào trong tâm thất. Một gờ cơ trong tâm thất làm giảm mức trộn (Clark et al., 2018). Quan trọng hơn, lưỡng cư trao đổi khí qua da trong vòng phổi – da (pulmocutaneous circuit), nên máu đi lên phổi và da không chỉ có một nơi để lấy O₂.
 
 ### Bò sát có vảy
 
