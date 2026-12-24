@@ -128,7 +128,14 @@ Return (concise): output path, word count, figures created or reused, any error 
 def brief(it, en_only=False):
     out = article_path(it)
     slug = re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFD', os.path.basename(out)[5:-3]).encode('ascii', 'ignore').decode().lower()).strip('-')[:40]
-    return (BRIEF_EN if en_only else BRIEF).format(
+    # 24/12/2026: plans with source "original" (owner: 500 articles per language) have no vault note
+    tmpl = BRIEF_EN if en_only else BRIEF
+    if it['source'].strip().lower() in ('original', ''):
+        tmpl = tmpl.replace('- Original note (do NOT modify): /Users/pc/Desktop/Sky/Sky_Vault/Resources/{source}\n',
+                            '- No original note: write from the plan and its sources; verify every claim marked "cần kiểm chứng".\n')
+        tmpl = tmpl.replace('Frontmatter exactly as section 2 of the style guide (type: article, replaces = source,',
+                            'Frontmatter exactly as section 2 of the style guide (type: article, replaces: "original",')
+    return tmpl.format(
         guide=f'{ARTICLES}/00 - Quy chuẩn viết bài.md',
         example=f'{ARTICLES}/Sinh học/BV - 04 - Process data from Dirty to Clean.md',
         plan=it['plan'], source=it['source'], out=out, type=it['type'] or 'review', words=it['words'],
