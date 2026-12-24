@@ -145,16 +145,21 @@
    "at": "2026-12-24T05:50:45Z",
    "status": 200,
    "urls": 47
+  },
+  {
+   "at": "2026-12-24T06:45:59Z",
+   "status": 200,
+   "urls": 30
   }
  ],
  "sent": {
   "https://thuha.ceovanta.com/": {
-   "at": "2026-12-24T05:50:45Z",
-   "hash": "d2ac2fe14708d422"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "691aed6d62129364"
   },
   "https://thuha.ceovanta.com/blog/": {
-   "at": "2026-12-24T05:50:45Z",
-   "hash": "856dbb5ba5aecbf8"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "b94c7024e5a54cfc"
   },
   "https://thuha.ceovanta.com/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-16T10:35:06Z",
@@ -349,16 +354,16 @@
    "hash": "5c6667b11c8de6df"
   },
   "https://thuha.ceovanta.com/blog/l-interrogation-cau-hoi/": {
-   "at": "2026-12-17T10:33:14Z",
-   "hash": "6783175f4ea816a6"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "5e63874999d37f8b"
   },
   "https://thuha.ceovanta.com/blog/la-negation-phu-dinh/": {
    "at": "2026-12-24T05:50:45Z",
    "hash": "7b20282e18c25590"
   },
   "https://thuha.ceovanta.com/blog/la-voix-passive-the-bi-dong/": {
-   "at": "2026-12-24T05:50:45Z",
-   "hash": "cecb55e2c12d8a3a"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "f54cc1a8a38e759d"
   },
   "https://thuha.ceovanta.com/blog/lam-quen-voi-r/": {
    "at": "2026-12-16T10:35:06Z",
@@ -373,8 +378,8 @@
    "hash": "901358308fa23396"
   },
   "https://thuha.ceovanta.com/blog/le-passe-simple-et-le-passe-anterieur-qua-khu-don-va-qua-khu-truoc/": {
-   "at": "2026-12-24T05:50:45Z",
-   "hash": "00df736522a8c415"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "38ce3f745289126a"
   },
   "https://thuha.ceovanta.com/blog/le-subjonctif-thuc-gia-dinh/": {
    "at": "2026-12-24T05:50:45Z",
@@ -385,8 +390,8 @@
    "hash": "b5d45a7319af93c2"
   },
   "https://thuha.ceovanta.com/blog/les-adverbes-trang-tu/": {
-   "at": "2026-12-24T05:50:45Z",
-   "hash": "2b0978ad7efbbed5"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "8d2110ae8b354bdf"
   },
   "https://thuha.ceovanta.com/blog/les-conjonctions-lien-tu/": {
    "at": "2026-12-24T05:50:45Z",
@@ -397,8 +402,8 @@
    "hash": "6bf48a66f6fe5325"
   },
   "https://thuha.ceovanta.com/blog/les-modes-et-la-ligne-du-temps-cac-thuc-va-truc-thoi-gian/": {
-   "at": "2026-12-24T05:50:45Z",
-   "hash": "6b67d657414d410c"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "a0475caa8fc58ef9"
   },
   "https://thuha.ceovanta.com/blog/les-noms-danh-tu/": {
    "at": "2026-12-16T10:35:06Z",
@@ -413,12 +418,12 @@
    "hash": "a835472dab560312"
   },
   "https://thuha.ceovanta.com/blog/les-pronoms-personnels-y-et-en-dai-tu-nhan-xung-y-va-en/": {
-   "at": "2026-12-24T05:50:45Z",
-   "hash": "2fdd262330aeb5df"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "1e8a631153e0e258"
   },
   "https://thuha.ceovanta.com/blog/les-verbes-introduction-et-verbes-reguliers-au-present-dong-tu-gioi-thieu-va-chi/": {
-   "at": "2026-12-16T10:35:06Z",
-   "hash": "0d18f5464ac47b1b"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "4d01fe3b54101d27"
   },
   "https://thuha.ceovanta.com/blog/les-verbes-irreguliers-au-present-dong-tu-bat-quy-tac-o-thi-hien-tai/": {
    "at": "2026-12-16T10:35:06Z",
@@ -444,6 +449,10 @@
    "at": "2026-12-16T10:35:06Z",
    "hash": "9b9850fed5eacb4c"
   },
+  "https://thuha.ceovanta.com/blog/modes-et-structure-de-la-phrase-thuc-va-cau-truc-cau/": {
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "94696ebec5ffab1d"
+  },
   "https://thuha.ceovanta.com/blog/nen-tang-tinh-toan/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "057341fc57c6737b"
@@ -459,6 +468,10 @@
   "https://thuha.ceovanta.com/blog/nhap-mon-bioinformatics/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "fea8e655dec1d58d"
+  },
+  "https://thuha.ceovanta.com/blog/parties-du-discours-les-verbes-tu-loai-dong-tu/": {
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "d9085528d2b2761c"
   },
   "https://thuha.ceovanta.com/blog/phan-tich-co-so-du-lieu/": {
    "at": "2026-12-16T10:35:06Z",
@@ -477,8 +490,8 @@
    "hash": "4ebae3604f885807"
   },
   "https://thuha.ceovanta.com/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/": {
-   "at": "2026-12-24T05:50:45Z",
-   "hash": "6d819ec45f4fc745"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "d21472fa17260ea6"
   },
   "https://thuha.ceovanta.com/blog/probability-biology/": {
    "at": "2026-12-16T10:35:06Z",
@@ -560,13 +573,17 @@
    "at": "2026-12-16T10:35:06Z",
    "hash": "477f2cd0d50cf35a"
   },
+  "https://thuha.ceovanta.com/blog/tableau-recapitulatif-des-temps-bang-tong-hop-cac-thi/": {
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "eb53166c3ce42e1c"
+  },
   "https://thuha.ceovanta.com/blog/te-bao-chat-bao-quan-va-nhan-te-bao/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "52f506d70c7cd728"
   },
   "https://thuha.ceovanta.com/blog/temps-aspect-mode-et-voix-thi-the-thuc-va-dang/": {
-   "at": "2026-12-24T05:50:45Z",
-   "hash": "04c02644a1f3841c"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "df59a6656ca1b4ce"
   },
   "https://thuha.ceovanta.com/blog/thanh-phan-hoa-hoc-cua-te-bao/": {
    "at": "2026-12-16T10:35:06Z",
@@ -637,8 +654,8 @@
    "hash": "2a67f0bc1153e367"
   },
   "https://thuha.ceovanta.com/en/blog/": {
-   "at": "2026-12-24T05:50:45Z",
-   "hash": "a5eec781d6e450c9"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "6ea8ed24e6c2167f"
   },
   "https://thuha.ceovanta.com/en/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-16T10:35:06Z",
@@ -833,16 +850,16 @@
    "hash": "5cbdd0c4b301e563"
   },
   "https://thuha.ceovanta.com/en/blog/l-interrogation-cau-hoi/": {
-   "at": "2026-12-17T10:33:14Z",
-   "hash": "2cdc7f23ffa7b235"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "3baf11b298f462b9"
   },
   "https://thuha.ceovanta.com/en/blog/la-negation-phu-dinh/": {
    "at": "2026-12-24T05:50:45Z",
    "hash": "7d9bea8aeeae3082"
   },
   "https://thuha.ceovanta.com/en/blog/la-voix-passive-the-bi-dong/": {
-   "at": "2026-12-24T05:50:45Z",
-   "hash": "70b83638ec5482de"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "d777cd715c7c3108"
   },
   "https://thuha.ceovanta.com/en/blog/lam-quen-voi-r/": {
    "at": "2026-12-16T10:35:06Z",
@@ -857,8 +874,8 @@
    "hash": "2288317244953038"
   },
   "https://thuha.ceovanta.com/en/blog/le-passe-simple-et-le-passe-anterieur-qua-khu-don-va-qua-khu-truoc/": {
-   "at": "2026-12-24T05:50:45Z",
-   "hash": "7db6d866a13cba50"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "6e00fc641221608e"
   },
   "https://thuha.ceovanta.com/en/blog/le-subjonctif-thuc-gia-dinh/": {
    "at": "2026-12-24T05:50:45Z",
@@ -869,8 +886,8 @@
    "hash": "f7a793c1e45a059e"
   },
   "https://thuha.ceovanta.com/en/blog/les-adverbes-trang-tu/": {
-   "at": "2026-12-24T05:50:45Z",
-   "hash": "58b044ec9422bbd0"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "f8dae24249a0e5bf"
   },
   "https://thuha.ceovanta.com/en/blog/les-conjonctions-lien-tu/": {
    "at": "2026-12-24T05:50:45Z",
@@ -881,8 +898,8 @@
    "hash": "f521e818c3e56af9"
   },
   "https://thuha.ceovanta.com/en/blog/les-modes-et-la-ligne-du-temps-cac-thuc-va-truc-thoi-gian/": {
-   "at": "2026-12-24T05:50:45Z",
-   "hash": "ac35d3d7b49e7091"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "2cb8a2cc627ef00a"
   },
   "https://thuha.ceovanta.com/en/blog/les-noms-danh-tu/": {
    "at": "2026-12-16T10:35:06Z",
@@ -897,12 +914,12 @@
    "hash": "ede259e85368761a"
   },
   "https://thuha.ceovanta.com/en/blog/les-pronoms-personnels-y-et-en-dai-tu-nhan-xung-y-va-en/": {
-   "at": "2026-12-24T05:50:45Z",
-   "hash": "5a84fa57dd594b45"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "838f3c7798853929"
   },
   "https://thuha.ceovanta.com/en/blog/les-verbes-introduction-et-verbes-reguliers-au-present-dong-tu-gioi-thieu-va-chi/": {
-   "at": "2026-12-16T10:35:06Z",
-   "hash": "e04b0ebca4dec362"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "af494bd223bda4a6"
   },
   "https://thuha.ceovanta.com/en/blog/les-verbes-irreguliers-au-present-dong-tu-bat-quy-tac-o-thi-hien-tai/": {
    "at": "2026-12-16T10:35:06Z",
@@ -928,6 +945,10 @@
    "at": "2026-12-16T10:35:06Z",
    "hash": "939acf351ccab0ff"
   },
+  "https://thuha.ceovanta.com/en/blog/modes-et-structure-de-la-phrase-thuc-va-cau-truc-cau/": {
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "6d07982fd578b69f"
+  },
   "https://thuha.ceovanta.com/en/blog/nen-tang-tinh-toan/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "5d8c48dee87c972d"
@@ -943,6 +964,10 @@
   "https://thuha.ceovanta.com/en/blog/nhap-mon-bioinformatics/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "3152576194ef500b"
+  },
+  "https://thuha.ceovanta.com/en/blog/parties-du-discours-les-verbes-tu-loai-dong-tu/": {
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "28c417f9a58f1c98"
   },
   "https://thuha.ceovanta.com/en/blog/phan-tich-co-so-du-lieu/": {
    "at": "2026-12-16T10:35:06Z",
@@ -961,8 +986,8 @@
    "hash": "9a81befa3125607d"
   },
   "https://thuha.ceovanta.com/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/": {
-   "at": "2026-12-24T05:50:45Z",
-   "hash": "f87b8d8824ad2c04"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "70f8cd49dce534d3"
   },
   "https://thuha.ceovanta.com/en/blog/probability-biology/": {
    "at": "2026-12-16T10:35:06Z",
@@ -1044,13 +1069,17 @@
    "at": "2026-12-16T10:35:06Z",
    "hash": "262b5ca2661bc630"
   },
+  "https://thuha.ceovanta.com/en/blog/tableau-recapitulatif-des-temps-bang-tong-hop-cac-thi/": {
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "7082f7ff23a25550"
+  },
   "https://thuha.ceovanta.com/en/blog/te-bao-chat-bao-quan-va-nhan-te-bao/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "db8bf4ead76612e5"
   },
   "https://thuha.ceovanta.com/en/blog/temps-aspect-mode-et-voix-thi-the-thuc-va-dang/": {
-   "at": "2026-12-24T05:50:45Z",
-   "hash": "8a10f7b4f573e71f"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "7dc835757f280acf"
   },
   "https://thuha.ceovanta.com/en/blog/thanh-phan-hoa-hoc-cua-te-bao/": {
    "at": "2026-12-16T10:35:06Z",
@@ -1209,8 +1238,8 @@
    "hash": "7b6797785fdc90c6"
   },
   "https://thuha.ceovanta.com/topics/": {
-   "at": "2026-12-24T05:50:45Z",
-   "hash": "d16f9e19f8dc1a80"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "572fff6e87f398a4"
   },
   "https://thuha.ceovanta.com/topics/ai-development/": {
    "at": "2026-12-08T07:11:02Z",
@@ -1253,16 +1282,16 @@
    "hash": "31c844666ed4bfdf"
   },
   "https://thuha.ceovanta.com/topics/french/": {
-   "at": "2026-12-24T05:50:45Z",
-   "hash": "2c059b4d435c5c86"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "fa4948092a27b691"
   },
   "https://thuha.ceovanta.com/topics/giao-trinh-bioinformatics/": {
    "at": "2026-12-08T07:11:02Z",
    "hash": "07efa759571acb20"
   },
   "https://thuha.ceovanta.com/topics/grammar/": {
-   "at": "2026-12-24T05:50:45Z",
-   "hash": "c6dd990690cf8c73"
+   "at": "2026-12-24T06:45:59Z",
+   "hash": "1fd233acc2293573"
   },
   "https://thuha.ceovanta.com/topics/introduction-to-data-analysis/": {
    "at": "2026-12-08T07:11:02Z",
