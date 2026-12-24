@@ -160,16 +160,21 @@
    "at": "2026-12-24T08:17:46Z",
    "status": 200,
    "urls": 28
+  },
+  {
+   "at": "2026-12-24T09:13:04Z",
+   "status": 200,
+   "urls": 17
   }
  ],
  "sent": {
   "https://thuha.ceovanta.com/": {
-   "at": "2026-12-24T08:17:46Z",
-   "hash": "b1d41ec3601f6910"
+   "at": "2026-12-24T09:13:04Z",
+   "hash": "5d4a5deb76ac0b05"
   },
   "https://thuha.ceovanta.com/blog/": {
-   "at": "2026-12-24T08:17:46Z",
-   "hash": "4b938e15db7663dc"
+   "at": "2026-12-24T09:13:04Z",
+   "hash": "c882e6afa83175a1"
   },
   "https://thuha.ceovanta.com/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-16T10:35:06Z",
@@ -214,6 +219,10 @@
   "https://thuha.ceovanta.com/blog/ca-the-va-quan-the-sinh-vat/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "e51efa51707396c3"
+  },
+  "https://thuha.ceovanta.com/blog/cac-phan-ung-dinh-tinh-monosaccharide/": {
+   "at": "2026-12-24T09:13:04Z",
+   "hash": "9fe761215bba43ed"
   },
   "https://thuha.ceovanta.com/blog/cac-thao-tac-voi-du-lieu-trong-r/": {
    "at": "2026-12-16T10:35:06Z",
@@ -338,6 +347,10 @@
   "https://thuha.ceovanta.com/blog/he-sinh-thai-va-sinh-quyen/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "9006b371ac6c1595"
+  },
+  "https://thuha.ceovanta.com/blog/hoat-do-enzyme/": {
+   "at": "2026-12-24T09:13:04Z",
+   "hash": "403c053e9db92408"
   },
   "https://thuha.ceovanta.com/blog/importing-and-exporting-data/": {
    "at": "2026-12-16T10:35:06Z",
@@ -474,6 +487,10 @@
   "https://thuha.ceovanta.com/blog/nen-tang-tinh-toan/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "057341fc57c6737b"
+  },
+  "https://thuha.ceovanta.com/blog/nganh-ruot-khoang-cnidaria-thuy-tuc/": {
+   "at": "2026-12-24T09:13:04Z",
+   "hash": "b8d6495f5bd98ab3"
   },
   "https://thuha.ceovanta.com/blog/nguyen-phan-giam-phan-va-bai-tap-giao-tu/": {
    "at": "2026-12-16T10:35:06Z",
@@ -620,8 +637,8 @@
    "hash": "df59a6656ca1b4ce"
   },
   "https://thuha.ceovanta.com/blog/thanh-phan-hoa-hoc-cua-te-bao/": {
-   "at": "2026-12-16T10:35:06Z",
-   "hash": "62a6dd7f6950e7e0"
+   "at": "2026-12-24T09:13:04Z",
+   "hash": "f51cc443e09a35ca"
   },
   "https://thuha.ceovanta.com/blog/think-outside-the-inbox-email-marketing/": {
    "at": "2026-12-16T10:35:06Z",
@@ -688,8 +705,8 @@
    "hash": "2a67f0bc1153e367"
   },
   "https://thuha.ceovanta.com/en/blog/": {
-   "at": "2026-12-24T08:17:46Z",
-   "hash": "f871fb6eff2fd1d1"
+   "at": "2026-12-24T09:13:04Z",
+   "hash": "881ca65a43f733ef"
   },
   "https://thuha.ceovanta.com/en/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-16T10:35:06Z",
@@ -734,6 +751,10 @@
   "https://thuha.ceovanta.com/en/blog/ca-the-va-quan-the-sinh-vat/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "8cee344cc9b2fccc"
+  },
+  "https://thuha.ceovanta.com/en/blog/cac-phan-ung-dinh-tinh-monosaccharide/": {
+   "at": "2026-12-24T09:13:04Z",
+   "hash": "d7b223af13511d3b"
   },
   "https://thuha.ceovanta.com/en/blog/cac-thao-tac-voi-du-lieu-trong-r/": {
    "at": "2026-12-16T10:35:06Z",
@@ -858,6 +879,10 @@
   "https://thuha.ceovanta.com/en/blog/he-sinh-thai-va-sinh-quyen/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "b15eb004b5c821d7"
+  },
+  "https://thuha.ceovanta.com/en/blog/hoat-do-enzyme/": {
+   "at": "2026-12-24T09:13:04Z",
+   "hash": "0435a7df87036179"
   },
   "https://thuha.ceovanta.com/en/blog/importing-and-exporting-data/": {
    "at": "2026-12-16T10:35:06Z",
@@ -994,6 +1019,10 @@
   "https://thuha.ceovanta.com/en/blog/nen-tang-tinh-toan/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "5d8c48dee87c972d"
+  },
+  "https://thuha.ceovanta.com/en/blog/nganh-ruot-khoang-cnidaria-thuy-tuc/": {
+   "at": "2026-12-24T09:13:04Z",
+   "hash": "8e5e4e4e234c9418"
   },
   "https://thuha.ceovanta.com/en/blog/nguyen-phan-giam-phan-va-bai-tap-giao-tu/": {
    "at": "2026-12-16T10:35:06Z",
@@ -1140,8 +1169,8 @@
    "hash": "7dc835757f280acf"
   },
   "https://thuha.ceovanta.com/en/blog/thanh-phan-hoa-hoc-cua-te-bao/": {
-   "at": "2026-12-16T10:35:06Z",
-   "hash": "3d89b2d67ef00e71"
+   "at": "2026-12-24T09:13:04Z",
+   "hash": "ac9402c79248e5f7"
   },
   "https://thuha.ceovanta.com/en/blog/think-outside-the-inbox-email-marketing/": {
    "at": "2026-12-16T10:35:06Z",
@@ -1296,24 +1325,28 @@
    "hash": "7b6797785fdc90c6"
   },
   "https://thuha.ceovanta.com/topics/": {
-   "at": "2026-12-24T08:17:46Z",
-   "hash": "2bdc20a7e6be57e0"
+   "at": "2026-12-24T09:13:04Z",
+   "hash": "d73dfeeedc7aae9a"
   },
   "https://thuha.ceovanta.com/topics/ai-development/": {
    "at": "2026-12-08T07:11:02Z",
    "hash": "1d2fdd4880d8f4e8"
+  },
+  "https://thuha.ceovanta.com/topics/biochemistry-and-molecular-biology/": {
+   "at": "2026-12-24T09:13:04Z",
+   "hash": "58e5f4f4778f8da9"
   },
   "https://thuha.ceovanta.com/topics/bioinformatics/": {
    "at": "2026-12-08T07:11:02Z",
    "hash": "6e2fb95f7990ed87"
   },
   "https://thuha.ceovanta.com/topics/biology-project-and-lab-report/": {
-   "at": "2026-12-24T08:17:46Z",
-   "hash": "c7e1df7e7627ab93"
+   "at": "2026-12-24T09:13:04Z",
+   "hash": "0425058330ee7e35"
   },
   "https://thuha.ceovanta.com/topics/biology/": {
-   "at": "2026-12-24T08:17:46Z",
-   "hash": "7b7602a5fca3e989"
+   "at": "2026-12-24T09:13:04Z",
+   "hash": "ad0098100f2e1229"
   },
   "https://thuha.ceovanta.com/topics/biostatistics-and-bioinformatics/": {
    "at": "2026-12-08T07:11:02Z",
@@ -1343,6 +1376,10 @@
    "at": "2026-12-08T07:11:02Z",
    "hash": "31c844666ed4bfdf"
   },
+  "https://thuha.ceovanta.com/topics/enzymology/": {
+   "at": "2026-12-24T09:13:04Z",
+   "hash": "8c5afeebdb2148cf"
+  },
   "https://thuha.ceovanta.com/topics/french/": {
    "at": "2026-12-24T08:17:46Z",
    "hash": "826fe7a29fc089d8"
@@ -1358,6 +1395,10 @@
   "https://thuha.ceovanta.com/topics/introduction-to-data-analysis/": {
    "at": "2026-12-08T07:11:02Z",
    "hash": "d3e3f900dcff595b"
+  },
+  "https://thuha.ceovanta.com/topics/invertebrate-zoology/": {
+   "at": "2026-12-24T09:13:04Z",
+   "hash": "81267471f5d79107"
   },
   "https://thuha.ceovanta.com/topics/khoa-hoc-ai-cua-tsing-hua-university/": {
    "at": "2026-12-08T07:11:02Z",
