@@ -348,7 +348,7 @@ DNS and Lugol's iodine come back when measuring amylase activity (amylase activi
 
 Read by moles of reducing ends and by reaction time, this small dataset agrees with theory. All three Cu²⁺ reagents still gave a signal at 0.1% glucose, the order glucose 0.1% < maltose 1% < glucose 1% matches 5.6 < 29.2 < 55.5 µmol of reducing ends, and the rest is explained by alkalinity, the agent keeping Cu²⁺ in solution, and heating time. With Trommer, keep in mind that excess CuSO₄ leaves Cu(OH)₂ that dehydrates to black CuO and masks the red.
 
-When you run these tests again, three points are worth keeping. Fehling or Benedict is reliable enough to separate reducing from nonreducing sugars. Barfoed and Seliwanoff can be trusted only when you record heating time and run a control alongside. Semi-quantitation is valid only when read by moles of reducing ends with Cu still in excess. If the question calls for a number, switch to Nelson–Somogyi, an enzymatic method or HPLC-RID, and remember that DNS tends to overestimate. The next article in the series covers qualitative tests for polysaccharides.
+When you run these tests again, three points are worth keeping. Fehling or Benedict is reliable enough to separate reducing from nonreducing sugars. Barfoed and Seliwanoff can be trusted only when you record heating time and run a control alongside. Semi-quantitation is valid only when read by moles of reducing ends with Cu still in excess. If the question calls for a number, switch to Nelson–Somogyi, an enzymatic method or HPLC-RID, and remember that DNS tends to overestimate. The next article in the series covers [qualitative tests for polysaccharides](/en/blog/cac-phan-ung-dinh-tinh-polysaccharide/).
 
 ## Frequently asked questions
 

@@ -112,7 +112,7 @@ Monosaccharides (simple sugars) such as glucose, fructose, and galactose are the
 
 ### 3.1. α linkages: coiled chains for storage
 
-**Amylose** consists of glucose joined by unbranched α-1,4 linkages. **Amylopectin** adds α-1,6 branch points. **Glycogen**, the storage form in animals, is more highly branched than amylopectin (Campbell et al., n.d.). The α-1,4 linkage makes the chain coil on itself: compact, suited to storage, and easy for enzymes to cut into glucose. Iodine slips inside the amylose coil to form a blue-violet complex, the basis of the Lugol test in the lab article on qualitative tests for polysaccharides.
+**Amylose** consists of glucose joined by unbranched α-1,4 linkages. **Amylopectin** adds α-1,6 branch points. **Glycogen**, the storage form in animals, is more highly branched than amylopectin (Campbell et al., n.d.). The α-1,4 linkage makes the chain coil on itself: compact, suited to storage, and easy for enzymes to cut into glucose. Iodine slips inside the amylose coil to form a blue-violet complex, the basis of the Lugol test in the [lab article on qualitative tests for polysaccharides](/en/blog/cac-phan-ung-dinh-tinh-polysaccharide/).
 
 ### 3.2. β linkages: straight fibers, a hydrogen-bond network
 

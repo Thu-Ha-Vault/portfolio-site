@@ -22,7 +22,7 @@ isIndex: true
 
 ## Map of Content
 - [01 - Hoạt độ lipase bằng p-NPP](/blog/hoat-do-enzyme/): Bài 1 – đo hoạt độ lipase bằng p-NPP, đặc tính pH, nhiệt, ion kim loại, dung môi, Km/Vmax
-- 02 - Thuyết trình lipase từ Pseudomonas brenneri: slide Nhóm 3 trình bày bài báo lipase bền nhiệt – dung môi, quy trình 8 bước đo hoạt độ
+- [02 - Thuyết trình lipase từ Pseudomonas brenneri](/blog/danh-gia-hoat-tinh-cua-enzyme-lipase-tu-pseudomonas-brenneri-va-ung-dung-trong-t/): slide Nhóm 3 trình bày bài báo lipase bền nhiệt – dung môi, quy trình 8 bước đo hoạt độ
 - 03 - Tinh sạch protease từ nọc nhện: Bài 2 – 4 câu hỏi về tinh sạch protease nọc nhện (FRET, SEC → CEX → RP-HPLC, hiệu suất 23,6%, độ sạch 1097 lần)
 
 ## Tài liệu tham khảo

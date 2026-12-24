@@ -24,7 +24,7 @@ isIndex: true
 ## Map of Content
 ### Carbohydrate
 - [01 - Phản ứng định tính monosaccharide](/blog/cac-phan-ung-dinh-tinh-monosaccharide/): tính khử của đường (Tromer, Fehling, Benedict, Barfoed, tráng gương) và phân biệt aldose/ketose (Xelivanop)
-- 02 - Phản ứng định tính polysaccharide: phức iod – tinh bột, thuỷ phân tinh bột bằng acid (dãy dextrin), nhận biết 5 dung dịch đường mất nhãn
+- [02 - Phản ứng định tính polysaccharide](/blog/cac-phan-ung-dinh-tinh-polysaccharide/): phức iod – tinh bột, thuỷ phân tinh bột bằng acid (dãy dextrin), nhận biết 5 dung dịch đường mất nhãn
 
 ### Protein
 - 03 - Phân tích định tính amino acid và protein: phản ứng biure, ninhydrin, HNO₂, xanthoprotein, Adamkiewicz, Folia

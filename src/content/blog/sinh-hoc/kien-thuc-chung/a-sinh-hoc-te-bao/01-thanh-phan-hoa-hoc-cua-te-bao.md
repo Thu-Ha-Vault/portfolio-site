@@ -110,7 +110,7 @@ Monosaccharide (đường đơn) như glucose, fructose, galactose là đơn ph�
 
 ### 3.1. Liên kết α: chuỗi cuộn xoắn để dự trữ
 
-**Amylose** gồm glucose nối bằng liên kết α-1,4, không phân nhánh. **Amylopectin** có thêm điểm nhánh α-1,6. **Glycogen**, dạng dự trữ ở động vật, phân nhánh nhiều hơn amylopectin (Campbell et al., n.d.). Liên kết α-1,4 khiến chuỗi tự cuộn xoắn: gọn, hợp để dự trữ, enzyme dễ cắt ra glucose. Iod chui vào lòng xoắn amylose cho phức màu xanh tím, cơ sở của phản ứng Lugol trong bài thực hành định tính polysaccharide.
+**Amylose** gồm glucose nối bằng liên kết α-1,4, không phân nhánh. **Amylopectin** có thêm điểm nhánh α-1,6. **Glycogen**, dạng dự trữ ở động vật, phân nhánh nhiều hơn amylopectin (Campbell et al., n.d.). Liên kết α-1,4 khiến chuỗi tự cuộn xoắn: gọn, hợp để dự trữ, enzyme dễ cắt ra glucose. Iod chui vào lòng xoắn amylose cho phức màu xanh tím, cơ sở của phản ứng Lugol trong [bài thực hành định tính polysaccharide](/blog/cac-phan-ung-dinh-tinh-polysaccharide/).
 
 ### 3.2. Liên kết β: sợi thẳng, mạng liên kết hydrogen
 

@@ -368,7 +368,7 @@ Mục nào không điền được là mục người đọc phải đoán.
 
 Assay p-NPP tốt cho sàng lọc chủng, so sánh điều kiện lên men hay theo dõi tinh sạch trong cùng một phòng thí nghiệm. Để con số U/mg có nghĩa với người khác, cần đường chuẩn pNP trong đúng hỗn hợp, bằng chứng vận tốc ban đầu, đủ ống blank và công thức đủ thứ nguyên; muốn khẳng định enzyme là lipase, thêm một assay trên triglyceride.
 
-Bài tiếp theo trong series đi sâu vào lipase *P. brenneri* và hướng ứng dụng biodiesel (→ lipase từ *Pseudomonas brenneri*); bài về hoạt độ amylase cho thấy cùng nguyên tắc áp dụng cho một assay khác.
+Bài tiếp theo trong series đi sâu vào lipase *P. brenneri* và hướng ứng dụng biodiesel (→ [lipase từ *Pseudomonas brenneri*](/blog/danh-gia-hoat-tinh-cua-enzyme-lipase-tu-pseudomonas-brenneri-va-ung-dung-trong-t/)); bài về hoạt độ amylase cho thấy cùng nguyên tắc áp dụng cho một assay khác.
 
 ## Tài liệu tham khảo
 

@@ -292,7 +292,7 @@ Các tiêu chí ổn định nhất đều nằm ở mô dẫn và thịt lá. T
 | Số mạch metaxylem rễ Ngô có cố định? | Không; đổi theo đường kính, đốt, kiểu gen | Cao |
 | Khí khổng chìm có chắc giảm thoát hơi nước? | Còn tranh luận | Trung bình |
 
-Trước buổi thực tập, bạn có thể in Bảng 1 đến Bảng 3 ra một trang, ghi đặc điểm từng lát trước khi nhìn nhãn, và chỉ viết "thứ cấp" khi ảnh có đủ ba bằng chứng. Bài tiếp theo của series chuyển sang tảo và vòng đời xen kẽ thế hệ; bài thứ ba về *Bidens pilosa* dùng lại khung cắt tay, nhuộm và bó mạch chồng kép của bài này.
+Trước buổi thực tập, bạn có thể in Bảng 1 đến Bảng 3 ra một trang, ghi đặc điểm từng lát trước khi nhìn nhãn, và chỉ viết "thứ cấp" khi ảnh có đủ ba bằng chứng. Bài tiếp theo của series chuyển sang [tảo và vòng đời xen kẽ thế hệ](/blog/thuc-vat-bac-thap-tao-va-vong-doi-xen-ke-the-he/); bài thứ ba về *Bidens pilosa* dùng lại khung cắt tay, nhuộm và bó mạch chồng kép của bài này.
 
 ## Câu hỏi thường gặp
 

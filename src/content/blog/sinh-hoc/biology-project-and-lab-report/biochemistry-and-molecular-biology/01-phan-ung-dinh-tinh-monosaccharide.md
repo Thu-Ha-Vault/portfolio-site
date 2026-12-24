@@ -347,7 +347,7 @@ DNS và thuốc thử Lugol sẽ xuất hiện lại khi đo hoạt độ amylas
 
 Đọc theo số mol đầu khử và theo thời gian phản ứng, bộ dữ liệu nhỏ này khớp với lý thuyết. Cả ba thuốc thử Cu²⁺ còn tín hiệu ở glucose 0,1%, thứ tự glucose 0,1% < maltose 1% < glucose 1% trùng với 5,6 < 29,2 < 55,5 µmol đầu khử, và phần còn lại giải thích được bằng độ kiềm, chất giữ Cu²⁺ tan và thời gian đun. Với Tromer, nhớ rằng dư CuSO₄ thì Cu(OH)₂ thừa sẽ mất nước thành CuO đen và che màu đỏ.
 
-Khi làm lại các phép thử này, có ba điều đáng giữ. Fehling hay Benedict đủ tin cậy để phân biệt đường khử với đường không khử. Barfoed và Seliwanoff chỉ đáng tin khi bạn ghi thời gian đun và chạy đối chứng song song. Bán định lượng chỉ hợp lệ khi đọc theo mol đầu khử và Cu còn dư. Câu hỏi cần con số thì chuyển sang Nelson–Somogyi, phương pháp enzyme hoặc HPLC-RID, và đừng quên DNS dễ ước lượng thừa. Bài tiếp theo trong series bàn về phản ứng định tính polysaccharide.
+Khi làm lại các phép thử này, có ba điều đáng giữ. Fehling hay Benedict đủ tin cậy để phân biệt đường khử với đường không khử. Barfoed và Seliwanoff chỉ đáng tin khi bạn ghi thời gian đun và chạy đối chứng song song. Bán định lượng chỉ hợp lệ khi đọc theo mol đầu khử và Cu còn dư. Câu hỏi cần con số thì chuyển sang Nelson–Somogyi, phương pháp enzyme hoặc HPLC-RID, và đừng quên DNS dễ ước lượng thừa. Bài tiếp theo trong series bàn về [phản ứng định tính polysaccharide](/blog/cac-phan-ung-dinh-tinh-polysaccharide/).
 
 ## Câu hỏi thường gặp
 

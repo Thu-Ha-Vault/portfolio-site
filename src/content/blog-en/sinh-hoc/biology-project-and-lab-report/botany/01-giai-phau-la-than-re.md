@@ -293,7 +293,7 @@ The most stable criteria all lie in the vascular tissue and the mesophyll. Hollo
 | Is metaxylem vessel number fixed in maize roots? | No; it varies with diameter, node and genotype | High |
 | Do sunken stomata reliably reduce transpiration? | Still debated | Medium |
 
-Before your next lab, print Tables 1 to 3 on a single page, record each section's features before you look at its label, and write "secondary" only when the image shows all three pieces of evidence. The next article in the series moves on to algae and alternation of generations; the third, on *Bidens pilosa*, reuses the hand-sectioning, staining and bicollateral-bundle framework from this one.
+Before your next lab, print Tables 1 to 3 on a single page, record each section's features before you look at its label, and write "secondary" only when the image shows all three pieces of evidence. The next article in the series moves on to [algae and alternation of generations](/en/blog/thuc-vat-bac-thap-tao-va-vong-doi-xen-ke-the-he/); the third, on *Bidens pilosa*, reuses the hand-sectioning, staining and bicollateral-bundle framework from this one.
 
 ## Frequently asked questions
 
