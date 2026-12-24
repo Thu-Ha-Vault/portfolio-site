@@ -313,7 +313,7 @@ Crick (1970) chia các hướng truyền thông tin thành nhóm chung (DNA → 
 | $N_{gen} = 2N_{RNA}$ | gen không phân mảnh, tính bản phiên mã sơ cấp | mRNA trưởng thành ở nhân thực ngắn hơn |
 | Protein = $N/6 - 2$ amino acid | luôn cắt Met | nhiều protein giữ Met |
 
-Kiến thức này dùng thẳng trong phòng thí nghiệm. PCR khuếch đại DNA bằng mồi tổng hợp và DNA polymerase chịu nhiệt (Saiki et al., 1988), xem thêm bài PCR. RNA-seq đo tầng phiên mã ([transcriptomics](/blog/transcriptomics-rna-seq-va-single-cell/)), proteomics đo tầng dịch mã ([proteomics](/blog/proteomics-va-cau-truc-protein/)).
+Kiến thức này dùng thẳng trong phòng thí nghiệm. PCR khuếch đại DNA bằng mồi tổng hợp và DNA polymerase chịu nhiệt (Saiki et al., 1988), xem thêm bài [PCR](/blog/cac-van-de-co-ban-polymerase-chain-reaction/). RNA-seq đo tầng phiên mã ([transcriptomics](/blog/transcriptomics-rna-seq-va-single-cell/)), proteomics đo tầng dịch mã ([proteomics](/blog/proteomics-va-cau-truc-protein/)).
 
 Đoạn code dưới đây mô phỏng ba mô hình nhân đôi và kiểm tra các công thức ở mục 3 và 5 với $k = 1$ đến 6.
 

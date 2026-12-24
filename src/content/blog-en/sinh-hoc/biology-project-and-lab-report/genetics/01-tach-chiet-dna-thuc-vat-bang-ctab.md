@@ -246,7 +246,7 @@ Last comes **spectrophotometry**. An A260/A280 of about 1.8 is generally accepte
 
 ## 5. From DNA to PCR
 
-CTAB-extracted DNA usually ends up as a PCR template, and leftover contaminants act as PCR inhibitors. Polysaccharides inhibit Taq polymerase (Fang et al., 1992) and RAPD reactions (Pandey et al., 1996). More broadly, PCR inhibitors are highly diverse and can cause false-negative results (Schrader et al., 2012). In principle, a sheared sample can still amplify short targets, since PCR only needs template molecules longer than the target. If PCR fails on CTAB-extracted DNA, suspect contaminants before you suspect the primers. The reaction itself is covered in PCR basics.
+CTAB-extracted DNA usually ends up as a PCR template, and leftover contaminants act as PCR inhibitors. Polysaccharides inhibit Taq polymerase (Fang et al., 1992) and RAPD reactions (Pandey et al., 1996). More broadly, PCR inhibitors are highly diverse and can cause false-negative results (Schrader et al., 2012). In principle, a sheared sample can still amplify short targets, since PCR only needs template molecules longer than the target. If PCR fails on CTAB-extracted DNA, suspect contaminants before you suspect the primers. The reaction itself is covered in [PCR basics](/en/blog/cac-van-de-co-ban-polymerase-chain-reaction/).
 
 ## 6. Limitations
 

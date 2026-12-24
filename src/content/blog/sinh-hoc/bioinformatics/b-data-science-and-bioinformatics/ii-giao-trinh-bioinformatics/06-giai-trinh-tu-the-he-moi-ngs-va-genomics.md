@@ -109,7 +109,7 @@ for q in (10, 20, 30, 40):
 
 **Độ sâu** (depth) là số read phủ lên một vị trí; **độ phủ** (coverage, breadth) là tỷ lệ vùng quan tâm được phủ ít nhất một ngưỡng độ sâu nào đó. Không có một độ sâu "đúng" cho mọi nghiên cứu: mức cần thiết phụ thuộc loại biến thể, loại mẫu và câu hỏi (Sims et al., 2014). Với exome, độ sâu đặc biệt không đều giữa các vùng đích, nên báo cáo mỗi độ sâu trung bình là không đủ; cần báo cáo tỷ lệ base đích đạt 10x, 20x, 30x, việc mà mosdepth làm nhanh (Pedersen & Quinlan, 2018).
 
-**Giải trình tự exome** (whole exome sequencing, WES) bắt giữ các exon bằng probe rồi khuếch đại bằng PCR trước khi giải trình tự. PCR tạo ra nhiều bản sao của cùng một phân tử gốc (→ PCR – Các vấn đề cơ bản). Nếu phân tử gốc có lỗi, hoặc PCR gây lỗi ở chu kỳ đầu, lỗi đó xuất hiện trên nhiều read và trông giống một biến thể thật. Vì vậy cần **đánh dấu PCR duplicate** (các cặp read có cùng toạ độ đầu cuối) để caller chỉ tính chúng một lần.
+**Giải trình tự exome** (whole exome sequencing, WES) bắt giữ các exon bằng probe rồi khuếch đại bằng PCR trước khi giải trình tự. PCR tạo ra nhiều bản sao của cùng một phân tử gốc (→ [PCR – Các vấn đề cơ bản](/blog/cac-van-de-co-ban-polymerase-chain-reaction/)). Nếu phân tử gốc có lỗi, hoặc PCR gây lỗi ở chu kỳ đầu, lỗi đó xuất hiện trên nhiều read và trông giống một biến thể thật. Vì vậy cần **đánh dấu PCR duplicate** (các cặp read có cùng toạ độ đầu cuối) để caller chỉ tính chúng một lần.
 
 ### 2.4. Genome tham chiếu
 

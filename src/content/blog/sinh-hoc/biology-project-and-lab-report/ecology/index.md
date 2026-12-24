@@ -20,6 +20,6 @@ isIndex: true
 
 ## Map of Content
 - [01 - Ô nhiễm môi trường lao động do nhiều yếu tố](/blog/xac-dinh-muc-do-o-nhiem-moi-truong-lao-dong-do-tac-dong-dong-thoi-cua-nhieu-yeu/): mức ô nhiễm tổng hợp của CO, SO₂, H₂S, HF, bụi lơ lửng tại Tam Hiệp, Vĩnh Quỳnh, Vạn Phúc ($R_i$, $G_i$, $\Delta G$, $R_{tổng}$)
-- 02 - Phương pháp lấy mẫu: ước lượng số con mọt trong 26 cốc – trung bình mẫu, phương sai, SE, khoảng tin cậy 95%, cỡ mẫu $N = 25s^2/\bar{x}^2$, $P = Q \cdot T$
+- [02 - Phương pháp lấy mẫu](/blog/phuong-phap-lay-mau/): ước lượng số con mọt trong 26 cốc – trung bình mẫu, phương sai, SE, khoảng tin cậy 95%, cỡ mẫu $N = 25s^2/\bar{x}^2$, $P = Q \cdot T$
 
 ## Tất cả note

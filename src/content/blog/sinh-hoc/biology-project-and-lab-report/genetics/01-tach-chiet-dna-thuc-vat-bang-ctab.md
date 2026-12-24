@@ -245,7 +245,7 @@ Cuối cùng là **đo quang phổ**. A260/A280 khoảng 1,8 được xem là DN
 
 ## 5. Từ DNA đến PCR
 
-DNA tách bằng CTAB thường là khuôn cho PCR, và tạp chất còn sót là chất ức chế PCR. Polysaccharide ức chế Taq polymerase (Fang et al., 1992) và ức chế phản ứng RAPD (Pandey et al., 1996). Rộng hơn, chất ức chế PCR rất đa dạng và có thể gây kết quả âm tính giả (Schrader et al., 2012). Về nguyên tắc, một mẫu đứt gãy vẫn khuếch đại được đoạn ngắn, vì PCR chỉ cần phân tử khuôn dài hơn đoạn đích. Nếu PCR thất bại với DNA tách bằng CTAB, nên nghi tạp chất trước khi nghi mồi. Các yếu tố của phản ứng được bàn tiếp ở PCR – các vấn đề cơ bản.
+DNA tách bằng CTAB thường là khuôn cho PCR, và tạp chất còn sót là chất ức chế PCR. Polysaccharide ức chế Taq polymerase (Fang et al., 1992) và ức chế phản ứng RAPD (Pandey et al., 1996). Rộng hơn, chất ức chế PCR rất đa dạng và có thể gây kết quả âm tính giả (Schrader et al., 2012). Về nguyên tắc, một mẫu đứt gãy vẫn khuếch đại được đoạn ngắn, vì PCR chỉ cần phân tử khuôn dài hơn đoạn đích. Nếu PCR thất bại với DNA tách bằng CTAB, nên nghi tạp chất trước khi nghi mồi. Các yếu tố của phản ứng được bàn tiếp ở [PCR – các vấn đề cơ bản](/blog/cac-van-de-co-ban-polymerase-chain-reaction/).
 
 ## 6. Hạn chế
 

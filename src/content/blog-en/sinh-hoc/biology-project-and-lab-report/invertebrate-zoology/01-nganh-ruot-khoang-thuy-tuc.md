@@ -201,7 +201,7 @@ In 1909, Ethel Browne grafted small pieces of tissue into the body column of ano
 
 The organizer at the tip of the head sends activating and inhibiting signals in gradients along the column, with canonical Wnt as the main pathway (Bode, 2011). The Wnt3/β-catenin/TCF/Sp5/Zic4 network decides where the organizer sits: Wnt/β-catenin activates head formation at the tip of the hypostome, while Sp5 restricts it elsewhere. When the column is cut, cells just below the cut switch from a repressed state to that of a new organizer (Galliot & Wenger, 2025).
 
-Head regeneration works mainly by morphallaxis, that is, by rearranging existing tissue, and it uses the same set of genes as head maintenance in the adult (Bode, 2003). This ability rests on the stemness of the column epithelium, which keeps dividing (Bosch, 2007). The organizer concept also applies to vertebrate embryos, for example Hensen's node in the chick embryo (see [early development of the chick embryo](/en/blog/su-phat-trien-phoi-som-o-chim/)); the next article in the series moves on to flatworms (Platyhelminthes).
+Head regeneration works mainly by morphallaxis, that is, by rearranging existing tissue, and it uses the same set of genes as head maintenance in the adult (Bode, 2003). This ability rests on the stemness of the column epithelium, which keeps dividing (Bosch, 2007). The organizer concept also applies to vertebrate embryos, for example Hensen's node in the chick embryo (see [early development of the chick embryo](/en/blog/su-phat-trien-phoi-som-o-chim/)); the next article in the series moves on to [flatworms (Platyhelminthes)](/en/blog/nganh-giun-dep-platyhelminthes/).
 
 ### 4.5. Three stem cell lineages and the question of aging
 

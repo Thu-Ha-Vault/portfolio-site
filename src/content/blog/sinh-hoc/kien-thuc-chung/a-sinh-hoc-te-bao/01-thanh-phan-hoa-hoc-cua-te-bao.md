@@ -205,7 +205,7 @@ Liên kết hydrogen giữa hai mạch quyết định **tính đặc hiệu**: 
 
 ### 6.4. Ứng dụng: lai phân tử và PCR
 
-Vì biến tính và hồi tính thuận nghịch và đặc hiệu, một mạch dò (probe) đã biết trình tự có thể bắt cặp với DNA cần tìm. Southern (1975) dùng nguyên lý này để phát hiện trình tự đặc hiệu trong các đoạn DNA đã tách bằng điện di, kỹ thuật về sau gọi là Southern blot. PCR lặp lại cùng chu trình: biến tính tách mạch, hạ nhiệt cho mồi gắn, rồi kéo dài mạch mới; chi tiết ở bài về PCR. Tính chất hoá học của DNA cũng là cơ sở của bước tách chiết, như trong [quy trình tách chiết DNA thực vật bằng CTAB](/blog/tach-chiet-dna-thuc-vat-bang-ctab-va-dien-di-gel-agarose/).
+Vì biến tính và hồi tính thuận nghịch và đặc hiệu, một mạch dò (probe) đã biết trình tự có thể bắt cặp với DNA cần tìm. Southern (1975) dùng nguyên lý này để phát hiện trình tự đặc hiệu trong các đoạn DNA đã tách bằng điện di, kỹ thuật về sau gọi là Southern blot. PCR lặp lại cùng chu trình: biến tính tách mạch, hạ nhiệt cho mồi gắn, rồi kéo dài mạch mới; chi tiết ở [bài về PCR](/blog/cac-van-de-co-ban-polymerase-chain-reaction/). Tính chất hoá học của DNA cũng là cơ sở của bước tách chiết, như trong [quy trình tách chiết DNA thực vật bằng CTAB](/blog/tach-chiet-dna-thuc-vat-bang-ctab-va-dien-di-gel-agarose/).
 
 ## 7. Vì sao DNA chứ không phải RNA?
 

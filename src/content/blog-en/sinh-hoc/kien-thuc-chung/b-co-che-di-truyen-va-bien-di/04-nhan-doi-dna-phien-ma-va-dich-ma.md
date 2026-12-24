@@ -314,7 +314,7 @@ Crick (1970) sorted the directions of information transfer into general transfer
 | $N_{gene} = 2N_{RNA}$ | unsplit gene, counting the primary transcript | mature eukaryotic mRNA is shorter |
 | Protein = $N/6 - 2$ amino acids | Met always removed | many proteins keep Met |
 
-This knowledge is used directly in the lab. PCR amplifies DNA with synthetic primers and a heat-stable DNA polymerase (Saiki et al., 1988); see the article on PCR. RNA-seq measures the transcription layer ([transcriptomics](/en/blog/transcriptomics-rna-seq-va-single-cell/)), and proteomics measures the translation layer ([proteomics](/en/blog/proteomics-va-cau-truc-protein/)).
+This knowledge is used directly in the lab. PCR amplifies DNA with synthetic primers and a heat-stable DNA polymerase (Saiki et al., 1988); see the article on [PCR](/en/blog/cac-van-de-co-ban-polymerase-chain-reaction/). RNA-seq measures the transcription layer ([transcriptomics](/en/blog/transcriptomics-rna-seq-va-single-cell/)), and proteomics measures the translation layer ([proteomics](/en/blog/proteomics-va-cau-truc-protein/)).
 
 The code below simulates the three replication models and checks the formulas from sections 3 and 5 for $k = 1$ to 6.
 

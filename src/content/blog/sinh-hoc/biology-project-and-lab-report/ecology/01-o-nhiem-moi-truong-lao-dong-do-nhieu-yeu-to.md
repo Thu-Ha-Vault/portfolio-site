@@ -285,7 +285,7 @@ Số liệu là bộ dữ liệu thực hành, nên mọi kết luận ở trên
 
 $a_i$ không có mẫu số nên không có sai số chuẩn; bảng tra $k \rightarrow R$ và thang đánh giá không có nguồn công bố nên không kiểm tra được bước B3. Ở Vạn Phúc thiếu hai tỉ số, nên tổng $C/TCCP$ của điểm này là chặn dưới chứ không phải giá trị đầy đủ.
 
-Bộ số liệu cũng không cho biết $k$ ứng với trung bình cả ca hay giá trị tức thời, trong khi hai cách lấy mẫu dẫn tới hai kết luận rất khác nhau về nguy cơ; đây là chỗ mà phương pháp lấy mẫu quyết định ý nghĩa của mọi con số phía sau. Việc tách hai nhóm cơ chế cũng là phân nhóm thô: H₂S có thể xếp vào cả hai, và bụi lơ lửng là một hỗn hợp chứ không phải một chất.
+Bộ số liệu cũng không cho biết $k$ ứng với trung bình cả ca hay giá trị tức thời, trong khi hai cách lấy mẫu dẫn tới hai kết luận rất khác nhau về nguy cơ; đây là chỗ mà [phương pháp lấy mẫu](/blog/phuong-phap-lay-mau/) quyết định ý nghĩa của mọi con số phía sau. Việc tách hai nhóm cơ chế cũng là phân nhóm thô: H₂S có thể xếp vào cả hai, và bụi lơ lửng là một hỗn hợp chứ không phải một chất.
 
 ## 6. Kết luận
 

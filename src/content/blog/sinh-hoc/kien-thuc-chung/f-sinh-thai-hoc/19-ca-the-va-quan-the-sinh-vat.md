@@ -41,7 +41,7 @@ flowchart TB
     D --> G["Tăng trưởng J/S (mục 6)"]
 ```
 
-Mỗi mục đi qua định nghĩa, nguồn gốc, bằng chứng, rồi một câu phát biểu đầy đủ hơn. Hai bộ số liệu đi cùng bài là bài thực hành lấy mẫu với 275 con mọt chia vào 26 cốc (→ bài thực hành đếm mọt) và thiết kế ô tiêu chuẩn ở rừng ngập mặn Phù Long, Cát Bà (→ ô tiêu chuẩn ở Phù Long).
+Mỗi mục đi qua định nghĩa, nguồn gốc, bằng chứng, rồi một câu phát biểu đầy đủ hơn. Hai bộ số liệu đi cùng bài là bài thực hành lấy mẫu với 275 con mọt chia vào 26 cốc (→ [bài thực hành đếm mọt](/blog/phuong-phap-lay-mau/)) và thiết kế ô tiêu chuẩn ở rừng ngập mặn Phù Long, Cát Bà (→ ô tiêu chuẩn ở Phù Long).
 
 ## 2. Giới hạn sinh thái: từ "quy luật" đến đường cong chịu nhiệt
 

@@ -110,7 +110,7 @@ for q in (10, 20, 30, 40):
 
 **Depth** is the number of reads covering a position; **coverage** (breadth) is the fraction of the region of interest covered at or above some depth threshold. There is no single "right" depth for every study: what you need depends on the variant type, the sample type and the question (Sims et al., 2014). Exome depth is especially uneven across target regions, so reporting mean depth alone is not enough. You need the fraction of target bases reaching 10x, 20x and 30x, which mosdepth computes quickly (Pedersen & Quinlan, 2018).
 
-**Whole exome sequencing** (WES) captures exons with probes and amplifies them by PCR before sequencing. PCR makes many copies of the same original molecule (→ PCR basics). If the original molecule carries an error, or PCR introduces one in an early cycle, that error shows up on many reads and looks like a real variant. That is why **PCR duplicates** (read pairs with the same outer coordinates) have to be marked, so the caller counts them only once.
+**Whole exome sequencing** (WES) captures exons with probes and amplifies them by PCR before sequencing. PCR makes many copies of the same original molecule (→ [PCR basics](/en/blog/cac-van-de-co-ban-polymerase-chain-reaction/)). If the original molecule carries an error, or PCR introduces one in an early cycle, that error shows up on many reads and looks like a real variant. That is why **PCR duplicates** (read pairs with the same outer coordinates) have to be marked, so the caller counts them only once.
 
 ### 2.4. The reference genome
 

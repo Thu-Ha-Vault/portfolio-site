@@ -207,7 +207,7 @@ The hydrogen bonds between the strands provide **specificity**: only A fits T an
 
 ### 6.4. Applications: hybridization and PCR
 
-Because denaturation and renaturation are reversible and specific, a probe of known sequence can pair with the DNA you are looking for. Southern (1975) used this principle to detect specific sequences among DNA fragments separated by electrophoresis, a technique later called the Southern blot. PCR repeats the same cycle: denature to separate strands, cool to let primers bind, then extend new strands; details are in the article on PCR. The chemistry of DNA also underlies extraction, as in the [CTAB protocol for plant DNA extraction](/en/blog/tach-chiet-dna-thuc-vat-bang-ctab-va-dien-di-gel-agarose/).
+Because denaturation and renaturation are reversible and specific, a probe of known sequence can pair with the DNA you are looking for. Southern (1975) used this principle to detect specific sequences among DNA fragments separated by electrophoresis, a technique later called the Southern blot. PCR repeats the same cycle: denature to separate strands, cool to let primers bind, then extend new strands; details are in the [article on PCR](/en/blog/cac-van-de-co-ban-polymerase-chain-reaction/). The chemistry of DNA also underlies extraction, as in the [CTAB protocol for plant DNA extraction](/en/blog/tach-chiet-dna-thuc-vat-bang-ctab-va-dien-di-gel-agarose/).
 
 ## 7. Why DNA and not RNA?
 
