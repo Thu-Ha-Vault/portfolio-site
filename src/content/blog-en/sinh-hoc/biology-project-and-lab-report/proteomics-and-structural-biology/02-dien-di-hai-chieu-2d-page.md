@@ -92,7 +92,7 @@ print("pI =", isoelectric_point(rbp4))
 
 The result matches Biopython's `isoelectric_point` function, which uses the same pK set; for the UniProt sequences of the proteins in section 3, the two calculations differ by at most 0.005 pH units. At pH 4.0, RBP4 carries about +15 charges and moves toward the cathode. At pH 7.4 it carries about −4 and moves toward the anode. At pH 5.27 the electric field no longer pulls it anywhere.
 
-That is how IEF works. Below its pI, a protein moves toward the cathode; above it, toward the anode; it slows as it approaches the pI and stops there. If diffusion nudges it away, it picks up a charge again and gets pulled back. So IEF both separates proteins and concentrates them into narrow bands. Finding the pI of casein by turbidity, described in the article on protein properties, rests on the same principle: a protein is least soluble at its pI.
+That is how IEF works. Below its pI, a protein moves toward the cathode; above it, toward the anode; it slows as it approaches the pI and stops there. If diffusion nudges it away, it picks up a charge again and gets pulled back. So IEF both separates proteins and concentrates them into narrow bands. Finding the pI of casein by turbidity, described in the [article on protein properties](/en/blog/xac-dinh-mot-so-tinh-chat-cua-protein/), rests on the same principle: a protein is least soluble at its pI.
 
 ### 1.2. Dimension 1: IEF with carrier ampholytes and with IPGs
 

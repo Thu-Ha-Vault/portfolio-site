@@ -314,7 +314,7 @@ Cả mười quan sát đều nhất quán với thành phần tính từ UniPro
 
 Khi dùng các phương pháp định lượng sinh ra từ phản ứng màu, hãy chọn protein chuẩn có thành phần gần với mẫu, vì Lowry và BCA cũng đọc nhóm chức. Khi dạy hay làm phản ứng định tính, thêm ống trắng và đối chứng âm trước khi kết luận. Và trước khi giải thích một ống âm tính, tra trình tự của protein trên UniProt: vài dòng code như ở mục 2.2 là đủ để biết nhóm chức đó vắng mặt hay chỉ quá ít.
 
-Bài tiếp theo trong chuỗi xét các tính chất vật lý của protein (kết tủa, biến tính, điểm đẳng điện) trong một số tính chất của protein.
+Bài tiếp theo trong chuỗi xét các tính chất vật lý của protein (kết tủa, biến tính, điểm đẳng điện) trong [một số tính chất của protein](/blog/xac-dinh-mot-so-tinh-chat-cua-protein/).
 
 ## Câu hỏi thường gặp
 

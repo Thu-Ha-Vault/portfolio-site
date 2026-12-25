@@ -155,7 +155,7 @@ Vì vậy một thay đổi nhỏ ở bậc 1 có thể đổi cả hình dạng
 
 ### 5.2. Biến tính, hồi tính và thí nghiệm của Anfinsen
 
-**Biến tính (denaturation)** là hiện tượng protein mất cấu trúc không gian khi nhiệt độ, pH, nồng độ muối thay đổi hoặc khi có ion kim loại nặng. Các tác nhân này phá tương tác yếu, liên kết peptide vẫn nguyên, nhưng protein mất hình dạng nên mất chức năng; đôi khi protein **hồi tính (renaturation)** khi điều kiện trở lại bình thường (Campbell et al., n.d.). Thí nghiệm biến tính bằng nhiệt, acid và muối kim loại nặng có trong bài thực hành về tính chất của protein.
+**Biến tính (denaturation)** là hiện tượng protein mất cấu trúc không gian khi nhiệt độ, pH, nồng độ muối thay đổi hoặc khi có ion kim loại nặng. Các tác nhân này phá tương tác yếu, liên kết peptide vẫn nguyên, nhưng protein mất hình dạng nên mất chức năng; đôi khi protein **hồi tính (renaturation)** khi điều kiện trở lại bình thường (Campbell et al., n.d.). Thí nghiệm biến tính bằng nhiệt, acid và muối kim loại nặng có trong [bài thực hành về tính chất của protein](/blog/xac-dinh-mot-so-tinh-chat-cua-protein/).
 
 Christian Anfinsen làm thí nghiệm hồi tính với enzyme ribonuclease. Chất gây biến tính và chất khử phá cả tương tác yếu lẫn cầu disulfide, enzyme duỗi ra và mất hoạt tính; loại các chất đó đi, chuỗi tự cuộn lại và hoạt tính trở lại. Anfinsen (1973) rút ra nguyên lý: thông tin quyết định cấu trúc không gian nằm trong trình tự amino acid.
 

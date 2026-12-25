@@ -157,7 +157,7 @@ So a small change in primary structure can change the whole shape. In sickle-cel
 
 ### 5.2. Denaturation, renaturation, and Anfinsen's experiment
 
-**Denaturation** is the loss of a protein's three-dimensional structure when temperature, pH, or salt concentration changes, or when heavy-metal ions are present. These agents disrupt weak interactions while peptide bonds stay intact, yet the protein loses its shape and therefore its function; sometimes it **renatures** when conditions return to normal (Campbell et al., n.d.). Experiments on denaturation by heat, acid, and heavy-metal salts are in the lab article on protein properties.
+**Denaturation** is the loss of a protein's three-dimensional structure when temperature, pH, or salt concentration changes, or when heavy-metal ions are present. These agents disrupt weak interactions while peptide bonds stay intact, yet the protein loses its shape and therefore its function; sometimes it **renatures** when conditions return to normal (Campbell et al., n.d.). Experiments on denaturation by heat, acid, and heavy-metal salts are in the [lab article on protein properties](/en/blog/xac-dinh-mot-so-tinh-chat-cua-protein/).
 
 Christian Anfinsen ran a renaturation experiment with the enzyme ribonuclease. A denaturant and a reducing agent broke both the weak interactions and the disulfide bridges, and the enzyme unfolded and lost activity; once those chemicals were removed, the chain refolded on its own and activity returned. Anfinsen (1973) drew the principle that the information determining three-dimensional structure lies in the amino acid sequence.
 

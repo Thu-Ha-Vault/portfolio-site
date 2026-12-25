@@ -236,7 +236,7 @@ This formula is handy for cross-checking data. A half-life of 190 min at 60 °C 
 
 ### 5.3. Metal ions and additives
 
-Record the concentration, incubation time and temperature, and whether the additive is still present during measurement; if it is, you need an additive blank. Loss of activity with EDTA only suggests that the enzyme needs a metal ion. Calling it a metalloenzyme takes more evidence, such as activity recovering when the ion is added back (→ some properties of proteins).
+Record the concentration, incubation time and temperature, and whether the additive is still present during measurement; if it is, you need an additive blank. Loss of activity with EDTA only suggests that the enzyme needs a metal ion. Calling it a metalloenzyme takes more evidence, such as activity recovering when the ion is added back (→ [some properties of proteins](/en/blog/xac-dinh-mot-so-tinh-chat-cua-protein/)).
 
 ### 5.4. Kinetics: nonlinear regression instead of Lineweaver–Burk
 

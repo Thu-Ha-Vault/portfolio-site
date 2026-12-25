@@ -273,7 +273,7 @@ Bộ xương ếch đồng là một biến thể chuyên hoá muộn của sơ 
 
 Lần tới cầm một bộ xương ếch, bạn có thể thử đọc nó theo thứ tự của bài: tìm ba đoạn chi, chỉ ra radioulna và tibiofibula, tìm khoảng hở giữa astragalus và calcaneum, rồi đếm ngón mà không tính prepollex, prehallux.
 
-Bài tiếp theo của series đi tiếp lên cạn với bộ xương bò sát, thú và chim; muốn ôn lại điểm xuất phát dưới nước, xem [giải phẫu cá chép và cá rô phi](/blog/giai-phau-ca-chep-va-ca-ro-phi/).
+Bài tiếp theo của series đi tiếp lên cạn với [bộ xương bò sát, thú và chim](/blog/bo-xuong-dong-vat-co-xuong-song-o-can-bo-sat-thu-va-chim/); muốn ôn lại điểm xuất phát dưới nước, xem [giải phẫu cá chép và cá rô phi](/blog/giai-phau-ca-chep-va-ca-ro-phi/).
 
 ## Câu hỏi thường gặp
 

@@ -91,7 +91,7 @@ print("pI =", isoelectric_point(rbp4))
 
 Kết quả trùng với hàm `isoelectric_point` của Biopython, thư viện dùng cùng bộ pKa; với các trình tự UniProt của protein ở mục 3, hai cách tính chênh nhau tối đa 0,005 đơn vị pH. Ở pH 4,0, RBP4 mang khoảng +15 điện tích và đi về cực âm. Ở pH 7,4, nó mang khoảng −4 và đi về cực dương. Tại pH 5,27, điện trường không còn kéo nó đi.
 
-Đó là cơ sở của IEF. Dưới pI, protein đi về cực âm; trên pI, đi về cực dương; càng gần pI càng chậm và tại pI thì dừng. Nếu khuếch tán lệch khỏi pI, protein lại tích điện và bị kéo về. Vì vậy IEF vừa tách vừa gom protein thành dải hẹp. Thí nghiệm xác định pI casein bằng độ đục ở bài về tính chất của protein dựa trên cùng nguyên lý: tại pI, protein ít tan nhất.
+Đó là cơ sở của IEF. Dưới pI, protein đi về cực âm; trên pI, đi về cực dương; càng gần pI càng chậm và tại pI thì dừng. Nếu khuếch tán lệch khỏi pI, protein lại tích điện và bị kéo về. Vì vậy IEF vừa tách vừa gom protein thành dải hẹp. Thí nghiệm xác định pI casein bằng độ đục ở [bài về tính chất của protein](/blog/xac-dinh-mot-so-tinh-chat-cua-protein/) dựa trên cùng nguyên lý: tại pI, protein ít tan nhất.
 
 ### 1.2. Chiều 1: IEF bằng carrier ampholyte và bằng IPG
 

@@ -143,7 +143,7 @@ Các bằng chứng ủng hộ *H. alongensis* khá nhất quán. 78,1 kHz nằm
 
 Vướng mắc nằm ở *H. griffini*. Loài này đã được biết từ Cát Bà khi được mô tả (Thong et al., 2012b). CF2 của nó là 75,3–79,5 kHz ở Cát Tiên khi cầm tay (Thong, 2012) và 76,1–79,7 kHz ở Đắk Nông (Thong, 2019). Cả hai khoảng phủ trọn 78,1 kHz (Hình 1). Ở Cát Bà, *H. griffini* sống cùng khu vực với *H. armiger* (Thong, 2012; Thong et al., 2012b), dù Abramov và Kruskop (2012) chỉ ghi nhận *H. armiger* điển hình, CF khoảng 62 kHz.
 
-Thứ tách được hai loài là kích thước. Cẳng tay của *H. a. alongensis* dài 66,0–71,7 mm (Thong, 2013), của *H. griffini* 83,0–90,5 mm (Thong, 2012): hai khoảng cách nhau hơn 10 mm, không chồng lên nhau. Cẳng tay của dơi tương ứng với xương quay (radius) của chi trước, cùng phần xương mà bạn gặp khi so sánh bộ xương thú và chim. Thiếu số đo này thì âm học không phân xử được.
+Thứ tách được hai loài là kích thước. Cẳng tay của *H. a. alongensis* dài 66,0–71,7 mm (Thong, 2013), của *H. griffini* 83,0–90,5 mm (Thong, 2012): hai khoảng cách nhau hơn 10 mm, không chồng lên nhau. Cẳng tay của dơi tương ứng với xương quay (radius) của chi trước, cùng phần xương mà bạn gặp khi so sánh [bộ xương thú và chim](/blog/bo-xuong-dong-vat-co-xuong-song-o-can-bo-sat-thu-va-chim/). Thiếu số đo này thì âm học không phân xử được.
 
 Kết luận cho Sp2: **phù hợp với *H. alongensis*** (vị trí, kích thước đàn, tiền lệ ghi nhận trong cùng hang), nhưng chưa loại trừ được *H. griffini*.
 

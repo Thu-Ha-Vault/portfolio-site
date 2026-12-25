@@ -274,7 +274,7 @@ The bullfrog skeleton is a late, specialized variant of the tetrapod limb plan, 
 
 Next time you hold a frog skeleton, try reading it in the order of this article: find the three limb segments, point out the radioulna and tibiofibula, find the gap between astragalus and calcaneum, then count digits without the prepollex and prehallux.
 
-The next article in the series continues onto land with the skeletons of reptiles, mammals and birds; to revisit the aquatic starting point, see [carp and tilapia anatomy](/en/blog/giai-phau-ca-chep-va-ca-ro-phi/).
+The next article in the series continues onto land with [the skeletons of reptiles, mammals and birds](/en/blog/bo-xuong-dong-vat-co-xuong-song-o-can-bo-sat-thu-va-chim/); to revisit the aquatic starting point, see [carp and tilapia anatomy](/en/blog/giai-phau-ca-chep-va-ca-ro-phi/).
 
 ## Frequently asked questions
 

@@ -315,7 +315,7 @@ All ten observations agree with the composition calculated from UniProt, and non
 
 When you use quantitative methods descended from color tests, pick a protein standard with a composition close to your sample, because Lowry and BCA also read functional groups. When you teach or run qualitative tests, add blanks and negative controls before drawing conclusions. And before explaining a negative tube, look up the protein's sequence in UniProt: a few lines of code like those in section 2.2 are enough to tell whether the group is absent or just scarce.
 
-The next article in the series looks at the physical properties of proteins (precipitation, denaturation, isoelectric point) in properties of proteins.
+The next article in the series looks at the physical properties of proteins (precipitation, denaturation, isoelectric point) in [properties of proteins](/en/blog/xac-dinh-mot-so-tinh-chat-cua-protein/).
 
 ## Frequently asked questions
 

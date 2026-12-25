@@ -234,7 +234,7 @@ Công thức này giúp kiểm tra chéo số liệu: thời gian bán huỷ 190
 
 ### 5.3. Ion kim loại và phụ gia
 
-Ghi nồng độ, thời gian và nhiệt độ ủ, và phụ gia có còn trong hỗn hợp lúc đo không; nếu còn, cần blank phụ gia. EDTA làm mất hoạt độ chỉ gợi ý enzyme cần ion kim loại; gọi là metalloenzyme cần thêm bằng chứng, như hoạt độ phục hồi khi thêm lại ion (→ một số tính chất của protein).
+Ghi nồng độ, thời gian và nhiệt độ ủ, và phụ gia có còn trong hỗn hợp lúc đo không; nếu còn, cần blank phụ gia. EDTA làm mất hoạt độ chỉ gợi ý enzyme cần ion kim loại; gọi là metalloenzyme cần thêm bằng chứng, như hoạt độ phục hồi khi thêm lại ion (→ [một số tính chất của protein](/blog/xac-dinh-mot-so-tinh-chat-cua-protein/)).
 
 ### 5.4. Động học: hồi quy phi tuyến thay cho Lineweaver–Burk
 

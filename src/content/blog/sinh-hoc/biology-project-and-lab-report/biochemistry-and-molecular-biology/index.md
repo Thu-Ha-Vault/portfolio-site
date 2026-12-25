@@ -28,7 +28,7 @@ isIndex: true
 
 ### Protein
 - [03 - Phân tích định tính amino acid và protein](/blog/phan-tich-dinh-tinh-amino-acid-va-protein/): phản ứng biure, ninhydrin, HNO₂, xanthoprotein, Adamkiewicz, Folia
-- 04 - Một số tính chất của protein: điểm đẳng điện casein (pI ≈ 4,7), salting out globulin/albumin, biến tính do nhiệt, TCA, kim loại nặng
+- [04 - Một số tính chất của protein](/blog/xac-dinh-mot-so-tinh-chat-cua-protein/): điểm đẳng điện casein (pI ≈ 4,7), salting out globulin/albumin, biến tính do nhiệt, TCA, kim loại nặng
 
 ### Lipid
 - 05 - Tính chất lý hoá của mỡ trung tính: tính tan, nhũ tương, phản ứng acrolein, xà phòng hoá, acid béo tự do

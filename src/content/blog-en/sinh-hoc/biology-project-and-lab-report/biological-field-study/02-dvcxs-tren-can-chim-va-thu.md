@@ -145,7 +145,7 @@ The evidence for *H. alongensis* is fairly consistent. 78.1 kHz falls within the
 
 The complication is *H. griffini*. It was already known from Cat Ba when it was described (Thong et al., 2012b). Its CF2 is 75.3–79.5 kHz in Cat Tien when hand-held (Thong, 2012) and 76.1–79.7 kHz in Dak Nong (Thong, 2019). Both ranges fully cover 78.1 kHz (Figure 1). On Cat Ba, *H. griffini* occurs in the same area as *H. armiger* (Thong, 2012; Thong et al., 2012b), although Abramov and Kruskop (2012) recorded only typical *H. armiger*, with a CF of about 62 kHz.
 
-What separates the two species is size. The forearm of *H. a. alongensis* measures 66.0–71.7 mm (Thong, 2013) and that of *H. griffini* 83.0–90.5 mm (Thong, 2012): the ranges sit more than 10 mm apart and don't overlap. A bat's forearm corresponds to the radius of the forelimb, the same bone you meet when comparing mammal and bird skeletons. Without that measurement, acoustics can't settle the question.
+What separates the two species is size. The forearm of *H. a. alongensis* measures 66.0–71.7 mm (Thong, 2013) and that of *H. griffini* 83.0–90.5 mm (Thong, 2012): the ranges sit more than 10 mm apart and don't overlap. A bat's forearm corresponds to the radius of the forelimb, the same bone you meet when comparing [mammal and bird skeletons](/en/blog/bo-xuong-dong-vat-co-xuong-song-o-can-bo-sat-thu-va-chim/). Without that measurement, acoustics can't settle the question.
 
 Conclusion for Sp2: **consistent with *H. alongensis*** (location, colony size, and an earlier record in the same cave), but *H. griffini* has not been ruled out.
 
