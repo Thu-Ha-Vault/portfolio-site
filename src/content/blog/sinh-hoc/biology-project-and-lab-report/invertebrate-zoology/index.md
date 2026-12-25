@@ -23,7 +23,7 @@ isIndex: true
 ## Map of Content
 - [01 - Ngành Ruột khoang - Thủy tức](/blog/nganh-ruot-khoang-cnidaria-thuy-tuc/): đối xứng toả tròn, tế bào gai; tiêu bản thủy tức (tua miệng, mọc chồi)
 - [02 - Ngành Giun dẹp](/blog/nganh-giun-dep-platyhelminthes/): đầu hoá, nguyên đơn thận; 4 lớp sán và vòng đời; tiêu bản sán lá gan
-- 03 - Ngành Giun vòi: vòi bắt mồi, ống tiêu hoá có hậu môn, hệ tuần hoàn kín
+- [03 - Ngành Giun vòi](/blog/nganh-giun-voi-nemertea/): vòi bắt mồi, ống tiêu hoá có hậu môn, hệ tuần hoàn kín
 - 04 - Ngành Giun tròn - Giun đũa: lát cắt ngang và mổ giun đũa cái
 - 05 - Ngành Giun đốt - Giun đất: hình thái ngoài, mổ giun đất (diều, dạ dày cơ, vách đốt)
 - 06 - Ngành Thân mềm - Ốc: mổ ốc, xoang áo và khối nội tạng

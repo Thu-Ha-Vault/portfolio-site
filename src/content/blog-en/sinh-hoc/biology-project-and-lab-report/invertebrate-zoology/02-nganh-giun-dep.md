@@ -347,7 +347,7 @@ De et al. (2024) list several vegetables common in Vietnamese meals whose ecolog
 
 Flatworms do without circulatory and respiratory systems because the flat body keeps every cell near the surface, the branched gut carries nutrients everywhere, and protonephridia maintain water balance. On the phylogenetic tree, the three parasitic classes form the clade Neodermata, sister to Bothrioplanida and nested among the turbellarian lineages. In Vietnam, a liver fluke that "looks like *F. hepatica*" can still carry *F. gigantica* mtDNA, so species identification needs molecular markers.
 
-If you photograph a fluke slide, three small habits make the image far more useful: record the magnification or include a scale bar, record where the slide came from, and get a clear shot of the anterior end and the ventral sucker. The next article in the series moves on to ribbon worms (Nemertea), where the digestive tract gains an anus.
+If you photograph a fluke slide, three small habits make the image far more useful: record the magnification or include a scale bar, record where the slide came from, and get a clear shot of the anterior end and the ventral sucker. The next article in the series moves on to [ribbon worms (Nemertea)](/en/blog/nganh-giun-voi-nemertea/), where the digestive tract gains an anus.
 
 ## References
 

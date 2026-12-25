@@ -165,7 +165,7 @@ Nagaoka et al. (2012) estimate that aneuploid embryos make up at least 10% of pr
 | Klinefelter | 47,XXY | Jacobs & Strong (1959) |
 | Turner | 45,X | Ford et al. (1959) |
 
-Why these chromosomes? The genetics laboratory manual from Indira Gandhi National Open University (IGNOU) explains that chromosomes 13, 18 and 21 are small and carry few genes, so the imbalance from one extra copy is better tolerated (Indira Gandhi National Open University [IGNOU], n.d.). Standard karyotype notation is covered separately in the article on chromosome banding and karyotypes.
+Why these chromosomes? The genetics laboratory manual from Indira Gandhi National Open University (IGNOU) explains that chromosomes 13, 18 and 21 are small and carry few genes, so the imbalance from one extra copy is better tolerated (Indira Gandhi National Open University [IGNOU], n.d.). Standard karyotype notation is covered separately in [the article on chromosome banding and karyotypes](/en/blog/di-truyen-te-bao-nguoi-bang-nst-karyotype-va-hemoglobin/).
 
 Not every case of Down syndrome comes from nondisjunction. Some people have 46 chromosomes but carry one chromosome formed by a Robertsonian translocation between chromosomes 14 and 21 (14q21q), so they have extra chromosome 21 material. This form is not linked to maternal age and can recur in a family, because a parent may carry the translocation in balanced form (IGNOU, n.d.). Translocations are discussed in Section 4.5.
 

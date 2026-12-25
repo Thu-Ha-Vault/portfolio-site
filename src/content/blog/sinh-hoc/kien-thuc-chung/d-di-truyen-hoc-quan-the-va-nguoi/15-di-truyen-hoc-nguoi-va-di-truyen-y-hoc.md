@@ -49,7 +49,7 @@ Di truyền học người (human genetics) nghiên cứu cách các tính trạ
 | Trẻ đồng sinh (twin study) | Bao nhiêu phần biến dị của một tính trạng trong quần thể gắn với khác biệt di truyền | Dựa trên giả định về môi trường chung của hai trẻ |
 | Tế bào – phân tử | Bộ NST (karyotype), gen, protein cụ thể gây bệnh | Cần phòng thí nghiệm, nhưng cho bằng chứng trực tiếp nhất |
 
-Ba nhóm bổ sung cho nhau: phả hệ đặt giả thuyết, dữ liệu phân tử kiểm tra nó (mục 4 có một ví dụ rõ). Di truyền y học (medical genetics) là phần ứng dụng: tìm cơ chế gây bệnh di truyền, chẩn đoán, tư vấn, phòng ngừa và chữa trị. Phần băng NST và karyotype có trong bài về băng NST, karyotype và hemoglobin.
+Ba nhóm bổ sung cho nhau: phả hệ đặt giả thuyết, dữ liệu phân tử kiểm tra nó (mục 4 có một ví dụ rõ). Di truyền y học (medical genetics) là phần ứng dụng: tìm cơ chế gây bệnh di truyền, chẩn đoán, tư vấn, phòng ngừa và chữa trị. Phần băng NST và karyotype có trong [bài về băng NST, karyotype và hemoglobin](/blog/di-truyen-te-bao-nguoi-bang-nst-karyotype-va-hemoglobin/).
 
 ## 2. Phương pháp phả hệ: ký hiệu, suy luận và xác suất
 
@@ -257,7 +257,7 @@ Bất thường số lượng NST giới tính thường biểu hiện nhẹ hơ
 
 ### 5.2. Bất thường cấu trúc NST
 
-**Bệnh bạch cầu tủy mạn (chronic myeloid leukemia, CML).** Năm 1973, Janet Rowley dùng phương pháp nhuộm huỳnh quang quinacrine và nhuộm Giemsa để nhận ra một bất thường NST nhất quán trong tế bào CML (Rowley, 1973). Ngày nay, bất thường đó được mô tả là **chuyển đoạn tương hỗ** t(9;22)(q34;q11) giữa NST 9 và NST 22. NST 22 bị rút ngắn sau chuyển đoạn được gọi là NST Philadelphia. Chỗ nối tạo ra gen dung hợp BCR-ABL1, mã hoá một tyrosine kinase hoạt động liên tục, giữ cho tế bào tăng sinh, ức chế biệt hoá và chống chết tế bào (Kang et al., 2016). Như vậy "ung thư máu do mất đoạn NST 21" hay "mất đoạn 22" đều không đúng: NST 22 ngắn đi vì đổi đoạn với NST 9, còn NST 21 không liên quan. Karyotype der(22) có trong bài về băng NST và karyotype.
+**Bệnh bạch cầu tủy mạn (chronic myeloid leukemia, CML).** Năm 1973, Janet Rowley dùng phương pháp nhuộm huỳnh quang quinacrine và nhuộm Giemsa để nhận ra một bất thường NST nhất quán trong tế bào CML (Rowley, 1973). Ngày nay, bất thường đó được mô tả là **chuyển đoạn tương hỗ** t(9;22)(q34;q11) giữa NST 9 và NST 22. NST 22 bị rút ngắn sau chuyển đoạn được gọi là NST Philadelphia. Chỗ nối tạo ra gen dung hợp BCR-ABL1, mã hoá một tyrosine kinase hoạt động liên tục, giữ cho tế bào tăng sinh, ức chế biệt hoá và chống chết tế bào (Kang et al., 2016). Như vậy "ung thư máu do mất đoạn NST 21" hay "mất đoạn 22" đều không đúng: NST 22 ngắn đi vì đổi đoạn với NST 9, còn NST 21 không liên quan. Karyotype der(22) có trong [bài về băng NST và karyotype](/blog/di-truyen-te-bao-nguoi-bang-nst-karyotype-va-hemoglobin/).
 
 **Hội chứng DiGeorge.** Tên chính xác hơn là hội chứng mất đoạn 22q11.2, một **vi mất đoạn** quá nhỏ để thấy bằng karyotype thông thường. Đây là hội chứng vi mất đoạn NST phổ biến nhất, ước tính khoảng 1/1.000 thai, và phần lớn ca phát sinh mới (de novo) chứ không thừa hưởng từ bố mẹ (McDonald-McGinn et al., 2015).
 

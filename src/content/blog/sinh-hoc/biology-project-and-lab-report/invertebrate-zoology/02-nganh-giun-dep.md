@@ -346,7 +346,7 @@ De et al. (2024) nêu một số rau quen thuộc trong bữa ăn người Việ
 
 Giun dẹp không cần hệ tuần hoàn và hô hấp vì cơ thể dẹp giữ mọi tế bào gần bề mặt, ruột phân nhánh đưa chất dinh dưỡng đi khắp nơi và nguyên đơn thận giữ cân bằng nước. Trên cây phát sinh, ba lớp ký sinh hợp thành nhánh Neodermata, chị em với Bothrioplanida, mọc ra từ giữa các dòng sán lông. Ở Việt Nam, một con sán lá gan "trông giống *F. hepatica*" vẫn có thể mang mtDNA của *F. gigantica*, nên định danh loài cần chỉ thị phân tử.
 
-Nếu bạn chụp tiêu bản sán lá, ba việc nhỏ làm ảnh có giá trị hơn nhiều: ghi độ phóng đại hoặc chụp kèm thước đo, ghi nguồn gốc tiêu bản, và chụp rõ phần đầu trước cùng giác bụng. Bài tiếp theo của loạt chuyển sang ngành Giun vòi, nơi ống tiêu hoá có thêm hậu môn.
+Nếu bạn chụp tiêu bản sán lá, ba việc nhỏ làm ảnh có giá trị hơn nhiều: ghi độ phóng đại hoặc chụp kèm thước đo, ghi nguồn gốc tiêu bản, và chụp rõ phần đầu trước cùng giác bụng. Bài tiếp theo của loạt chuyển sang [ngành Giun vòi](/blog/nganh-giun-voi-nemertea/), nơi ống tiêu hoá có thêm hậu môn.
 
 ## Tài liệu tham khảo
 

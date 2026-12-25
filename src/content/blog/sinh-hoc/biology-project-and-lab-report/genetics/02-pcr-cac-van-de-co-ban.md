@@ -281,7 +281,7 @@ Công bố khoa học đầu tiên về PCR là bài ứng dụng chẩn đoán 
 
 ## 8. Từ khuôn DNA đến chẩn đoán
 
-Ứng dụng đầu tiên của PCR là một xét nghiệm di truyền: Saiki et al. (1985) khuếch đại đoạn β-globin rồi phân biệt alen βᴬ và βˢ bằng enzyme giới hạn, xác định kiểu gene trong chưa đầy một ngày từ dưới 1 µg DNA. Alen βˢ là một [đột biến điểm](/blog/dot-bien-gen/); câu chuyện hemoglobin tiếp nối trong bài di truyền tế bào người và hemoglobin và phần [di truyền y học](/blog/di-truyen-hoc-nguoi-va-di-truyen-y-hoc/).
+Ứng dụng đầu tiên của PCR là một xét nghiệm di truyền: Saiki et al. (1985) khuếch đại đoạn β-globin rồi phân biệt alen βᴬ và βˢ bằng enzyme giới hạn, xác định kiểu gene trong chưa đầy một ngày từ dưới 1 µg DNA. Alen βˢ là một [đột biến điểm](/blog/dot-bien-gen/); câu chuyện hemoglobin tiếp nối trong bài [di truyền tế bào người và hemoglobin](/blog/di-truyen-te-bao-nguoi-bang-nst-karyotype-va-hemoglobin/) và phần [di truyền y học](/blog/di-truyen-hoc-nguoi-va-di-truyen-y-hoc/).
 
 Một phép tính hay gặp trong chẩn đoán là quy khối lượng DNA ra số bản sao: lấy khối lượng (g) nhân hằng số Avogadro, chia cho độ dài nhân khối lượng một cặp base. Tính từ công thức hoá học các gốc nucleotide, một cặp base nặng khoảng 618 g/mol (A·T 617,4; G·C 618,4); code tính thêm với giá trị làm tròn 650 g/mol. Hệ gene *Mycobacterium tuberculosis* H37Rv dài 4.411.529 bp (Cole et al., 1998), nên một bản hệ gene nặng khoảng 4,5–4,8 fg. Như vậy 1 fg DNA vi khuẩn lao chỉ chứa khoảng một phần năm hệ gene, và 1 ng chứa khoảng 2,1–2,2×10⁵ bản hệ gene.
 

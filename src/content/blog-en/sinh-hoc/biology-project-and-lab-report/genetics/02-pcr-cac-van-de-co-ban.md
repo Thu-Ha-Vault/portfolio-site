@@ -282,7 +282,7 @@ The first scientific publication on PCR was the diagnostic application paper by 
 
 ## 8. From DNA template to diagnosis
 
-PCR's first application was a genetic test: Saiki et al. (1985) amplified the β-globin segment and then distinguished the βᴬ and βˢ alleles with a restriction enzyme, genotyping in less than a day from under 1 µg of DNA. The βˢ allele is a [point mutation](/en/blog/dot-bien-gen/); the hemoglobin story continues in the article on human cytogenetics and hemoglobin and in [medical genetics](/en/blog/di-truyen-hoc-nguoi-va-di-truyen-y-hoc/).
+PCR's first application was a genetic test: Saiki et al. (1985) amplified the β-globin segment and then distinguished the βᴬ and βˢ alleles with a restriction enzyme, genotyping in less than a day from under 1 µg of DNA. The βˢ allele is a [point mutation](/en/blog/dot-bien-gen/); the hemoglobin story continues in the article on [human cytogenetics and hemoglobin](/en/blog/di-truyen-te-bao-nguoi-bang-nst-karyotype-va-hemoglobin/) and in [medical genetics](/en/blog/di-truyen-hoc-nguoi-va-di-truyen-y-hoc/).
 
 A calculation that comes up often in diagnostics is converting DNA mass to copy number: multiply the mass (g) by Avogadro's number and divide by length times the mass of one base pair. Calculated from the chemical formulas of the nucleotide residues, one base pair weighs about 618 g/mol (A·T 617.4; G·C 618.4); the code also runs the rounded value of 650 g/mol. The *Mycobacterium tuberculosis* H37Rv genome is 4,411,529 bp long (Cole et al., 1998), so one genome copy weighs about 4.5–4.8 fg. That means 1 fg of tuberculosis DNA holds only about one fifth of a genome, and 1 ng holds about 2.1–2.2×10⁵ genome copies.
 

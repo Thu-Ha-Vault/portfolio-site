@@ -278,7 +278,7 @@ Hình 2 cho thấy nhóm protein trong Bảng 2 chỉ trải từ 30–35 mg/L (
 
 ### 4.2. Loại protein nhiều và phân đoạn trước
 
-Echan et al. (2005) dùng cột kháng thể loại sáu protein nhiều nhất ("Top-6"), loại khoảng 85 % tổng protein của huyết thanh hoặc huyết tương, cho phép nạp lượng mẫu gấp 10–20 lần lên gel 2D. Nhưng số spot mới không nhiều, và phần lớn spot mới là dạng phụ của các protein tương đối nhiều. Pieper et al. (2003) đi xa hơn. Nhóm này loại protein nhiều bằng ái lực miễn dịch, rồi tách bằng sắc ký trao đổi anion và sắc ký loại theo kích thước thành 74 phân đoạn trước khi chạy 2-DE. Kết quả là gần 3.700 spot và 325 protein khác nhau trong huyết thanh. Cái giá là hàng chục gel cho một mẫu: muốn thấy protein ít thì phải chia mẫu thành nhiều phần. Tách bóng ngoại bào trước khi phân tích là một cách làm giàu theo hướng khác, xem bài về tách EV từ huyết tương.
+Echan et al. (2005) dùng cột kháng thể loại sáu protein nhiều nhất ("Top-6"), loại khoảng 85 % tổng protein của huyết thanh hoặc huyết tương, cho phép nạp lượng mẫu gấp 10–20 lần lên gel 2D. Nhưng số spot mới không nhiều, và phần lớn spot mới là dạng phụ của các protein tương đối nhiều. Pieper et al. (2003) đi xa hơn. Nhóm này loại protein nhiều bằng ái lực miễn dịch, rồi tách bằng sắc ký trao đổi anion và sắc ký loại theo kích thước thành 74 phân đoạn trước khi chạy 2-DE. Kết quả là gần 3.700 spot và 325 protein khác nhau trong huyết thanh. Cái giá là hàng chục gel cho một mẫu: muốn thấy protein ít thì phải chia mẫu thành nhiều phần. Tách bóng ngoại bào trước khi phân tích là một cách làm giàu theo hướng khác, xem [bài về tách EV từ huyết tương](/blog/phan-tach-exosome-va-cac-bong-ngoai-bao-tu-huyet-tuong-nguoi/).
 
 ### 4.3. Protein khó thấy và chọn cách nhuộm
 

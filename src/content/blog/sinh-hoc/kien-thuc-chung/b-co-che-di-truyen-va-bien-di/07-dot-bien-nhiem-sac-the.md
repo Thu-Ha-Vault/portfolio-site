@@ -164,7 +164,7 @@ Nagaoka et al. (2012) ước lượng phôi lệch bội chiếm ít nhất 10% 
 | Klinefelter | 47,XXY | Jacobs & Strong (1959) |
 | Turner | 45,X | Ford et al. (1959) |
 
-Vì sao chỉ những NST này? Giáo trình thực hành di truyền của IGNOU giải thích rằng NST 13, 18 và 21 nhỏ, mang ít gen, nên mất cân bằng do thừa một chiếc được dung nạp tốt hơn (Indira Gandhi National Open University [IGNOU], n.d.). Cách viết karyotype chuẩn được trình bày riêng trong bài về băng NST và karyotype.
+Vì sao chỉ những NST này? Giáo trình thực hành di truyền của IGNOU giải thích rằng NST 13, 18 và 21 nhỏ, mang ít gen, nên mất cân bằng do thừa một chiếc được dung nạp tốt hơn (Indira Gandhi National Open University [IGNOU], n.d.). Cách viết karyotype chuẩn được trình bày riêng trong [bài về băng NST và karyotype](/blog/di-truyen-te-bao-nguoi-bang-nst-karyotype-va-hemoglobin/).
 
 Không phải mọi trường hợp Down đều do không phân li. Một số người có 46 NST nhưng mang một NST tạo bởi chuyển đoạn Robertson giữa NST 14 và NST 21 (14q21q), nên có thừa vật chất của NST 21. Dạng này không liên quan đến tuổi mẹ và có thể lặp lại trong một gia đình, vì cha hoặc mẹ có thể mang chuyển đoạn ở dạng cân bằng (IGNOU, n.d.). Chuyển đoạn được bàn ở mục 4.5.
 

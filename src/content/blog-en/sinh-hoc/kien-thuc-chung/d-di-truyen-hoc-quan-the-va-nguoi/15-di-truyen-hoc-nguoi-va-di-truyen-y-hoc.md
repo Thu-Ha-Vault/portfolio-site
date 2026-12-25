@@ -50,7 +50,7 @@ Human genetics asks how traits and diseases pass from one generation of people t
 | Twin studies | How much of a trait's variation in a population is tied to genetic differences | Rests on assumptions about the twins' shared environment |
 | Cellular and molecular methods | The specific karyotype, gene or protein behind a disease | Needs a laboratory, but gives the most direct evidence |
 
-The three groups complement each other: pedigrees suggest hypotheses, and molecular data test them (Section 4 has a clear example). Medical genetics is the applied side: finding the mechanisms of inherited disease, diagnosing it, counseling families, preventing it and treating it. Chromosome banding and karyotypes are covered in the article on chromosome banding, karyotypes and hemoglobin.
+The three groups complement each other: pedigrees suggest hypotheses, and molecular data test them (Section 4 has a clear example). Medical genetics is the applied side: finding the mechanisms of inherited disease, diagnosing it, counseling families, preventing it and treating it. Chromosome banding and karyotypes are covered in [the article on chromosome banding, karyotypes and hemoglobin](/en/blog/di-truyen-te-bao-nguoi-bang-nst-karyotype-va-hemoglobin/).
 
 ## 2. Pedigree analysis: symbols, inference and probability
 
@@ -260,7 +260,7 @@ Sex chromosome aneuploidies tend to be milder. Klinefelter syndrome (47,XXY) aff
 
 **Chronic myeloid leukemia (CML).** In 1973 Janet Rowley used quinacrine fluorescence and Giemsa staining to identify a consistent chromosome abnormality in CML cells (Rowley, 1973). Today it is described as a **reciprocal translocation** t(9;22)(q34;q11) between chromosomes 9 and 22. The shortened chromosome 22 is called the Philadelphia chromosome. The junction creates the BCR-ABL1 fusion gene, which encodes a constantly active tyrosine kinase that keeps cells proliferating, blocks differentiation and resists cell death (Kang et al., 2016).
 
-So "leukemia caused by a deletion of chromosome 21" or "a deletion of 22" is wrong: chromosome 22 is shorter because it swapped segments with chromosome 9, and chromosome 21 is not involved. The der(22) karyotype is shown in the article on chromosome banding and karyotypes.
+So "leukemia caused by a deletion of chromosome 21" or "a deletion of 22" is wrong: chromosome 22 is shorter because it swapped segments with chromosome 9, and chromosome 21 is not involved. The der(22) karyotype is shown in [the article on chromosome banding and karyotypes](/en/blog/di-truyen-te-bao-nguoi-bang-nst-karyotype-va-hemoglobin/).
 
 **DiGeorge syndrome.** The more precise name is 22q11.2 deletion syndrome, a **microdeletion** too small to see on a standard karyotype. It is the most common chromosomal microdeletion syndrome, estimated at about 1 in 1,000 fetuses, and most cases arise de novo rather than being inherited from a parent (McDonald-McGinn et al., 2015).
 
