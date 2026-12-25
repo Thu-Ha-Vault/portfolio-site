@@ -309,7 +309,7 @@ The chlorophyll a example on leaves 1, 2, and 3 of rice, maize, and cotton is si
 
 A two-way ANOVA without replication (one observation per cell) cannot estimate the interaction, because the residual is the interaction. Such an analysis implicitly assumes the two factors act additively, and that assumption should be stated. If one factor is "time of day" measured on the same leaf, consecutive measurements are autocorrelated, which at the very least should be stated as a limitation.
 
-The number of fish dying out of 100 by insecticide concentration and exposure time is binomial data. An ANOVA on percentages, even after an arcsine transformation, is inferior to logistic regression in both interpretation and power (Warton & Hui, 2011). The standard approach is a dose–response model that estimates LC50 over time, for example with the `drc` package in R (Ritz et al., 2015; Ritz & Streibig, 2005). An experimental example of toxicity in fish embryos is in the note on propylene glycol toxicity in zebrafish embryos.
+The number of fish dying out of 100 by insecticide concentration and exposure time is binomial data. An ANOVA on percentages, even after an arcsine transformation, is inferior to logistic regression in both interpretation and power (Warton & Hui, 2011). The standard approach is a dose–response model that estimates LC50 over time, for example with the `drc` package in R (Ritz et al., 2015; Ritz & Streibig, 2005). An experimental example of toxicity in fish embryos is in [the note on propylene glycol toxicity in zebrafish embryos](/en/blog/danh-gia-tac-dong-cua-propylene-glycol-pg-len-su-phat-trien-phoi-ca-ngua-van/).
 
 **Table 3.** ANOVA, effect sizes, and post hoc results for four datasets
 

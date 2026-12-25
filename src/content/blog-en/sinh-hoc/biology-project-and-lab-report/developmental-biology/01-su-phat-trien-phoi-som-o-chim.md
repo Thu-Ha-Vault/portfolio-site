@@ -259,7 +259,7 @@ In the chick embryo, the amount of yolk sets the geometry: cleavage happens only
 4. **The amnion is made from the splanchnic layer.** The amnion is made of somatopleure: ectoderm plus somatic mesoderm.
 5. **The allantois only stores waste.** Together with the chorion, it handles gas exchange, takes calcium from the shell, and reabsorbs water.
 
-For a comparison, you can set the chick next to the zebrafish embryo: fish also cleave discoidally and also have a yolk syncytial layer. Why position decides cell fate is covered in more depth under cell commitment.
+For a comparison, you can set the chick next to the [zebrafish embryo](/en/blog/danh-gia-tac-dong-cua-propylene-glycol-pg-len-su-phat-trien-phoi-ca-ngua-van/): fish also cleave discoidally and also have a yolk syncytial layer. Why position decides cell fate is covered in more depth under cell commitment.
 
 ## Self-check questions
 

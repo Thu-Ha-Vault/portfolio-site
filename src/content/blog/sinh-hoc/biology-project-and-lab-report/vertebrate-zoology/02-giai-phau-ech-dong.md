@@ -261,7 +261,7 @@ Khi giảng bài hay viết báo cáo sau buổi mổ, vài cách nói quen thu�
 
 Trên khay mổ, bạn có thể làm nhiều hơn việc nhận mặt cơ quan. Tìm thanh môn và lỗ ống Eustache trước khi mở bụng để hình dung bơm thềm miệng. Ghi hướng nhìn khi vẽ tim. Ghi nguồn mẫu, khối lượng và chiều dài mõm – huyệt để buổi sau có số mà so.
 
-Bài tiếp theo của series chuyển sang khung cơ thể: bộ xương ếch và nguồn gốc lưỡng cư, với chi năm ngón thích nghi cho bật nhảy; xa hơn là tim bốn ngăn và cơ hoành của chuột bạch.
+Bài tiếp theo của series chuyển sang khung cơ thể: [bộ xương ếch và nguồn gốc lưỡng cư](/blog/bo-xuong-ech-va-nguon-goc-luong-cu/), với chi năm ngón thích nghi cho bật nhảy; xa hơn là tim bốn ngăn và cơ hoành của chuột bạch.
 
 ## Câu hỏi thường gặp
 

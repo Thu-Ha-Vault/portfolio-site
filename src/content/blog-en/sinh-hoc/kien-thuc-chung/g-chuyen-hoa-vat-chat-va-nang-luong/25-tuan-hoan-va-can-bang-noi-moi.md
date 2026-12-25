@@ -267,7 +267,7 @@ Proteins have the largest buffering capacity. Bicarbonate matters in a different
 
 According to the staging series by Kimmel and colleagues (1995), at 28.5 °C a zebrafish embryo already has a heartbeat by the Prim-5 stage, about 24 hours after fertilization, and hatches during the 48–72 hour period. Bakkers (2011) reviews why zebrafish became a model for studying heart development and human heart disease.
 
-In toxicology, heartbeat serves as a "readout" of life. The OECD 236 fish embryo acute toxicity test lists the absence of a heartbeat among the criteria for embryo death (OECD, 2013). You can see how this criterion is applied in a specific experiment in propylene glycol toxicity in zebrafish embryos.
+In toxicology, heartbeat serves as a "readout" of life. The OECD 236 fish embryo acute toxicity test lists the absence of a heartbeat among the criteria for embryo death (OECD, 2013). You can see how this criterion is applied in a specific experiment in [propylene glycol toxicity in zebrafish embryos](/en/blog/danh-gia-tac-dong-cua-propylene-glycol-pg-len-su-phat-trien-phoi-ca-ngua-van/).
 
 The criterion yields only yes/no data; counting the heart rate of each embryo from short videos gives a quantitative variable that can be compared across concentrations with [hypothesis testing](/en/blog/kiem-dinh-gia-thiet-thong-ke-trong-nghien-cuu-sinh-hoc/).
 

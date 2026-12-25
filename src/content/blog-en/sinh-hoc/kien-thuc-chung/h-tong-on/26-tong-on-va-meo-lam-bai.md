@@ -309,7 +309,7 @@ The shortcut's hidden condition is that the substance must be persistent and har
 
 "Crossing different inbred lines produces hybrid vigor" is **C** as a description of the phenomenon: F1 hybrids between two pure lines often outperform their parents in some traits (see [applying genetics to breeding](/en/blog/ung-dung-di-truyen-hoc-vao-chon-giong/)).
 
-For a light microscope, total magnification equals eyepiece times objective (**C**): a ×10 eyepiece with a ×40 objective gives 400×. The ×100 objective is rarely used in high school because it is an oil-immersion lens and needs a drop of immersion oil between the slide and the lens. The article on zebrafish embryos is an example of microscopy used in real research.
+For a light microscope, total magnification equals eyepiece times objective (**C**): a ×10 eyepiece with a ×40 objective gives 400×. The ×100 objective is rarely used in high school because it is an oil-immersion lens and needs a drop of immersion oil between the slide and the lens. The article on [zebrafish embryos](/en/blog/danh-gia-tac-dong-cua-propylene-glycol-pg-len-su-phat-trien-phoi-ca-ngua-van/) is an example of microscopy used in real research.
 
 ## 12. Reviewing with learning science
 

@@ -257,7 +257,7 @@ Oxy có ý nghĩa sinh học trực tiếp: hô hấp hiếu khí cho năng lư�
 
 **Silurian (443,1–419,62 Ma).** Theo Morris và cộng sự (2018), nhóm vương miện của thực vật có mạch (tracheophyte) xuất hiện trong khoảng cuối Ordovic đến cuối Silur.
 
-**Devonian (419,62–358,86 Ma).** Vết chân động vật bốn chân (tetrapod) ở Ba Lan có tuổi Eifelian, đầu Devon giữa, sớm hơn hoá thạch thân tetrapod cổ nhất khoảng 18 triệu năm (Niedźwiedzki et al., 2010). *Tiktaalik*, cá vây thuỳ mang nhiều đặc điểm của tetrapod, sống ở cuối Devon tại Bắc Cực Canada (Daeschler et al., 2006). Bộ xương lưỡng cư hiện đại được phân tích ở bài thực hành Bộ xương ếch và nguồn gốc lưỡng cư. Cũng ở Devon, *Runcaria* (khoảng 385 Ma) là tiền thân của hạt, và hạt thật xuất hiện khoảng 20 triệu năm sau, tức cuối Devon (Gerrienne et al., 2004). Thực vật có hạt vì thế đã có từ cuối Devon.
+**Devonian (419,62–358,86 Ma).** Vết chân động vật bốn chân (tetrapod) ở Ba Lan có tuổi Eifelian, đầu Devon giữa, sớm hơn hoá thạch thân tetrapod cổ nhất khoảng 18 triệu năm (Niedźwiedzki et al., 2010). *Tiktaalik*, cá vây thuỳ mang nhiều đặc điểm của tetrapod, sống ở cuối Devon tại Bắc Cực Canada (Daeschler et al., 2006). Bộ xương lưỡng cư hiện đại được phân tích ở bài thực hành [Bộ xương ếch và nguồn gốc lưỡng cư](/blog/bo-xuong-ech-va-nguon-goc-luong-cu/). Cũng ở Devon, *Runcaria* (khoảng 385 Ma) là tiền thân của hạt, và hạt thật xuất hiện khoảng 20 triệu năm sau, tức cuối Devon (Gerrienne et al., 2004). Thực vật có hạt vì thế đã có từ cuối Devon.
 
 **Carboniferous (358,86–298,9 Ma).** Rừng dương xỉ và thực vật có mạch tạo nên các mỏ than lớn. Bò sát, hay chính xác hơn là động vật có màng ối (amniote), thường được giáo trình xếp vào kỉ này; bài không đưa mốc cụ thể vì chưa dẫn được nguồn sơ cấp.
 

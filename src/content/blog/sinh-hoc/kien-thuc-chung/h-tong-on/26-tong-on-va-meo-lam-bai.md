@@ -308,7 +308,7 @@ Với thuỷ ngân, Lavoie et al. (2013) tổng hợp 69 nghiên cứu về 205 
 
 "Lai khác dòng tạo ưu thế lai" là **Đ** về hiện tượng: con lai F1 giữa hai dòng thuần thường vượt bố mẹ ở một số tính trạng (xem [ứng dụng di truyền học vào chọn giống](/blog/ung-dung-di-truyen-hoc-vao-chon-giong/)).
 
-Với kính hiển vi quang học, độ phóng đại tổng bằng thị kính nhân vật kính (**Đ**): thị kính ×10 với vật kính ×40 cho 400 lần. Vật kính ×100 ít dùng ở phổ thông vì là vật kính dầu, phải nhỏ dầu soi giữa lam kính và vật kính. Bài về phôi cá ngựa vằn là một ví dụ dùng kính hiển vi trong nghiên cứu thật.
+Với kính hiển vi quang học, độ phóng đại tổng bằng thị kính nhân vật kính (**Đ**): thị kính ×10 với vật kính ×40 cho 400 lần. Vật kính ×100 ít dùng ở phổ thông vì là vật kính dầu, phải nhỏ dầu soi giữa lam kính và vật kính. Bài về [phôi cá ngựa vằn](/blog/danh-gia-tac-dong-cua-propylene-glycol-pg-len-su-phat-trien-phoi-ca-ngua-van/) là một ví dụ dùng kính hiển vi trong nghiên cứu thật.
 
 ## 12. Ôn tập dựa trên khoa học học tập
 

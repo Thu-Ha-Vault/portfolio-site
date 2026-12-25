@@ -308,7 +308,7 @@ Ví dụ chlorophyll a ở lá thứ 1, 2, 3 của lúa, ngô và bông cũng t�
 
 ANOVA hai nhân tố không lặp (mỗi ô một quan sát) không ước lượng được tương tác, vì phần dư chính là tương tác. Phân tích như vậy ngầm giả định hai nhân tố tác động cộng tính, và giả định đó nên được nói rõ. Nếu một nhân tố là "giờ trong ngày" đo trên cùng lá, các phép đo liên tiếp có tự tương quan, và ít nhất cần nêu như một giới hạn.
 
-Số cá chết trên 100 con theo nồng độ thuốc trừ sâu và thời gian là dữ liệu nhị thức. ANOVA trên phần trăm, kể cả sau biến đổi arcsine, kém hơn hồi quy logistic cả về diễn giải lẫn power (Warton & Hui, 2011). Hướng chuẩn là mô hình liều–đáp ứng ước lượng LC50 theo thời gian, ví dụ bằng gói `drc` trong R (Ritz et al., 2015; Ritz & Streibig, 2005). Một ví dụ thực nghiệm độc tính trên phôi cá có ở ghi chú về độc tính propylene glycol trên phôi cá ngựa vằn.
+Số cá chết trên 100 con theo nồng độ thuốc trừ sâu và thời gian là dữ liệu nhị thức. ANOVA trên phần trăm, kể cả sau biến đổi arcsine, kém hơn hồi quy logistic cả về diễn giải lẫn power (Warton & Hui, 2011). Hướng chuẩn là mô hình liều–đáp ứng ước lượng LC50 theo thời gian, ví dụ bằng gói `drc` trong R (Ritz et al., 2015; Ritz & Streibig, 2005). Một ví dụ thực nghiệm độc tính trên phôi cá có ở [ghi chú về độc tính propylene glycol trên phôi cá ngựa vằn](/blog/danh-gia-tac-dong-cua-propylene-glycol-pg-len-su-phat-trien-phoi-ca-ngua-van/).
 
 **Bảng 3.** ANOVA, cỡ hiệu ứng và hậu kiểm cho bốn bộ số liệu
 

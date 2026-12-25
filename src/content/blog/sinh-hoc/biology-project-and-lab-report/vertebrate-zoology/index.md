@@ -23,7 +23,7 @@ isIndex: true
 ## Map of Content
 - [01 - Giải phẫu cá chép và cá rô phi](/blog/giai-phau-ca-chep-va-ca-ro-phi/): 4 hệ cơ quan cá chép (tiêu hoá, hô hấp, niệu sinh dục, tuần hoàn), so sánh với cá rô phi
 - [02 - Giải phẫu ếch đồng](/blog/giai-phau-ech-dong/): da, khoang miệng, nội quan, tim 3 ngăn và 2 vòng tuần hoàn; bảng so sánh tuần hoàn cá – ếch
-- 03 - Bộ xương ếch và nguồn gốc lưỡng cư: sơ đồ chi năm ngón, bộ xương thích nghi với nhảy, nguồn gốc lưỡng cư từ cá vây tay kỉ Devon
+- [03 - Bộ xương ếch và nguồn gốc lưỡng cư](/blog/bo-xuong-ech-va-nguon-goc-luong-cu/): sơ đồ chi năm ngón, bộ xương thích nghi với nhảy, nguồn gốc lưỡng cư từ cá vây tay kỉ Devon
 - 04 - Bộ xương bò sát, thú và chim: các vùng cột sống kì đà – thỏ, đặc điểm tiến hoá của bộ xương ở cạn; ảnh mẫu xương chim
 - 05 - Giải phẫu chuột bạch: nội quan chuột qua ảnh mẫu mổ (chưa có báo cáo viết tay)
 - 06 - Tham quan Bảo tàng Động vật: Bảo tàng Sinh học ĐHKHTN, mẫu cá xương và cá sụn tiêu biểu

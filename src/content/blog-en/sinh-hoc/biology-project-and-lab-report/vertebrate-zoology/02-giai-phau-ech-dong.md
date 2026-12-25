@@ -264,7 +264,7 @@ When you teach this material or write up a dissection, a few familiar phrasings 
 
 At the dissecting tray, you can do more than name organs. Find the glottis and the Eustachian tube openings before you open the belly, so you can picture the buccal pump. Note the viewing direction when you draw the heart. Record the specimen's source, mass, and snout–vent length so the next session has numbers to compare against.
 
-The next article in the series moves on to the frame of the body: the frog skeleton and amphibian origins, with five-toed limbs adapted for jumping; further on come the four-chambered heart and diaphragm of the lab rat.
+The next article in the series moves on to the frame of the body: [the frog skeleton and amphibian origins](/en/blog/bo-xuong-ech-va-nguon-goc-luong-cu/), with five-toed limbs adapted for jumping; further on come the four-chambered heart and diaphragm of the lab rat.
 
 ## Frequently asked questions
 

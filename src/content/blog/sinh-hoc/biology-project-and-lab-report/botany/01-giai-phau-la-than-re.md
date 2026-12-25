@@ -122,7 +122,7 @@ Câu "thân Một lá mầm thường rỗng" không đúng như một quy tắc
 
 ### 4.3. Thân Bí Ngô: bó mạch chồng kép và hai hệ phloem
 
-Thân Bí Ngô (*Cucurbita*) có bó mạch **chồng kép** (bicollateral): phloem nằm ở cả hai phía của xylem (Dannenhoffer et al., 2001; Evert, 2006). Trên lát cắt nhuộm kép, mỗi bó trông như một chiếc bánh kẹp: khối xylem có mạch rất to ở giữa, hai cụm phloem ở hai đầu. Họ Bầu bí (Cucurbitaceae) còn có **phloem ngoài bó** (extrafascicular phloem) nằm ngoài các bó mạch chính; ở dưa chuột, phloem trong bó và phloem ngoài bó đóng góp khác nhau vào vận chuyển và tiết dịch (Schnieder et al., 2022). Bài về *Bidens pilosa* dùng lại khung "bó mạch chồng / chồng kép" này.
+Thân Bí Ngô (*Cucurbita*) có bó mạch **chồng kép** (bicollateral): phloem nằm ở cả hai phía của xylem (Dannenhoffer et al., 2001; Evert, 2006). Trên lát cắt nhuộm kép, mỗi bó trông như một chiếc bánh kẹp: khối xylem có mạch rất to ở giữa, hai cụm phloem ở hai đầu. Họ Bầu bí (Cucurbitaceae) còn có **phloem ngoài bó** (extrafascicular phloem) nằm ngoài các bó mạch chính; ở dưa chuột, phloem trong bó và phloem ngoài bó đóng góp khác nhau vào vận chuyển và tiết dịch (Schnieder et al., 2022). Bài về [*Bidens pilosa*](/blog/morphological-and-anatomical-study-of-bidens-pilosa-var-minor-blume-sher-from-tr/) dùng lại khung "bó mạch chồng / chồng kép" này.
 
 ### 4.4. Hai mẫu dễ lẫn: thân Ngô và thân Bí Ngô
 

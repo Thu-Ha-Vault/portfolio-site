@@ -21,7 +21,7 @@ isIndex: true
 ## Map of Content
 - [01 - Giải phẫu lá, thân, rễ](/blog/giai-phau-la-than-re-cay-mot-la-mam-va-hai-la-mam/): báo cáo thực tập. Lá Ngô, Lúa, Trúc Đào; thân Bí Ngô, Ngô, Dâm Bụt, Mao Lương, Hướng Dương; rễ Bí Ngô, Ngô. Có đính chính về cambium.
 - [02 - Tảo và vòng đời xen kẽ thế hệ](/blog/thuc-vat-bac-thap-tao-va-vong-doi-xen-ke-the-he/): sơ đồ vòng đời xen kẽ thế hệ, khung bảng so sánh các ngành tảo, mẫu Rau câu, Rong mơ, Tảo quạt, *Zygnema*
-- 03 - Bidens pilosa - Hình thái và giải phẫu: bài báo (Đại học Mandalay) về hình thái và giải phẫu Xuyến chi, Asteraceae
+- [03 - Bidens pilosa - Hình thái và giải phẫu](/blog/morphological-and-anatomical-study-of-bidens-pilosa-var-minor-blume-sher-from-tr/): bài báo (Đại học Mandalay) về hình thái và giải phẫu Xuyến chi, Asteraceae
 - Ảnh tiêu bản giải phẫu thực vật: 19 ảnh hiển vi kèm chú thích (lá, thân, rễ, khay mẫu)
 
 ## Tất cả note

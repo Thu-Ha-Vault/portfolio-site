@@ -78,7 +78,7 @@ Thứ tự hoá thạch còn là một dự đoán kiểm chứng được: nế
 
 ### 2.2. Giải phẫu so sánh: tương đồng, tương tự, tiêu giảm và tương đồng sâu
 
-Cơ quan tương đồng (homologous structure) có cùng nguồn gốc nhưng có thể khác chức năng. Chi trước của người, mèo, cá voi và dơi cùng một kiểu xương: xương cánh tay, hai xương cẳng tay, xương cổ tay và các ngón. Kiểu cấu trúc chung đó phản ánh tổ tiên chung, còn sự khác biệt phản ánh tiến hoá phân li (divergent evolution). Kiểu chi năm ngón có thể thấy rõ trên bộ xương ếch. Tương đồng còn thấy ở phôi: mọi phôi động vật có xương sống đều có đuôi sau hậu môn và túi hầu ở một giai đoạn phát triển (Campbell et al., n.d.).
+Cơ quan tương đồng (homologous structure) có cùng nguồn gốc nhưng có thể khác chức năng. Chi trước của người, mèo, cá voi và dơi cùng một kiểu xương: xương cánh tay, hai xương cẳng tay, xương cổ tay và các ngón. Kiểu cấu trúc chung đó phản ánh tổ tiên chung, còn sự khác biệt phản ánh tiến hoá phân li (divergent evolution). Kiểu chi năm ngón có thể thấy rõ trên [bộ xương ếch](/blog/bo-xuong-ech-va-nguon-goc-luong-cu/). Tương đồng còn thấy ở phôi: mọi phôi động vật có xương sống đều có đuôi sau hậu môn và túi hầu ở một giai đoạn phát triển (Campbell et al., n.d.).
 
 Cơ quan tương tự (analogous structure) có chức năng giống nhau nhưng khác nguồn gốc, như cánh chim và cánh côn trùng. Chúng là sản phẩm của tiến hoá đồng quy (convergent evolution): các dòng dõi khác nhau chịu áp lực chọn lọc giống nhau.
 

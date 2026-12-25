@@ -233,7 +233,7 @@ Algal life cycles do not fit into a single diagram. The textbook alternation-of-
 
 Two multicellular generations evolved independently several times (Bowman et al., 2016). The land plant sporophyte most likely arose when a haploid ancestor delayed meiosis in the zygote (Niklas & Kutschera, 2010). To control it, land plants reuse ancient homeodomain genes that brown algae also recruited along their own path (Arun et al., 2019).
 
-In an algae lab, three small habits make your conclusions more reliable: photograph each specimen with a scale bar; look for reproductive structures (cystocarps, sori, receptacles) before naming a phase; and record your confidence level when identifying specimens by local common names. The next article in the series moves on to a flowering plant, *Bidens pilosa* (hairy beggarticks), whose gametophyte is down to a few cells.
+In an algae lab, three small habits make your conclusions more reliable: photograph each specimen with a scale bar; look for reproductive structures (cystocarps, sori, receptacles) before naming a phase; and record your confidence level when identifying specimens by local common names. The next article in the series moves on to a flowering plant, [*Bidens pilosa* (hairy beggarticks)](/en/blog/morphological-and-anatomical-study-of-bidens-pilosa-var-minor-blume-sher-from-tr/), whose gametophyte is down to a few cells.
 
 ## Frequently asked questions
 

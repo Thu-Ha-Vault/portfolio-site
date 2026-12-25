@@ -123,7 +123,7 @@ The claim that "monocot stems are usually hollow" does not hold as a rule. Maize
 
 ### 4.3. The pumpkin stem: bicollateral bundles and two phloem systems
 
-Pumpkin stems (*Cucurbita*) have **bicollateral** bundles, with phloem on both sides of the xylem (Dannenhoffer et al., 2001; Evert, 2006). In a double-stained section, each bundle looks like a sandwich: a block of xylem with very large vessels in the middle and a cluster of phloem at each end. The gourd family (Cucurbitaceae) also has **extrafascicular phloem** outside the main bundles; in cucumber, fascicular and extrafascicular phloem contribute differently to transport and exudation (Schnieder et al., 2022). The article on *Bidens pilosa* reuses this collateral/bicollateral framework.
+Pumpkin stems (*Cucurbita*) have **bicollateral** bundles, with phloem on both sides of the xylem (Dannenhoffer et al., 2001; Evert, 2006). In a double-stained section, each bundle looks like a sandwich: a block of xylem with very large vessels in the middle and a cluster of phloem at each end. The gourd family (Cucurbitaceae) also has **extrafascicular phloem** outside the main bundles; in cucumber, fascicular and extrafascicular phloem contribute differently to transport and exudation (Schnieder et al., 2022). The article on [*Bidens pilosa*](/en/blog/morphological-and-anatomical-study-of-bidens-pilosa-var-minor-blume-sher-from-tr/) reuses this collateral/bicollateral framework.
 
 ### 4.4. Two specimens that get mixed up: maize stem and pumpkin stem
 

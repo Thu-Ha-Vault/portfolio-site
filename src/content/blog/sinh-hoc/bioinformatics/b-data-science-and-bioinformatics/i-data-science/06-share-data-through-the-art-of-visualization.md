@@ -241,7 +241,7 @@ Cột cắt ở 9,0 mm: tỷ lệ chiều cao 6.1 lần, tỷ lệ thật 1.06 l
 
 ### 6.2. Phôi cá ngựa vằn và propylene glycol: từ trung bình sang đường liều–đáp ứng
 
-Ví dụ thứ hai là số liệu của một bài thực hành thử độc tính propylene glycol trên phôi cá ngựa vằn (*Danio rerio*), theo kiểu thử nghiệm độc tính cấp trên phôi cá (OECD, 2013): sáu nồng độ từ 0 đến 500 mg/L, mỗi nồng độ 15 phôi, đếm số phôi chết sau mỗi 24 giờ cho đến 96 giờ (→ Độc tính Propylene Glycol).
+Ví dụ thứ hai là số liệu của một bài thực hành thử độc tính propylene glycol trên phôi cá ngựa vằn (*Danio rerio*), theo kiểu thử nghiệm độc tính cấp trên phôi cá (OECD, 2013): sáu nồng độ từ 0 đến 500 mg/L, mỗi nồng độ 15 phôi, đếm số phôi chết sau mỗi 24 giờ cho đến 96 giờ (→ [Độc tính Propylene Glycol](/blog/danh-gia-tac-dong-cua-propylene-glycol-pg-len-su-phat-trien-phoi-ca-ngua-van/)).
 
 Bảng số kiểu này có ba cách vẽ dễ sa vào. Một là lấy trung bình tỷ lệ chết qua sáu nồng độ ở mỗi thời điểm rồi vẽ cột kèm SE (Hình 6a): bốn cột gần như bằng nhau, khoảng 51–54% với SE khoảng 21 điểm phần trăm, và quan hệ liều–đáp ứng đã bị lấy trung bình mất. Hai là coi mỗi nồng độ là một cột rời đặt cách đều, trong khi nồng độ là biến định lượng trải trên gần hai bậc độ lớn và thuộc về một trục x liên tục, thường là thang log. Ba là vẽ tỷ lệ phần trăm như thể chúng là số đo chính xác, trong khi mỗi tỷ lệ là một số đếm trên 15 phôi, có độ bất định tính được:
 

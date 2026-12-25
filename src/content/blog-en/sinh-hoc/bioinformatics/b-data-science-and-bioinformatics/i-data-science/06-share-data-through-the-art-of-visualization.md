@@ -242,7 +242,7 @@ In panel (a) of Figure 3, the axis is cut at 9.0 mm: the survivors' bar is 6.1 t
 
 ### 6.2. Zebrafish embryos and propylene glycol: from means to a dose–response curve
 
-The second example uses data from a lab practical testing propylene glycol toxicity on zebrafish (*Danio rerio*) embryos, in the style of the fish embryo acute toxicity test (OECD, 2013): six concentrations from 0 to 500 mg/L, 15 embryos per concentration, with dead embryos counted every 24 hours up to 96 hours (→ Propylene glycol toxicity).
+The second example uses data from a lab practical testing propylene glycol toxicity on zebrafish (*Danio rerio*) embryos, in the style of the fish embryo acute toxicity test (OECD, 2013): six concentrations from 0 to 500 mg/L, 15 embryos per concentration, with dead embryos counted every 24 hours up to 96 hours (→ [Propylene glycol toxicity](/en/blog/danh-gia-tac-dong-cua-propylene-glycol-pg-len-su-phat-trien-phoi-ca-ngua-van/)).
 
 A table like this invites three easy mistakes. The first is averaging mortality across the six concentrations at each time point and plotting bars with SE (Figure 6a): the four bars are nearly equal, about 51–54% with an SE of about 21 percentage points, and the dose–response relationship has been averaged away. The second is treating each concentration as a separate, evenly spaced bar, when concentration is a quantitative variable spanning almost two orders of magnitude and belongs on a continuous x-axis, usually a log scale. The third is plotting percentages as if they were precise measurements, when each one is a count out of 15 embryos with a calculable uncertainty:
 

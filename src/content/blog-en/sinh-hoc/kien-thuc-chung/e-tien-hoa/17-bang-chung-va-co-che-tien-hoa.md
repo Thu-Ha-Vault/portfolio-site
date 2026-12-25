@@ -79,7 +79,7 @@ The order of fossils is also a testable prediction. If tetrapods evolved from fi
 
 ### 2.2. Comparative anatomy: homology, analogy, vestigial structures, and deep homology
 
-Homologous structures share an origin but can differ in function. The forelimbs of humans, cats, whales, and bats share one bone plan: an upper arm bone, two forearm bones, wrist bones, and digits. The shared plan reflects common ancestry; the differences reflect divergent evolution. You can see the five-digit limb plan clearly on a frog skeleton. Homology shows up in embryos too: every vertebrate embryo has a post-anal tail and pharyngeal pouches at some stage of development (Campbell et al., n.d.).
+Homologous structures share an origin but can differ in function. The forelimbs of humans, cats, whales, and bats share one bone plan: an upper arm bone, two forearm bones, wrist bones, and digits. The shared plan reflects common ancestry; the differences reflect divergent evolution. You can see the five-digit limb plan clearly on [a frog skeleton](/en/blog/bo-xuong-ech-va-nguon-goc-luong-cu/). Homology shows up in embryos too: every vertebrate embryo has a post-anal tail and pharyngeal pouches at some stage of development (Campbell et al., n.d.).
 
 Analogous structures do the same job but have different origins, like bird wings and insect wings. They come from convergent evolution, where separate lineages face similar selective pressures.
 

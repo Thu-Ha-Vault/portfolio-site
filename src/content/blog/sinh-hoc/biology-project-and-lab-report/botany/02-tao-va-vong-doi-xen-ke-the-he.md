@@ -232,7 +232,7 @@ Vòng đời của tảo không gói gọn trong một sơ đồ. Sơ đồ xen 
 
 Hai thế hệ đa bào đã xuất hiện nhiều lần độc lập (Bowman et al., 2016). Bào tử thể của cây trên cạn nhiều khả năng ra đời khi một tổ tiên đơn bội trì hoãn giảm phân ở hợp tử (Niklas & Kutschera, 2010). Để điều khiển nó, cây trên cạn dùng lại những gen homeodomain cổ mà tảo nâu cũng tuyển dụng theo đường riêng (Arun et al., 2019).
 
-Trong buổi thực hành tảo, ba việc nhỏ giúp kết luận chắc hơn: chụp mẫu kèm thước tỉ lệ; tìm cấu trúc sinh sản (quả bào tử, sori, đế hoa) trước khi ghi tên pha; ghi mức chắc chắn khi định danh theo tên địa phương. Bài tiếp theo của series chuyển sang một cây hạt kín, cỏ xuyến chi *Bidens pilosa*, nơi giao tử thể chỉ còn vài tế bào.
+Trong buổi thực hành tảo, ba việc nhỏ giúp kết luận chắc hơn: chụp mẫu kèm thước tỉ lệ; tìm cấu trúc sinh sản (quả bào tử, sori, đế hoa) trước khi ghi tên pha; ghi mức chắc chắn khi định danh theo tên địa phương. Bài tiếp theo của series chuyển sang một cây hạt kín, [cỏ xuyến chi *Bidens pilosa*](/blog/morphological-and-anatomical-study-of-bidens-pilosa-var-minor-blume-sher-from-tr/), nơi giao tử thể chỉ còn vài tế bào.
 
 ## Câu hỏi thường gặp
 

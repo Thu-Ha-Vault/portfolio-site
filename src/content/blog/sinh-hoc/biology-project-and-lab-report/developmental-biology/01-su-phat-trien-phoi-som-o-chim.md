@@ -258,7 +258,7 @@ Giờ ấp chỉ là khoảng: nhiệt độ, giống gà và giai đoạn phôi
 4. **Màng ối làm từ lá tạng.** Màng ối làm từ somatopleure: ngoại bì cùng trung bì lá thành.
 5. **Túi niệu chỉ chứa chất thải.** Cùng màng đệm, nó trao đổi khí, lấy calcium từ vỏ và tái hấp thu nước.
 
-Để so sánh, bạn có thể đặt phôi gà cạnh phôi cá ngựa vằn: cá cũng phân cắt dạng đĩa và có lớp hợp bào noãn hoàng. Vì sao vị trí quyết định số phận tế bào thì xem phần cell commitment.
+Để so sánh, bạn có thể đặt phôi gà cạnh [phôi cá ngựa vằn](/blog/danh-gia-tac-dong-cua-propylene-glycol-pg-len-su-phat-trien-phoi-ca-ngua-van/): cá cũng phân cắt dạng đĩa và có lớp hợp bào noãn hoàng. Vì sao vị trí quyết định số phận tế bào thì xem phần cell commitment.
 
 ## Câu hỏi tự kiểm tra
 

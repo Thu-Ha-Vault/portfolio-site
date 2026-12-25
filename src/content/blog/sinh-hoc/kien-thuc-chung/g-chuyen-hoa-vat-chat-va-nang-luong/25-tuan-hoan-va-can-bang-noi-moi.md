@@ -265,7 +265,7 @@ Protein có dung lượng đệm lớn nhất. Bicarbonate quan trọng theo cá
 
 Theo bảng giai đoạn của Kimmel và cộng sự (1995), ở 28,5 °C phôi cá ngựa vằn đã có nhịp tim từ giai đoạn Prim-5, khoảng 24 giờ sau thụ tinh, và nở trong thời kì 48–72 giờ. Bakkers (2011) tổng quan vì sao cá ngựa vằn trở thành mô hình để nghiên cứu phát triển tim và bệnh tim ở người.
 
-Trong độc chất học, nhịp tim được dùng như một "biến đọc" của sự sống. Hướng dẫn thử độc tính cấp trên phôi cá OECD 236 xếp việc thiếu nhịp tim vào các tiêu chí xác định phôi chết (OECD, 2013). Bạn có thể xem cách áp dụng tiêu chí này trong một thí nghiệm cụ thể ở độc tính propylene glycol trên phôi cá ngựa vằn.
+Trong độc chất học, nhịp tim được dùng như một "biến đọc" của sự sống. Hướng dẫn thử độc tính cấp trên phôi cá OECD 236 xếp việc thiếu nhịp tim vào các tiêu chí xác định phôi chết (OECD, 2013). Bạn có thể xem cách áp dụng tiêu chí này trong một thí nghiệm cụ thể ở [độc tính propylene glycol trên phôi cá ngựa vằn](/blog/danh-gia-tac-dong-cua-propylene-glycol-pg-len-su-phat-trien-phoi-ca-ngua-van/).
 
 Tiêu chí này chỉ cho dữ liệu có/không; đếm nhịp tim từ video ngắn của từng phôi sẽ cho biến định lượng, so được giữa các nồng độ bằng [kiểm định giả thiết](/blog/kiem-dinh-gia-thiet-thong-ke-trong-nghien-cuu-sinh-hoc/).
 
