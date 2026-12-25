@@ -278,7 +278,7 @@ Hai con cá trên khay mổ không xếp được thành bậc thấp – cao. M
 | Vảy, xương dăm, bóng hơi kín? | Ít xương dăm thường gặp ở cá vây gai; bóng hơi kín là suy luận; cá chép có đặc điểm phái sinh riêng | Cao với xương dăm; vảy chỉ để mô tả |
 | Nguồn gốc mang, cấu tạo tim? | Mang nội bì (chứng minh ở cá sụn); tim bốn đoạn, có bulbus và conus nhỏ | Mang: trung bình với cá xương. Tim: cao |
 
-Bài có ba giới hạn. Tài liệu nêu trên chưa có số RGL đo trong cùng điều kiện cho cả hai loài. Nguồn sinh lý ở mục 4.1 làm trên *O. niloticus* và *O. mossambicus*, trong khi cá rô phi ở chợ thường không rõ loài. Bóng hơi kín của cá rô phi được mô tả theo kiểu chung của cá vây gai. Bước tiếp theo là đo RGL theo mục 2.2 với ít nhất năm con mỗi loài, và mổ thêm một loài ăn thịt như cá quả để có ba điểm trên trục chế độ ăn. Bài sau của series chuyển lên cạn với [giải phẫu ếch đồng](/blog/giai-phau-ech-dong/), nơi tim có ba ngăn và hai vòng tuần hoàn; xa hơn là dạ dày và manh tràng của chuột bạch.
+Bài có ba giới hạn. Tài liệu nêu trên chưa có số RGL đo trong cùng điều kiện cho cả hai loài. Nguồn sinh lý ở mục 4.1 làm trên *O. niloticus* và *O. mossambicus*, trong khi cá rô phi ở chợ thường không rõ loài. Bóng hơi kín của cá rô phi được mô tả theo kiểu chung của cá vây gai. Bước tiếp theo là đo RGL theo mục 2.2 với ít nhất năm con mỗi loài, và mổ thêm một loài ăn thịt như cá quả để có ba điểm trên trục chế độ ăn. Bài sau của series chuyển lên cạn với [giải phẫu ếch đồng](/blog/giai-phau-ech-dong/), nơi tim có ba ngăn và hai vòng tuần hoàn; xa hơn là dạ dày và manh tràng của [chuột bạch](/blog/giai-phau-chuot-bach/).
 
 ## Câu hỏi thường gặp
 

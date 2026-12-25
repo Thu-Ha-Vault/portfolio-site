@@ -48,7 +48,7 @@ VQG Cát Bà được thành lập theo Quyết định 79/CT ngày 31/3/1986 c�
 
 Cát Bà còn nằm trong hai lớp bảo tồn khác. Quần đảo Cát Bà được công nhận là khu dự trữ sinh quyển thế giới (biosphere reserve) ngày 2/12/2004, rộng 26.241 ha, gồm 17.041 ha đảo và 9.200 ha biển (Cục Bảo tồn thiên nhiên và Đa dạng sinh học, n.d.). Năm 2023, Ủy ban Di sản Thế giới chấp thuận mở rộng di sản Vịnh Hạ Long để thêm quần đảo Cát Bà, đổi tên thành Vịnh Hạ Long – Quần đảo Cát Bà, theo tiêu chí (vii) và (viii) (UNESCO World Heritage Committee, 2023).
 
-Ba lớp bảo tồn có ba ranh giới khác nhau, nên mỗi con số "đa dạng sinh học Cát Bà" luôn kèm câu hỏi: Cát Bà nào? Mục 2 và 3 lần theo nguồn gốc của các mô tả tự nhiên và các con số loài; mục 4 và 5 cho biết một đợt thực tập 7 ngày cho được dữ liệu gì. Bảy bài sau đi sâu từng nhóm: chim và dơi ([bài 02](/blog/dong-vat-co-xuong-song-tren-can-chim-thu/)), cá vùng triều ([bài 03](/blog/dong-vat-co-xuong-song-duoi-nuoc-ca-luong-cu-bo-sat/)), côn trùng (bài 04), cua (bài 05), ô tiêu chuẩn (bài 06), thực vật bậc cao (bài 07) và nấm (bài 08).
+Ba lớp bảo tồn có ba ranh giới khác nhau, nên mỗi con số "đa dạng sinh học Cát Bà" luôn kèm câu hỏi: Cát Bà nào? Mục 2 và 3 lần theo nguồn gốc của các mô tả tự nhiên và các con số loài; mục 4 và 5 cho biết một đợt thực tập 7 ngày cho được dữ liệu gì. Bảy bài sau đi sâu từng nhóm: chim và dơi ([bài 02](/blog/dong-vat-co-xuong-song-tren-can-chim-thu/)), cá vùng triều ([bài 03](/blog/dong-vat-co-xuong-song-duoi-nuoc-ca-luong-cu-bo-sat/)), côn trùng ([bài 04](/blog/dong-vat-khong-xuong-song-tren-can-con-trung/)), cua (bài 05), ô tiêu chuẩn (bài 06), thực vật bậc cao (bài 07) và nấm (bài 08).
 
 ## 2. Khu vực nghiên cứu: điều kiện tự nhiên
 
@@ -234,7 +234,7 @@ Kết quả của đợt là ghi nhận hiện diện, có giá trị khi đặt
 
 **Cá vùng triều** ([bài 03](/blog/dong-vat-co-xuong-song-duoi-nuoc-ca-luong-cu-bo-sat/)). Bãi triều Xuân Đám cho 5 taxon: cá thòi lòi (Oxudercidae), cá đục (Sillaginidae), cá bống (Gobiidae), cá ăn muỗi (*Gambusia*) và cá trích (*Sardinella*).
 
-**Côn trùng** (bài 04). Tuyến Ao Ếch cho 12 mẫu bướm thuộc 7 họ theo hệ thống của sách tra cứu, nhiều nhất là họ Bướm phấn (Pieridae). Hệ thống hiện đại xếp Danaidae và Satyridae thành phân họ của Nymphalidae.
+**Côn trùng** ([bài 04](/blog/dong-vat-khong-xuong-song-tren-can-con-trung/)). Tuyến Ao Ếch cho 12 mẫu bướm thuộc 7 họ theo hệ thống của sách tra cứu, nhiều nhất là họ Bướm phấn (Pieridae). Hệ thống hiện đại xếp Danaidae và Satyridae thành phân họ của Nymphalidae.
 
 **Giáp xác** (bài 05). Rừng ngập mặn Xuân Đám cho cua thuộc 5 họ: Grapsidae, Eriphiidae, Calappidae, Leucosiidae và Dorippidae.
 

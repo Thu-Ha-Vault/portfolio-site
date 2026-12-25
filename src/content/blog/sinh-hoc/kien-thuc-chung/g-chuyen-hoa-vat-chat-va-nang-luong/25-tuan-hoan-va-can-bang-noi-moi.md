@@ -45,7 +45,7 @@ Hệ tuần hoàn gồm ba phần: dịch tuần hoàn (máu, hoặc hỗn hợp
 
 Ở **hệ tuần hoàn hở** (open circulatory system), máu không nằm trọn trong mạch mà được bơm vào một khoang gọi là xoang cơ thể (hemocoel), tắm trực tiếp các cơ quan, rồi trở về tim qua các lỗ nhỏ (ostia). Chân khớp, trong đó có côn trùng, và phần lớn thân mềm có hệ hở. Hệ này tốn ít năng lượng nhưng hạn chế lượng máu đưa tới các mô hoạt động mạnh (Clark et al., 2018). Côn trùng bù lại bằng hệ ống khí đưa không khí thẳng tới tế bào (xem [tiêu hoá và hô hấp ở động vật](/blog/tieu-hoa-va-ho-hap-o-dong-vat/)), nên dịch tuần hoàn của chúng ít phải gánh việc chở O₂.
 
-Ở **hệ tuần hoàn kín** (closed circulatory system), máu luôn chảy trong mạch, và trao đổi chất với tế bào diễn ra qua thành mao mạch. Động vật có xương sống, giun đất (giun đốt) và những thân mềm hoạt động mạnh nhất như mực ống có hệ kín (Clark et al., 2018).
+Ở **hệ tuần hoàn kín** (closed circulatory system), máu luôn chảy trong mạch, và trao đổi chất với tế bào diễn ra qua thành mao mạch. Động vật có xương sống, giun đất ([giun đốt](/blog/nganh-giun-dot-annelida-giun-dat/)) và những thân mềm hoạt động mạnh nhất như mực ống có hệ kín (Clark et al., 2018).
 
 Hệ kín có hai kiểu: đơn ở cá, kép từ lưỡng cư trở đi với vòng phổi tách khỏi vòng cơ thể (Clark et al., 2018).
 
@@ -64,7 +64,7 @@ Theo tổng quan của Jensen và cộng sự (2013), tim mọi động vật c�
 
 "Tim cá hai ngăn" là cách đếm hai buồng chính: một tâm nhĩ và một tâm thất. Trước tâm nhĩ còn có xoang tĩnh mạch, được Jensen và cộng sự (2014) coi là buồng tim thứ nhất. Mổ một con cá chép ([giải phẫu cá chép](/blog/giai-phau-ca-chep-va-ca-ro-phi/)), bạn sẽ thấy nhiều hơn hai phần.
 
-Tim bốn ngăn chia hoàn toàn của chim và của thú (như tim chuột bạch) không phải một bước trên cùng một con đường. Hai nhóm này tiến hoá tim bốn ngăn **độc lập**, từ những tổ tiên có tim ba ngăn khác nhau, một ví dụ của tiến hoá hội tụ (Clark et al., 2018; Jensen et al., 2014).
+Tim bốn ngăn chia hoàn toàn của chim và của thú (như tim [chuột bạch](/blog/giai-phau-chuot-bach/)) không phải một bước trên cùng một con đường. Hai nhóm này tiến hoá tim bốn ngăn **độc lập**, từ những tổ tiên có tim ba ngăn khác nhau, một ví dụ của tiến hoá hội tụ (Clark et al., 2018; Jensen et al., 2014).
 
 ```mermaid
 flowchart TB

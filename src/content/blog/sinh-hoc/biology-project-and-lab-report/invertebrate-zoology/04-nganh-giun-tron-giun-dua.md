@@ -46,7 +46,7 @@ Giun đũa (*Ascaris*) là giun tròn (Nematoda) ký sinh ở ruột non ngườ
 
 Giun tròn có thân hình trụ, thuôn hai đầu, đối xứng hai bên, phát triển từ ba lá phôi. Cơ thể phủ lớp cuticle giàu collagen, lột bỏ giữa bốn giai đoạn ấu trùng. Thành cơ thể chỉ có cơ dọc. Ống tiêu hoá hoàn chỉnh, có miệng và hậu môn (Clark et al., 2018).
 
-Điểm phân biệt giun tròn với [giun dẹp](/blog/nganh-giun-dep-platyhelminthes/) và giun đất là kiểu khoang cơ thể (Hình 1). Giun dẹp không có khoang, trung bì lấp kín. Thể xoang thật của giun đất nằm trọn trong trung bì và được lót biểu mô. Khoang giả của giun tròn chỉ được lót trung bì ở phía thành cơ thể, phía trong là ruột nội bì (Clark et al., 2018).
+Điểm phân biệt giun tròn với [giun dẹp](/blog/nganh-giun-dep-platyhelminthes/) và [giun đất](/blog/nganh-giun-dot-annelida-giun-dat/) là kiểu khoang cơ thể (Hình 1). Giun dẹp không có khoang, trung bì lấp kín. Thể xoang thật của giun đất nằm trọn trong trung bì và được lót biểu mô. Khoang giả của giun tròn chỉ được lót trung bì ở phía thành cơ thể, phía trong là ruột nội bì (Clark et al., 2018).
 
 ![Ba kiểu khoang cơ thể ở động vật ba lá phôi, sơ đồ tự vẽ theo Clark et al](/vault-assets/bv-04-nganh-giun-tron-giun-ua-1-a3c6f187.webp)
 
@@ -280,7 +280,7 @@ Thiếu độ phóng đại và nguồn gốc mẫu (mục 2.1) nên bài không
 
 Trên lát cắt ngang, bố cục "ống trong ống" hiện ra khá đủ, và ba khối tử cung chiếm khoảng một phần tư mặt cắt. Mẫu mổ thì cho thấy hệ sinh dục cái dài đến mức tràn ra khi phanh thành cơ thể. Ba thứ ghép lại thành bộ xương thuỷ tĩnh: cơ dọc, dịch khoang có áp suất và cuticle có sợi xoắn chéo. Về loài, mẫu chỉ ghi được là *Ascaris* sp., vì giun người và giun lợn lai thành một phức hợp loài (Easton et al., 2020).
 
-Khi tự làm bài thực hành này, bạn nên chụp lát cắt ở vật kính 10× và 40× kèm thước vi thị kính để thấy bốn dây biểu bì, thêm một lát cắt con đực, và ghi nguồn gốc mẫu. Bài tiếp theo của loạt chuyển sang giun đất, nơi thể xoang được chia ngăn theo đốt.
+Khi tự làm bài thực hành này, bạn nên chụp lát cắt ở vật kính 10× và 40× kèm thước vi thị kính để thấy bốn dây biểu bì, thêm một lát cắt con đực, và ghi nguồn gốc mẫu. Bài tiếp theo của loạt chuyển sang [giun đất](/blog/nganh-giun-dot-annelida-giun-dat/), nơi thể xoang được chia ngăn theo đốt.
 
 ## Tài liệu tham khảo
 

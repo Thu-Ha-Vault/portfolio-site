@@ -47,7 +47,7 @@ The large roundworm *Ascaris* is a nematode (phylum Nematoda) that lives in the 
 
 Nematodes have cylindrical bodies tapered at both ends. They are bilaterally symmetrical and develop from three germ layers. A collagen-rich cuticle covers the body and is shed between the four larval stages. The body wall has only longitudinal muscle. The digestive tract is complete, with a mouth and an anus (Clark et al., 2018).
 
-What sets roundworms apart from [flatworms](/en/blog/nganh-giun-dep-platyhelminthes/) and earthworms is the type of body cavity (Figure 1). Flatworms have no cavity; mesoderm fills the space. An earthworm's true coelom lies entirely within mesoderm and is lined with epithelium. A roundworm's pseudocoel is lined by mesoderm only on the body-wall side, while the inner side is the endodermal gut (Clark et al., 2018).
+What sets roundworms apart from [flatworms](/en/blog/nganh-giun-dep-platyhelminthes/) and [earthworms](/en/blog/nganh-giun-dot-annelida-giun-dat/) is the type of body cavity (Figure 1). Flatworms have no cavity; mesoderm fills the space. An earthworm's true coelom lies entirely within mesoderm and is lined with epithelium. A roundworm's pseudocoel is lined by mesoderm only on the body-wall side, while the inner side is the endodermal gut (Clark et al., 2018).
 
 ![Three body-cavity types in triploblastic animals, original diagram based on Clark et al](/vault-assets/bv-04-nganh-giun-tron-giun-ua-1-en-8b910137.webp)
 
@@ -281,7 +281,7 @@ Without magnification or specimen origin (Section 2.1), the article gives no abs
 
 In the cross section, the tube-within-a-tube layout shows up fairly completely, and the three uterine masses take up about a quarter of the section. The dissection shows a female reproductive tract so long that it spills out once the body wall is opened. Three things combine into the hydrostatic skeleton: longitudinal muscle, pressurized body fluid, and a cuticle with crossed helical fibers. As for species, the specimens can only be recorded as *Ascaris* sp., because human and pig worms have interbred into a species complex (Easton et al., 2020).
 
-If you run this lab yourself, photograph the cross section with 10× and 40× objectives and an eyepiece micrometer so the four epidermal cords are visible, add a male cross section, and record where the specimens came from. The next article in the series moves on to the earthworm, where the coelom is divided segment by segment.
+If you run this lab yourself, photograph the cross section with 10× and 40× objectives and an eyepiece micrometer so the four epidermal cords are visible, add a male cross section, and record where the specimens came from. The next article in the series moves on to the [earthworm](/en/blog/nganh-giun-dot-annelida-giun-dat/), where the coelom is divided segment by segment.
 
 ## References
 

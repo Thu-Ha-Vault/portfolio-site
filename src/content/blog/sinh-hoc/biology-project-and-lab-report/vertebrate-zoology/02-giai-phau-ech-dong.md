@@ -130,7 +130,7 @@ flowchart TB
 
 Townson mô tả cơ chế bơm áp lực này từ thập niên 1790; Herholdt (1801) mô tả độc lập. Năm 1842 Haro đưa lại giả thuyết ếch hút khí, và Panizza (1845) bác bỏ bằng một thí nghiệm gọn: cắt bỏ màng nhĩ thì phổi không phồng, vì khí trong khoang miệng thoát ra qua lỗ màng nhĩ; bịt lỗ bằng ngón tay thì phổi phồng trở lại (Jørgensen, 2000). Kết quả này chỉ hợp với cơ chế nén khí trong miệng, và khí đi được từ miệng ra màng nhĩ là nhờ ống Eustache ở mục 3.2.
 
-Khác biệt với thú nằm ở dấu áp suất: thú hạ cơ hoành, tạo áp suất âm trong lồng ngực để hút khí; ếch tạo áp suất dương trong khoang miệng để đẩy khí (→ giải phẫu chuột bạch; [hô hấp ở động vật](/blog/tieu-hoa-va-ho-hap-o-dong-vat/)).
+Khác biệt với thú nằm ở dấu áp suất: thú hạ cơ hoành, tạo áp suất âm trong lồng ngực để hút khí; ếch tạo áp suất dương trong khoang miệng để đẩy khí (→ [giải phẫu chuột bạch](/blog/giai-phau-chuot-bach/); [hô hấp ở động vật](/blog/tieu-hoa-va-ho-hap-o-dong-vat/)).
 
 ### 4.3. "Máu pha" có thật sự pha?
 
@@ -261,7 +261,7 @@ Khi giảng bài hay viết báo cáo sau buổi mổ, vài cách nói quen thu�
 
 Trên khay mổ, bạn có thể làm nhiều hơn việc nhận mặt cơ quan. Tìm thanh môn và lỗ ống Eustache trước khi mở bụng để hình dung bơm thềm miệng. Ghi hướng nhìn khi vẽ tim. Ghi nguồn mẫu, khối lượng và chiều dài mõm – huyệt để buổi sau có số mà so.
 
-Bài tiếp theo của series chuyển sang khung cơ thể: [bộ xương ếch và nguồn gốc lưỡng cư](/blog/bo-xuong-ech-va-nguon-goc-luong-cu/), với chi năm ngón thích nghi cho bật nhảy; xa hơn là tim bốn ngăn và cơ hoành của chuột bạch.
+Bài tiếp theo của series chuyển sang khung cơ thể: [bộ xương ếch và nguồn gốc lưỡng cư](/blog/bo-xuong-ech-va-nguon-goc-luong-cu/), với chi năm ngón thích nghi cho bật nhảy; xa hơn là tim bốn ngăn và cơ hoành của [chuột bạch](/blog/giai-phau-chuot-bach/).
 
 ## Câu hỏi thường gặp
 

@@ -47,7 +47,7 @@ A circulatory system has three parts: a circulating fluid (blood, or a mix of bl
 
 In an **open circulatory system**, blood is not fully contained in vessels. It is pumped into a body cavity called the hemocoel, bathes the organs directly, and returns to the heart through small openings (ostia). Arthropods, including insects, and most mollusks have open systems. An open system costs little energy but limits how much blood reaches highly active tissues (Clark et al., 2018). Insects make up for this with a tracheal system that delivers air straight to their cells (see [digestion and respiration in animals](/en/blog/tieu-hoa-va-ho-hap-o-dong-vat/)), so their circulating fluid carries little of the O₂ load.
 
-In a **closed circulatory system**, blood always stays inside vessels, and exchange with cells happens across capillary walls. Vertebrates, earthworms (annelids) and the most active mollusks, such as squid, have closed systems (Clark et al., 2018).
+In a **closed circulatory system**, blood always stays inside vessels, and exchange with cells happens across capillary walls. Vertebrates, earthworms ([annelids](/en/blog/nganh-giun-dot-annelida-giun-dat/)) and the most active mollusks, such as squid, have closed systems (Clark et al., 2018).
 
 Closed systems come in two kinds: single in fish, and double from amphibians onward, with a pulmonary circuit separate from the systemic circuit (Clark et al., 2018).
 
@@ -66,7 +66,7 @@ According to the review by Jensen and colleagues (2013), every vertebrate heart 
 
 "Two-chambered fish heart" counts the two main chambers: one atrium and one ventricle. Upstream of the atrium sits the sinus venosus, which Jensen and colleagues (2014) treat as the first cardiac chamber. Dissect a carp ([carp anatomy](/en/blog/giai-phau-ca-chep-va-ca-ro-phi/)) and you will see more than two parts.
 
-The fully divided four-chambered hearts of birds and mammals (such as the heart of the laboratory mouse) are not successive steps on one path. The two groups evolved four chambers **independently**, from different three-chambered ancestors, an example of convergent evolution (Clark et al., 2018; Jensen et al., 2014).
+The fully divided four-chambered hearts of birds and mammals (such as the heart of the [laboratory mouse](/en/blog/giai-phau-chuot-bach/)) are not successive steps on one path. The two groups evolved four chambers **independently**, from different three-chambered ancestors, an example of convergent evolution (Clark et al., 2018; Jensen et al., 2014).
 
 ```mermaid
 flowchart TB

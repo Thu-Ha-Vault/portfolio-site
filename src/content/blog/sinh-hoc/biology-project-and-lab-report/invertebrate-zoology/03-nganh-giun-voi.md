@@ -111,7 +111,7 @@ Rhynchocoel là một khoang kín chứa dịch, hệ mạch cũng vậy. Hai kh
 
 - **Không có thể xoang (acoelomate)**: trung bì lấp đầy mô, chỉ còn khoang ruột. Ví dụ: giun dẹp.
 - **Xoang giả (pseudocoelom)**: có khoang cơ thể nhưng chỉ được lót trung bì ở phía thành cơ thể, phía ruột giáp nội bì. Ví dụ: [giun tròn](/blog/nganh-giun-tron-nematoda-giun-dua/).
-- **Thể xoang thật (coelom)**: khoang hình thành hoàn toàn bên trong trung bì và được lót bởi biểu mô; lớp biểu mô này bọc cả các cơ quan bên trong. Ví dụ: giun đốt, thân mềm, động vật có dây sống.
+- **Thể xoang thật (coelom)**: khoang hình thành hoàn toàn bên trong trung bì và được lót bởi biểu mô; lớp biểu mô này bọc cả các cơ quan bên trong. Ví dụ: [giun đốt](/blog/nganh-giun-dot-annelida-giun-dat/), thân mềm, động vật có dây sống.
 
 Ở đa số động vật miệng nguyên sinh, thể xoang hình thành bằng **schizocoely**: trung bì xuất hiện thành hai khối tế bào, trong mỗi khối mở ra một khoang, các khoang lớn dần và hợp lại (Clark et al., 2018).
 
@@ -276,7 +276,7 @@ Nguồn tế bào cho sự tái sinh ấy thì chưa rõ. Theo dõi biểu hiệ
 
 Một mô tả ngắn, đúng với tài liệu hiện nay: giun vòi có ống tiêu hoá hoàn chỉnh với hậu môn và hệ mạch kín; xoang vòi và mạch máu được nhiều tác giả coi là thể xoang chuyên hoá; ngành thuộc Lophotrochozoa trong Spiralia, không phải một bậc trung gian giữa giun dẹp và các ngành có thể xoang. Pilidium là đặc điểm của Pilidiophora; tái sinh đầu và phân mảnh là ngoại lệ của một số loài như *Lineus sanguineus*.
 
-Bài học rộng hơn là về phương pháp. "Không xoang" là một đặc điểm hình thái, và một đặc điểm vắng mặt không tự nó chứng minh quan hệ họ hàng. Muốn biết khoang nào là thể xoang thì phải xem nó hình thành ra sao trong phôi; muốn biết ai là họ hàng của ai thì phải nhìn vào cây phát sinh. Trong loạt bài này, [giun dẹp](/blog/nganh-giun-dep-platyhelminthes/) là ví dụ về động vật không có thể xoang thật, [giun tròn](/blog/nganh-giun-tron-nematoda-giun-dua/) là ví dụ về xoang giả, và giun đất là ví dụ về thể xoang lớn, phân đốt.
+Bài học rộng hơn là về phương pháp. "Không xoang" là một đặc điểm hình thái, và một đặc điểm vắng mặt không tự nó chứng minh quan hệ họ hàng. Muốn biết khoang nào là thể xoang thì phải xem nó hình thành ra sao trong phôi; muốn biết ai là họ hàng của ai thì phải nhìn vào cây phát sinh. Trong loạt bài này, [giun dẹp](/blog/nganh-giun-dep-platyhelminthes/) là ví dụ về động vật không có thể xoang thật, [giun tròn](/blog/nganh-giun-tron-nematoda-giun-dua/) là ví dụ về xoang giả, và [giun đất](/blog/nganh-giun-dot-annelida-giun-dat/) là ví dụ về thể xoang lớn, phân đốt.
 
 ## Tài liệu tham khảo
 

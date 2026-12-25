@@ -225,7 +225,7 @@ Trên mẫu còn có carpometacarpus (xương cổ tay và bàn tay dính) và h
 
 Cột sống tetrapod là một chuỗi đốt được phân vùng theo mã Hox, còn tổng số đốt do đồng hồ phân đốt quyết định (Mallo et al., 2010; Gomez et al., 2008). Thú khoá vùng cổ ở 7 đốt, có lẽ vì đổi số đốt cổ kéo theo tác dụng phụ quá nặng, nhưng để vùng ngực – thắt lưng biến đổi quanh tổng 19 đốt. Kì đà có ranh giới cổ – thân mờ, 9 đốt cổ, và ở một số loài đuôi dài hơn 100 đốt. Chim dính nhiều đốt thành synsacrum và pygostyle. Vật liệu xương chim không nhẹ hơn xương thú; bộ xương nhẹ nhờ hình dạng: thành mỏng, đường kính lớn, nhiều xương dính.
 
-Khi vào phòng thực hành, ghi tiêu chí ranh giới lên đầu bảng đếm trước khi đếm đốt đầu tiên, rồi đặt từng con số cạnh khoảng biến dị của loài. Với kì đà, tin tổng đốt trước chậu hơn số đốt từng vùng. Với thỏ, đếm xong vùng thắt lưng rồi mới kết luận về vùng ngực. Một mẫu chỉ cho một điểm; muốn thấy biến dị, bạn cần nhiều mẫu, chẳng hạn trong bộ sưu tập của một bảo tàng động vật. Bài tiếp theo chuyển sang nội quan của thú qua giải phẫu chuột bạch.
+Khi vào phòng thực hành, ghi tiêu chí ranh giới lên đầu bảng đếm trước khi đếm đốt đầu tiên, rồi đặt từng con số cạnh khoảng biến dị của loài. Với kì đà, tin tổng đốt trước chậu hơn số đốt từng vùng. Với thỏ, đếm xong vùng thắt lưng rồi mới kết luận về vùng ngực. Một mẫu chỉ cho một điểm; muốn thấy biến dị, bạn cần nhiều mẫu, chẳng hạn trong bộ sưu tập của một bảo tàng động vật. Bài tiếp theo chuyển sang nội quan của thú qua [giải phẫu chuột bạch](/blog/giai-phau-chuot-bach/).
 
 ## Câu hỏi thường gặp
 

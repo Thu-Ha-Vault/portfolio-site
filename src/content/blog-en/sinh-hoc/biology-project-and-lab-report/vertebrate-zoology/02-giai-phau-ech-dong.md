@@ -133,7 +133,7 @@ flowchart TB
 
 Townson described this pressure pump in the 1790s, and Herholdt (1801) described it independently. In 1842 Haro revived the idea that frogs suck air in, and Panizza (1845) refuted it with a neat experiment: remove the eardrums and the lungs no longer inflate, because air in the mouth escapes through the eardrum openings; cover the openings with a finger and the lungs inflate again (Jørgensen, 2000). That result only fits a mechanism that compresses air in the mouth, and air can reach the eardrum from the mouth thanks to the Eustachian tubes from section 3.2.
 
-The contrast with mammals comes down to the sign of the pressure. A mammal lowers its diaphragm to create negative pressure in the chest and draw air in; a frog creates positive pressure in its mouth to push air in (→ lab rat anatomy; [animal respiration](/en/blog/tieu-hoa-va-ho-hap-o-dong-vat/)).
+The contrast with mammals comes down to the sign of the pressure. A mammal lowers its diaphragm to create negative pressure in the chest and draw air in; a frog creates positive pressure in its mouth to push air in (→ [lab rat anatomy](/en/blog/giai-phau-chuot-bach/); [animal respiration](/en/blog/tieu-hoa-va-ho-hap-o-dong-vat/)).
 
 ### 4.3. Is "mixed blood" really mixed?
 
@@ -264,7 +264,7 @@ When you teach this material or write up a dissection, a few familiar phrasings 
 
 At the dissecting tray, you can do more than name organs. Find the glottis and the Eustachian tube openings before you open the belly, so you can picture the buccal pump. Note the viewing direction when you draw the heart. Record the specimen's source, mass, and snout–vent length so the next session has numbers to compare against.
 
-The next article in the series moves on to the frame of the body: [the frog skeleton and amphibian origins](/en/blog/bo-xuong-ech-va-nguon-goc-luong-cu/), with five-toed limbs adapted for jumping; further on come the four-chambered heart and diaphragm of the lab rat.
+The next article in the series moves on to the frame of the body: [the frog skeleton and amphibian origins](/en/blog/bo-xuong-ech-va-nguon-goc-luong-cu/), with five-toed limbs adapted for jumping; further on come the four-chambered heart and diaphragm of the [lab rat](/en/blog/giai-phau-chuot-bach/).
 
 ## Frequently asked questions
 

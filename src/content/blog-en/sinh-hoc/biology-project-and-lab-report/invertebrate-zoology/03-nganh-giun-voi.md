@@ -112,7 +112,7 @@ The rhynchocoel is a closed, fluid-filled cavity, and so are the blood vessels. 
 
 - **Acoelomate**: mesoderm fills the space with tissue, leaving only the gut cavity. Example: flatworms.
 - **Pseudocoelom**: a body cavity lined with mesoderm only on the body-wall side, while the gut side borders endoderm. Example: [roundworms](/en/blog/nganh-giun-tron-nematoda-giun-dua/).
-- **True coelom**: a cavity that forms entirely within mesoderm and is lined by an epithelium that also covers the internal organs. Examples: annelids, mollusks, chordates.
+- **True coelom**: a cavity that forms entirely within mesoderm and is lined by an epithelium that also covers the internal organs. Examples: [annelids](/en/blog/nganh-giun-dot-annelida-giun-dat/), mollusks, chordates.
 
 In most protostomes, the coelom forms by **schizocoely**: mesoderm appears as two blocks of cells, a cavity opens inside each block, and the cavities enlarge and merge (Clark et al., 2018).
 
@@ -277,7 +277,7 @@ Where the cells for this regeneration come from is still unclear. Tracking the e
 
 A short description that matches the current literature: ribbon worms have a complete gut with an anus and a closed circulatory system; the rhynchocoel and blood vessels are regarded by many authors as a specialized coelom; and the phylum belongs to Lophotrochozoa within Spiralia, not to an intermediate step between flatworms and the coelomate phyla. The pilidium is a trait of Pilidiophora; head regeneration and fragmentation are the exception, found in some species such as *Lineus sanguineus*.
 
-The broader lesson is about method. "Acoelomate" is a morphological description, and an absent trait does not by itself prove kinship. To know which cavity is a coelom, you have to see how it forms in the embryo; to know who is related to whom, you have to look at the phylogenetic tree. In this series, [flatworms](/en/blog/nganh-giun-dep-platyhelminthes/) are the example of animals without a true coelom, [roundworms](/en/blog/nganh-giun-tron-nematoda-giun-dua/) the example of a pseudocoelom, and earthworms the example of a large, segmented coelom.
+The broader lesson is about method. "Acoelomate" is a morphological description, and an absent trait does not by itself prove kinship. To know which cavity is a coelom, you have to see how it forms in the embryo; to know who is related to whom, you have to look at the phylogenetic tree. In this series, [flatworms](/en/blog/nganh-giun-dep-platyhelminthes/) are the example of animals without a true coelom, [roundworms](/en/blog/nganh-giun-tron-nematoda-giun-dua/) the example of a pseudocoelom, and [earthworms](/en/blog/nganh-giun-dot-annelida-giun-dat/) the example of a large, segmented coelom.
 
 ## References
 
