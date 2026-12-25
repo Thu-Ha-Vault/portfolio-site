@@ -76,7 +76,7 @@ Bài trả lời bốn câu hỏi: năm họ cua phản ánh vi sinh cảnh nào
 | Dụng cụ | bẫy, vợt, tay, ống hút bùn; lọ đựng mẫu; găng tay |
 | Định loại | đến họ, bằng hình thái và ảnh chụp mặt lưng |
 
-Buổi thực tập nhằm tập điều tra theo tuyến động vật không xương sống ở rừng ngập mặn và bãi triều, thu mẫu giáp xác (Crustacea) và định loại các mẫu cua (Decapoda: Brachyura) đến họ. Kiến thức nền về cấu tạo chân khớp có ở bài ngành Chân khớp.
+Buổi thực tập nhằm tập điều tra theo tuyến động vật không xương sống ở rừng ngập mặn và bãi triều, thu mẫu giáp xác (Crustacea) và định loại các mẫu cua (Decapoda: Brachyura) đến họ. Kiến thức nền về cấu tạo chân khớp có ở bài [ngành Chân khớp](/blog/nganh-chan-khop-arthropoda-gian-va-phan-phu-mieng-con-trung/).
 
 Cua được thu bằng bẫy, vợt, tay và ống hút bùn rồi giữ trong lọ. Với cua chạy nhanh trên bãi, có thể đặt bẫy chặn đường chạy; với cua ở hang, có thể đào hố. Người thu cần đeo găng tay vì có thể bị càng kẹp hoặc gặp loài có độc. Điều tra theo tuyến chỉ quét một dải hẹp. Muốn đủ thành phần loài, cần điều tra bổ sung ở các vi sinh cảnh ngoài tuyến như gốc cây, hốc đá, vũng triều.
 

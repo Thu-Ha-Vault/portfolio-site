@@ -76,7 +76,7 @@ The article answers four questions: which microhabitats the five families point 
 | Gear | traps, hand nets, bare hands, mud suction pump; specimen jars; gloves |
 | Identification | to family, from morphology and photos of the upper side |
 
-The session was meant to practice transect surveys of invertebrates in mangroves and on tidal flats, collect crustaceans (Crustacea), and identify the crab specimens (Decapoda: Brachyura) to family. Background on arthropod anatomy is in the article on the phylum Arthropoda.
+The session was meant to practice transect surveys of invertebrates in mangroves and on tidal flats, collect crustaceans (Crustacea), and identify the crab specimens (Decapoda: Brachyura) to family. Background on arthropod anatomy is in the article on [the phylum Arthropoda](/en/blog/nganh-chan-khop-arthropoda-gian-va-phan-phu-mieng-con-trung/).
 
 Crabs were caught with traps, hand nets, bare hands and a mud suction pump, then kept in jars. For fast crabs running across the flat, a trap can be set across their escape path; for crabs in burrows, you can dig a pit. Collectors should wear gloves, since a claw can pinch and some species are venomous. A transect only sweeps a narrow strip. To get a full species list, you also need to search microhabitats off the line, such as tree bases, rock crevices and tide pools.
 

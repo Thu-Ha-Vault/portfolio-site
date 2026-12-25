@@ -157,7 +157,7 @@ Bellono et al. (2017) worked out the mechanism in the electrosensory cells of th
 
 The arrangement of ampullary pores on the head is stable within a family and so reflects phylogeny; the number of pores, however, is shaped by ecology, and open-ocean species that live in the water column have fewer pores, probably because vision matters more to them (Kempster et al., 2012). Shovelnose rays pin prey to the bottom with their disc and have many pores on the underside around the mouth (Wueringer, 2012). These sources do not give a pore count for *C. plagiosum*.
 
-Because the ampullae of Lorenzini are supplied by the lateral line nerve, they belong to the same system as the lateral line organs of bony fishes (→ Bony fishes: sense organs).
+Because the ampullae of Lorenzini are supplied by the lateral line nerve, they belong to the same system as the lateral line organs of bony fishes (→ [Bony fishes: sense organs](/en/blog/lop-ca-xuong-tong-hop-ly-thuyet-osteichthyes/)).
 
 ## 5. Electric ray: muscle turned into a battery
 

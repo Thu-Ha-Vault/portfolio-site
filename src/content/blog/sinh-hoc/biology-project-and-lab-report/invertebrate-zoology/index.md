@@ -27,7 +27,7 @@ isIndex: true
 - [04 - Ngành Giun tròn - Giun đũa](/blog/nganh-giun-tron-nematoda-giun-dua/): lát cắt ngang và mổ giun đũa cái
 - [05 - Ngành Giun đốt - Giun đất](/blog/nganh-giun-dot-annelida-giun-dat/): hình thái ngoài, mổ giun đất (diều, dạ dày cơ, vách đốt)
 - [06 - Ngành Thân mềm - Ốc](/blog/nganh-than-mem-mollusca-oc/): mổ ốc, xoang áo và khối nội tạng
-- 07 - Ngành Chân khớp - Gián và phần phụ miệng: mổ gián; phần phụ miệng kiểu nghiền, vòi hút của bướm
+- [07 - Ngành Chân khớp - Gián và phần phụ miệng](/blog/nganh-chan-khop-arthropoda-gian-va-phan-phu-mieng-con-trung/): mổ gián; phần phụ miệng kiểu nghiền, vòi hút của bướm
 
 ## Tài liệu gốc
 - Ngành giun dẹp.docx · Ngành giun vòi.docx

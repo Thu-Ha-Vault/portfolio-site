@@ -156,7 +156,7 @@ Bellono et al. (2017) tìm ra cơ chế ở tế bào cảm điện của cá đ
 
 Kiểu sắp xếp lỗ ampulla ở đầu ổn định trong một họ, nên phản ánh phát sinh chủng loại; nhưng số lỗ chịu ảnh hưởng của sinh thái, và các loài đại dương sống tầng nước có ít lỗ hơn, có lẽ vì thị giác quan trọng hơn với chúng (Kempster et al., 2012). Cá đuối mũi xẻng ghim con mồi xuống đáy bằng đĩa thân nên có nhiều lỗ ở mặt bụng quanh miệng (Wueringer, 2012). Các nguồn này chưa có số đếm lỗ ampulla cho *C. plagiosum*.
 
-Vì bóng Lorenzini được chi phối bởi dây thần kinh đường bên, nó thuộc cùng hệ với cơ quan đường bên ở cá xương (→ Lớp Cá xương: giác quan).
+Vì bóng Lorenzini được chi phối bởi dây thần kinh đường bên, nó thuộc cùng hệ với cơ quan đường bên ở cá xương (→ [Lớp Cá xương: giác quan](/blog/lop-ca-xuong-tong-hop-ly-thuyet-osteichthyes/)).
 
 ## 5. Cá đuối điện: cơ bắp thành pin
 
