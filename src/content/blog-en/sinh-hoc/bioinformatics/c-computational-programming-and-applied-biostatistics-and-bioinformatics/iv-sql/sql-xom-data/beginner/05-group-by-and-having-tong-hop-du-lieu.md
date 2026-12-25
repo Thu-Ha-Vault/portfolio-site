@@ -54,7 +54,7 @@ SELECT COUNT(*), AVG(bdepth) FROM finch;                   -- 100 | 9.3924
 SELECT COUNT(*), AVG(bdepth) FROM finch WHERE mass > 100;  -- 0   | NULL
 ```
 
-`GROUP BY` adds a splitting step. Each row is assigned to a group by the value of the grouping expression; rows with the same value land in the same group, and the aggregate is computed separately within each group (SQLite, n.d.-d). The `finch` table below is an educational dataset from HHMI BioInteractive (2021), drawn from Peter and Rosemary Grant's data: 100 medium ground finches measured on Daphne Major, 50 that died in the 1977 drought and 50 that survived (→ Natural selection in Darwin's finches).
+`GROUP BY` adds a splitting step. Each row is assigned to a group by the value of the grouping expression; rows with the same value land in the same group, and the aggregate is computed separately within each group (SQLite, n.d.-d). The `finch` table below is an educational dataset from HHMI BioInteractive (2021), drawn from Peter and Rosemary Grant's data: 100 medium ground finches measured on Daphne Major, 50 that died in the 1977 drought and 50 that survived (→ [Natural selection in Darwin's finches](/en/blog/chon-loc-tu-nhien-va-tien-hoa-loai-chim-se-darwin/)).
 
 ```sql
 SELECT surv,
@@ -434,7 +434,7 @@ ORDER BY surv, sex;
 
 A threshold of 10 removes the surviving females (n = 9). The threshold is a scientific decision, not a syntax detail: set it too low and the means of small groups swing widely; set it too high and you lose biologically meaningful groups. Choose the threshold before looking at the results, state it in your methods, and report the groups it removed.
 
-This section uses descriptive statistics only, to illustrate the technique; testing the difference between the two groups is the job of the Darwin's finches article.
+This section uses descriptive statistics only, to illustrate the technique; testing the difference between the two groups is the job of the [Darwin's finches](/en/blog/chon-loc-tu-nhien-va-tien-hoa-loai-chim-se-darwin/) article.
 
 ![Beak depth of 100 G. fortis finches by survival × sex group. Black bars are group means; gray × marks show the group removed by HAVING COUNT() >= 10. Data:…](/vault-assets/bv-05-group-by-having-tong-hop-du-lieu-1-en-74a4459d.webp)
 

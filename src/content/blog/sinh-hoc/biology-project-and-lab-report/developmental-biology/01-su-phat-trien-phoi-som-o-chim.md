@@ -162,7 +162,7 @@ Về hình thái, rãnh nguyên thuỷ tương đương phôi khẩu (blastopore
 
 Ngoại bì, trung bì, nội bì của phôi, cùng phần phôi của màng ối, màng đệm và túi niệu, đều có nguồn gốc từ lá trên (IGNOU, 2020). Nội bì chính thức (definitive endoderm) không hình thành bằng cách tách lớp đĩa phôi; nó gồm tế bào đi qua dải nguyên thuỷ, chèn xuống lá dưới và đẩy hypoblast sang bên. Phần lá trên ở lại bề mặt trở thành ngoại bì.
 
-Thứ tự đi vào có quy luật (Bảng 3). Số phận một tế bào sau khi qua dải phụ thuộc vị trí và thời điểm nó đi qua, một ví dụ của quyết định số phận theo vị trí (→ Cell commitment).
+Thứ tự đi vào có quy luật (Bảng 3). Số phận một tế bào sau khi qua dải phụ thuộc vị trí và thời điểm nó đi qua, một ví dụ của quyết định số phận theo vị trí (→ [Cell commitment](/blog/cell-commitment-and-differential-gene-expression/)).
 
 **Bảng 3.** Vùng đi qua và mô tạo thành
 
@@ -258,7 +258,7 @@ Giờ ấp chỉ là khoảng: nhiệt độ, giống gà và giai đoạn phôi
 4. **Màng ối làm từ lá tạng.** Màng ối làm từ somatopleure: ngoại bì cùng trung bì lá thành.
 5. **Túi niệu chỉ chứa chất thải.** Cùng màng đệm, nó trao đổi khí, lấy calcium từ vỏ và tái hấp thu nước.
 
-Để so sánh, bạn có thể đặt phôi gà cạnh [phôi cá ngựa vằn](/blog/danh-gia-tac-dong-cua-propylene-glycol-pg-len-su-phat-trien-phoi-ca-ngua-van/): cá cũng phân cắt dạng đĩa và có lớp hợp bào noãn hoàng. Vì sao vị trí quyết định số phận tế bào thì xem phần cell commitment.
+Để so sánh, bạn có thể đặt phôi gà cạnh [phôi cá ngựa vằn](/blog/danh-gia-tac-dong-cua-propylene-glycol-pg-len-su-phat-trien-phoi-ca-ngua-van/): cá cũng phân cắt dạng đĩa và có lớp hợp bào noãn hoàng. Vì sao vị trí quyết định số phận tế bào thì xem phần [cell commitment](/blog/cell-commitment-and-differential-gene-expression/).
 
 ## Câu hỏi tự kiểm tra
 

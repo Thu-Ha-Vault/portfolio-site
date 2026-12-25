@@ -200,7 +200,7 @@ In many species, today's density affects births only after a time lag τ (Figure
 
 Hassell et al. (1976) showed that, depending on the strength of density dependence, the same single-species model framework can produce a stable equilibrium, regular cycles or chaotic fluctuations. That is what the models can do, not how often it happens in nature.
 
-The Canadian snowshoe hare and lynx cycle (Mai Sỹ Tuấn & Cù Huy Quảng, n.d., p. 57) is an interaction between two species and belongs in the article on communities. An example of non-cyclic fluctuation appears in the article on natural selection in Darwin's finches.
+The Canadian snowshoe hare and lynx cycle (Mai Sỹ Tuấn & Cù Huy Quảng, n.d., p. 57) is an interaction between two species and belongs in the article on communities. An example of non-cyclic fluctuation appears in the article on [natural selection in Darwin's finches](/en/blog/chon-loc-tu-nhien-va-tien-hoa-loai-chim-se-darwin/).
 
 ### 6.3. How common is density dependence?
 

@@ -199,7 +199,7 @@ và đồ thị là đường cong chữ S. Pearl và Reed (1920) dùng đườn
 
 Hassell et al. (1976) cho thấy, tuỳ cường độ phụ thuộc mật độ, cùng một khung mô hình đơn loài có thể cho cân bằng ổn định, dao động có chu kì hoặc biến động hỗn loạn. Đó là khả năng của mô hình, chưa phải tần suất ngoài tự nhiên.
 
-Chu kì thỏ rừng và mèo rừng Canada (Mai Sỹ Tuấn & Cù Huy Quảng, n.d., tr. 57) là tương tác hai loài, thuộc bài quần xã. Một ví dụ biến động không theo chu kì có trong bài chọn lọc tự nhiên ở chim sẻ Darwin.
+Chu kì thỏ rừng và mèo rừng Canada (Mai Sỹ Tuấn & Cù Huy Quảng, n.d., tr. 57) là tương tác hai loài, thuộc bài quần xã. Một ví dụ biến động không theo chu kì có trong bài [chọn lọc tự nhiên ở chim sẻ Darwin](/blog/chon-loc-tu-nhien-va-tien-hoa-loai-chim-se-darwin/).
 
 ### 6.3. Phụ thuộc mật độ có phổ biến không?
 

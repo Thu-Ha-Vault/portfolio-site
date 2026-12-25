@@ -202,7 +202,7 @@ Two lessons follow. When only one concentration gives a partial response, a smal
 
 At 10 and 50 mg/L the surviving larvae developed normally through 96 hours, with no malformation on any scored endpoint (necrosis, yolk sac edema, pericardial edema, hemorrhage, spinal or tail curvature, brain edema, eye edema, loss of pigmentation). From 150 mg/L up, nothing was alive to score.
 
-So the EC50 cannot be estimated, and neither can the TI. That follows from the concentration range rather than from any property of PG: between 50 mg/L with no effect and 150 mg/L with near-total death there is no intermediate step, so a malformation-without-death window, if it exists, falls entirely inside that gap. The absence of sublethal malformation also suggests that the effect, if there is one, does not sit in the steps that fix cell fate described in cell commitment.
+So the EC50 cannot be estimated, and neither can the TI. That follows from the concentration range rather than from any property of PG: between 50 mg/L with no effect and 150 mg/L with near-total death there is no intermediate step, so a malformation-without-death window, if it exists, falls entirely inside that gap. The absence of sublethal malformation also suggests that the effect, if there is one, does not sit in the steps that fix cell fate described in [cell commitment](/en/blog/cell-commitment-and-differential-gene-expression/).
 
 ## 4. Comparison with the propylene glycol literature
 

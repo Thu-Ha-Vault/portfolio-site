@@ -53,7 +53,7 @@ SELECT COUNT(*), AVG(bdepth) FROM finch;                   -- 100 | 9.3924
 SELECT COUNT(*), AVG(bdepth) FROM finch WHERE mass > 100;  -- 0   | NULL
 ```
 
-`GROUP BY` thêm bước chia nhóm. Mỗi dòng được gán vào một nhóm theo giá trị của biểu thức nhóm; các dòng có cùng giá trị vào cùng một nhóm, và hàm tổng hợp được tính riêng trong từng nhóm (SQLite, n.d.-d). Bảng `finch` dưới đây là bộ dữ liệu giáo dục của HHMI BioInteractive (2021), trích từ dữ liệu của Peter và Rosemary Grant: 100 con chim sẻ đất trung bình đo trên đảo Daphne Major, 50 con chết trong hạn hán 1977 và 50 con sống sót (→ Chọn lọc tự nhiên ở chim sẻ Darwin).
+`GROUP BY` thêm bước chia nhóm. Mỗi dòng được gán vào một nhóm theo giá trị của biểu thức nhóm; các dòng có cùng giá trị vào cùng một nhóm, và hàm tổng hợp được tính riêng trong từng nhóm (SQLite, n.d.-d). Bảng `finch` dưới đây là bộ dữ liệu giáo dục của HHMI BioInteractive (2021), trích từ dữ liệu của Peter và Rosemary Grant: 100 con chim sẻ đất trung bình đo trên đảo Daphne Major, 50 con chết trong hạn hán 1977 và 50 con sống sót (→ [Chọn lọc tự nhiên ở chim sẻ Darwin](/blog/chon-loc-tu-nhien-va-tien-hoa-loai-chim-se-darwin/)).
 
 ```sql
 SELECT surv,
@@ -433,7 +433,7 @@ ORDER BY surv, sex;
 
 Ngưỡng 10 loại nhóm cái sống sót (n = 9). Ngưỡng là một quyết định khoa học, không phải chi tiết cú pháp: quá thấp thì trung bình nhóm nhỏ dao động mạnh, quá cao thì mất nhóm có ý nghĩa sinh học. Hãy chọn ngưỡng trước khi nhìn kết quả, nêu nó trong phần phương pháp và báo cáo cả nhóm bị loại.
 
-Phần này chỉ dùng thống kê mô tả để minh hoạ kỹ thuật; kiểm định sự khác biệt giữa hai nhóm là việc của bài chim sẻ Darwin.
+Phần này chỉ dùng thống kê mô tả để minh hoạ kỹ thuật; kiểm định sự khác biệt giữa hai nhóm là việc của bài [chim sẻ Darwin](/blog/chon-loc-tu-nhien-va-tien-hoa-loai-chim-se-darwin/).
 
 ![Độ sâu mỏ của 100 chim sẻ G](/vault-assets/bv-05-group-by-having-tong-hop-du-lieu-1-dfe7f5e7.webp)
 

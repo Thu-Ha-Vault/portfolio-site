@@ -205,7 +205,7 @@ Head regeneration works mainly by morphallaxis, that is, by rearranging existing
 
 ### 4.5. Three stem cell lineages and the question of aging
 
-Hydra tissue is renewed from three stem cell populations that cannot substitute for one another: ectodermal epithelial cells, endodermal epithelial cells and multipotent interstitial stem cells. They sit in the body column and pause in G2; at the head tip, about 80% of cells are differentiated and no longer divide, reflecting the high density of neurons and stinging cells there (Buzgariu et al., 2014). The three lineages differ in how stem-like they are and in how they commit to differentiation (Hobmayer et al., 2012; see cell commitment).
+Hydra tissue is renewed from three stem cell populations that cannot substitute for one another: ectodermal epithelial cells, endodermal epithelial cells and multipotent interstitial stem cells. They sit in the body column and pause in G2; at the head tip, about 80% of cells are differentiated and no longer divide, reflecting the high density of neurons and stinging cells there (Buzgariu et al., 2014). The three lineages differ in how stem-like they are and in how they commit to differentiation (Hobmayer et al., 2012; see [cell commitment](/en/blog/cell-commitment-and-differential-gene-expression/)).
 
 Martínez (1998) followed three cohorts for four years and found no sign of senescence. Schaible et al. (2015) scaled this up to 2,256 individuals and more than 3.9 million individual-days of observation: mortality was very low and constant with age, and fertility showed no systematic decline.
 

@@ -265,7 +265,7 @@ Nhân thực dùng cùng nguyên lý, nhưng có thêm nhiều cấp điều ho�
 | Dịch mã | điều hoà khởi đầu dịch mã | có, ít nổi bật ở hệ lac |
 | Sau dịch mã | biến đổi, phân giải protein | điều hoà hoạt tính protein, ví dụ PTS ức chế LacY (inducer exclusion) |
 
-Ở phôi động vật, điều hoà gen còn là "trí nhớ" giữ số phận tế bào qua nhiều lần phân chia; chi tiết về histone, methyl hoá DNA và splicing nằm ở bài Cell commitment và điều hoà biểu hiện gene. Hiện tượng trễ của operon lac cũng là một dạng trí nhớ, nhưng cơ chế khác hẳn.
+Ở phôi động vật, điều hoà gen còn là "trí nhớ" giữ số phận tế bào qua nhiều lần phân chia; chi tiết về histone, methyl hoá DNA và splicing nằm ở bài [Cell commitment và điều hoà biểu hiện gene](/blog/cell-commitment-and-differential-gene-expression/). Hiện tượng trễ của operon lac cũng là một dạng trí nhớ, nhưng cơ chế khác hẳn.
 
 ## 8. Năm cách hiểu sai thường gặp
 

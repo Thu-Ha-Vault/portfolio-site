@@ -215,7 +215,7 @@ Rougier et al. (2014) gom kinh nghiệm vẽ hình khoa học thành mười quy
 
 ### 6.1. Chim sẻ Darwin: trục y và bar chart so với dot plot
 
-Bộ dữ liệu giáo dục của HHMI BioInteractive (2021), trích từ dữ liệu của Peter và Rosemary Grant, gồm 100 con chim sẻ đất trung bình *Geospiza fortis*: 50 con chết trong hạn hán 1977 và 50 con sống sót (→ Chọn lọc tự nhiên ở chim sẻ Darwin). Độ sâu mỏ trung bình là 9,111 mm (SD 0,880) ở nhóm không sống sót và 9,674 mm (SD 0,842) ở nhóm sống sót; chênh lệch 0,563 mm (95% CI 0,22–0,90), Cohen's d = 0,65. Vài dòng Python cho thấy trục của một bar chart thay đổi ấn tượng về con số này ra sao:
+Bộ dữ liệu giáo dục của HHMI BioInteractive (2021), trích từ dữ liệu của Peter và Rosemary Grant, gồm 100 con chim sẻ đất trung bình *Geospiza fortis*: 50 con chết trong hạn hán 1977 và 50 con sống sót (→ [Chọn lọc tự nhiên ở chim sẻ Darwin](/blog/chon-loc-tu-nhien-va-tien-hoa-loai-chim-se-darwin/)). Độ sâu mỏ trung bình là 9,111 mm (SD 0,880) ở nhóm không sống sót và 9,674 mm (SD 0,842) ở nhóm sống sót; chênh lệch 0,563 mm (95% CI 0,22–0,90), Cohen's d = 0,65. Vài dòng Python cho thấy trục của một bar chart thay đổi ấn tượng về con số này ra sao:
 
 ```python
 import math

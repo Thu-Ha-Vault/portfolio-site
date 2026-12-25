@@ -208,7 +208,7 @@ flowchart TB
     C --> D["60.000 thế hệ: phân tích động học phân tử"]
 ```
 
-Ở ngoài tự nhiên, Peter và Rosemary Grant theo dõi chim sẻ Darwin trên quần đảo Galápagos. Sau 30 năm, họ thấy chọn lọc lên kích thước và hình dạng mỏ dao động theo năm, theo điều kiện khí hậu, nên tiến hoá khó dự đoán dài hạn (Grant & Grant, 2002). Họ ghi nhận dịch chuyển đặc điểm (character displacement) ở *Geospiza fortis* khi cạnh tranh với *G. magnirostris* (Grant & Grant, 2006). Một dòng lai trong quần thể đạt cách li sinh sản chỉ sau ba thế hệ (Lamichhaney et al., 2018). Phân tích dữ liệu đợt hạn hán năm 1977 có ở báo cáo chọn lọc tự nhiên ở chim sẻ Darwin.
+Ở ngoài tự nhiên, Peter và Rosemary Grant theo dõi chim sẻ Darwin trên quần đảo Galápagos. Sau 30 năm, họ thấy chọn lọc lên kích thước và hình dạng mỏ dao động theo năm, theo điều kiện khí hậu, nên tiến hoá khó dự đoán dài hạn (Grant & Grant, 2002). Họ ghi nhận dịch chuyển đặc điểm (character displacement) ở *Geospiza fortis* khi cạnh tranh với *G. magnirostris* (Grant & Grant, 2006). Một dòng lai trong quần thể đạt cách li sinh sản chỉ sau ba thế hệ (Lamichhaney et al., 2018). Phân tích dữ liệu đợt hạn hán năm 1977 có ở [báo cáo chọn lọc tự nhiên ở chim sẻ Darwin](/blog/chon-loc-tu-nhien-va-tien-hoa-loai-chim-se-darwin/).
 
 Ở cả hai nơi đều có đủ ba thứ để một quần thể thích nghi hình thành: biến dị di truyền, áp lực chọn lọc và thời gian để alen có lợi tăng tần số. LTEE còn cho thấy phần của lịch sử: cùng một môi trường, chỉ một trong 12 quần thể tiến hoá được Cit⁺ (Blount et al., 2008).
 

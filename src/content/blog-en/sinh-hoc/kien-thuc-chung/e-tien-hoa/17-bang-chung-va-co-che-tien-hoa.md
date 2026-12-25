@@ -209,7 +209,7 @@ flowchart TB
     C --> D["60,000 generations: molecular dynamics analysis"]
 ```
 
-In the wild, Peter and Rosemary Grant followed Darwin's finches in the Galápagos Islands. After 30 years, they found that selection on beak size and shape fluctuated from year to year with climate, which makes long-term evolution hard to predict (Grant & Grant, 2002). They documented character displacement in *Geospiza fortis* when it competed with *G. magnirostris* (Grant & Grant, 2006). One hybrid lineage in the population became reproductively isolated after just three generations (Lamichhaney et al., 2018). An analysis of data from the 1977 drought is in the report on natural selection in Darwin's finches.
+In the wild, Peter and Rosemary Grant followed Darwin's finches in the Galápagos Islands. After 30 years, they found that selection on beak size and shape fluctuated from year to year with climate, which makes long-term evolution hard to predict (Grant & Grant, 2002). They documented character displacement in *Geospiza fortis* when it competed with *G. magnirostris* (Grant & Grant, 2006). One hybrid lineage in the population became reproductively isolated after just three generations (Lamichhaney et al., 2018). An analysis of data from the 1977 drought is in [the report on natural selection in Darwin's finches](/en/blog/chon-loc-tu-nhien-va-tien-hoa-loai-chim-se-darwin/).
 
 Both settings had the three ingredients an adapted population needs: heritable variation, selective pressure, and time for beneficial alleles to rise in frequency. The LTEE also shows the role of history: in the same environment, only one of the 12 populations evolved Cit⁺ (Blount et al., 2008).
 

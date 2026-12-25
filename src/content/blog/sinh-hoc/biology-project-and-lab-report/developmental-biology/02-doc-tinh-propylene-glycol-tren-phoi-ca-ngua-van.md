@@ -200,7 +200,7 @@ Hai điều rút ra. Khi chỉ có một nồng độ cho đáp ứng từng ph�
 
 Ở 10 và 50 mg/L, ấu thể sống sót phát triển bình thường đến 96 giờ và không có dị dạng theo các chỉ tiêu quan sát (hoại tử, phù noãn hoàng, phù màng tim, tụ máu, cong cột sống hoặc cong đuôi, phù não, phù mắt, mất sắc tố). Từ 150 mg/L không còn cá thể sống để đánh giá hình thái.
 
-Vậy là EC50 không ước lượng được, và TI cũng không. Đó là hệ quả của dải nồng độ chứ không phải đặc tính của PG: giữa 50 mg/L không hiệu ứng và 150 mg/L chết gần hết không có bậc trung gian, nên vùng gây dị dạng mà chưa gây chết, nếu tồn tại, rơi trọn vào khoảng trống đó. Không thấy dị dạng dưới ngưỡng gây chết cũng gợi ý tác động, nếu có, không nằm ở các bước quy định số phận tế bào mà cell commitment mô tả.
+Vậy là EC50 không ước lượng được, và TI cũng không. Đó là hệ quả của dải nồng độ chứ không phải đặc tính của PG: giữa 50 mg/L không hiệu ứng và 150 mg/L chết gần hết không có bậc trung gian, nên vùng gây dị dạng mà chưa gây chết, nếu tồn tại, rơi trọn vào khoảng trống đó. Không thấy dị dạng dưới ngưỡng gây chết cũng gợi ý tác động, nếu có, không nằm ở các bước quy định số phận tế bào mà [cell commitment](/blog/cell-commitment-and-differential-gene-expression/) mô tả.
 
 ## 4. Đối chiếu với y văn về propylene glycol
 

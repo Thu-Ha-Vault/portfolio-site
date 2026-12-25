@@ -204,7 +204,7 @@ Tái sinh đầu chủ yếu theo kiểu morphallaxis, tức sắp xếp lại m
 
 ### 4.5. Ba dòng tế bào gốc và câu hỏi lão hoá
 
-Mô thủy tức được thay mới từ ba quần thể tế bào gốc không thay thế được cho nhau: biểu mô ngoài, biểu mô trong và tế bào gốc kẽ đa năng. Chúng nằm ở thân và tạm dừng ở pha G2; ở đỉnh đầu, khoảng 80% tế bào đã biệt hoá và không còn phân chia, phản ánh mật độ cao của neuron và tế bào gai (Buzgariu et al., 2014). Ba dòng khác nhau về mức độ gốc và cách quyết định biệt hoá (Hobmayer et al., 2012; xem cell commitment).
+Mô thủy tức được thay mới từ ba quần thể tế bào gốc không thay thế được cho nhau: biểu mô ngoài, biểu mô trong và tế bào gốc kẽ đa năng. Chúng nằm ở thân và tạm dừng ở pha G2; ở đỉnh đầu, khoảng 80% tế bào đã biệt hoá và không còn phân chia, phản ánh mật độ cao của neuron và tế bào gai (Buzgariu et al., 2014). Ba dòng khác nhau về mức độ gốc và cách quyết định biệt hoá (Hobmayer et al., 2012; xem [cell commitment](/blog/cell-commitment-and-differential-gene-expression/)).
 
 Martínez (1998) theo dõi ba nhóm cá thể (cohort) trong bốn năm và không thấy dấu hiệu lão hoá. Schaible et al. (2015) mở rộng lên 2.256 cá thể, hơn 3,9 triệu ngày quan sát: tỉ lệ chết rất thấp và không đổi theo tuổi, khả năng sinh sản không giảm có hệ thống.
 

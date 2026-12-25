@@ -163,7 +163,7 @@ In terms of shape, the primitive groove corresponds to the amphibian blastopore,
 
 The embryo's ectoderm, mesoderm, and endoderm, along with the embryonic part of the amnion, chorion, and allantois, all derive from the epiblast (IGNOU, 2020). Definitive endoderm does not form by splitting off a layer of the blastodisc. It consists of cells that pass through the primitive streak, insert into the lower layer, and push the hypoblast aside. The epiblast that stays on the surface becomes ectoderm.
 
-Cells go in following a set order (Table 3). What a cell becomes after it passes through the streak depends on where and when it goes through, an example of position-dependent fate specification (→ Cell commitment).
+Cells go in following a set order (Table 3). What a cell becomes after it passes through the streak depends on where and when it goes through, an example of position-dependent fate specification (→ [Cell commitment](/en/blog/cell-commitment-and-differential-gene-expression/)).
 
 **Table 3.** Region of ingression and the tissue it forms
 
@@ -259,7 +259,7 @@ In the chick embryo, the amount of yolk sets the geometry: cleavage happens only
 4. **The amnion is made from the splanchnic layer.** The amnion is made of somatopleure: ectoderm plus somatic mesoderm.
 5. **The allantois only stores waste.** Together with the chorion, it handles gas exchange, takes calcium from the shell, and reabsorbs water.
 
-For a comparison, you can set the chick next to the [zebrafish embryo](/en/blog/danh-gia-tac-dong-cua-propylene-glycol-pg-len-su-phat-trien-phoi-ca-ngua-van/): fish also cleave discoidally and also have a yolk syncytial layer. Why position decides cell fate is covered in more depth under cell commitment.
+For a comparison, you can set the chick next to the [zebrafish embryo](/en/blog/danh-gia-tac-dong-cua-propylene-glycol-pg-len-su-phat-trien-phoi-ca-ngua-van/): fish also cleave discoidally and also have a yolk syncytial layer. Why position decides cell fate is covered in more depth under [cell commitment](/en/blog/cell-commitment-and-differential-gene-expression/).
 
 ## Self-check questions
 

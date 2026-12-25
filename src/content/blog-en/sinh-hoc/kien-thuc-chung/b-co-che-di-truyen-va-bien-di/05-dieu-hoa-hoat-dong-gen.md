@@ -266,7 +266,7 @@ Eukaryotes use the same principle, but add several levels of regulation that bac
 | Translation | control of translation initiation | present, less prominent in the lac system |
 | Post-translation | protein modification and degradation | control of protein activity, e.g., PTS inhibiting LacY (inducer exclusion) |
 
-In animal embryos, gene regulation also serves as a "memory" that keeps a cell's fate through many divisions; histones, DNA methylation, and splicing are covered in Cell commitment and the regulation of gene expression. Hysteresis in the lac operon is a kind of memory too, but through an entirely different mechanism.
+In animal embryos, gene regulation also serves as a "memory" that keeps a cell's fate through many divisions; histones, DNA methylation, and splicing are covered in [Cell commitment and the regulation of gene expression](/en/blog/cell-commitment-and-differential-gene-expression/). Hysteresis in the lac operon is a kind of memory too, but through an entirely different mechanism.
 
 ## 8. Five common misconceptions
 

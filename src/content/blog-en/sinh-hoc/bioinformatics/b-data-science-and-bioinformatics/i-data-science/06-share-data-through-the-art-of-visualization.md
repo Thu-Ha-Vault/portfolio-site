@@ -216,7 +216,7 @@ Rougier et al. (2014) distilled the experience of making scientific figures into
 
 ### 6.1. Darwin's finches: the y-axis, and bar charts versus dot plots
 
-The HHMI BioInteractive (2021) teaching dataset, drawn from the data of Peter and Rosemary Grant, covers 100 medium ground finches, *Geospiza fortis*: 50 that died in the 1977 drought and 50 that survived (→ Natural selection in Darwin's finches). Mean beak depth was 9.111 mm (SD 0.880) in non-survivors and 9.674 mm (SD 0.842) in survivors; the difference is 0.563 mm (95% CI 0.22–0.90), Cohen's d = 0.65. A few lines of Python show how the axis of a bar chart changes the impression this number makes:
+The HHMI BioInteractive (2021) teaching dataset, drawn from the data of Peter and Rosemary Grant, covers 100 medium ground finches, *Geospiza fortis*: 50 that died in the 1977 drought and 50 that survived (→ [Natural selection in Darwin's finches](/en/blog/chon-loc-tu-nhien-va-tien-hoa-loai-chim-se-darwin/)). Mean beak depth was 9.111 mm (SD 0.880) in non-survivors and 9.674 mm (SD 0.842) in survivors; the difference is 0.563 mm (95% CI 0.22–0.90), Cohen's d = 0.65. A few lines of Python show how the axis of a bar chart changes the impression this number makes:
 
 ```python
 import math
