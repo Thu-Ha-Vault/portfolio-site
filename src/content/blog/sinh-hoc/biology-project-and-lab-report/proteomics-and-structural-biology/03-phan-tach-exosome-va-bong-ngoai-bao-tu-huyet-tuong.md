@@ -48,7 +48,7 @@ Sắc ký loại trừ kích thước (SEC, size-exclusion chromatography) trên
 
 Túi ngoại bào là các hạt có màng lipid kép do tế bào giải phóng ra ngoài và không tự nhân lên được. Chúng có trong máu, nước tiểu, nước bọt, dịch não tuỷ, mang theo protein, RNA, DNA, lipid và chất chuyển hoá tới tế bào khác. EV trong máu được quan tâm như nguồn dấu ấn sinh học (biomarker) của bệnh (Karimi et al., 2018).
 
-Hai nhóm thường được nhắc là exosome và ectosome (còn gọi là microvesicle). Exosome hình thành bên trong tế bào: màng endosome lõm vào tạo các túi nhỏ trong lòng thể đa bóng (MVB, multivesicular body), và khi thể đa bóng dung hợp với màng sinh chất, các túi ấy được thả ra ngoài (Hessvik & Llorente, 2018). Ectosome thì nảy chồi trực tiếp từ màng sinh chất. Quá trình sinh tổng hợp được bàn kỹ hơn trong tiểu luận về hệ protein exosome ung thư gan.
+Hai nhóm thường được nhắc là exosome và ectosome (còn gọi là microvesicle). Exosome hình thành bên trong tế bào: màng endosome lõm vào tạo các túi nhỏ trong lòng thể đa bóng (MVB, multivesicular body), và khi thể đa bóng dung hợp với màng sinh chất, các túi ấy được thả ra ngoài (Hessvik & Llorente, 2018). Ectosome thì nảy chồi trực tiếp từ màng sinh chất. Quá trình sinh tổng hợp được bàn kỹ hơn trong [tiểu luận về hệ protein exosome ung thư gan](/blog/seminar-nghien-cuu-xac-dinh-he-protein-exosome-trong-benh-nhan-ung-thu-gan-su-du/).
 
 Sản phẩm của hai cơ chế chồng lấn cả về kích thước lẫn protein bề mặt. Trong tế bào HeLa, CD63 cư trú chủ yếu ở endosome muộn, CD9 ở màng sinh chất, nhưng hai protein đồng định vị tạm thời ở cả hai nơi (Mathieu et al., 2021). Câu "exosome mang CD63, ectosome mang CD9 hoặc CD81" vì thế chỉ nên hiểu là xu hướng, không phải marker phân biệt tuyệt đối.
 
@@ -281,7 +281,7 @@ Phần lớn mục còn "chưa có". Câu kết luận đúng mực vì thế l�
 
 Danh sách đi từ rẻ đến đắt: bước 1 chỉ cần thêm gel và thuốc thử đo protein; bước 2–4 cần thiết bị chuyên dụng và là các phép đo MISEV đòi hỏi.
 
-Cột Sepharose 3 ml tự nhồi chạy theo trọng lực, không cần máy siêu ly tâm, nên hợp với phòng thí nghiệm giảng dạy. Gel của phân đoạn 8–12 phù hợp với mô hình tách EV khỏi protein hoà tan; muốn đi xa hơn, hãy bắt đầu từ bước 1 của danh sách trên, rồi lần lượt lấp các ô "chưa có" trong Bảng 4. Bài tiếp theo của series đi từ tách sang đọc proteome EV huyết tương trong ung thư gan, dựa trên tiểu luận exosome ung thư gan.
+Cột Sepharose 3 ml tự nhồi chạy theo trọng lực, không cần máy siêu ly tâm, nên hợp với phòng thí nghiệm giảng dạy. Gel của phân đoạn 8–12 phù hợp với mô hình tách EV khỏi protein hoà tan; muốn đi xa hơn, hãy bắt đầu từ bước 1 của danh sách trên, rồi lần lượt lấp các ô "chưa có" trong Bảng 4. Bài tiếp theo của series đi từ tách sang đọc proteome EV huyết tương trong ung thư gan, dựa trên [tiểu luận exosome ung thư gan](/blog/seminar-nghien-cuu-xac-dinh-he-protein-exosome-trong-benh-nhan-ung-thu-gan-su-du/).
 
 ## 9. Câu hỏi thường gặp
 

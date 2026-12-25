@@ -29,7 +29,7 @@ isIndex: true
 - [07 - Khối phổ MALDI-TOF MS và nhận dạng protein](/blog/phan-tich-khoi-pho-maldi-tof-ms-va-nhan-dang-protein-pmf/): PMF với Mascot; Keratin type I, score 78
 
 ## Seminar
-- 08 - Hệ protein exosome ung thư gan (Tiểu luận): tiểu luận – proteomics EV huyết tương bệnh nhân HCC, marker bổ thể C1QB, C1QC, C4BPA, C4BPB
+- [08 - Hệ protein exosome ung thư gan (Tiểu luận)](/blog/seminar-nghien-cuu-xac-dinh-he-protein-exosome-trong-benh-nhan-ung-thu-gan-su-du/): tiểu luận – proteomics EV huyết tương bệnh nhân HCC, marker bổ thể C1QB, C1QC, C4BPA, C4BPB
 - 09 - Hệ protein exosome ung thư gan (Slide): slide trình bày cùng đề tài (12/2024)
 
 ## Tất cả note

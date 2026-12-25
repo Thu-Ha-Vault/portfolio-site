@@ -259,7 +259,7 @@ Same 30 genes: a whole-genome background gives p = 7.1 × 10⁻⁸, the filtered
 
 The second source of bias is gene length. For the same level of change, long, highly expressed transcripts collect more reads and reach significance more easily, so gene sets full of long genes look enriched more easily. GOseq corrects for this bias (Young et al., 2010). Timmons et al. (2015) warn that several such biases together distort enrichment analysis when it is used to "validate" omics results.
 
-An example done right, from proteomics: Dong et al. (2022) analyzed small extracellular vesicle proteins in plasma from HCC patients and used all quantified proteins as the background for enrichment analysis (see also the review of the liver cancer exosome proteome).
+An example done right, from proteomics: Dong et al. (2022) analyzed small extracellular vesicle proteins in plasma from HCC patients and used all quantified proteins as the background for enrichment analysis (see also [the review of the liver cancer exosome proteome](/en/blog/seminar-nghien-cuu-xac-dinh-he-protein-exosome-trong-benh-nhan-ung-thu-gan-su-du/)).
 
 ### 5.2. GSEA
 

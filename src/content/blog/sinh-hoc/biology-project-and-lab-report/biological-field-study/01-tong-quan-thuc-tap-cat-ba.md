@@ -48,7 +48,7 @@ VQG Cát Bà được thành lập theo Quyết định 79/CT ngày 31/3/1986 c�
 
 Cát Bà còn nằm trong hai lớp bảo tồn khác. Quần đảo Cát Bà được công nhận là khu dự trữ sinh quyển thế giới (biosphere reserve) ngày 2/12/2004, rộng 26.241 ha, gồm 17.041 ha đảo và 9.200 ha biển (Cục Bảo tồn thiên nhiên và Đa dạng sinh học, n.d.). Năm 2023, Ủy ban Di sản Thế giới chấp thuận mở rộng di sản Vịnh Hạ Long để thêm quần đảo Cát Bà, đổi tên thành Vịnh Hạ Long – Quần đảo Cát Bà, theo tiêu chí (vii) và (viii) (UNESCO World Heritage Committee, 2023).
 
-Ba lớp bảo tồn có ba ranh giới khác nhau, nên mỗi con số "đa dạng sinh học Cát Bà" luôn kèm câu hỏi: Cát Bà nào? Mục 2 và 3 lần theo nguồn gốc của các mô tả tự nhiên và các con số loài; mục 4 và 5 cho biết một đợt thực tập 7 ngày cho được dữ liệu gì. Bảy bài sau đi sâu từng nhóm: chim và dơi ([bài 02](/blog/dong-vat-co-xuong-song-tren-can-chim-thu/)), cá vùng triều ([bài 03](/blog/dong-vat-co-xuong-song-duoi-nuoc-ca-luong-cu-bo-sat/)), côn trùng ([bài 04](/blog/dong-vat-khong-xuong-song-tren-can-con-trung/)), cua ([bài 05](/blog/dong-vat-khong-xuong-song-duoi-nuoc-giap-xac-cua/)), ô tiêu chuẩn ([bài 06](/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/)), thực vật bậc cao (bài 07) và nấm (bài 08).
+Ba lớp bảo tồn có ba ranh giới khác nhau, nên mỗi con số "đa dạng sinh học Cát Bà" luôn kèm câu hỏi: Cát Bà nào? Mục 2 và 3 lần theo nguồn gốc của các mô tả tự nhiên và các con số loài; mục 4 và 5 cho biết một đợt thực tập 7 ngày cho được dữ liệu gì. Bảy bài sau đi sâu từng nhóm: chim và dơi ([bài 02](/blog/dong-vat-co-xuong-song-tren-can-chim-thu/)), cá vùng triều ([bài 03](/blog/dong-vat-co-xuong-song-duoi-nuoc-ca-luong-cu-bo-sat/)), côn trùng ([bài 04](/blog/dong-vat-khong-xuong-song-tren-can-con-trung/)), cua ([bài 05](/blog/dong-vat-khong-xuong-song-duoi-nuoc-giap-xac-cua/)), ô tiêu chuẩn ([bài 06](/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/)), thực vật bậc cao ([bài 07](/blog/thuc-vat-bac-cao-thu-mau-va-dinh-loai-ardisia-sp/)) và nấm (bài 08).
 
 ## 2. Khu vực nghiên cứu: điều kiện tự nhiên
 
@@ -240,7 +240,7 @@ Kết quả của đợt là ghi nhận hiện diện, có giá trị khi đặt
 
 **Sinh thái học** ([bài 06](/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/)). Ở Phù Long, ô tiêu chuẩn nhiều kích thước được dùng để so sai số ước lượng mật độ.
 
-**Thực vật và nấm** (bài 07, bài 08). Đường đến Ao Lươn cho một tiêu bản chi *Ardisia* (họ Primulaceae, trước đây xếp trong Myrsinaceae) có đủ hoa, quả, lá và hạt. Đường lên Ngự Lâm cho một mẫu nấm lỗ chi *Trametes*, nhóm nấm mục trắng phân huỷ gỗ.
+**Thực vật và nấm** ([bài 07](/blog/thuc-vat-bac-cao-thu-mau-va-dinh-loai-ardisia-sp/), bài 08). Đường đến Ao Lươn cho một tiêu bản chi *Ardisia* (họ Primulaceae, trước đây xếp trong Myrsinaceae) có đủ hoa, quả, lá và hạt. Đường lên Ngự Lâm cho một mẫu nấm lỗ chi *Trametes*, nhóm nấm mục trắng phân huỷ gỗ.
 
 Bài học phương pháp chung: định loại bằng ảnh có giới hạn, nhất là với dơi, cua và nấm; mỗi bản ghi nên có bằng chứng lưu lại được (tiêu bản, bản ghi siêu âm, ảnh có thước) và toạ độ, để biết bản ghi thuộc VQG hay chỉ thuộc đảo.
 

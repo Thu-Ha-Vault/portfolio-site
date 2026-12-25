@@ -269,7 +269,7 @@ Bài liệt kê thành phần xylem (mạch, quản bào, sợi, mô mềm) và 
 
 Bài vẫn có giá trị như một mô tả định tính cho quần thể *B. pilosa* ở vùng Mandalay, với ảnh đủ năm cơ quan. Nếu bạn làm một nghiên cứu mô tả tương tự:
 
-- Ghi số hiệu tiêu bản và nơi lưu (xem cách thu mẫu và ép tiêu bản).
+- Ghi số hiệu tiêu bản và nơi lưu (xem [cách thu mẫu và ép tiêu bản](/blog/thuc-vat-bac-cao-thu-mau-va-dinh-loai-ardisia-sp/)).
 - Đếm nhiễm sắc thể hoặc dùng DNA để chọn giữa *B. pilosa* và *B. alba* (Ballard, 1986; Huang & Kao, 2015; Wu et al., 2023).
 - Chụp ảnh có thước tỉ lệ, dùng mũi tên chỉ từng mô, nhất là phloem phía trong.
 - Báo cáo số đo kèm n, trung bình, độ lệch chuẩn và đơn vị.

@@ -299,7 +299,7 @@ Dong et al. (2022) phân tích proteomics túi ngoại bào nhỏ từ huyết t
 
 Tính từ kích thước cột, lưu lượng của hệ mẫu gấp khoảng 33 lần (10 so với 0,3 µl/phút), còn vận tốc tuyến tính danh định (lưu lượng chia tiết diện cột rỗng, bỏ qua độ xốp) là khoảng 141,5 mm/phút so với 67,9 mm/phút. Bodnar et al. (2003) nhắc rằng ESI nhạy theo nồng độ; suy ra, cùng một lượng peptide rửa giải trong dòng 300 nl/phút sẽ đậm đặc hơn nhiều so với trong dòng 10 µl/phút, và đó là một lý do các phòng nghiên cứu dùng cột nano.
 
-Thiết kế của Dong et al. (2022) đánh đổi chiều tách thứ hai lấy tốc độ, độ nhạy của nano-ESI và một quy trình thống kê đầy đủ. Hệ mẫu chậm hơn nhiều nhưng mọi bộ phận đều nhìn thấy được, nên hợp để học tách nhiều chiều. Về chuẩn bị mẫu túi ngoại bào, xem thêm [phân tách exosome từ huyết tương](/blog/phan-tach-exosome-va-cac-bong-ngoai-bao-tu-huyet-tuong-nguoi/); về tổng hợp nghiên cứu, xem hệ protein exosome ung thư gan.
+Thiết kế của Dong et al. (2022) đánh đổi chiều tách thứ hai lấy tốc độ, độ nhạy của nano-ESI và một quy trình thống kê đầy đủ. Hệ mẫu chậm hơn nhiều nhưng mọi bộ phận đều nhìn thấy được, nên hợp để học tách nhiều chiều. Về chuẩn bị mẫu túi ngoại bào, xem thêm [phân tách exosome từ huyết tương](/blog/phan-tach-exosome-va-cac-bong-ngoai-bao-tu-huyet-tuong-nguoi/); về tổng hợp nghiên cứu, xem [hệ protein exosome ung thư gan](/blog/seminar-nghien-cuu-xac-dinh-he-protein-exosome-trong-benh-nhan-ung-thu-gan-su-du/).
 
 ## 10. Giới hạn và kết luận
 

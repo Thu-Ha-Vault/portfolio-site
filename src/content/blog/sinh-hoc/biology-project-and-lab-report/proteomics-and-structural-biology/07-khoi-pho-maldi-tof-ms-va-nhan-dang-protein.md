@@ -294,7 +294,7 @@ Coverage 20 % với score cao thường bị coi là mâu thuẫn, nhưng mườ
 
 PMF bằng MALDI-MS, cùng với giải trình tự bằng MS/MS, là các phương pháp chính để nhận dạng protein sau gel 2D (Thiede et al., 2005). PMF giả định spot chứa một protein; khi spot chứa hỗn hợp, đỉnh của nhiều protein trộn vào nhau và việc khớp trở nên kém tin cậy. MS/MS phân mảnh từng ion mẹ, cho chuỗi ion b và y phản ánh trình tự (Steen & Mann, 2004), nên mỗi phổ là bằng chứng về một peptide cụ thể.
 
-Target-decoy là cách đơn giản và hiệu quả để ước lượng tỷ lệ dương tính giả (Elias & Gygi, 2007), nhưng nó phát huy trên tập lớn kết quả, chẳng hạn hàng nghìn phổ MS/MS trong một lần chạy. Với một lượt PMF có một hit, decoy 49 so với 78 chỉ là kiểm tra thô: nó loại trừ khả năng mọi thứ là nhiễu, không chứng minh hit đúng. Xem thêm [sắc ký lỏng hai chiều ghép MALDI-TOF/TOF](/blog/sac-ky-long-khoi-pho-lc-ms-ms-va-nhan-dang-protein/) và một quy trình nano-LC-MS/MS có bước loại keratin trong tiểu luận hệ protein exosome ung thư gan.
+Target-decoy là cách đơn giản và hiệu quả để ước lượng tỷ lệ dương tính giả (Elias & Gygi, 2007), nhưng nó phát huy trên tập lớn kết quả, chẳng hạn hàng nghìn phổ MS/MS trong một lần chạy. Với một lượt PMF có một hit, decoy 49 so với 78 chỉ là kiểm tra thô: nó loại trừ khả năng mọi thứ là nhiễu, không chứng minh hit đúng. Xem thêm [sắc ký lỏng hai chiều ghép MALDI-TOF/TOF](/blog/sac-ky-long-khoi-pho-lc-ms-ms-va-nhan-dang-protein/) và một quy trình nano-LC-MS/MS có bước loại keratin trong [tiểu luận hệ protein exosome ung thư gan](/blog/seminar-nghien-cuu-xac-dinh-he-protein-exosome-trong-benh-nhan-ung-thu-gan-su-du/).
 
 ## 6. Bối cảnh ngắn: PMF từ năm 1993
 

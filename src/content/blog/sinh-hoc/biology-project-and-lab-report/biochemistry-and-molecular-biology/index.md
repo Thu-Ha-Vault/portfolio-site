@@ -35,7 +35,7 @@ isIndex: true
 - [06 - Các chỉ số của lipid](/blog/xac-dinh-mot-so-chi-so-cua-lipid/): chỉ số acid, chỉ số xà phòng hoá, chỉ số iod của dầu lạc bằng chuẩn độ
 
 ### Vitamin
-- 07 - Phản ứng nhận biết và định lượng vitamin: vitamin D + anilin, khử riboflavin (B2), định lượng vitamin C trong thìa là bằng iod
+- [07 - Phản ứng nhận biết và định lượng vitamin](/blog/vitamin-nhan-biet-vitamin-d-b2-va-dinh-luong-vitamin-c/): vitamin D + anilin, khử riboflavin (B2), định lượng vitamin C trong thìa là bằng iod
 
 ### Enzyme
 - 08 - Định tính enzyme và hoạt độ amylase: định tính amylase, urease; hoạt độ amylase nước bọt theo Wohlgemuth (16 đơn vị)

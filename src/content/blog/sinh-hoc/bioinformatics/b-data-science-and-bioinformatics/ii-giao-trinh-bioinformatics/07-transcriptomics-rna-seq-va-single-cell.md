@@ -258,7 +258,7 @@ Cùng 30 gen, nền toàn genome cho p = 7,1 × 10⁻⁸; nền gen qua lọc ch
 
 Nguồn thiên lệch thứ hai là độ dài gen. Với cùng mức thay đổi, transcript dài và biểu hiện cao có nhiều read hơn nên dễ đạt ý nghĩa thống kê hơn; nhóm gen gồm nhiều gen dài vì thế dễ "giàu" hơn. GOseq hiệu chỉnh thiên lệch này (Young et al., 2010). Timmons et al. (2015) cảnh báo nhiều nguồn thiên lệch như vậy cùng lúc làm sai lệch phân tích làm giàu khi dùng để "xác nhận" kết quả omics.
 
-Một ví dụ làm đúng từ proteomics: Dong et al. (2022) phân tích protein túi ngoại bào nhỏ trong huyết tương bệnh nhân HCC và dùng tổng số protein đã định lượng làm nền cho phân tích làm giàu (xem thêm bài tổng hợp về protein exosome ung thư gan).
+Một ví dụ làm đúng từ proteomics: Dong et al. (2022) phân tích protein túi ngoại bào nhỏ trong huyết tương bệnh nhân HCC và dùng tổng số protein đã định lượng làm nền cho phân tích làm giàu (xem thêm [bài tổng hợp về protein exosome ung thư gan](/blog/seminar-nghien-cuu-xac-dinh-he-protein-exosome-trong-benh-nhan-ung-thu-gan-su-du/)).
 
 ### 5.2. GSEA
 

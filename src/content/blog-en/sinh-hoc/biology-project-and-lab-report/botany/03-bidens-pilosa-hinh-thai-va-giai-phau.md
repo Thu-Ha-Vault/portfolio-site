@@ -270,7 +270,7 @@ Points 1 and 5, together with the "all leaves are simple" sentence, suggest that
 
 The paper still has value as a qualitative description of a *B. pilosa* population from the Mandalay region, with images of all five organs. If you are doing a similar descriptive study:
 
-- Record the voucher number and the herbarium where it is deposited (see collecting and pressing specimens).
+- Record the voucher number and the herbarium where it is deposited (see [collecting and pressing specimens](/en/blog/thuc-vat-bac-cao-thu-mau-va-dinh-loai-ardisia-sp/)).
 - Count chromosomes or use DNA to decide between *B. pilosa* and *B. alba* (Ballard, 1986; Huang & Kao, 2015; Wu et al., 2023).
 - Photograph sections with a scale bar and use arrows to point out each tissue, especially inner phloem.
 - Report measurements with n, mean, standard deviation and units.

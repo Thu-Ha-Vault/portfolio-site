@@ -267,7 +267,7 @@ Con số "ít nhất 5 g": dầu có AV 0,5 cần 0,5 / 1,122 ≈ 0,45 ml KOH 0,
 
 Vì sao năm nhóm đo cùng một chai dầu lại ra năm kết quả khác nhau? Phần lớn câu trả lời nằm ở phép đo, không nằm ở dầu. Chỉ số chỉ có nghĩa khi chia cho khối lượng mẫu đã cân; thiếu bước này, con số là lượng thuốc thử và không so được với khoảng 187–196. Với mẫu lấy theo giọt và hiệu chuẩn độ chỉ 1,5–4 ml, khối lượng mẫu không biết và thao tác thuốc thử đủ giải thích phần lớn độ phân tán. Còn phép đo iod thiếu Wijs, thiếu thuốc thử và thiếu thời gian thì không đo chỉ số iod.
 
-Nếu bạn sắp làm lại bài thực hành này, ba việc tạo khác biệt lớn nhất là: cân mẫu trên cân phân tích; chọn lượng mẫu để hiệu chuẩn độ từ 10 ml trở lên; ghi kèm khối lượng mẫu, giả định và độ bất định bên cạnh kết quả. Phân tích ở đây vẫn bị giới hạn bởi n nhỏ và nhiều giả định chưa thay bằng số đo. Cùng loại vấn đề (độ phân giải buret, nồng độ iod) xuất hiện lại trong phép định lượng vitamin C bằng chuẩn độ iod ở bài định lượng vitamin.
+Nếu bạn sắp làm lại bài thực hành này, ba việc tạo khác biệt lớn nhất là: cân mẫu trên cân phân tích; chọn lượng mẫu để hiệu chuẩn độ từ 10 ml trở lên; ghi kèm khối lượng mẫu, giả định và độ bất định bên cạnh kết quả. Phân tích ở đây vẫn bị giới hạn bởi n nhỏ và nhiều giả định chưa thay bằng số đo. Cùng loại vấn đề (độ phân giải buret, nồng độ iod) xuất hiện lại trong phép định lượng vitamin C bằng chuẩn độ iod ở bài [định lượng vitamin](/blog/vitamin-nhan-biet-vitamin-d-b2-va-dinh-luong-vitamin-c/).
 
 ## Câu hỏi thường gặp
 

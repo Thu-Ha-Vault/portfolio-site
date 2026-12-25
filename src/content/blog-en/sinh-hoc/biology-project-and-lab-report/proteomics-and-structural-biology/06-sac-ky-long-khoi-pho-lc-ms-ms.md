@@ -300,7 +300,7 @@ Dong et al. (2022) ran a proteomic analysis of small extracellular vesicles from
 
 Calculated from column dimensions, the example system's flow rate is about 33 times higher (10 versus 0.3 µl/min), and its nominal linear velocity (flow rate divided by the empty-column cross-section, ignoring porosity) is about 141.5 mm/min versus 67.9 mm/min. Bodnar et al. (2003) point out that ESI is concentration-sensitive; it follows that the same amount of peptide eluting in a 300 nl/min stream is far more concentrated than in a 10 µl/min stream, which is one reason research labs use nano columns.
 
-The design of Dong et al. (2022) trades the second separation dimension for speed, the sensitivity of nano-ESI and a full statistical pipeline. The example system is much slower, but every part of it is visible, which makes it well suited to learning multidimensional separation. For extracellular vesicle sample preparation, see also [isolating exosomes from plasma](/en/blog/phan-tach-exosome-va-cac-bong-ngoai-bao-tu-huyet-tuong-nguoi/); for a research synthesis, see the liver cancer exosome proteome.
+The design of Dong et al. (2022) trades the second separation dimension for speed, the sensitivity of nano-ESI and a full statistical pipeline. The example system is much slower, but every part of it is visible, which makes it well suited to learning multidimensional separation. For extracellular vesicle sample preparation, see also [isolating exosomes from plasma](/en/blog/phan-tach-exosome-va-cac-bong-ngoai-bao-tu-huyet-tuong-nguoi/); for a research synthesis, see [the liver cancer exosome proteome](/en/blog/seminar-nghien-cuu-xac-dinh-he-protein-exosome-trong-benh-nhan-ung-thu-gan-su-du/).
 
 ## 10. Limitations and conclusion
 

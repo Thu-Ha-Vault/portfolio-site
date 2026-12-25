@@ -49,7 +49,7 @@ Size-exclusion chromatography (SEC) on a Sepharose column separates extracellula
 
 Extracellular vesicles are lipid-bilayer particles released by cells that cannot replicate on their own. They turn up in blood, urine, saliva and cerebrospinal fluid, carrying proteins, RNA, DNA, lipids and metabolites to other cells. Circulating EVs attract interest as a source of disease biomarkers (Karimi et al., 2018).
 
-Two groups come up most often: exosomes and ectosomes (also called microvesicles). Exosomes form inside the cell. The endosomal membrane buds inward to create small vesicles within the lumen of a multivesicular body (MVB), and when the MVB fuses with the plasma membrane, those vesicles are released (Hessvik & Llorente, 2018). Ectosomes, by contrast, bud directly off the plasma membrane. Biogenesis is covered in more depth in the essay on the exosome proteome in liver cancer.
+Two groups come up most often: exosomes and ectosomes (also called microvesicles). Exosomes form inside the cell. The endosomal membrane buds inward to create small vesicles within the lumen of a multivesicular body (MVB), and when the MVB fuses with the plasma membrane, those vesicles are released (Hessvik & Llorente, 2018). Ectosomes, by contrast, bud directly off the plasma membrane. Biogenesis is covered in more depth in [the essay on the exosome proteome in liver cancer](/en/blog/seminar-nghien-cuu-xac-dinh-he-protein-exosome-trong-benh-nhan-ung-thu-gan-su-du/).
 
 The products of the two pathways overlap in both size and surface proteins. In HeLa cells, CD63 sits mainly in late endosomes and CD9 at the plasma membrane, yet the two proteins transiently colocalize in both places (Mathieu et al., 2021). So the rule of thumb "exosomes carry CD63, ectosomes carry CD9 or CD81" describes a tendency, not an absolute marker distinction.
 
@@ -282,7 +282,7 @@ Most rows still read "not done." The appropriately cautious conclusion is theref
 
 The list runs from cheap to expensive: step 1 needs only extra gels and a protein assay reagent; steps 2–4 need specialized instruments and are the measurements MISEV calls for.
 
-A self-packed 3 ml Sepharose column runs by gravity and needs no ultracentrifuge, which makes it a good fit for teaching labs. The gel of fractions 8–12 is consistent with a model in which EVs are separated from soluble protein; to go further, start with step 1 of the list above, then work through the "not done" rows of Table 4 one by one. The next article in the series moves from isolation to reading the plasma EV proteome in liver cancer, building on the essay on exosomes in liver cancer.
+A self-packed 3 ml Sepharose column runs by gravity and needs no ultracentrifuge, which makes it a good fit for teaching labs. The gel of fractions 8–12 is consistent with a model in which EVs are separated from soluble protein; to go further, start with step 1 of the list above, then work through the "not done" rows of Table 4 one by one. The next article in the series moves from isolation to reading the plasma EV proteome in liver cancer, building on [the essay on exosomes in liver cancer](/en/blog/seminar-nghien-cuu-xac-dinh-he-protein-exosome-trong-benh-nhan-ung-thu-gan-su-du/).
 
 ## 9. Frequently asked questions
 
