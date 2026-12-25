@@ -299,7 +299,7 @@ Shevchenko et al. (1996) showed that proteins from silver-stained gels give the 
 
 Görg et al. (2004) called IPG-based 2-DE combined with mass spectrometry the "workhorse" of proteomics, because the gel gives a map of intact proteins that reflects expression levels, isoforms and post-translational modifications. LC-MS/MS methods analyze peptides, so they lose the pI and Mr of the original protein (article on LC-MS/MS). Rabilloud et al. (2010) reviewed the known limitations of 2D gels but also stressed their underrated strengths: ruggedness, high resolution and the ability to separate intact proteins.
 
-In a plasma proteomics workflow, the 2D gel is the first step. The gel image is quantified with software (article on 2D gel image analysis), spots are picked and digested (article on in-gel digestion), and the proteins are identified by mass spectrometry (article on MALDI-TOF MS). The broader context of proteomics and protein structure is covered in the [proteomics overview](/en/blog/proteomics-va-cau-truc-protein/).
+In a plasma proteomics workflow, the 2D gel is the first step. The gel image is quantified with software ([article on 2D gel image analysis](/en/blog/phan-tich-hinh-anh-ban-gel-dien-di-hai-chieu-su-dung-phan-mem-phoretix/)), spots are picked and digested (article on in-gel digestion), and the proteins are identified by mass spectrometry (article on MALDI-TOF MS). The broader context of proteomics and protein structure is covered in the [proteomics overview](/en/blog/proteomics-va-cau-truc-protein/).
 
 ## 6. Frequently asked questions
 

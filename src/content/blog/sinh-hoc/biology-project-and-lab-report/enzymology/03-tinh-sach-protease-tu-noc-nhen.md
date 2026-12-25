@@ -44,7 +44,7 @@ Tinh sạch một enzyme dồi dào và tinh sạch một enzyme lượng vết 
 
 Ca dùng trong bài là một ví dụ cực đoan. Để có 11,5 ml nọc thô, nhóm nghiên cứu phải thu từ khoảng 1150 lần vắt nọc nhện, và enzyme đích trong nọc chỉ ở mức 0,78 ± 0,2 µM (Langenegger et al., 2018). Nguyên liệu kiểu đó không cho phép thử sai nhiều lần.
 
-Nọc nhện là nền mẫu đáng học vì thành phần của nó rất lệch. Phân tích transcriptome và proteome tuyến nọc *C. salei* cho thấy một hỗn hợp phức tạp gồm enzyme, neurotoxin và peptide ly giải tế bào (Kuhn-Nentwig et al., 2019). Phần lớn khối lượng là peptide nhỏ; protease xử lý tiền chất chiếm phần rất nhỏ nhưng là mắt xích bắt buộc để độc tố trưởng thành. Vị trí mà protease này cắt nằm ở ranh giới giữa propeptide và peptide trưởng thành, gọi là processing quadruplet motif (PQM), cùng với dạng đảo của nó là iPQM (→ sinh học của PQM protease).
+Nọc nhện là nền mẫu đáng học vì thành phần của nó rất lệch. Phân tích transcriptome và proteome tuyến nọc *C. salei* cho thấy một hỗn hợp phức tạp gồm enzyme, neurotoxin và peptide ly giải tế bào (Kuhn-Nentwig et al., 2019). Phần lớn khối lượng là peptide nhỏ; protease xử lý tiền chất chiếm phần rất nhỏ nhưng là mắt xích bắt buộc để độc tố trưởng thành. Vị trí mà protease này cắt nằm ở ranh giới giữa propeptide và peptide trưởng thành, gọi là processing quadruplet motif (PQM), cùng với dạng đảo của nó là iPQM (→ [sinh học của PQM protease](/blog/identification-of-a-precursor-processing-protease-from-the-spider-cupiennius-sal/)).
 
 Bất kỳ quy trình tinh sạch nào cũng phải trả lời bốn câu hỏi, và thứ tự của chúng không đổi (Hình 1).
 

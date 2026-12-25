@@ -24,7 +24,7 @@ Nguồn được chia nhỏ từ file DOCX thành các note Markdown để impor
 - Dictionary
 - Phím tắt
 - References
-- Xem thêm: Exosome ung thư gan (Slide), Exosome ung thư gan (Tiểu luận), MALDI-TOF MS, Gel 2D Phoretix – ứng dụng tin sinh học trong proteomics (GO, KEGG, mạng PPI STRING, MaxQuant, tra cứu CSDL protein SwissProt/Mascot, phân tích ảnh gel)
+- Xem thêm: Exosome ung thư gan (Slide), Exosome ung thư gan (Tiểu luận), MALDI-TOF MS, [Gel 2D Phoretix](/blog/phan-tich-hinh-anh-ban-gel-dien-di-hai-chieu-su-dung-phan-mem-phoretix/) – ứng dụng tin sinh học trong proteomics (GO, KEGG, mạng PPI STRING, MaxQuant, tra cứu CSDL protein SwissProt/Mascot, phân tích ảnh gel)
 
 ## Gợi ý workflow Obsidian
 - Dùng các file `_MOC` làm trang điều hướng chính.
