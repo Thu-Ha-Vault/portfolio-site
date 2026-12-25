@@ -292,13 +292,13 @@ Görg et al. (2007) xếp protein rất kỵ nước, protein màng và protein 
 | Nhuộm bạc | Nhạy nhất trong các cách nhuộm màu | Được, với quy trình phù hợp; giải trình tự ở mức nanogram thấp | Candiano et al. (2004); Shevchenko et al. (1996) |
 | Huỳnh quang (DIGE) | Hai mẫu gắn hai thuốc nhuộm huỳnh quang khác nhau, chạy trên cùng một gel | Được | Ünlü et al. (1997) |
 
-Shevchenko et al. (1996) cho thấy protein từ gel nhuộm bạc cho bản đồ peptide giống protein từ gel nhuộm Coomassie. Blue silver tương thích hoàn toàn với khối phổ vì thuốc nhuộm không gắn cộng hoá trị vào protein (Candiano et al., 2004). Các công thức Coomassie thông thường, như R-250, kém nhạy hơn blue silver (Candiano et al., 2004), nhưng với các spot đậm của protein nhiều, chúng vẫn đủ để cắt spot cho bước thuỷ phân và khối phổ (bài thuỷ phân protein trong gel). DIGE bỏ được sai khác giữa các gel vì hai mẫu cùng chạy trên một gel.
+Shevchenko et al. (1996) cho thấy protein từ gel nhuộm bạc cho bản đồ peptide giống protein từ gel nhuộm Coomassie. Blue silver tương thích hoàn toàn với khối phổ vì thuốc nhuộm không gắn cộng hoá trị vào protein (Candiano et al., 2004). Các công thức Coomassie thông thường, như R-250, kém nhạy hơn blue silver (Candiano et al., 2004), nhưng với các spot đậm của protein nhiều, chúng vẫn đủ để cắt spot cho bước thuỷ phân và khối phổ ([bài thuỷ phân protein trong gel](/blog/thuy-phan-protein-trong-gel-dien-di/)). DIGE bỏ được sai khác giữa các gel vì hai mẫu cùng chạy trên một gel.
 
 ## 5. 2-DE trong proteomics hôm nay
 
 Görg et al. (2004) gọi 2-DE với IPG kết hợp khối phổ là "workhorse" của proteomics, vì gel cho bản đồ protein nguyên vẹn, phản ánh mức biểu hiện, đồng dạng và biến đổi sau dịch mã. Các phương pháp LC-MS/MS phân tích peptide, nên mất thông tin pI và Mr của protein ban đầu (bài về LC-MS/MS). Rabilloud et al. (2010) điểm lại các giới hạn đã biết của gel 2D nhưng cũng nhấn mạnh các ưu điểm hay bị đánh giá thấp: bền, phân giải cao và tách được protein nguyên vẹn.
 
-Trong chuỗi bài proteomics huyết tương, gel 2D là bước đầu: ảnh gel được định lượng bằng phần mềm ([bài phân tích ảnh gel 2D](/blog/phan-tich-hinh-anh-ban-gel-dien-di-hai-chieu-su-dung-phan-mem-phoretix/)), spot được cắt và thuỷ phân (bài thuỷ phân trong gel), rồi nhận dạng bằng khối phổ (bài MALDI-TOF MS). Bối cảnh rộng hơn của proteomics và cấu trúc protein có ở [bài tổng quan về proteomics](/blog/proteomics-va-cau-truc-protein/).
+Trong chuỗi bài proteomics huyết tương, gel 2D là bước đầu: ảnh gel được định lượng bằng phần mềm ([bài phân tích ảnh gel 2D](/blog/phan-tich-hinh-anh-ban-gel-dien-di-hai-chieu-su-dung-phan-mem-phoretix/)), spot được cắt và thuỷ phân ([bài thuỷ phân trong gel](/blog/thuy-phan-protein-trong-gel-dien-di/)), rồi nhận dạng bằng khối phổ (bài MALDI-TOF MS). Bối cảnh rộng hơn của proteomics và cấu trúc protein có ở [bài tổng quan về proteomics](/blog/proteomics-va-cau-truc-protein/).
 
 ## 6. Câu hỏi thường gặp
 

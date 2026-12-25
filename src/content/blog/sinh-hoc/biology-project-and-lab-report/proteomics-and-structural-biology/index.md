@@ -24,7 +24,7 @@ isIndex: true
 - [02 - Điện di hai chiều (2D-PAGE)](/blog/dien-di-hai-chieu-2d-page/): IEF trên thanh IPG + SDS-PAGE; bản đồ 29 protein huyết tương người
 - [03 - Phân tách exosome và bóng ngoại bào từ huyết tương](/blog/phan-tach-exosome-va-cac-bong-ngoai-bao-tu-huyet-tuong-nguoi/): sắc ký lọc gel Sepharose CL-4B + lọc 0,22 µm; EV ở phân đoạn 8–12
 - [04 - Phân tích ảnh gel 2D bằng Phoretix](/blog/phan-tich-hinh-anh-ban-gel-dien-di-hai-chieu-su-dung-phan-mem-phoretix/): phát hiện 718 spot, cắt/nối/xoá/thêm spot, normalized volume
-- 05 - Thuỷ phân protein trong gel: tẩy màu, khử DTT, alkyl hoá IAA, trypsin, Ziptip C18
+- [05 - Thuỷ phân protein trong gel](/blog/thuy-phan-protein-trong-gel-dien-di/): tẩy màu, khử DTT, alkyl hoá IAA, trypsin, Ziptip C18
 - 06 - Sắc ký lỏng - khối phổ LC-MS-MS: 2D micro HPLC (SCX + RP) và MALDI-TOF MS/MS
 - 07 - Khối phổ MALDI-TOF MS và nhận dạng protein: PMF với Mascot; Keratin type I, score 78
 

@@ -258,7 +258,7 @@ Casein ở đây đã tách khỏi sữa rồi hoà trong sodium acetate, không
 
 (NH₄)₂SO₄ được chọn vì sulfate gây salting out mạnh, mà muối này lại tan rất nhiều: tới 4,1 M ở 25 °C, hơn hẳn các muối phosphate (Wingfield, 1998). Ở nồng độ cao, các ion dày đặc chắn lực đẩy tĩnh điện giữa các phân tử.
 
-Lòng trắng trứng là hỗn hợp nhiều protein. Ovalbumin chiếm khoảng 54 %, ovotransferrin 12 %, ovomucoid 11 %, ovomucin và lysozyme mỗi loại 3,5 % (Abeyrathne et al., 2013). Vì vậy tủa ở 50 % bão hoà và tủa ở bão hoà đều là hỗn hợp nhiều protein. Protein nhỏ thường cần nhiều muối hơn protein lớn để kết tủa; IgG huyết thanh, chẳng hạn, kết tủa ở 40–45 % bão hoà (Wingfield, 1998). Kết tủa phân đoạn kiểu này là bước đầu của nhiều quy trình tinh sạch enzyme, ví dụ L-methioninase.
+Lòng trắng trứng là hỗn hợp nhiều protein. Ovalbumin chiếm khoảng 54 %, ovotransferrin 12 %, ovomucoid 11 %, ovomucin và lysozyme mỗi loại 3,5 % (Abeyrathne et al., 2013). Vì vậy tủa ở 50 % bão hoà và tủa ở bão hoà đều là hỗn hợp nhiều protein. Protein nhỏ thường cần nhiều muối hơn protein lớn để kết tủa; IgG huyết thanh, chẳng hạn, kết tủa ở 40–45 % bão hoà (Wingfield, 1998). Kết tủa phân đoạn kiểu này là bước đầu của nhiều quy trình tinh sạch enzyme, ví dụ [L-methioninase](/blog/phan-tach-va-xac-dinh-dac-tinh-l-methioninase-tu-trichoderma-harzianum/).
 
 Thêm (NH₄)₂SO₄ rắn còn làm dung dịch acid hoá, nên Wingfield (1998) khuyên dùng đệm ít nhất 50 mM. Lòng trắng trứng nguyên không có đệm này, nên pH dịch lọc có thể đã đổi khi thêm 3 g tinh thể.
 

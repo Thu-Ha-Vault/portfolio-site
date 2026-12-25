@@ -27,4 +27,4 @@ isIndex: true
 
 ## Tài liệu tham khảo
 - [04 - Protease PQM từ nọc nhện Cupiennius salei](/blog/identification-of-a-precursor-processing-protease-from-the-spider-cupiennius-sal/): bài báo JBC 2018 – serine protease heterodimer 28 kDa cắt tiền chất độc tố tại PQM/iPQM
-- 05 - Thuyết trình L-methioninase từ Trichoderma harzianum: slide Nhóm 3 phân tích bài báo 2023 – tinh sạch L-methioninase chống ung thư (~48 kDa, hiệu suất ~48%)
+- [05 - Thuyết trình L-methioninase từ Trichoderma harzianum](/blog/phan-tach-va-xac-dinh-dac-tinh-l-methioninase-tu-trichoderma-harzianum/): slide Nhóm 3 phân tích bài báo 2023 – tinh sạch L-methioninase chống ung thư (~48 kDa, hiệu suất ~48%)

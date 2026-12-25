@@ -124,7 +124,7 @@ Một motif như vậy chỉ đáng tin khi có thêm hai thứ: nó được b�
 
 **Khối lượng và dạng tồn tại.** Phân đoạn cuối cho một băng duy nhất hơi dưới 30 kDa trên SDS-PAGE và khối lượng 28 kDa trên MALDI-TOF-MS; cả hai phương pháp đều không phát hiện tạp (Langenegger et al., 2018) (→ MALDI-TOF MS).
 
-**Heterodimer.** LC-MS trên protein đã khử và alkyl hoá tách ra hai chuỗi. Chuỗi nhẹ có khối lượng monoisotopic 1621,935 Da ở dạng Cys đã carboxyamidomethyl hoá, khớp giá trị lý thuyết 1621,934 Da, có đầu C amid hoá và nối với chuỗi nặng bằng **một** cầu disulfide (Langenegger et al., 2018) (→ LC-MS/MS, thuỷ phân protein trong gel).
+**Heterodimer.** LC-MS trên protein đã khử và alkyl hoá tách ra hai chuỗi. Chuỗi nhẹ có khối lượng monoisotopic 1621,935 Da ở dạng Cys đã carboxyamidomethyl hoá, khớp giá trị lý thuyết 1621,934 Da, có đầu C amid hoá và nối với chuỗi nặng bằng **một** cầu disulfide (Langenegger et al., 2018) (→ LC-MS/MS, [thuỷ phân protein trong gel](/blog/thuy-phan-protein-trong-gel-dien-di/)).
 
 **Từ cDNA.** Khung đọc mở dài 840 bp mã hoá signal peptide Met1–Gly18, chuỗi nhẹ Lys19–Gln33, spacer Gly34–Arg35 và chuỗi nặng Ile36–Thr280. Transcriptome tuyến nọc cho hai isoform: VSP1_a1 khoảng 90% số read và VSP1_a2 khoảng 10%, khác nhau ở F98Y và D176N đã xác nhận ở mức protein, cùng một thay đổi I100L đồng khối mà khối phổ không phân biệt được (Langenegger et al., 2018).
 
