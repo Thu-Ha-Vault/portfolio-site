@@ -91,7 +91,7 @@ Production was optimized one factor at a time: a 2.5% (v/v) inoculum and two day
 
 ### 3.2. Purification: two different yield numbers
 
-After the cells were removed by centrifugation came dialysis through a 14 kDa cut-off membrane, alkaline precipitation at pH 9.0, and anion-exchange chromatography on Q-Sepharose HP at pH 8.5, eluted with 750 mM NaCl. The final preparation had a specific activity of 3.18 IU/mg, a 2.26-fold purification (→ purifying a protease from spider venom).
+After the cells were removed by centrifugation came dialysis through a 14 kDa cut-off membrane, alkaline precipitation at pH 9.0, and anion-exchange chromatography on Q-Sepharose HP at pH 8.5, eluted with 750 mM NaCl. The final preparation had a specific activity of 3.18 IU/mg, a 2.26-fold purification (→ [purifying a protease from spider venom](/en/blog/tinh-sach-enzyme/)).
 
 **Table 1.** Purification table for *P. brenneri* H3 lipase, with a recalculated overall-yield column added (source data: Priyanka et al., 2020, Table 1)
 

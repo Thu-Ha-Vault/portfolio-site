@@ -23,7 +23,7 @@ isIndex: true
 ## Map of Content
 - [01 - Tổng quan thực tập Cát Bà](/blog/tong-quan-thuc-tap-thien-nhien-cat-ba-2023/): mục đích, lịch trình 7 bài, đặc điểm tự nhiên và đa dạng sinh học VQG Cát Bà
 - [02 - ĐVCXS trên cạn - Chim và thú](/blog/dong-vat-co-xuong-song-tren-can-chim-thu/): điều tra theo tuyến, 2 loài dơi *Hipposideros* (98,6 và 78,1 kHz), Hút mật, Bông lau họng vạch, Quạ
-- 03 - ĐVCXS dưới nước - Cá, lưỡng cư, bò sát: thu cá bằng vợt và hút bùn ở bãi triều Xuân Đám – 5 taxon cá
+- [03 - ĐVCXS dưới nước - Cá, lưỡng cư, bò sát](/blog/dong-vat-co-xuong-song-duoi-nuoc-ca-luong-cu-bo-sat/): thu cá bằng vợt và hút bùn ở bãi triều Xuân Đám – 5 taxon cá
 - 04 - ĐVKXS trên cạn - Côn trùng: các loại bẫy côn trùng; 12 mẫu bướm thuộc 7 họ
 - 05 - ĐVKXS dưới nước - Giáp xác: điều tra rừng ngập mặn – bãi triều; 5 họ cua (Brachyura)
 - 06 - Cơ sở sinh thái học - Rừng ngập mặn Phù Long: ô tiêu chuẩn, mật độ, hệ số liên kết V, Margalef, Shannon–Wiener, Sørensen

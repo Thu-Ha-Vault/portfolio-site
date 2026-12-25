@@ -85,7 +85,7 @@ flowchart TB
 
 Sepharose beads are cross-linked agarose riddled with winding pores. Particles small enough to enter the pores take a longer path and elute later. Particles larger than the pores travel only through the liquid between beads, the void volume (V0), and come out first. Böing et al. (2014) estimated the pore diameter of Sepharose CL-2B at about 75 nm: anything larger, including large lipoproteins, travels with the void volume. CL-4B has a smaller exclusion limit, around 42 nm (Benedikter et al., 2017).
 
-The result runs opposite to ordinary filtration: big particles come out first. EVs land in the early fractions, while soluble proteins and HDL are held back longer. The same principle is used in enzyme purification, for example in purifying a protease from spider venom.
+The result runs opposite to ordinary filtration: big particles come out first. EVs land in the early fractions, while soluble proteins and HDL are held back longer. The same principle is used in enzyme purification, for example in [purifying a protease from spider venom](/en/blog/tinh-sach-enzyme/).
 
 ### 2.2. Preparing the plasma
 

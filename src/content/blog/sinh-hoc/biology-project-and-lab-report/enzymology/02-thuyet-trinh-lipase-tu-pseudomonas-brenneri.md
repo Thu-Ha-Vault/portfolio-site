@@ -89,7 +89,7 @@ Tối ưu sản xuất làm theo kiểu một yếu tố mỗi lần (one-factor
 
 ### 3.2. Tinh sạch: hai con số hiệu suất khác nhau
 
-Sau khi ly tâm bỏ tế bào: thẩm tích qua màng ngưỡng 14 kDa, kết tủa kiềm ở pH 9,0, rồi sắc ký trao đổi anion trên Q-Sepharose HP ở pH 8,5, rửa giải bằng 750 mM NaCl. Chế phẩm cuối có hoạt độ riêng 3,18 IU/mg, tức độ sạch 2,26 lần (→ tinh sạch protease từ nọc nhện).
+Sau khi ly tâm bỏ tế bào: thẩm tích qua màng ngưỡng 14 kDa, kết tủa kiềm ở pH 9,0, rồi sắc ký trao đổi anion trên Q-Sepharose HP ở pH 8,5, rửa giải bằng 750 mM NaCl. Chế phẩm cuối có hoạt độ riêng 3,18 IU/mg, tức độ sạch 2,26 lần (→ [tinh sạch protease từ nọc nhện](/blog/tinh-sach-enzyme/)).
 
 **Bảng 1.** Bảng tinh sạch lipase *P. brenneri* H3, bổ sung cột hiệu suất tổng tính lại (số liệu gốc: Priyanka et al., 2020, Bảng 1)
 

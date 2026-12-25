@@ -306,7 +306,7 @@ Priyanka et al. (2020) phân lập từ đất một chủng *P. brenneri* tiế
 | Kết tủa kiềm | 102,8 | 51,2 | 2,01 | 89,57 | 89,6 | 85,0 |
 | Trao đổi anion | 58,5 | 18,4 | 3,18 | 56,89 | 56,9 | **48,4** |
 
-Hoạt độ riêng khớp phép chia, độ sạch sau trao đổi anion là 2,26 lần như bài báo ghi. Cột hiệu suất trong bài khớp hiệu suất từng bước (sai khác dưới 0,1 điểm phần trăm, do làm tròn), còn hiệu suất tổng là 58,5/120,9 = 48,4 %. Bảng tinh sạch nên ghi cả hai cột với tên rõ ràng (→ tinh sạch protease từ nọc nhện).
+Hoạt độ riêng khớp phép chia, độ sạch sau trao đổi anion là 2,26 lần như bài báo ghi. Cột hiệu suất trong bài khớp hiệu suất từng bước (sai khác dưới 0,1 điểm phần trăm, do làm tròn), còn hiệu suất tổng là 58,5/120,9 = 48,4 %. Bảng tinh sạch nên ghi cả hai cột với tên rõ ràng (→ [tinh sạch protease từ nọc nhện](/blog/tinh-sach-enzyme/)).
 
 ```python
 import pandas as pd

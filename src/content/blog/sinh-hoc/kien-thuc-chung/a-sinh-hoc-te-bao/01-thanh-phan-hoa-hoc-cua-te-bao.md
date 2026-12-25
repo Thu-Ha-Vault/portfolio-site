@@ -134,7 +134,7 @@ Giữa các phân tử phospholipid trong màng **không có liên kết cộng 
 
 ### 5.1. Bốn bậc cấu trúc
 
-**Bậc 1** là trình tự amino acid nối bằng liên kết peptide giữa nhóm –COOH của amino acid này và nhóm –NH₂ của amino acid kế tiếp, có chiều từ đầu N đến đầu C (Hoàng Trọng Phán, 2012). Phản ứng nhận biết liên kết peptide như phản ứng biuret có trong bài thực hành định tính amino acid và protein.
+**Bậc 1** là trình tự amino acid nối bằng liên kết peptide giữa nhóm –COOH của amino acid này và nhóm –NH₂ của amino acid kế tiếp, có chiều từ đầu N đến đầu C (Hoàng Trọng Phán, 2012). Phản ứng nhận biết liên kết peptide như phản ứng biuret có trong [bài thực hành định tính amino acid và protein](/blog/phan-tich-dinh-tinh-amino-acid-va-protein/).
 
 ![Công thức amino acid và liên kết peptide](/vault-assets/hinh-cong-thuc-amino-acid-va-lien-ket-peptide-1bfe7b9b.svg)
 

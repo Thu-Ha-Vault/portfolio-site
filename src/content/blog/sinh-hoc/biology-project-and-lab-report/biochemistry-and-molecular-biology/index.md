@@ -27,7 +27,7 @@ isIndex: true
 - [02 - Phản ứng định tính polysaccharide](/blog/cac-phan-ung-dinh-tinh-polysaccharide/): phức iod – tinh bột, thuỷ phân tinh bột bằng acid (dãy dextrin), nhận biết 5 dung dịch đường mất nhãn
 
 ### Protein
-- 03 - Phân tích định tính amino acid và protein: phản ứng biure, ninhydrin, HNO₂, xanthoprotein, Adamkiewicz, Folia
+- [03 - Phân tích định tính amino acid và protein](/blog/phan-tich-dinh-tinh-amino-acid-va-protein/): phản ứng biure, ninhydrin, HNO₂, xanthoprotein, Adamkiewicz, Folia
 - 04 - Một số tính chất của protein: điểm đẳng điện casein (pI ≈ 4,7), salting out globulin/albumin, biến tính do nhiệt, TCA, kim loại nặng
 
 ### Lipid

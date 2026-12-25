@@ -308,7 +308,7 @@ Priyanka et al. (2020) isolated a *P. brenneri* strain from soil that secretes a
 | Alkaline precipitation | 102.8 | 51.2 | 2.01 | 89.57 | 89.6 | 85.0 |
 | Anion exchange | 58.5 | 18.4 | 3.18 | 56.89 | 56.9 | **48.4** |
 
-Specific activity matches the division, and purification after anion exchange is 2.26-fold, as the paper states. The paper's yield column matches the step yields (differences under 0.1 percentage points, from rounding). The overall yield is 58.5/120.9 = 48.4%. A purification table should carry both columns with clear names (→ purifying protease from spider venom).
+Specific activity matches the division, and purification after anion exchange is 2.26-fold, as the paper states. The paper's yield column matches the step yields (differences under 0.1 percentage points, from rounding). The overall yield is 58.5/120.9 = 48.4%. A purification table should carry both columns with clear names (→ [purifying protease from spider venom](/en/blog/tinh-sach-enzyme/)).
 
 ```python
 import pandas as pd

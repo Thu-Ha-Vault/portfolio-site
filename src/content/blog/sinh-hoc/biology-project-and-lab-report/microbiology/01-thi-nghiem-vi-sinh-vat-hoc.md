@@ -274,7 +274,7 @@ Enzyme ngoại bào của nấm mốc thường được thu bằng nuôi cấy 
 
 **Amylase** được đo theo phương pháp Wohlgemuth, dựa trên dãy pha loãng bậc hai của dịch enzyme và phản ứng màu của tinh bột còn lại với iodine (Lê Xuân Phương, n.d.). Cách đo theo thời gian thuỷ phân tinh bột với Lugol có trong bài hoạt độ amylase.
 
-**Protease** được đo theo phương pháp Anson cải tiến: enzyme thuỷ phân hemoglobin hoặc casein, phản ứng dừng bằng trichloroacetic acid (TCA), phần peptide tan trong TCA được hiện màu bằng thuốc thử Folin–Ciocalteu và quy ra tyrosine theo đường chuẩn (Lê Xuân Phương, n.d.). Phương pháp gốc của Anson (1938) dùng hemoglobin để định lượng pepsin, trypsin, papain và cathepsin; một ứng dụng của nhóm assay này có trong bài tinh sạch protease.
+**Protease** được đo theo phương pháp Anson cải tiến: enzyme thuỷ phân hemoglobin hoặc casein, phản ứng dừng bằng trichloroacetic acid (TCA), phần peptide tan trong TCA được hiện màu bằng thuốc thử Folin–Ciocalteu và quy ra tyrosine theo đường chuẩn (Lê Xuân Phương, n.d.). Phương pháp gốc của Anson (1938) dùng hemoglobin để định lượng pepsin, trypsin, papain và cathepsin; một ứng dụng của nhóm assay này có trong bài [tinh sạch protease](/blog/tinh-sach-enzyme/).
 
 **Cellulase** có hai cách đo. Cách thứ nhất định lượng đường khử sinh ra bằng phương pháp Nelson. Cách thứ hai nhỏ dịch enzyme lên thạch Na-carboxymethyl cellulose (CMC) 0,5%, pH 5,0, rồi đo đường kính vòng thuỷ phân (Lê Xuân Phương, n.d.). Vòng trên thạch CMC thường mờ. Teather và Wood (1982) dựa vào tương tác của Congo red với β-D-glucan còn nguyên để dựng một phép thử nhanh và nhạy cho các chủng có hoạt tính β-glucanase: nơi polysaccharide đã bị cắt, Congo red không còn bám, nên vùng thuỷ phân hiện thành vòng sáng trên nền đỏ.
 

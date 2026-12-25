@@ -501,7 +501,7 @@ Froese (2006) cho thấy K trung bình suy từ quan hệ W–L bằng 100·a·L
 
 ### 6.3. Đối chiếu với FishBase
 
-FishBase đưa ước lượng Bayes cho *C. grayii* là a = 0,00229 và b = 3,10, với L là chiều dài toàn thân tính bằng cm (FishBase, n.d.). Nếu L trong bảng là chiều dài toàn thân, Kn theo hệ số FishBase trung bình là 1,21 (từ 0,96 đến 1,61), tức cá nặng hơn dự đoán khoảng 20%. Nhưng L có thể không phải chiều dài toàn thân: ở loài có thân thon dần về phía đuôi như *Coilia*, cách đo có thể khác nhau, và vì W tỷ lệ với khoảng lập phương của L, chiều dài lệch khoảng 6% đã đủ tạo ra 20% này. Vì vậy 1,21 chỉ là một phép kiểm tra hợp lý, không phải kết luận về thể trạng (→ ĐVCXS dưới nước).
+FishBase đưa ước lượng Bayes cho *C. grayii* là a = 0,00229 và b = 3,10, với L là chiều dài toàn thân tính bằng cm (FishBase, n.d.). Nếu L trong bảng là chiều dài toàn thân, Kn theo hệ số FishBase trung bình là 1,21 (từ 0,96 đến 1,61), tức cá nặng hơn dự đoán khoảng 20%. Nhưng L có thể không phải chiều dài toàn thân: ở loài có thân thon dần về phía đuôi như *Coilia*, cách đo có thể khác nhau, và vì W tỷ lệ với khoảng lập phương của L, chiều dài lệch khoảng 6% đã đủ tạo ra 20% này. Vì vậy 1,21 chỉ là một phép kiểm tra hợp lý, không phải kết luận về thể trạng (→ [ĐVCXS dưới nước](/blog/dong-vat-co-xuong-song-duoi-nuoc-ca-luong-cu-bo-sat/)).
 
 **Bảng 6.** Hệ số béo theo nhóm tuổi
 

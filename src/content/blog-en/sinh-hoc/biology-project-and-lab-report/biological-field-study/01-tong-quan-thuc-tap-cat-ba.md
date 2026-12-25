@@ -48,7 +48,7 @@ Cat Ba National Park was established by Decision 79/CT of the Chairman of the Co
 
 Cat Ba also falls inside two other layers of protection. The Cat Ba Archipelago was designated a UNESCO biosphere reserve on December 2, 2004, covering 26,241 ha: 17,041 ha of islands and 9,200 ha of sea (Cục Bảo tồn thiên nhiên và Đa dạng sinh học, n.d.). In 2023, the World Heritage Committee approved extending the Ha Long Bay site to include the Cat Ba Archipelago and renamed it Ha Long Bay – Cat Ba Archipelago, under criteria (vii) and (viii) (UNESCO World Heritage Committee, 2023).
 
-Three layers of protection mean three different boundaries, so every "Cat Ba biodiversity" figure comes with a question attached: which Cat Ba? Sections 2 and 3 trace where the descriptions of the natural setting and the species counts come from. Sections 4 and 5 cover what kind of data a seven-day field course can actually produce. The next seven articles go deeper into each group: birds and bats ([article 02](/en/blog/dong-vat-co-xuong-song-tren-can-chim-thu/)), intertidal fish (article 03), insects (article 04), crabs (article 05), quadrats (article 06), vascular plants (article 07), and fungi (article 08).
+Three layers of protection mean three different boundaries, so every "Cat Ba biodiversity" figure comes with a question attached: which Cat Ba? Sections 2 and 3 trace where the descriptions of the natural setting and the species counts come from. Sections 4 and 5 cover what kind of data a seven-day field course can actually produce. The next seven articles go deeper into each group: birds and bats ([article 02](/en/blog/dong-vat-co-xuong-song-tren-can-chim-thu/)), intertidal fish ([article 03](/en/blog/dong-vat-co-xuong-song-duoi-nuoc-ca-luong-cu-bo-sat/)), insects (article 04), crabs (article 05), quadrats (article 06), vascular plants (article 07), and fungi (article 08).
 
 ## 2. Study area: the natural setting
 
@@ -232,7 +232,7 @@ The course produced presence records, which are most useful when set against the
 
 **Bats and birds** ([article 02](/en/blog/dong-vat-co-xuong-song-tren-can-chim-thu/)). A cave on the Trung Trang route held two large groups of *Hipposideros* roundleaf bats (estimated at about 100 and 300 individuals), told apart by echolocation frequencies of about 98.6 kHz and 78.1 kHz. Frequency is a good clue but not enough to settle the species, because many *Hipposideros* species have overlapping ranges. For birds, the course recorded three taxa: sunbirds (Nectariniidae), the stripe-throated bulbul (*Pycnonotus finlaysoni*), and crows (*Corvus*). Three taxa on a rainy morning, against 205–209 bird species on the checklists, illustrates the limitations in section 4.5.
 
-**Intertidal fish** (article 03). The Xuan Dam tidal flat yielded 5 taxa: mudskippers (Oxudercidae), sillagos (Sillaginidae), gobies (Gobiidae), mosquitofish (*Gambusia*), and sardinellas (*Sardinella*).
+**Intertidal fish** ([article 03](/en/blog/dong-vat-co-xuong-song-duoi-nuoc-ca-luong-cu-bo-sat/)). The Xuan Dam tidal flat yielded 5 taxa: mudskippers (Oxudercidae), sillagos (Sillaginidae), gobies (Gobiidae), mosquitofish (*Gambusia*), and sardinellas (*Sardinella*).
 
 **Insects** (article 04). The Ao Ech trail produced 12 butterfly specimens in 7 families under the field guide's classification, most of them whites and sulphurs (Pieridae). Modern classification treats Danaidae and Satyridae as subfamilies of Nymphalidae.
 

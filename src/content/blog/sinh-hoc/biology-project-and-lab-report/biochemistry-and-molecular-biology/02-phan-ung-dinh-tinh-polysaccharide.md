@@ -318,7 +318,7 @@ Ba hiện tượng trong bài có chung một gốc. Màu xanh cần một đo�
 
 </div>
 
-Bài tiếp theo trong series chuyển sang phân tích định tính amino acid và protein.
+Bài tiếp theo trong series chuyển sang [phân tích định tính amino acid và protein](/blog/phan-tich-dinh-tinh-amino-acid-va-protein/).
 
 ## Câu hỏi thường gặp
 

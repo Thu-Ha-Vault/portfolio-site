@@ -319,7 +319,7 @@ The three phenomena in this article share one root. Blue needs a V-amylose helix
 
 </div>
 
-The next article in the series moves on to qualitative analysis of amino acids and proteins.
+The next article in the series moves on to [qualitative analysis of amino acids and proteins](/en/blog/phan-tich-dinh-tinh-amino-acid-va-protein/).
 
 ## Frequently asked questions
 

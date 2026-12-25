@@ -84,7 +84,7 @@ flowchart TB
 
 Hạt gel Sepharose là agarose khâu mạng có lỗ xốp quanh co. Hạt chui được vào lỗ phải đi đường dài hơn nên ra muộn; hạt lớn hơn lỗ chỉ đi theo phần dịch giữa các hạt gel, tức thể tích rỗng (V0, void volume), nên ra sớm nhất. Böing et al. (2014) ước tính lỗ Sepharose CL-2B có đường kính khoảng 75 nm: mọi hạt lớn hơn, kể cả lipoprotein lớn, đi theo thể tích rỗng. CL-4B có giới hạn loại trừ nhỏ hơn, khoảng 42 nm (Benedikter et al., 2017).
 
-Kết quả là thứ tự ngược với lọc thông thường: hạt lớn ra trước. EV nằm ở các phân đoạn đầu, còn protein hoà tan và HDL bị giữ lâu hơn. Cùng nguyên lý được dùng trong tinh sạch enzyme, ví dụ tinh sạch protease từ nọc nhện.
+Kết quả là thứ tự ngược với lọc thông thường: hạt lớn ra trước. EV nằm ở các phân đoạn đầu, còn protein hoà tan và HDL bị giữ lâu hơn. Cùng nguyên lý được dùng trong tinh sạch enzyme, ví dụ [tinh sạch protease từ nọc nhện](/blog/tinh-sach-enzyme/).
 
 ### 2.2. Chuẩn bị huyết tương
 

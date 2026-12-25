@@ -136,7 +136,7 @@ There is **no covalent bond at all** between phospholipid molecules in a membran
 
 ### 5.1. Four levels of structure
 
-**Primary structure** is the amino acid sequence, joined by peptide bonds between the –COOH group of one amino acid and the –NH₂ group of the next, running from the N-terminus to the C-terminus (Hoàng Trọng Phán, 2012). Tests that detect peptide bonds, such as the biuret test, are in the lab article on qualitative analysis of amino acids and proteins.
+**Primary structure** is the amino acid sequence, joined by peptide bonds between the –COOH group of one amino acid and the –NH₂ group of the next, running from the N-terminus to the C-terminus (Hoàng Trọng Phán, 2012). Tests that detect peptide bonds, such as the biuret test, are in the [lab article on qualitative analysis of amino acids and proteins](/en/blog/phan-tich-dinh-tinh-amino-acid-va-protein/).
 
 ![Công thức amino acid và liên kết peptide](/vault-assets/hinh-cong-thuc-amino-acid-va-lien-ket-peptide-1bfe7b9b.svg)
 

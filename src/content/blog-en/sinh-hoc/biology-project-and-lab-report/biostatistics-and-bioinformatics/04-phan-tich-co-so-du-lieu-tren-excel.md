@@ -502,7 +502,7 @@ Froese (2006) shows that the mean K implied by a weight–length relationship eq
 
 ### 6.3. Comparison with FishBase
 
-FishBase gives a Bayesian estimate for *C. grayii* of a = 0.00229 and b = 3.10, with L as total length in cm (FishBase, n.d.). If L in the table is total length, mean Kn based on the FishBase coefficients is 1.21 (range 0.96 to 1.61), meaning the fish are about 20% heavier than predicted. But L may not be total length: in species whose bodies taper toward the tail, like *Coilia*, measuring conventions can differ, and because W scales with roughly the cube of L, a length difference of about 6% is enough to produce that 20%. So 1.21 is only a plausibility check, not a conclusion about condition (→ Aquatic vertebrates).
+FishBase gives a Bayesian estimate for *C. grayii* of a = 0.00229 and b = 3.10, with L as total length in cm (FishBase, n.d.). If L in the table is total length, mean Kn based on the FishBase coefficients is 1.21 (range 0.96 to 1.61), meaning the fish are about 20% heavier than predicted. But L may not be total length: in species whose bodies taper toward the tail, like *Coilia*, measuring conventions can differ, and because W scales with roughly the cube of L, a length difference of about 6% is enough to produce that 20%. So 1.21 is only a plausibility check, not a conclusion about condition (→ [Aquatic vertebrates](/en/blog/dong-vat-co-xuong-song-duoi-nuoc-ca-luong-cu-bo-sat/)).
 
 **Table 6.** Condition factors by age group
 
