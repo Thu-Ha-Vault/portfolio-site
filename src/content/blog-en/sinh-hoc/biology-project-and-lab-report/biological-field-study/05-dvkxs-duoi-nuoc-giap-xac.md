@@ -60,7 +60,7 @@ The two studies paint the same picture: Southeast Asian mangroves are the home g
 
 ### 1.3. The Cat Ba setting
 
-The waters around Cat Ba have a regular diurnal tide, and the shores of Lan Ha Bay carry calcareous sand made of shell debris, along with emergent banks (Phạm Thị Thu Hằng, 2016). Mangroves grow on accreted sediment at places such as Cai Vieng and Phu Long (see the Phu Long mangroves). Among the sources reviewed, no published checklist of brachyuran crabs turned up for the mangroves of Cat Ba or of the Hai Phong–Quang Ninh coast. A five-family list is therefore still worth recording, as long as its limits are stated in full. Background on the field course as a whole is in [the overview article](/en/blog/tong-quan-thuc-tap-thien-nhien-cat-ba-2023/).
+The waters around Cat Ba have a regular diurnal tide, and the shores of Lan Ha Bay carry calcareous sand made of shell debris, along with emergent banks (Phạm Thị Thu Hằng, 2016). Mangroves grow on accreted sediment at places such as Cai Vieng and Phu Long (see [the Phu Long mangroves](/en/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/)). Among the sources reviewed, no published checklist of brachyuran crabs turned up for the mangroves of Cat Ba or of the Hai Phong–Quang Ninh coast. A five-family list is therefore still worth recording, as long as its limits are stated in full. Background on the field course as a whole is in [the overview article](/en/blog/tong-quan-thuc-tap-thien-nhien-cat-ba-2023/).
 
 The article answers four questions: which microhabitats the five families point to, whether the specimen photos support the family names, what crabs do for the forest, and why surveys need to follow the tide calendar.
 
@@ -202,7 +202,7 @@ flowchart TB
 
 **Uneven densities.** In Darwin Harbour (Australia), Nobbs and Blamires (2015) counted fiddler and sesarmid crabs in three microhabitats around canopy gaps: gap center, gap edge and forest edge. Fiddler crabs were more common in gap centers; sesarmids preferred places with trees at low to mid elevations. Density depended on canopy cover, elevation and substrate, and changed over time. Every count therefore needs a position and a time attached.
 
-Set against Xuan Dam, most of the recorded families are not the main engineers of the forest floor. The next survey should count burrows in standard quadrats on the forest floor, using the quadrat layout from Phu Long. You can rehearse tide-timed crab collecting, pit digging and glove use in [the Xuan Dam sampling simulation](/projects/virtual-lab/).
+Set against Xuan Dam, most of the recorded families are not the main engineers of the forest floor. The next survey should count burrows in standard quadrats on the forest floor, using the quadrat layout from [Phu Long](/en/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/). You can rehearse tide-timed crab collecting, pit digging and glove use in [the Xuan Dam sampling simulation](/projects/virtual-lab/).
 
 ### 4.4. Surveying by the tide calendar
 
@@ -227,7 +227,7 @@ Limits of the data: one session, one transect, no counts, no voucher specimens, 
 
 The five crab families at Xuan Dam say more about the seabed than about the mangrove. At least three are soft-bottom crabs from the seaward side: either the transect crosses two kinds of substrate, or some specimens came from fishing gear. Sesarmid and fiddler crabs, the forest's main engineers, have not been counted separately, and that is the first job for the next survey.
 
-Three recommendations for next time: (1) check the tide table and follow the ebbing water; (2) use a data sheet with position, substrate, counts and capture method; (3) take standard identification photos (upper side, underside, claws, last legs, with a scale bar). On the same tidal flat, [the fish article](/en/blog/dong-vat-co-xuong-song-duoi-nuoc-ca-luong-cu-bo-sat/) describes mud-burrowing fish and schooling fish; the Phu Long mangrove article covers the forest structure that crabs help shape.
+Three recommendations for next time: (1) check the tide table and follow the ebbing water; (2) use a data sheet with position, substrate, counts and capture method; (3) take standard identification photos (upper side, underside, claws, last legs, with a scale bar). On the same tidal flat, [the fish article](/en/blog/dong-vat-co-xuong-song-duoi-nuoc-ca-luong-cu-bo-sat/) describes mud-burrowing fish and schooling fish; [the Phu Long mangrove article](/en/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/) covers the forest structure that crabs help shape.
 
 ## Appendix: intertidal crab data sheet
 

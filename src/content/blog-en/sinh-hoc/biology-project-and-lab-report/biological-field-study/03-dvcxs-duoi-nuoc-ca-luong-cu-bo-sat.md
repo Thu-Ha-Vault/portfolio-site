@@ -54,7 +54,7 @@ For the person doing the sampling, a tidal flat splits into two worlds. The firs
 
 ### 1.3. The Cat Ba setting
 
-The Cat Ba Marine Protected Area holds coral reefs, seagrass beds, mangroves and forest on limestone karst (Phạm Thị Thu Hằng, 2016). Mangroves grow on accreted sediment at places such as Cai Vieng and Phu Long (see the Phu Long mangroves). Among the sources reviewed, no published checklist of mangrove fishes for Cat Ba or Xuan Dam turned up. A small list is therefore still worth recording carefully, as long as its limits are stated in full. Background on the field course as a whole is in [the overview article](/en/blog/tong-quan-thuc-tap-thien-nhien-cat-ba-2023/).
+The Cat Ba Marine Protected Area holds coral reefs, seagrass beds, mangroves and forest on limestone karst (Phạm Thị Thu Hằng, 2016). Mangroves grow on accreted sediment at places such as Cai Vieng and Phu Long (see [the Phu Long mangroves](/en/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/)). Among the sources reviewed, no published checklist of mangrove fishes for Cat Ba or Xuan Dam turned up. A small list is therefore still worth recording carefully, as long as its limits are stated in full. Background on the field course as a whole is in [the overview article](/en/blog/tong-quan-thuc-tap-thien-nhien-cat-ba-2023/).
 
 ## 2. Site and methods
 
@@ -173,7 +173,7 @@ The five-taxon list is therefore the union of two selective samples, not a snaps
 
 </div>
 
-**Suggestions for the next trip.** For each sample, record the gear, the number of hauls (effort), the sampling time or area, the tide time, salinity and coordinates. Only with counts by gear can you calculate a Shannon index, and it should only be compared within the same gear (the calculation is in the Phu Long mangrove article, sample size in [the random sampling article](/en/blog/phuong-phap-lay-mau/)). You can practice first in the [Xuan Dam fish-sampling simulation](/projects/virtual-lab/); the data sheet and code are in the appendix.
+**Suggestions for the next trip.** For each sample, record the gear, the number of hauls (effort), the sampling time or area, the tide time, salinity and coordinates. Only with counts by gear can you calculate a Shannon index, and it should only be compared within the same gear (the calculation is in [the Phu Long mangrove article](/en/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/), sample size in [the random sampling article](/en/blog/phuong-phap-lay-mau/)). You can practice first in the [Xuan Dam fish-sampling simulation](/projects/virtual-lab/); the data sheet and code are in the appendix.
 
 ## 5. Amphibians and reptiles: the part with no data
 

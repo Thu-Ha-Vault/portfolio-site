@@ -246,7 +246,7 @@ Từ danh lục, có thể mô tả thành phần loài: chim chiếm 209/357 lo
 
 *Bảng 5. Danh lục loài cho phép nói gì về cấu trúc quần xã.*
 
-Đo đạc tại rừng ngập mặn Phù Long ngày 01/07/2023 có pH 5,8, cho thấy nền hơi chua (xem ô tiêu chuẩn ở Phù Long). Lần khảo sát sau nên ghi số cá thể theo loài trong từng ô, đo đường kính thân, ghi quan sát ăn – bị ăn (cua ăn lá, chim ăn cua) và đơn vị của mọi số đo.
+Đo đạc tại rừng ngập mặn Phù Long ngày 01/07/2023 có pH 5,8, cho thấy nền hơi chua (xem [ô tiêu chuẩn ở Phù Long](/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/)). Lần khảo sát sau nên ghi số cá thể theo loài trong từng ô, đo đường kính thân, ghi quan sát ăn – bị ăn (cua ăn lá, chim ăn cua) và đơn vị của mọi số đo.
 
 ## 7. Kết luận
 

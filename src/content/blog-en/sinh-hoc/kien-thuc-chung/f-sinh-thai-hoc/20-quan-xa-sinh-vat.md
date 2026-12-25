@@ -249,7 +249,7 @@ From the checklist, you can describe species composition: birds account for 209 
 
 *Table 5. What a species checklist can say about community structure.*
 
-Measurements in the Phù Long mangrove forest on July 1, 2023, gave a pH of 5.8, indicating slightly acidic substrate (see sample plots at Phù Long). A follow-up survey should record the number of individuals of each species in every plot, measure stem diameters, note feeding observations (crabs eating leaves, birds eating crabs), and record the unit of every measurement.
+Measurements in the Phù Long mangrove forest on July 1, 2023, gave a pH of 5.8, indicating slightly acidic substrate (see [sample plots at Phù Long](/en/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/)). A follow-up survey should record the number of individuals of each species in every plot, measure stem diameters, note feeding observations (crabs eating leaves, birds eating crabs), and record the unit of every measurement.
 
 ## 7. Conclusion
 

@@ -48,7 +48,7 @@ Cat Ba National Park was established by Decision 79/CT of the Chairman of the Co
 
 Cat Ba also falls inside two other layers of protection. The Cat Ba Archipelago was designated a UNESCO biosphere reserve on December 2, 2004, covering 26,241 ha: 17,041 ha of islands and 9,200 ha of sea (Cục Bảo tồn thiên nhiên và Đa dạng sinh học, n.d.). In 2023, the World Heritage Committee approved extending the Ha Long Bay site to include the Cat Ba Archipelago and renamed it Ha Long Bay – Cat Ba Archipelago, under criteria (vii) and (viii) (UNESCO World Heritage Committee, 2023).
 
-Three layers of protection mean three different boundaries, so every "Cat Ba biodiversity" figure comes with a question attached: which Cat Ba? Sections 2 and 3 trace where the descriptions of the natural setting and the species counts come from. Sections 4 and 5 cover what kind of data a seven-day field course can actually produce. The next seven articles go deeper into each group: birds and bats ([article 02](/en/blog/dong-vat-co-xuong-song-tren-can-chim-thu/)), intertidal fish ([article 03](/en/blog/dong-vat-co-xuong-song-duoi-nuoc-ca-luong-cu-bo-sat/)), insects ([article 04](/en/blog/dong-vat-khong-xuong-song-tren-can-con-trung/)), crabs ([article 05](/en/blog/dong-vat-khong-xuong-song-duoi-nuoc-giap-xac-cua/)), quadrats (article 06), vascular plants (article 07), and fungi (article 08).
+Three layers of protection mean three different boundaries, so every "Cat Ba biodiversity" figure comes with a question attached: which Cat Ba? Sections 2 and 3 trace where the descriptions of the natural setting and the species counts come from. Sections 4 and 5 cover what kind of data a seven-day field course can actually produce. The next seven articles go deeper into each group: birds and bats ([article 02](/en/blog/dong-vat-co-xuong-song-tren-can-chim-thu/)), intertidal fish ([article 03](/en/blog/dong-vat-co-xuong-song-duoi-nuoc-ca-luong-cu-bo-sat/)), insects ([article 04](/en/blog/dong-vat-khong-xuong-song-tren-can-con-trung/)), crabs ([article 05](/en/blog/dong-vat-khong-xuong-song-duoi-nuoc-giap-xac-cua/)), quadrats ([article 06](/en/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/)), vascular plants (article 07), and fungi (article 08).
 
 ## 2. Study area: the natural setting
 
@@ -201,7 +201,7 @@ A quadrat is a plot of fixed size placed in a community to count the individuals
 - Margalef: $D = \dfrac{S - 1}{\ln N}$, where $S$ is the number of species and $N$ the total number of individuals.
 - Sørensen: $C_S = \dfrac{2C}{A + B}$, where $A$ and $B$ are the species counts in two plots and $C$ the number of shared species.
 
-For example, a plot with 3 species of 10, 5, and 5 individuals gives $H' \approx 1.04$ and $D = 2/\ln 20 \approx 0.67$; two plots with 12 and 9 species, 6 of them shared, give $C_S = 12/21 \approx 0.57$. Article 06 calculates these indices from the Phu Long data.
+For example, a plot with 3 species of 10, 5, and 5 individuals gives $H' \approx 1.04$ and $D = 2/\ln 20 \approx 0.67$; two plots with 12 and 9 species, 6 of them shared, give $C_S = 12/21 \approx 0.57$. [Article 06](/en/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/) calculates these indices from the Phu Long data.
 
 Pham et al. (2022b) used 90 plots of 500 m² and 450 subplots of 25 m² to study regeneration in Cat Ba's limestone forest, recording 136 overstory species, 97 regenerating species, and a regeneration density of 3,764 ± 1,601 seedlings per hectare; Lê Thị Ngân and Đồng Thanh Hải (2021) used 126 plots of 1,000 m². A set of practice quadrats a few square meters in size cannot be compared with these figures.
 
@@ -238,7 +238,7 @@ The course produced presence records, which are most useful when set against the
 
 **Crustaceans** ([article 05](/en/blog/dong-vat-khong-xuong-song-duoi-nuoc-giap-xac-cua/)). The Xuan Dam mangrove produced crabs from 5 families: Grapsidae, Eriphiidae, Calappidae, Leucosiidae, and Dorippidae.
 
-**Ecology** (article 06). At Phu Long, quadrats of several sizes were used to compare the error in density estimates.
+**Ecology** ([article 06](/en/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/)). At Phu Long, quadrats of several sizes were used to compare the error in density estimates.
 
 **Plants and fungi** (article 07, article 08). The road to Ao Luon produced an *Ardisia* specimen (family Primulaceae, formerly placed in Myrsinaceae) with flowers, fruit, leaves, and seeds. The trail up Ngu Lam produced a *Trametes* polypore, a white-rot fungus that breaks down wood.
 

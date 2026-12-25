@@ -221,7 +221,7 @@ Trong thí nghiệm cốc, s² nhỏ hơn x̄ nên vài cốc là đủ. Ngoài 
 
 ### 4.4. Từ cốc mọt đến ô tiêu chuẩn ngoài thực địa
 
-Ô tiêu chuẩn (quadrat) ở rừng ngập mặn hay bãi triều dùng đúng logic này: đếm trong ô, lấy trung bình, nhân với tổng diện tích chia diện tích ô (ô tiêu chuẩn ở rừng ngập mặn Phù Long, [thực tập thực địa ở Cát Bà](/blog/tong-quan-thuc-tap-thien-nhien-cat-ba-2023/)). Có ba khác biệt. Thứ nhất, ngoài thực địa không biết đáp án, nên khoảng tin cậy là thứ duy nhất cho biết ước lượng tin được đến đâu. Thứ hai, số ô có thể đặt thường rất lớn so với số ô đếm, nên FPC xấp xỉ 1; hệ số này quan trọng chủ yếu với tổng thể nhỏ, khép kín như một dãy cốc hay một ao nhỏ. Thứ ba, kích thước ô ảnh hưởng trực tiếp đến s². Ô quá nhỏ so với kích thước đám làm nhiều ô bằng 0 và s² tăng vọt.
+Ô tiêu chuẩn (quadrat) ở rừng ngập mặn hay bãi triều dùng đúng logic này: đếm trong ô, lấy trung bình, nhân với tổng diện tích chia diện tích ô ([ô tiêu chuẩn ở rừng ngập mặn Phù Long](/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/), [thực tập thực địa ở Cát Bà](/blog/tong-quan-thuc-tap-thien-nhien-cat-ba-2023/)). Có ba khác biệt. Thứ nhất, ngoài thực địa không biết đáp án, nên khoảng tin cậy là thứ duy nhất cho biết ước lượng tin được đến đâu. Thứ hai, số ô có thể đặt thường rất lớn so với số ô đếm, nên FPC xấp xỉ 1; hệ số này quan trọng chủ yếu với tổng thể nhỏ, khép kín như một dãy cốc hay một ao nhỏ. Thứ ba, kích thước ô ảnh hưởng trực tiếp đến s². Ô quá nhỏ so với kích thước đám làm nhiều ô bằng 0 và s² tăng vọt.
 
 ### 4.5. Báo cáo kết quả
 

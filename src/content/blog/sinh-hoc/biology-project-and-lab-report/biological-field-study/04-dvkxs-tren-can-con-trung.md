@@ -243,7 +243,7 @@ Bộ mẫu vẫn có giá trị như một danh sách ghi nhận hiện diện (
 5. Bẫy thụ động có lặp lại cho côn trùng nói chung, ghi số bẫy × số ngày-bẫy.
 6. Báo cáo bảng tần số, Ĉ và đường tích luỹ, không chỉ số loài.
 
-Cỡ mẫu và khoảng tin cậy cho các ô hay bẫy lặp lại được bàn trong bài [lấy mẫu ngẫu nhiên](/blog/phuong-phap-lay-mau/); ô tiêu chuẩn và chỉ số đa dạng ở một sinh cảnh khác của Cát Bà nằm ở bài rừng ngập mặn Phù Long. Bạn cũng có thể thử đặt bẫy và xem đường tích luỹ loài thay đổi trong [mô phỏng thực địa của Virtual Lab](/projects/virtual-lab/).
+Cỡ mẫu và khoảng tin cậy cho các ô hay bẫy lặp lại được bàn trong bài [lấy mẫu ngẫu nhiên](/blog/phuong-phap-lay-mau/); ô tiêu chuẩn và chỉ số đa dạng ở một sinh cảnh khác của Cát Bà nằm ở bài [rừng ngập mặn Phù Long](/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/). Bạn cũng có thể thử đặt bẫy và xem đường tích luỹ loài thay đổi trong [mô phỏng thực địa của Virtual Lab](/projects/virtual-lab/).
 
 ## 5. Kết luận
 

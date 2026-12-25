@@ -60,7 +60,7 @@ Hai nghiên cứu cho cùng một bức tranh: rừng ngập mặn Đông Nam Á
 
 ### 1.3. Bối cảnh Cát Bà
 
-Vùng biển Cát Bà có chế độ nhật triều đều; ven bờ vịnh Lan Hạ có trầm tích cát vôi vỏ sinh vật và các bãi nổi (Phạm Thị Thu Hằng, 2016). Rừng ngập mặn mọc trên đất bồi tụ ở các khu như Cái Viềng, Phù Long (xem rừng ngập mặn Phù Long). Trong các nguồn đã đọc, chưa thấy danh lục cua Brachyura nào đã công bố cho rừng ngập mặn Cát Bà hay Hải Phòng – Quảng Ninh. Vì vậy một danh sách năm họ vẫn đáng ghi lại, miễn là nói đủ giới hạn của nó. Bối cảnh chung của đợt thực tập có ở [bài tổng quan](/blog/tong-quan-thuc-tap-thien-nhien-cat-ba-2023/).
+Vùng biển Cát Bà có chế độ nhật triều đều; ven bờ vịnh Lan Hạ có trầm tích cát vôi vỏ sinh vật và các bãi nổi (Phạm Thị Thu Hằng, 2016). Rừng ngập mặn mọc trên đất bồi tụ ở các khu như Cái Viềng, Phù Long (xem [rừng ngập mặn Phù Long](/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/)). Trong các nguồn đã đọc, chưa thấy danh lục cua Brachyura nào đã công bố cho rừng ngập mặn Cát Bà hay Hải Phòng – Quảng Ninh. Vì vậy một danh sách năm họ vẫn đáng ghi lại, miễn là nói đủ giới hạn của nó. Bối cảnh chung của đợt thực tập có ở [bài tổng quan](/blog/tong-quan-thuc-tap-thien-nhien-cat-ba-2023/).
 
 Bài trả lời bốn câu hỏi: năm họ cua phản ánh vi sinh cảnh nào, ảnh mẫu có ủng hộ tên họ không, cua làm gì cho rừng, và vì sao phải điều tra theo lịch triều.
 
@@ -202,7 +202,7 @@ flowchart TB
 
 **Mật độ không đồng đều.** Ở Darwin Harbour (Úc), Nobbs và Blamires (2015) đếm còng và cua ba khía ở ba vi sinh cảnh quanh khoảng trống tán: tâm khoảng trống, mép khoảng trống và mép rừng. Còng nhiều hơn ở tâm khoảng trống; cua ba khía ưa nơi có cây, ở độ cao nền thấp đến trung bình. Mật độ phụ thuộc độ che phủ tán, độ cao nền và đặc điểm nền đáy, và thay đổi theo thời gian. Mỗi số đếm vì thế cần đi kèm vị trí và thời điểm.
 
-Đặt cạnh Xuân Đám, các họ ghi nhận phần lớn không thuộc nhóm kỹ sư chính của nền rừng. Đợt sau nên đếm hang trong ô tiêu chuẩn ở nền rừng, theo cách lập ô ở Phù Long. Bạn có thể tập trước các bước thu cua theo triều, đào hố và đeo găng trong [mô phỏng thu mẫu ở Xuân Đám](/projects/virtual-lab/).
+Đặt cạnh Xuân Đám, các họ ghi nhận phần lớn không thuộc nhóm kỹ sư chính của nền rừng. Đợt sau nên đếm hang trong ô tiêu chuẩn ở nền rừng, theo cách lập ô ở [Phù Long](/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/). Bạn có thể tập trước các bước thu cua theo triều, đào hố và đeo găng trong [mô phỏng thu mẫu ở Xuân Đám](/projects/virtual-lab/).
 
 ### 4.4. Điều tra theo lịch triều
 
@@ -227,7 +227,7 @@ Giới hạn của dữ liệu: một buổi, một tuyến, không có số lư
 
 Năm họ cua ở Xuân Đám nói về nền đáy nhiều hơn về rừng ngập mặn. Ít nhất ba họ là cua đáy mềm phía biển: hoặc tuyến cắt qua hai kiểu nền, hoặc một phần mẫu đến từ ngư cụ. Cua ba khía và còng, nhóm kỹ sư chính của rừng, chưa được đếm riêng, và đó là việc nên làm đầu tiên ở đợt sau.
 
-Ba khuyến nghị cho đợt sau: (1) tra bảng triều và đi theo nước rút; (2) dùng phiếu ghi có vị trí, nền đáy, số lượng và phương pháp thu; (3) chụp ảnh định loại chuẩn (lưng, bụng, càng, chân sau, có thước). Trên cùng bãi triều, [bài về cá](/blog/dong-vat-co-xuong-song-duoi-nuoc-ca-luong-cu-bo-sat/) mô tả nhóm cá vùi bùn và cá bơi theo đàn; bài rừng ngập mặn Phù Long nói về cấu trúc rừng mà cua góp phần định hình.
+Ba khuyến nghị cho đợt sau: (1) tra bảng triều và đi theo nước rút; (2) dùng phiếu ghi có vị trí, nền đáy, số lượng và phương pháp thu; (3) chụp ảnh định loại chuẩn (lưng, bụng, càng, chân sau, có thước). Trên cùng bãi triều, [bài về cá](/blog/dong-vat-co-xuong-song-duoi-nuoc-ca-luong-cu-bo-sat/) mô tả nhóm cá vùi bùn và cá bơi theo đàn; [bài rừng ngập mặn Phù Long](/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/) nói về cấu trúc rừng mà cua góp phần định hình.
 
 ## Phụ lục: phiếu ghi cua vùng triều
 

@@ -16,7 +16,7 @@ description: >-
   dạng) xem ở Biological Field Study – Rừng ngập mặn Phù Long.
 isIndex: true
 ---
-> Báo cáo thực hành học phần Cơ sở sinh thái học, lớp K66 Sinh học (viết tay). Ảnh bản gốc nằm trong `assets/`. Phần thực địa của môn (ô tiêu chuẩn, chỉ số đa dạng) xem ở Biological Field Study – Rừng ngập mặn Phù Long.
+> Báo cáo thực hành học phần Cơ sở sinh thái học, lớp K66 Sinh học (viết tay). Ảnh bản gốc nằm trong `assets/`. Phần thực địa của môn (ô tiêu chuẩn, chỉ số đa dạng) xem ở [Biological Field Study – Rừng ngập mặn Phù Long](/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/).
 
 ## Map of Content
 - [01 - Ô nhiễm môi trường lao động do nhiều yếu tố](/blog/xac-dinh-muc-do-o-nhiem-moi-truong-lao-dong-do-tac-dong-dong-thoi-cua-nhieu-yeu/): mức ô nhiễm tổng hợp của CO, SO₂, H₂S, HF, bụi lơ lửng tại Tam Hiệp, Vĩnh Quỳnh, Vạn Phúc ($R_i$, $G_i$, $\Delta G$, $R_{tổng}$)

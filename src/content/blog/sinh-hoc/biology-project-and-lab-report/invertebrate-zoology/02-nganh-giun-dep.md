@@ -336,7 +336,7 @@ De et al. (2024) loại trừ hai giả thuyết: sán lai đi kèm *F. gigantic
 
 Dung et al. (2013) kết hợp hình thái và trình tự ITS2 để định danh ba loài ốc Lymnaeidae ở Việt Nam: *Austropeplea viridis*, *Radix auricularia* và *Radix rubiginosa* (ghi nhận mới cho Việt Nam). Chỉ *A. viridis* bị nhiễm *Fasciola*; loài này phổ biến ở cả ba miền, sống ở ruộng lúa, mương, kênh nhỏ và ruộng rau ngập nước.
 
-Tên loài ốc chính chưa thống nhất. De et al. (2024) viết *Radix (Austropeplea) viridis*, coi *Austropeplea* là phân giống của *Radix*, và trình tự ốc của họ trùng với trình tự *R. (A.) viridis* từ Việt Nam trên GenBank. Đọc tài liệu, bạn cần nhận ra cả hai cách gọi. Cũng không nên mặc định một con ốc nước ngọt bất kỳ là vật chủ của sán lá gan; định danh ốc cần làm riêng, như trong bài về ốc của loạt.
+Tên loài ốc chính chưa thống nhất. De et al. (2024) viết *Radix (Austropeplea) viridis*, coi *Austropeplea* là phân giống của *Radix*, và trình tự ốc của họ trùng với trình tự *R. (A.) viridis* từ Việt Nam trên GenBank. Đọc tài liệu, bạn cần nhận ra cả hai cách gọi. Cũng không nên mặc định một con ốc nước ngọt bất kỳ là vật chủ của sán lá gan; định danh ốc cần làm riêng, như trong bài về [ốc](/blog/nganh-than-mem-mollusca-oc/) của loạt.
 
 ### 6.4. Rau nguy cơ và phòng bệnh
 

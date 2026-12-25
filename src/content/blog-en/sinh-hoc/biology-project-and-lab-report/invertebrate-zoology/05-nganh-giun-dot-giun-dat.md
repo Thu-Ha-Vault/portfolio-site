@@ -260,7 +260,7 @@ There is only one individual, the photos have no scale, the segments were not co
 
 An earthworm's body repeats one type of segment about a hundred times, but the segments do not all do the same job. The gizzard, "hearts," reproductive organs and clitellum are packed into roughly the first twenty segments. Behind them there is little but soil-filled intestine and identical coelomic compartments. The septa are what turn the fluid-filled cavity into many separate pressure chambers, and that is what lets the worm crawl by peristalsis and dig burrows. Organ positions by segment are also the characters used to classify pheretimoids, so drawing a segment map is the first step toward an identification.
 
-If you do this practical yourself, count segments from the front end on an intact specimen, put a ruler beside it, and photograph the ventral side of segments 5–20 before you cut. The next article in the series moves on to mollusks, where segmentation gives way to a visceral mass and a mantle cavity.
+If you do this practical yourself, count segments from the front end on an intact specimen, put a ruler beside it, and photograph the ventral side of segments 5–20 before you cut. The next article in the series moves on to [mollusks](/en/blog/nganh-than-mem-mollusca-oc/), where segmentation gives way to a visceral mass and a mantle cavity.
 
 ## References
 

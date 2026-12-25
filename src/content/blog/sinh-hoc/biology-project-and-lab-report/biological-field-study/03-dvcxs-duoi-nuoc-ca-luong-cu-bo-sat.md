@@ -53,7 +53,7 @@ Với người thu mẫu, bãi triều chia thành hai thế giới. Thế giớ
 
 ### 1.3. Bối cảnh Cát Bà
 
-Khu bảo tồn biển Cát Bà có đủ rạn san hô, thảm cỏ biển, rừng ngập mặn và rừng trên núi đá vôi (Phạm Thị Thu Hằng, 2016). Rừng ngập mặn mọc trên đất bồi tụ ở các vùng như Cái Viềng, Phù Long (xem rừng ngập mặn Phù Long). Trong các nguồn đã đọc, chưa thấy danh lục cá rừng ngập mặn Cát Bà hay Xuân Đám được công bố. Một danh sách nhỏ vì vậy vẫn đáng ghi lại cẩn thận, miễn là nói đủ giới hạn của nó. Bối cảnh chung của đợt thực tập có ở [bài tổng quan](/blog/tong-quan-thuc-tap-thien-nhien-cat-ba-2023/).
+Khu bảo tồn biển Cát Bà có đủ rạn san hô, thảm cỏ biển, rừng ngập mặn và rừng trên núi đá vôi (Phạm Thị Thu Hằng, 2016). Rừng ngập mặn mọc trên đất bồi tụ ở các vùng như Cái Viềng, Phù Long (xem [rừng ngập mặn Phù Long](/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/)). Trong các nguồn đã đọc, chưa thấy danh lục cá rừng ngập mặn Cát Bà hay Xuân Đám được công bố. Một danh sách nhỏ vì vậy vẫn đáng ghi lại cẩn thận, miễn là nói đủ giới hạn của nó. Bối cảnh chung của đợt thực tập có ở [bài tổng quan](/blog/tong-quan-thuc-tap-thien-nhien-cat-ba-2023/).
 
 ## 2. Khu vực và phương pháp
 
@@ -172,7 +172,7 @@ Danh sách năm taxon vì vậy là hợp của hai mẫu chọn lọc, không p
 
 </div>
 
-**Đề xuất cho đợt sau.** Với mỗi mẫu, ghi ngư cụ, số lượt thu (effort), thời gian hoặc diện tích thu, giờ triều, độ muối và toạ độ. Có số cá thể theo ngư cụ thì mới tính được chỉ số Shannon, và chỉ nên so trong cùng một ngư cụ (cách tính ở bài rừng ngập mặn Phù Long, cỡ mẫu ở [bài lấy mẫu ngẫu nhiên](/blog/phuong-phap-lay-mau/)). Bạn có thể tập trước trong [mô phỏng thu cá ở Xuân Đám](/projects/virtual-lab/); phiếu ghi và code ở phụ lục.
+**Đề xuất cho đợt sau.** Với mỗi mẫu, ghi ngư cụ, số lượt thu (effort), thời gian hoặc diện tích thu, giờ triều, độ muối và toạ độ. Có số cá thể theo ngư cụ thì mới tính được chỉ số Shannon, và chỉ nên so trong cùng một ngư cụ (cách tính ở [bài rừng ngập mặn Phù Long](/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/), cỡ mẫu ở [bài lấy mẫu ngẫu nhiên](/blog/phuong-phap-lay-mau/)). Bạn có thể tập trước trong [mô phỏng thu cá ở Xuân Đám](/projects/virtual-lab/); phiếu ghi và code ở phụ lục.
 
 ## 5. Lưỡng cư – bò sát: phần không có dữ liệu
 

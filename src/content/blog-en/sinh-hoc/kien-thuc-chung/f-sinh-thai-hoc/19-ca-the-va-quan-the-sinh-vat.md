@@ -42,7 +42,7 @@ flowchart TB
     D --> G["J/S growth (section 6)"]
 ```
 
-Each section covers the definition, where the idea came from, the evidence, and then a fuller statement. Two data sets run through the article: a sampling exercise with 275 weevils split among 26 cups (→ [weevil-counting exercise](/en/blog/phuong-phap-lay-mau/)) and a sampling-plot design for the Phù Long mangrove forest on Cát Bà Island in northern Vietnam (→ Phù Long sampling plots).
+Each section covers the definition, where the idea came from, the evidence, and then a fuller statement. Two data sets run through the article: a sampling exercise with 275 weevils split among 26 cups (→ [weevil-counting exercise](/en/blog/phuong-phap-lay-mau/)) and a sampling-plot design for the Phù Long mangrove forest on Cát Bà Island in northern Vietnam (→ [Phù Long sampling plots](/en/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/)).
 
 ## 2. Tolerance limits: from a "law" to thermal performance curves
 

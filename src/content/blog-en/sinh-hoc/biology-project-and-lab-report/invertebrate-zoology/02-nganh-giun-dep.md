@@ -337,7 +337,7 @@ De et al. (2024) ruled out two hypotheses: hybrid flukes accompanying *F. gigant
 
 Dung et al. (2013) combined morphology and ITS2 sequences to identify three lymnaeid snail species in Vietnam: *Austropeplea viridis*, *Radix auricularia*, and *Radix rubiginosa* (a new record for the country). Only *A. viridis* was infected with *Fasciola*; it is common in all three regions of the country and lives in rice paddies, ditches, small canals, and flooded vegetable fields.
 
-The name of the main snail species is not settled. De et al. (2024) write *Radix (Austropeplea) viridis*, treating *Austropeplea* as a subgenus of *Radix*, and their snail sequences match *R. (A.) viridis* sequences from Vietnam in GenBank. When reading the literature, you need to recognize both names. Nor should you assume that any freshwater snail is a liver fluke host; snail identification is a separate task, as covered in the article on snails in this series.
+The name of the main snail species is not settled. De et al. (2024) write *Radix (Austropeplea) viridis*, treating *Austropeplea* as a subgenus of *Radix*, and their snail sequences match *R. (A.) viridis* sequences from Vietnam in GenBank. When reading the literature, you need to recognize both names. Nor should you assume that any freshwater snail is a liver fluke host; snail identification is a separate task, as covered in the article on [snails](/en/blog/nganh-than-mem-mollusca-oc/) in this series.
 
 ### 6.4. Risky vegetables and prevention
 

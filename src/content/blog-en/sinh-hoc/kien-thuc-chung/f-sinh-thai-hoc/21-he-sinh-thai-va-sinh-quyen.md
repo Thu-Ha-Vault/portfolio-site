@@ -58,7 +58,7 @@ The **biosphere** is every part of Earth that supports life, including all ecosy
 
 If you remember only one sentence, make it this: **energy flows one way, matter goes around**. Producers capture light energy, which passes up the trophic levels and leaves as heat, never to return. Carbon, nitrogen, phosphorus, and water, by contrast, are taken from the environment and given back, forming **biogeochemical cycles**.
 
-Ecosystems are divided into **natural** ones (forests, deserts, rivers and lakes, mangroves such as Phu Long in northern Vietnam) and **artificial** ones (farm fields, aquaculture ponds, cities). Artificial systems usually have few species and short food chains, and they need people to add fertilizer, feed, and fuel.
+Ecosystems are divided into **natural** ones (forests, deserts, rivers and lakes, mangroves such as [Phu Long](/en/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/) in northern Vietnam) and **artificial** ones (farm fields, aquaculture ponds, cities). Artificial systems usually have few species and short food chains, and they need people to add fertilizer, feed, and fuel.
 
 ## 2. The energy budget of one trophic level
 
@@ -309,7 +309,7 @@ Biogeochemical cycles are often divided into two types (Odum & Barrett, 2004). *
 
 "Renewable" resources renew only if harvested more slowly than they recover: overfished stocks or clear-cut forests may not come back on their own.
 
-Ecosystem restoration brings renewable resources back to a self-sustaining state. The assisted natural regeneration guidance from Learning for Nature (2026) stresses that many degraded systems can still recover on their own once the barriers to regeneration are removed, with the aim of restoring structure, function, and species diversity at the landscape scale (see ANR and ecosystem restoration). Coastal mangroves are a familiar example in Vietnam (Phu Long).
+Ecosystem restoration brings renewable resources back to a self-sustaining state. The assisted natural regeneration guidance from Learning for Nature (2026) stresses that many degraded systems can still recover on their own once the barriers to regeneration are removed, with the aim of restoring structure, function, and species diversity at the landscape scale (see ANR and ecosystem restoration). Coastal mangroves are a familiar example in Vietnam ([Phu Long](/en/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/)).
 
 ## 8. Conclusion: how to learn "10%" correctly
 

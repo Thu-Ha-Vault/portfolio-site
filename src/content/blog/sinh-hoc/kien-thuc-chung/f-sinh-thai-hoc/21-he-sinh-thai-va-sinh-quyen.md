@@ -57,7 +57,7 @@ Thành phần của một hệ sinh thái chia làm hai nhóm:
 
 Nếu chỉ nhớ một câu, hãy nhớ: **năng lượng đi một chiều, vật chất đi vòng**. Năng lượng ánh sáng được sinh vật sản xuất cố định, đi qua các bậc dinh dưỡng rồi thoát ra dưới dạng nhiệt và không quay lại. Carbon, nitrogen, phosphorus và nước thì được lấy từ môi trường rồi trả lại, tạo thành các **chu trình sinh địa hoá (biogeochemical cycle)**.
 
-Hệ sinh thái chia thành hệ **tự nhiên** (rừng, sa mạc, sông hồ, rừng ngập mặn như Phù Long) và hệ **nhân tạo** (đồng ruộng, ao nuôi, thành phố). Hệ nhân tạo thường ít loài, chuỗi thức ăn ngắn và cần con người bổ sung phân bón, thức ăn, nhiên liệu.
+Hệ sinh thái chia thành hệ **tự nhiên** (rừng, sa mạc, sông hồ, rừng ngập mặn như [Phù Long](/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/)) và hệ **nhân tạo** (đồng ruộng, ao nuôi, thành phố). Hệ nhân tạo thường ít loài, chuỗi thức ăn ngắn và cần con người bổ sung phân bón, thức ăn, nhiên liệu.
 
 ## 2. Ngân sách năng lượng của một bậc dinh dưỡng
 
@@ -308,7 +308,7 @@ Chu trình sinh địa hoá thường chia làm hai kiểu (Odum & Barrett, 2004
 
 Tài nguyên "tái sinh" chỉ tái sinh khi bị khai thác chậm hơn tốc độ phục hồi: nguồn cá bị đánh bắt quá mức hay rừng bị chặt trắng có thể không tự hồi phục.
 
-Phục hồi hệ sinh thái đưa tài nguyên tái sinh trở lại trạng thái tự duy trì. Hướng dẫn tái sinh tự nhiên có hỗ trợ của Learning for Nature (2026) nhấn mạnh rằng nhiều hệ suy thoái vẫn tự phục hồi được nếu gỡ bỏ rào cản tái sinh, với mục tiêu khôi phục cấu trúc, chức năng và đa dạng loài ở quy mô cảnh quan (xem ANR và phục hồi hệ sinh thái). Rừng ngập mặn ven biển là ví dụ gần gũi ở Việt Nam (Phù Long).
+Phục hồi hệ sinh thái đưa tài nguyên tái sinh trở lại trạng thái tự duy trì. Hướng dẫn tái sinh tự nhiên có hỗ trợ của Learning for Nature (2026) nhấn mạnh rằng nhiều hệ suy thoái vẫn tự phục hồi được nếu gỡ bỏ rào cản tái sinh, với mục tiêu khôi phục cấu trúc, chức năng và đa dạng loài ở quy mô cảnh quan (xem ANR và phục hồi hệ sinh thái). Rừng ngập mặn ven biển là ví dụ gần gũi ở Việt Nam ([Phù Long](/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/)).
 
 ## 8. Kết luận: học "10%" thế nào cho đúng
 

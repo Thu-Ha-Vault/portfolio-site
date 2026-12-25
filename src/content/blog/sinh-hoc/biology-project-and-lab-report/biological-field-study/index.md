@@ -26,7 +26,7 @@ isIndex: true
 - [03 - ĐVCXS dưới nước - Cá, lưỡng cư, bò sát](/blog/dong-vat-co-xuong-song-duoi-nuoc-ca-luong-cu-bo-sat/): thu cá bằng vợt và hút bùn ở bãi triều Xuân Đám – 5 taxon cá
 - [04 - ĐVKXS trên cạn - Côn trùng](/blog/dong-vat-khong-xuong-song-tren-can-con-trung/): các loại bẫy côn trùng; 12 mẫu bướm thuộc 7 họ
 - [05 - ĐVKXS dưới nước - Giáp xác](/blog/dong-vat-khong-xuong-song-duoi-nuoc-giap-xac-cua/): điều tra rừng ngập mặn – bãi triều; 5 họ cua (Brachyura)
-- 06 - Cơ sở sinh thái học - Rừng ngập mặn Phù Long: ô tiêu chuẩn, mật độ, hệ số liên kết V, Margalef, Shannon–Wiener, Sørensen
+- [06 - Cơ sở sinh thái học - Rừng ngập mặn Phù Long](/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/): ô tiêu chuẩn, mật độ, hệ số liên kết V, Margalef, Shannon–Wiener, Sørensen
 - 07 - Thực vật bậc cao - Ardisia: thu mẫu, ép tiêu bản và định loại *Ardisia* sp.
 - 08 - Thực vật bậc thấp - Nấm Trametes: phiếu mô tả nấm lỗ *Trametes* sp. trên gỗ mục
 - Ảnh thực địa: 32 ảnh thực địa (phiếu báo cáo, *Ardisia*, nấm mũ, nấm lỗ)

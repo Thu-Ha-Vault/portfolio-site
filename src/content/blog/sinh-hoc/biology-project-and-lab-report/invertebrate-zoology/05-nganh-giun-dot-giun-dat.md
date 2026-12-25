@@ -259,7 +259,7 @@ Chỉ có một cá thể, ảnh không có thước, chưa đếm được đ�
 
 Thân giun đất lặp lại một kiểu đốt chừng trăm lần, nhưng các đốt không làm cùng một việc. Mề, "tim", cơ quan sinh dục và đai dồn vào khoảng hai mươi đốt đầu. Phía sau gần như chỉ còn ruột chứa đất và những ngăn thể xoang giống hệt nhau. Chính vách đốt biến khoang dịch thành nhiều buồng áp suất riêng, nhờ đó giun bò được bằng nhu động và đào được hang. Vị trí cơ quan theo đốt lại là đặc điểm dùng để định loại nhóm pheretimoid, nên vẽ bản đồ theo đốt cũng là bước đầu của việc định danh.
 
-Khi tự làm bài thực hành này, bạn nên đếm đốt từ đầu trước trên mẫu còn nguyên, đặt thước cạnh mẫu, và chụp mặt bụng vùng đốt 5–20 trước khi mổ. Bài tiếp theo của loạt chuyển sang thân mềm, nơi phân đốt nhường chỗ cho khối nội tạng và xoang áo.
+Khi tự làm bài thực hành này, bạn nên đếm đốt từ đầu trước trên mẫu còn nguyên, đặt thước cạnh mẫu, và chụp mặt bụng vùng đốt 5–20 trước khi mổ. Bài tiếp theo của loạt chuyển sang [thân mềm](/blog/nganh-than-mem-mollusca-oc/), nơi phân đốt nhường chỗ cho khối nội tạng và xoang áo.
 
 ## Tài liệu tham khảo
 

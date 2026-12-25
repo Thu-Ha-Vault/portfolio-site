@@ -48,7 +48,7 @@ VQG Cát Bà được thành lập theo Quyết định 79/CT ngày 31/3/1986 c�
 
 Cát Bà còn nằm trong hai lớp bảo tồn khác. Quần đảo Cát Bà được công nhận là khu dự trữ sinh quyển thế giới (biosphere reserve) ngày 2/12/2004, rộng 26.241 ha, gồm 17.041 ha đảo và 9.200 ha biển (Cục Bảo tồn thiên nhiên và Đa dạng sinh học, n.d.). Năm 2023, Ủy ban Di sản Thế giới chấp thuận mở rộng di sản Vịnh Hạ Long để thêm quần đảo Cát Bà, đổi tên thành Vịnh Hạ Long – Quần đảo Cát Bà, theo tiêu chí (vii) và (viii) (UNESCO World Heritage Committee, 2023).
 
-Ba lớp bảo tồn có ba ranh giới khác nhau, nên mỗi con số "đa dạng sinh học Cát Bà" luôn kèm câu hỏi: Cát Bà nào? Mục 2 và 3 lần theo nguồn gốc của các mô tả tự nhiên và các con số loài; mục 4 và 5 cho biết một đợt thực tập 7 ngày cho được dữ liệu gì. Bảy bài sau đi sâu từng nhóm: chim và dơi ([bài 02](/blog/dong-vat-co-xuong-song-tren-can-chim-thu/)), cá vùng triều ([bài 03](/blog/dong-vat-co-xuong-song-duoi-nuoc-ca-luong-cu-bo-sat/)), côn trùng ([bài 04](/blog/dong-vat-khong-xuong-song-tren-can-con-trung/)), cua ([bài 05](/blog/dong-vat-khong-xuong-song-duoi-nuoc-giap-xac-cua/)), ô tiêu chuẩn (bài 06), thực vật bậc cao (bài 07) và nấm (bài 08).
+Ba lớp bảo tồn có ba ranh giới khác nhau, nên mỗi con số "đa dạng sinh học Cát Bà" luôn kèm câu hỏi: Cát Bà nào? Mục 2 và 3 lần theo nguồn gốc của các mô tả tự nhiên và các con số loài; mục 4 và 5 cho biết một đợt thực tập 7 ngày cho được dữ liệu gì. Bảy bài sau đi sâu từng nhóm: chim và dơi ([bài 02](/blog/dong-vat-co-xuong-song-tren-can-chim-thu/)), cá vùng triều ([bài 03](/blog/dong-vat-co-xuong-song-duoi-nuoc-ca-luong-cu-bo-sat/)), côn trùng ([bài 04](/blog/dong-vat-khong-xuong-song-tren-can-con-trung/)), cua ([bài 05](/blog/dong-vat-khong-xuong-song-duoi-nuoc-giap-xac-cua/)), ô tiêu chuẩn ([bài 06](/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/)), thực vật bậc cao (bài 07) và nấm (bài 08).
 
 ## 2. Khu vực nghiên cứu: điều kiện tự nhiên
 
@@ -201,7 +201,7 @@ Muốn ước lượng mật độ, lấy mẫu theo khoảng cách (distance sa
 - Margalef: $D = \dfrac{S - 1}{\ln N}$, với $S$ là số loài, $N$ là tổng số cá thể.
 - Sørensen: $C_S = \dfrac{2C}{A + B}$, với $A$, $B$ là số loài ở hai ô, $C$ là số loài chung.
 
-Ví dụ, một ô có 3 loài với 10, 5 và 5 cá thể cho $H' \approx 1{,}04$ và $D = 2/\ln 20 \approx 0{,}67$; hai ô có 12 và 9 loài, chung 6 loài, cho $C_S = 12/21 \approx 0{,}57$. Bài 06 tính các chỉ số này trên dữ liệu Phù Long.
+Ví dụ, một ô có 3 loài với 10, 5 và 5 cá thể cho $H' \approx 1{,}04$ và $D = 2/\ln 20 \approx 0{,}67$; hai ô có 12 và 9 loài, chung 6 loài, cho $C_S = 12/21 \approx 0{,}57$. Bài [06](/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/) tính các chỉ số này trên dữ liệu Phù Long.
 
 Pham et al. (2022b) dùng 90 ô 500 m² và 450 ô phụ 25 m² để nghiên cứu tái sinh rừng núi đá vôi Cát Bà, ghi 136 loài tầng cây cao, 97 loài cây tái sinh và mật độ tái sinh 3.764 ± 1.601 cây/ha; Lê Thị Ngân và Đồng Thanh Hải (2021) dùng 126 ô 1.000 m². Bộ ô thực hành vài mét vuông không so được với các số này.
 
@@ -238,7 +238,7 @@ Kết quả của đợt là ghi nhận hiện diện, có giá trị khi đặt
 
 **Giáp xác** ([bài 05](/blog/dong-vat-khong-xuong-song-duoi-nuoc-giap-xac-cua/)). Rừng ngập mặn Xuân Đám cho cua thuộc 5 họ: Grapsidae, Eriphiidae, Calappidae, Leucosiidae và Dorippidae.
 
-**Sinh thái học** (bài 06). Ở Phù Long, ô tiêu chuẩn nhiều kích thước được dùng để so sai số ước lượng mật độ.
+**Sinh thái học** ([bài 06](/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/)). Ở Phù Long, ô tiêu chuẩn nhiều kích thước được dùng để so sai số ước lượng mật độ.
 
 **Thực vật và nấm** (bài 07, bài 08). Đường đến Ao Lươn cho một tiêu bản chi *Ardisia* (họ Primulaceae, trước đây xếp trong Myrsinaceae) có đủ hoa, quả, lá và hạt. Đường lên Ngự Lâm cho một mẫu nấm lỗ chi *Trametes*, nhóm nấm mục trắng phân huỷ gỗ.
 

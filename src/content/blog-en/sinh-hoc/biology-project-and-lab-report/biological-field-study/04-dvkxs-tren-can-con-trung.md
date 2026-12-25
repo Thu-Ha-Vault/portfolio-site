@@ -244,7 +244,7 @@ The sample still has value as a presence-only list with date, time, trail and ph
 5. Replicated passive traps for insects in general, with traps × trap-days recorded.
 6. Report the frequency table, Ĉ and the accumulation curve, not just the species count.
 
-Sample size and confidence intervals for replicated plots or traps are covered in the article on [random sampling](/en/blog/phuong-phap-lay-mau/); standard plots and diversity indices in another Cat Ba habitat are in the article on the Phu Long mangroves. You can also try placing traps and watching the species accumulation curve change in the [Virtual Lab field simulation](/projects/virtual-lab/).
+Sample size and confidence intervals for replicated plots or traps are covered in the article on [random sampling](/en/blog/phuong-phap-lay-mau/); standard plots and diversity indices in another Cat Ba habitat are in the article on [the Phu Long mangroves](/en/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/). You can also try placing traps and watching the species accumulation curve change in the [Virtual Lab field simulation](/projects/virtual-lab/).
 
 ## 5. Conclusion
 
