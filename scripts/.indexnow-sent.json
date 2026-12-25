@@ -245,16 +245,21 @@
    "at": "2026-12-25T19:15:29Z",
    "status": 200,
    "urls": 27
+  },
+  {
+   "at": "2026-12-25T19:50:09Z",
+   "status": 200,
+   "urls": 24
   }
  ],
  "sent": {
   "https://thuha.ceovanta.com/": {
-   "at": "2026-12-25T19:15:29Z",
-   "hash": "34059ff751d08d51"
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "31768a524e651c88"
   },
   "https://thuha.ceovanta.com/blog/": {
-   "at": "2026-12-25T19:15:29Z",
-   "hash": "0f276f41e6febbaa"
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "01f114e53494ee98"
   },
   "https://thuha.ceovanta.com/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-25T04:52:15Z",
@@ -301,8 +306,8 @@
    "hash": "107eff9fae8ee2e3"
   },
   "https://thuha.ceovanta.com/blog/bo-xuong-ech-va-nguon-goc-luong-cu/": {
-   "at": "2026-12-25T09:59:00Z",
-   "hash": "3ba04b188dbdace4"
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "426cb133589c134a"
   },
   "https://thuha.ceovanta.com/blog/ca-the-va-quan-the-sinh-vat/": {
    "at": "2026-12-25T16:18:20Z",
@@ -417,12 +422,12 @@
    "hash": "d6f7e25fee51cd63"
   },
   "https://thuha.ceovanta.com/blog/dong-vat-khong-xuong-song-duoi-nuoc-giap-xac-cua/": {
-   "at": "2026-12-25T16:18:20Z",
-   "hash": "1abf02eb60ce34a7"
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "9625cbcd68d0064a"
   },
   "https://thuha.ceovanta.com/blog/dong-vat-khong-xuong-song-tren-can-con-trung/": {
-   "at": "2026-12-25T16:18:20Z",
-   "hash": "ef732fff28744c45"
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "88beb44151b6c453"
   },
   "https://thuha.ceovanta.com/blog/dot-bien-gen/": {
    "at": "2026-12-16T10:35:06Z",
@@ -461,8 +466,8 @@
    "hash": "72c7163ec8ec6140"
   },
   "https://thuha.ceovanta.com/blog/giai-phau-ca-chep-va-ca-ro-phi/": {
-   "at": "2026-12-25T14:20:06Z",
-   "hash": "6e0435542e954bb0"
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "127413cf9545881d"
   },
   "https://thuha.ceovanta.com/blog/giai-phau-chuot-bach/": {
    "at": "2026-12-25T19:15:29Z",
@@ -620,6 +625,10 @@
    "at": "2026-12-16T10:35:06Z",
    "hash": "dfc112d8502fa0ac"
   },
+  "https://thuha.ceovanta.com/blog/lop-ca-xuong-tong-hop-ly-thuyet-osteichthyes/": {
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "486924656e96ba48"
+  },
   "https://thuha.ceovanta.com/blog/machine-learning-va-ai-trong-sinh-hoc/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "59e8b6ffe7ab127b"
@@ -648,6 +657,10 @@
    "at": "2026-12-16T10:35:06Z",
    "hash": "057341fc57c6737b"
   },
+  "https://thuha.ceovanta.com/blog/nganh-chan-khop-arthropoda-gian-va-phan-phu-mieng-con-trung/": {
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "e334d4f2c06efc9c"
+  },
   "https://thuha.ceovanta.com/blog/nganh-giun-dep-platyhelminthes/": {
    "at": "2026-12-25T16:18:20Z",
    "hash": "a31a99bed6ae21e3"
@@ -669,8 +682,8 @@
    "hash": "00b4019baa8ceadd"
   },
   "https://thuha.ceovanta.com/blog/nganh-than-mem-mollusca-oc/": {
-   "at": "2026-12-25T16:18:20Z",
-   "hash": "834fbe1527474c62"
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "94696ac5cb180f4e"
   },
   "https://thuha.ceovanta.com/blog/nguyen-phan-giam-phan-va-bai-tap-giao-tu/": {
    "at": "2026-12-24T12:55:03Z",
@@ -853,8 +866,8 @@
    "hash": "df59a6656ca1b4ce"
   },
   "https://thuha.ceovanta.com/blog/tham-quan-bao-tang-sinh-hoc-dong-vat-co-xuong-song/": {
-   "at": "2026-12-25T19:15:29Z",
-   "hash": "6d10dad80d8e5484"
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "98ce6cf3e7ee03f2"
   },
   "https://thuha.ceovanta.com/blog/thanh-phan-hoa-hoc-cua-te-bao/": {
    "at": "2026-12-25T09:59:00Z",
@@ -957,8 +970,8 @@
    "hash": "67e096e52708878d"
   },
   "https://thuha.ceovanta.com/en/blog/": {
-   "at": "2026-12-25T19:15:29Z",
-   "hash": "794916066e158833"
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "6ba6725d6426b2e5"
   },
   "https://thuha.ceovanta.com/en/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-25T04:52:15Z",
@@ -1005,8 +1018,8 @@
    "hash": "d4e0157b015f00a9"
   },
   "https://thuha.ceovanta.com/en/blog/bo-xuong-ech-va-nguon-goc-luong-cu/": {
-   "at": "2026-12-25T09:59:00Z",
-   "hash": "886c589ab20258f5"
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "15b05dba8dfebe2b"
   },
   "https://thuha.ceovanta.com/en/blog/ca-the-va-quan-the-sinh-vat/": {
    "at": "2026-12-25T16:18:20Z",
@@ -1121,12 +1134,12 @@
    "hash": "1ca8744820fbc841"
   },
   "https://thuha.ceovanta.com/en/blog/dong-vat-khong-xuong-song-duoi-nuoc-giap-xac-cua/": {
-   "at": "2026-12-25T16:18:20Z",
-   "hash": "35c5596cbec9d1b2"
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "ee81dbc3b044251a"
   },
   "https://thuha.ceovanta.com/en/blog/dong-vat-khong-xuong-song-tren-can-con-trung/": {
-   "at": "2026-12-25T16:18:20Z",
-   "hash": "42a914f9761c7369"
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "a25a6e95c539926f"
   },
   "https://thuha.ceovanta.com/en/blog/dot-bien-gen/": {
    "at": "2026-12-16T10:35:06Z",
@@ -1165,8 +1178,8 @@
    "hash": "11fd716eee30b1ff"
   },
   "https://thuha.ceovanta.com/en/blog/giai-phau-ca-chep-va-ca-ro-phi/": {
-   "at": "2026-12-25T14:20:06Z",
-   "hash": "dd42b3b4d4fcc492"
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "ef212edf4628304e"
   },
   "https://thuha.ceovanta.com/en/blog/giai-phau-chuot-bach/": {
    "at": "2026-12-25T19:15:29Z",
@@ -1324,6 +1337,10 @@
    "at": "2026-12-16T10:35:06Z",
    "hash": "2341e196ae67a9c9"
   },
+  "https://thuha.ceovanta.com/en/blog/lop-ca-xuong-tong-hop-ly-thuyet-osteichthyes/": {
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "057370741aec6792"
+  },
   "https://thuha.ceovanta.com/en/blog/machine-learning-va-ai-trong-sinh-hoc/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "f6d8889899a7e1f3"
@@ -1352,6 +1369,10 @@
    "at": "2026-12-16T10:35:06Z",
    "hash": "5d8c48dee87c972d"
   },
+  "https://thuha.ceovanta.com/en/blog/nganh-chan-khop-arthropoda-gian-va-phan-phu-mieng-con-trung/": {
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "06ae939d65655a08"
+  },
   "https://thuha.ceovanta.com/en/blog/nganh-giun-dep-platyhelminthes/": {
    "at": "2026-12-25T16:18:20Z",
    "hash": "c7e47829fc33ac3f"
@@ -1373,8 +1394,8 @@
    "hash": "2e142466d26a620b"
   },
   "https://thuha.ceovanta.com/en/blog/nganh-than-mem-mollusca-oc/": {
-   "at": "2026-12-25T16:18:20Z",
-   "hash": "8f3b2380a12e38c1"
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "351f65a9df41cf0e"
   },
   "https://thuha.ceovanta.com/en/blog/nguyen-phan-giam-phan-va-bai-tap-giao-tu/": {
    "at": "2026-12-24T12:55:03Z",
@@ -1557,8 +1578,8 @@
    "hash": "7dc835757f280acf"
   },
   "https://thuha.ceovanta.com/en/blog/tham-quan-bao-tang-sinh-hoc-dong-vat-co-xuong-song/": {
-   "at": "2026-12-25T19:15:29Z",
-   "hash": "fbfba6b415af60df"
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "b8296e7cc6f18f0b"
   },
   "https://thuha.ceovanta.com/en/blog/thanh-phan-hoa-hoc-cua-te-bao/": {
    "at": "2026-12-25T09:59:00Z",
@@ -1745,8 +1766,8 @@
    "hash": "7b6797785fdc90c6"
   },
   "https://thuha.ceovanta.com/topics/": {
-   "at": "2026-12-25T19:15:29Z",
-   "hash": "011fa337f3f49b2f"
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "0d5f9b365b19b9a9"
   },
   "https://thuha.ceovanta.com/topics/ai-development/": {
    "at": "2026-12-08T07:11:02Z",
@@ -1765,12 +1786,12 @@
    "hash": "0e4e2d37a2b70672"
   },
   "https://thuha.ceovanta.com/topics/biology-project-and-lab-report/": {
-   "at": "2026-12-25T19:15:29Z",
-   "hash": "171ed7f456790695"
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "1a61ffdcf2f98a3c"
   },
   "https://thuha.ceovanta.com/topics/biology/": {
-   "at": "2026-12-25T19:15:29Z",
-   "hash": "e50bd856f1560943"
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "f7d3f7c3727f0f8a"
   },
   "https://thuha.ceovanta.com/topics/biostatistics-and-bioinformatics/": {
    "at": "2026-12-08T07:11:02Z",
@@ -1837,8 +1858,8 @@
    "hash": "d3e3f900dcff595b"
   },
   "https://thuha.ceovanta.com/topics/invertebrate-zoology/": {
-   "at": "2026-12-25T16:18:20Z",
-   "hash": "dc9ddea7d54f78b0"
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "56ab50c482171839"
   },
   "https://thuha.ceovanta.com/topics/khoa-hoc-ai-cua-tsing-hua-university/": {
    "at": "2026-12-08T07:11:02Z",
@@ -1881,8 +1902,8 @@
    "hash": "f168b0fba6335ee7"
   },
   "https://thuha.ceovanta.com/topics/vertebrate-zoology/": {
-   "at": "2026-12-25T19:15:29Z",
-   "hash": "0706752d2ad8d8ca"
+   "at": "2026-12-25T19:50:09Z",
+   "hash": "84eb750031619db1"
   },
   "https://thuha.ceovanta.com/topics/xom-data/": {
    "at": "2026-12-08T07:11:02Z",
