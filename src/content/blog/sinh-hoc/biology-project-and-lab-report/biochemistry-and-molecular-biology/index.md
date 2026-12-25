@@ -31,8 +31,8 @@ isIndex: true
 - [04 - Một số tính chất của protein](/blog/xac-dinh-mot-so-tinh-chat-cua-protein/): điểm đẳng điện casein (pI ≈ 4,7), salting out globulin/albumin, biến tính do nhiệt, TCA, kim loại nặng
 
 ### Lipid
-- 05 - Tính chất lý hoá của mỡ trung tính: tính tan, nhũ tương, phản ứng acrolein, xà phòng hoá, acid béo tự do
-- 06 - Các chỉ số của lipid: chỉ số acid, chỉ số xà phòng hoá, chỉ số iod của dầu lạc bằng chuẩn độ
+- [05 - Tính chất lý hoá của mỡ trung tính](/blog/cac-tinh-chat-ly-hoa-cua-mo-trung-tinh-triacylglycerol/): tính tan, nhũ tương, phản ứng acrolein, xà phòng hoá, acid béo tự do
+- [06 - Các chỉ số của lipid](/blog/xac-dinh-mot-so-chi-so-cua-lipid/): chỉ số acid, chỉ số xà phòng hoá, chỉ số iod của dầu lạc bằng chuẩn độ
 
 ### Vitamin
 - 07 - Phản ứng nhận biết và định lượng vitamin: vitamin D + anilin, khử riboflavin (B2), định lượng vitamin C trong thìa là bằng iod

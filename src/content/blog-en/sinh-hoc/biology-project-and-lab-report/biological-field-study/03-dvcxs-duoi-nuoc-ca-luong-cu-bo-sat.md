@@ -187,7 +187,7 @@ A night transect also needs start and end times, transect length and, for each e
 
 Five taxa from three hours of sampling at Xuan Dam are enough to say that the tidal flat holds at least two fish groups by microhabitat: a burrowing group (mudskippers, gobies) and a group that schools in shallow water (whitings, juvenile sardines). The two groups match two kinds of gear, so the list is the union of two selective slices. *Gambusia* can live in brackish water, but it needs a photo, a voucher or DNA before it counts as a record.
 
-If you are about to head out onto a tidal flat, print the sheet in the appendix and fill it in on the spot: gear, tide time, salinity and counts for every sample. With those four columns, a teaching exercise becomes data that can be compared with the next visit. On the same flat, the crab article covers the bottom-dwelling prey that many of these fish depend on.
+If you are about to head out onto a tidal flat, print the sheet in the appendix and fill it in on the spot: gear, tide time, salinity and counts for every sample. With those four columns, a teaching exercise becomes data that can be compared with the next visit. On the same flat, [the crab article](/en/blog/dong-vat-khong-xuong-song-duoi-nuoc-giap-xac-cua/) covers the bottom-dwelling prey that many of these fish depend on.
 
 ## Appendix: tidal-flat fish data sheet
 

@@ -44,7 +44,7 @@ Assay p-nitrophenyl palmitate (p-NPP) đo hoạt độ lipase qua lượng p-nit
 
 Lipase (triacylglycerol lipase) thuỷ phân liên kết ester của triglyceride ở bề mặt phân cách dầu/nước, và nhiều lipase còn có hoạt tính esterase. Do đó có nhiều loại assay lipase, khác nhau về nguyên lý, cơ chất và độ nhạy (Gupta et al., 2003). Assay đo quang với ester p-nitrophenyl được dùng rộng rãi vì nhanh, rẻ, chạy được trên microplate; Gupta et al. (2002) công bố một phiên bản p-NPP đơn giản hoá cho cả lipase và esterase.
 
-Lipase cắt liên kết ester giữa palmitic acid (C16:0) và p-nitrophenol, giải phóng palmitic acid và p-nitrophenol (pNP). p-NPP không màu; pNP ion hoá có màu vàng, nên độ hấp thụ quanh 400–410 nm tăng theo lượng sản phẩm. Đây là cùng loại phản ứng thuỷ phân ester như khi xà phòng hoá chất béo (→ tính chất lý hoá của mỡ trung tính), chỉ khác là gốc alcohol được chọn để tạo màu.
+Lipase cắt liên kết ester giữa palmitic acid (C16:0) và p-nitrophenol, giải phóng palmitic acid và p-nitrophenol (pNP). p-NPP không màu; pNP ion hoá có màu vàng, nên độ hấp thụ quanh 400–410 nm tăng theo lượng sản phẩm. Đây là cùng loại phản ứng thuỷ phân ester như khi xà phòng hoá chất béo (→ [tính chất lý hoá của mỡ trung tính](/blog/cac-tinh-chat-ly-hoa-cua-mo-trung-tinh-triacylglycerol/)), chỉ khác là gốc alcohol được chọn để tạo màu.
 
 ```mermaid
 flowchart TB

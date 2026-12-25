@@ -186,7 +186,7 @@ Tuyến đêm cũng cần giờ đi, giờ về, chiều dài tuyến, và với
 
 Năm taxon từ ba giờ thu mẫu ở Xuân Đám đủ để nói rằng bãi triều có ít nhất hai nhóm cá theo vi sinh cảnh: nhóm vùi bùn (thòi lòi, bống) và nhóm bơi theo đàn ở nước nông (cá đục, cá trích con). Hai nhóm này ứng với hai ngư cụ, nên danh sách là hợp của hai lát cắt chọn lọc. *Gambusia* sống được ở nước lợ, nhưng cần ảnh, mẫu lưu hoặc DNA trước khi được coi là ghi nhận.
 
-Nếu bạn sắp xuống bãi triều, hãy in phiếu ở phụ lục và điền ngay tại chỗ: ngư cụ, giờ triều, độ muối, số cá thể cho từng mẫu. Có bốn cột đó, một buổi thực hành trở thành dữ liệu so sánh được với lần sau. Trên cùng bãi triều, bài về cua nói về nhóm con mồi đáy mà nhiều loài cá ở đây phụ thuộc.
+Nếu bạn sắp xuống bãi triều, hãy in phiếu ở phụ lục và điền ngay tại chỗ: ngư cụ, giờ triều, độ muối, số cá thể cho từng mẫu. Có bốn cột đó, một buổi thực hành trở thành dữ liệu so sánh được với lần sau. Trên cùng bãi triều, [bài về cua](/blog/dong-vat-khong-xuong-song-duoi-nuoc-giap-xac-cua/) nói về nhóm con mồi đáy mà nhiều loài cá ở đây phụ thuộc.
 
 ## Phụ lục: phiếu ghi cá vùng triều
 

@@ -46,7 +46,7 @@ The p-nitrophenyl palmitate (p-NPP) assay measures lipase activity through the y
 
 Lipases (triacylglycerol lipases) hydrolyze the ester bonds of triglycerides at an oil–water interface, and many lipases also show esterase activity. As a result, lipase assays come in many forms that differ in principle, substrate, and sensitivity (Gupta et al., 2003). Spectrophotometric assays with p-nitrophenyl esters are popular because they are fast, inexpensive, and microplate-friendly. Gupta et al. (2002) published a simplified p-NPP version for both lipases and esterases.
 
-The lipase cleaves the ester bond between palmitic acid (C16:0) and p-nitrophenol, releasing palmitic acid and p-nitrophenol (pNP). p-NPP itself is colorless. Ionized pNP is yellow, so absorbance around 400–410 nm rises with the amount of product. This is the same kind of ester hydrolysis that happens when fats are saponified (→ physicochemical properties of neutral fats); the only difference is that the alcohol group was chosen to give color.
+The lipase cleaves the ester bond between palmitic acid (C16:0) and p-nitrophenol, releasing palmitic acid and p-nitrophenol (pNP). p-NPP itself is colorless. Ionized pNP is yellow, so absorbance around 400–410 nm rises with the amount of product. This is the same kind of ester hydrolysis that happens when fats are saponified (→ [physicochemical properties of neutral fats](/en/blog/cac-tinh-chat-ly-hoa-cua-mo-trung-tinh-triacylglycerol/)); the only difference is that the alcohol group was chosen to give color.
 
 ```mermaid
 flowchart TB

@@ -53,7 +53,7 @@ That tolerance opens up the most valuable set of applications. In water, the equ
 
 ### 1.2. Biodiesel is FAME, and FAME forms in three steps
 
-Biodiesel is a mixture of fatty acid alkyl esters, nearly always methyl esters, because methanol is cheap and available. The reaction that produces them is transesterification: each triacylglycerol hands over its three acyl groups to methanol one at a time, passing through a diacylglycerol and then a monoacylglycerol, and finally leaving glycerol behind (→ physicochemical properties of neutral fats).
+Biodiesel is a mixture of fatty acid alkyl esters, nearly always methyl esters, because methanol is cheap and available. The reaction that produces them is transesterification: each triacylglycerol hands over its three acyl groups to methanol one at a time, passing through a diacylglycerol and then a monoacylglycerol, and finally leaving glycerol behind (→ [physicochemical properties of neutral fats](/en/blog/cac-tinh-chat-ly-hoa-cua-mo-trung-tinh-triacylglycerol/)).
 
 ```mermaid
 flowchart TB
@@ -192,7 +192,7 @@ Values above 100% are the easiest thing to misread. They only mean that a prepar
 
 ### 3.7. Substrate and kinetics
 
-The preparation hydrolyzes p-nitrophenyl esters of fatty acids from C8:0 to C16:0, most strongly C12:0 (p-NP dodecanoate), and barely touches the very short C2:0 ester. A preference for medium to long chains is true lipase behavior and a good sign for a biodiesel target, because the fatty acids in vegetable oils are mostly C16–C18 (→ lipid indices).
+The preparation hydrolyzes p-nitrophenyl esters of fatty acids from C8:0 to C16:0, most strongly C12:0 (p-NP dodecanoate), and barely touches the very short C2:0 ester. A preference for medium to long chains is true lipase behavior and a good sign for a biodiesel target, because the fatty acids in vegetable oils are mostly C16–C18 (→ [lipid indices](/en/blog/xac-dinh-mot-so-chi-so-cua-lipid/)).
 
 Kinetic parameters were estimated from a Lineweaver–Burk plot with 0.2–2 mM p-NPP at 28 °C: Km = 0.37 ± 0 mM and Vmax = 5.17 ± 0.12 mmol/min/mg (Priyanka et al., 2020). That Vmax corresponds to 5,170 IU/mg, roughly 1,600 times the preparation's own specific activity of 3.18 IU/mg; the most plausible reading is that the real unit is µmol/min/mg, in which case Vmax ≈ 5.17 IU/mg and sits in the same range as the specific activity. The reciprocal transform in a Lineweaver–Burk plot also amplifies error at low substrate concentrations, so nonlinear regression on the Michaelis–Menten equation gives more trustworthy estimates.
 

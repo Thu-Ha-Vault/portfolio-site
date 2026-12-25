@@ -51,7 +51,7 @@ Tính bền đó mở ra nhóm ứng dụng đáng giá nhất. Trong nước, c
 
 ### 1.2. Biodiesel là FAME, và FAME sinh ra qua ba bước
 
-Biodiesel là hỗn hợp alkyl ester của acid béo, gần như luôn là methyl ester vì methanol rẻ và sẵn. Phản ứng tạo ra chúng là transesterification: mỗi triacylglycerol nhường lần lượt ba gốc acyl cho methanol, đi qua diacylglycerol rồi monoacylglycerol, cuối cùng để lại glycerol (→ tính chất lý hoá của mỡ trung tính).
+Biodiesel là hỗn hợp alkyl ester của acid béo, gần như luôn là methyl ester vì methanol rẻ và sẵn. Phản ứng tạo ra chúng là transesterification: mỗi triacylglycerol nhường lần lượt ba gốc acyl cho methanol, đi qua diacylglycerol rồi monoacylglycerol, cuối cùng để lại glycerol (→ [tính chất lý hoá của mỡ trung tính](/blog/cac-tinh-chat-ly-hoa-cua-mo-trung-tinh-triacylglycerol/)).
 
 ```mermaid
 flowchart TB
@@ -190,7 +190,7 @@ Con số trên 100 % là chỗ dễ đọc sai nhất. Nó chỉ nghĩa là ch�
 
 ### 3.7. Cơ chất và động học
 
-Chế phẩm thuỷ phân p-nitrophenyl ester của acid béo từ C8:0 đến C16:0, mạnh nhất với C12:0 (p-NP dodecanoate), và gần như không đụng tới ester chuỗi rất ngắn C2:0. Ưu tiên mạch trung bình đến mạch dài là hành vi của lipase thực thụ, và là tín hiệu tốt cho mục tiêu biodiesel vì acid béo trong dầu thực vật chủ yếu là C16–C18 (→ các chỉ số của lipid).
+Chế phẩm thuỷ phân p-nitrophenyl ester của acid béo từ C8:0 đến C16:0, mạnh nhất với C12:0 (p-NP dodecanoate), và gần như không đụng tới ester chuỗi rất ngắn C2:0. Ưu tiên mạch trung bình đến mạch dài là hành vi của lipase thực thụ, và là tín hiệu tốt cho mục tiêu biodiesel vì acid béo trong dầu thực vật chủ yếu là C16–C18 (→ [các chỉ số của lipid](/blog/xac-dinh-mot-so-chi-so-cua-lipid/)).
 
 Thông số động học ước lượng từ đồ thị Lineweaver–Burk với p-NPP 0,2–2 mM ở 28 °C: Km = 0,37 ± 0 mM và Vmax = 5,17 ± 0,12 mmol/phút/mg (Priyanka et al., 2020). Vmax đó tương đương 5 170 IU/mg, gấp khoảng 1 600 lần hoạt độ riêng 3,18 IU/mg của chính chế phẩm; cách đọc khả dĩ nhất là đơn vị thực ra ở thang µmol/phút/mg, khi đó Vmax ≈ 5,17 IU/mg và cùng bậc với hoạt độ riêng. Phép nghịch đảo của Lineweaver–Burk còn khuếch đại sai số ở nồng độ cơ chất thấp, nên hồi quy phi tuyến theo Michaelis–Menten cho ước lượng đáng tin hơn.
 
