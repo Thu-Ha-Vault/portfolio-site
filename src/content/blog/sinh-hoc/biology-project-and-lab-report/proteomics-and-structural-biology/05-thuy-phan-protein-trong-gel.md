@@ -59,7 +59,7 @@ flowchart TB
 ```
 *Hình 1. Vị trí của thuỷ phân trong gel trong chuỗi proteomics dựa trên gel.*
 
-Bước trước là [điện di hai chiều](/blog/dien-di-hai-chieu-2d-page/) và [phân tích ảnh gel 2D](/blog/phan-tich-hinh-anh-ban-gel-dien-di-hai-chieu-su-dung-phan-mem-phoretix/); bước sau là MALDI-TOF và nhận dạng protein hoặc sắc ký lỏng – khối phổ. Mỗi mục dưới đây hỏi cùng một câu: bước này làm gì với phân tử protein, và làm sai thì phổ ra sao.
+Bước trước là [điện di hai chiều](/blog/dien-di-hai-chieu-2d-page/) và [phân tích ảnh gel 2D](/blog/phan-tich-hinh-anh-ban-gel-dien-di-hai-chieu-su-dung-phan-mem-phoretix/); bước sau là [MALDI-TOF và nhận dạng protein](/blog/phan-tich-khoi-pho-maldi-tof-ms-va-nhan-dang-protein-pmf/) hoặc [sắc ký lỏng – khối phổ](/blog/sac-ky-long-khoi-pho-lc-ms-ms-va-nhan-dang-protein/). Mỗi mục dưới đây hỏi cùng một câu: bước này làm gì với phân tử protein, và làm sai thì phổ ra sao.
 
 ## 2. Tổng quan quy trình và các dung dịch
 
@@ -164,7 +164,7 @@ StageTip là phiên bản tự làm của cùng nguyên lý: một đĩa nhỏ c
 
 Peptide trong dịch nổi chưa phải toàn bộ peptide. Rosenfeld et al. (1992) thu peptide bằng thôi thụ động; Müller và Winter (2017) chiết thêm ba lần bằng TFA 0,1 %/ACN 50 %, NH4HCO3 0,1 M và ACN 100 % (Bảng 2). Nếu gộp dịch chiết với dịch nổi, cần cô bớt acetonitrile và acid hoá lại trước khi lên ZipTip, vì dung môi hữu cơ cao làm peptide không bám vào C18.
 
-Bước 10 nhỏ 1 µl chuẩn khối lượng lớn và 1 µl chuẩn khối lượng nhỏ lên đĩa, phủ chất nền, để hiệu chuẩn thang khối lượng; xem bài MALDI-TOF và nhận dạng protein.
+Bước 10 nhỏ 1 µl chuẩn khối lượng lớn và 1 µl chuẩn khối lượng nhỏ lên đĩa, phủ chất nền, để hiệu chuẩn thang khối lượng; xem bài [MALDI-TOF và nhận dạng protein](/blog/phan-tich-khoi-pho-maldi-tof-ms-va-nhan-dang-protein-pmf/).
 
 ## 7. Phân tích in silico: albumin người và trypsin lợn
 
@@ -262,7 +262,7 @@ Bảng 4 gom các sự cố thường gặp theo dạng "triệu chứng – ngu
 | Phổ nhiều muối, peptide bám kém | mẫu chưa đủ acid, C18 bị khô (Millipore, 2001) | acid hoá đến pH dưới 4; giữ tip ngập TFA 0,1 % |
 | Peptide kỵ nước không thôi ra | bám quá chặt vào C18 (Millipore, 2001) | tăng ACN khi thôi lên 75–90 % |
 
-**Keratin.** Hodge et al. (2013) dùng dữ liệu từ khoảng 500 lần chạy khối phổ và thấy phần lớn chất nhiễm đến từ chính phòng thí nghiệm: từ người làm (keratin của da, tóc) hoặc từ thuốc thử (như trypsin). Một phòng thí nghiệm từng nhận dạng được keratin cừu trong mẫu; nguồn là chiếc áo len một thành viên mặc trong đợt rét. Vì không loại hẳn được nhiễm protein, nhóm tác giả đề xuất danh sách loại trừ (exclusion list) để máy bỏ qua peptide nhiễm đã biết. Keller et al. (2008) tổng hợp rộng hơn các chất gây nhiễu trong khối phổ. Spot huyết tương mà ra keratin thì trước hết hãy xem lại khâu chuẩn bị mẫu; bài MALDI-TOF và nhận dạng protein bàn cách đọc một kết quả như vậy.
+**Keratin.** Hodge et al. (2013) dùng dữ liệu từ khoảng 500 lần chạy khối phổ và thấy phần lớn chất nhiễm đến từ chính phòng thí nghiệm: từ người làm (keratin của da, tóc) hoặc từ thuốc thử (như trypsin). Một phòng thí nghiệm từng nhận dạng được keratin cừu trong mẫu; nguồn là chiếc áo len một thành viên mặc trong đợt rét. Vì không loại hẳn được nhiễm protein, nhóm tác giả đề xuất danh sách loại trừ (exclusion list) để máy bỏ qua peptide nhiễm đã biết. Keller et al. (2008) tổng hợp rộng hơn các chất gây nhiễu trong khối phổ. Spot huyết tương mà ra keratin thì trước hết hãy xem lại khâu chuẩn bị mẫu; bài [MALDI-TOF và nhận dạng protein](/blog/phan-tich-khoi-pho-maldi-tof-ms-va-nhan-dang-protein-pmf/) bàn cách đọc một kết quả như vậy.
 
 **Alkyl hoá quá mức.** Khi để IAA dư trong lúc thuỷ phân, Boja và Fales (2001) thấy N-alkyl hoá ở đầu N peptide là quy luật chứ không phải ngoại lệ, và gặp cả O-alkyl hoá. Müller và Winter (2017) ghi nhận alkyl hoá lệch chỗ ở 7 loại amino acid và ở đầu N với mọi thuốc thử; trong mẫu thuỷ phân trong gel, thuốc thử chứa iod làm số PSM (peptide-spectrum match) chứa Met giảm hơn 9 lần, vì Met bị alkyl hoá rồi mất trung tính khi ion hoá hoặc phân mảnh.
 
@@ -278,7 +278,7 @@ Ba ý cần nhớ:
 2. Mỗi cysteine đã alkyl hoá nặng thêm 57,021464 Da và được khai báo cố định.
 3. Đỉnh lạ trên phổ trước hết là dấu vết của chuẩn bị mẫu.
 
-Đọc tiếp: peptide từ bước này đi vào sắc ký lỏng – khối phổ hoặc MALDI-TOF và dấu vân tay khối lượng peptide. Phần nền về cấu trúc protein và cơ sở dữ liệu có ở [proteomics và cấu trúc protein](/blog/proteomics-va-cau-truc-protein/).
+Đọc tiếp: peptide từ bước này đi vào [sắc ký lỏng – khối phổ](/blog/sac-ky-long-khoi-pho-lc-ms-ms-va-nhan-dang-protein/) hoặc [MALDI-TOF và dấu vân tay khối lượng peptide](/blog/phan-tich-khoi-pho-maldi-tof-ms-va-nhan-dang-protein-pmf/). Phần nền về cấu trúc protein và cơ sở dữ liệu có ở [proteomics và cấu trúc protein](/blog/proteomics-va-cau-truc-protein/).
 
 ## Câu hỏi thường gặp
 

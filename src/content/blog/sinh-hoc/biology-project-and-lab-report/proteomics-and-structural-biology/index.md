@@ -25,8 +25,8 @@ isIndex: true
 - [03 - Phân tách exosome và bóng ngoại bào từ huyết tương](/blog/phan-tach-exosome-va-cac-bong-ngoai-bao-tu-huyet-tuong-nguoi/): sắc ký lọc gel Sepharose CL-4B + lọc 0,22 µm; EV ở phân đoạn 8–12
 - [04 - Phân tích ảnh gel 2D bằng Phoretix](/blog/phan-tich-hinh-anh-ban-gel-dien-di-hai-chieu-su-dung-phan-mem-phoretix/): phát hiện 718 spot, cắt/nối/xoá/thêm spot, normalized volume
 - [05 - Thuỷ phân protein trong gel](/blog/thuy-phan-protein-trong-gel-dien-di/): tẩy màu, khử DTT, alkyl hoá IAA, trypsin, Ziptip C18
-- 06 - Sắc ký lỏng - khối phổ LC-MS-MS: 2D micro HPLC (SCX + RP) và MALDI-TOF MS/MS
-- 07 - Khối phổ MALDI-TOF MS và nhận dạng protein: PMF với Mascot; Keratin type I, score 78
+- [06 - Sắc ký lỏng - khối phổ LC-MS-MS](/blog/sac-ky-long-khoi-pho-lc-ms-ms-va-nhan-dang-protein/): 2D micro HPLC (SCX + RP) và MALDI-TOF MS/MS
+- [07 - Khối phổ MALDI-TOF MS và nhận dạng protein](/blog/phan-tich-khoi-pho-maldi-tof-ms-va-nhan-dang-protein-pmf/): PMF với Mascot; Keratin type I, score 78
 
 ## Seminar
 - 08 - Hệ protein exosome ung thư gan (Tiểu luận): tiểu luận – proteomics EV huyết tương bệnh nhân HCC, marker bổ thể C1QB, C1QC, C4BPA, C4BPB

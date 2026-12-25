@@ -61,7 +61,7 @@ flowchart TB
 ```
 *Figure 1. Where in-gel digestion sits in the gel-based proteomics workflow.*
 
-The step before is [two-dimensional electrophoresis](/en/blog/dien-di-hai-chieu-2d-page/) and [2D gel image analysis](/en/blog/phan-tich-hinh-anh-ban-gel-dien-di-hai-chieu-su-dung-phan-mem-phoretix/); the step after is MALDI-TOF and protein identification or liquid chromatography–mass spectrometry. Each section below asks the same question: what does this step do to the protein molecule, and what does the spectrum look like when it goes wrong?
+The step before is [two-dimensional electrophoresis](/en/blog/dien-di-hai-chieu-2d-page/) and [2D gel image analysis](/en/blog/phan-tich-hinh-anh-ban-gel-dien-di-hai-chieu-su-dung-phan-mem-phoretix/); the step after is [MALDI-TOF and protein identification](/en/blog/phan-tich-khoi-pho-maldi-tof-ms-va-nhan-dang-protein-pmf/) or [liquid chromatography–mass spectrometry](/en/blog/sac-ky-long-khoi-pho-lc-ms-ms-va-nhan-dang-protein/). Each section below asks the same question: what does this step do to the protein molecule, and what does the spectrum look like when it goes wrong?
 
 ## 2. Workflow overview and solutions
 
@@ -166,7 +166,7 @@ StageTips are a do-it-yourself version of the same principle: a small disk of C1
 
 The supernatant doesn't hold all the peptides. Rosenfeld et al. (1992) recovered peptides by passive elution; Müller and Winter (2017) added three extractions with 0.1% TFA/50% ACN, 0.1 M NH4HCO3 and 100% ACN (Table 2). If you pool the extracts with the supernatant, evaporate some of the acetonitrile and re-acidify before the ZipTip, because high organic solvent keeps peptides from binding to C18.
 
-Step 10 spots 1 µl of a high-mass standard and 1 µl of a low-mass standard on the plate, covered with matrix, to calibrate the mass scale; see the MALDI-TOF and protein identification article.
+Step 10 spots 1 µl of a high-mass standard and 1 µl of a low-mass standard on the plate, covered with matrix, to calibrate the mass scale; see the [MALDI-TOF and protein identification](/en/blog/phan-tich-khoi-pho-maldi-tof-ms-va-nhan-dang-protein-pmf/) article.
 
 ## 7. In silico analysis: human albumin and porcine trypsin
 
@@ -264,7 +264,7 @@ Table 4 groups common problems as symptom, cause and prevention.
 | Salty spectrum, poor peptide binding | sample not acidic enough, C18 dried out (Millipore, 2001) | acidify below pH 4; keep the tip submerged in 0.1% TFA |
 | Hydrophobic peptides don't elute | binding too strongly to C18 (Millipore, 2001) | raise elution ACN to 75–90% |
 
-**Keratin.** Hodge et al. (2013) drew on data from about 500 mass spectrometry runs and found that most contaminants came from the lab itself: from the people doing the work (keratin from skin and hair) or from reagents (such as trypsin). One lab once identified sheep keratin in its samples; the source was a wool sweater a member wore during a cold spell. Because protein contamination can't be eliminated entirely, the authors propose exclusion lists so the instrument skips known contaminant peptides. Keller et al. (2008) give a broader survey of interferences in mass spectrometry. If a plasma spot comes back as keratin, check sample preparation first; the MALDI-TOF and protein identification article discusses how to read a result like that.
+**Keratin.** Hodge et al. (2013) drew on data from about 500 mass spectrometry runs and found that most contaminants came from the lab itself: from the people doing the work (keratin from skin and hair) or from reagents (such as trypsin). One lab once identified sheep keratin in its samples; the source was a wool sweater a member wore during a cold spell. Because protein contamination can't be eliminated entirely, the authors propose exclusion lists so the instrument skips known contaminant peptides. Keller et al. (2008) give a broader survey of interferences in mass spectrometry. If a plasma spot comes back as keratin, check sample preparation first; the [MALDI-TOF and protein identification](/en/blog/phan-tich-khoi-pho-maldi-tof-ms-va-nhan-dang-protein-pmf/) article discusses how to read a result like that.
 
 **Overalkylation.** When excess IAA was left in during digestion, Boja and Fales (2001) found N-alkylation at peptide N-termini to be the rule rather than the exception, and also saw O-alkylation. Müller and Winter (2017) recorded off-target alkylation on 7 amino acid types and at the N-terminus with every reagent; in in-gel digests, iodine-containing reagents cut the number of Met-containing PSMs (peptide-spectrum matches) more than ninefold, because Met gets alkylated and then undergoes neutral loss during ionization or fragmentation.
 
@@ -280,7 +280,7 @@ Three points to remember:
 2. Each alkylated cysteine gains 57.021464 Da and is set as a fixed modification.
 3. An unexpected peak in a spectrum is first of all a trace of sample preparation.
 
-Read next: peptides from this step go into liquid chromatography–mass spectrometry or MALDI-TOF and peptide mass fingerprinting. Background on protein structure and databases is in [proteomics and protein structure](/en/blog/proteomics-va-cau-truc-protein/).
+Read next: peptides from this step go into [liquid chromatography–mass spectrometry](/en/blog/sac-ky-long-khoi-pho-lc-ms-ms-va-nhan-dang-protein/) or [MALDI-TOF and peptide mass fingerprinting](/en/blog/phan-tich-khoi-pho-maldi-tof-ms-va-nhan-dang-protein-pmf/). Background on protein structure and databases is in [proteomics and protein structure](/en/blog/proteomics-va-cau-truc-protein/).
 
 ## Frequently asked questions
 

@@ -295,7 +295,7 @@ Each study used its own gel set and criteria, so the table can't support an over
 8. Test with multiple-comparison correction using FDR.
 9. Confirm differential spots with an independent method.
 
-Only spots that make it through these nine steps are worth excising from the gel for [in-gel trypsin digestion](/en/blog/thuy-phan-protein-trong-gel-dien-di/) and identification by MALDI-TOF mass spectrometry, the next two steps in a gel-based proteomics workflow.
+Only spots that make it through these nine steps are worth excising from the gel for [in-gel trypsin digestion](/en/blog/thuy-phan-protein-trong-gel-dien-di/) and identification by [MALDI-TOF mass spectrometry](/en/blog/phan-tich-khoi-pho-maldi-tof-ms-va-nhan-dang-protein-pmf/), the next two steps in a gel-based proteomics workflow.
 
 ## Frequently asked questions
 

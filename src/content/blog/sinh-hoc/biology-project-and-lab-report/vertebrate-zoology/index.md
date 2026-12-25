@@ -26,7 +26,7 @@ isIndex: true
 - [03 - Bộ xương ếch và nguồn gốc lưỡng cư](/blog/bo-xuong-ech-va-nguon-goc-luong-cu/): sơ đồ chi năm ngón, bộ xương thích nghi với nhảy, nguồn gốc lưỡng cư từ cá vây tay kỉ Devon
 - [04 - Bộ xương bò sát, thú và chim](/blog/bo-xuong-dong-vat-co-xuong-song-o-can-bo-sat-thu-va-chim/): các vùng cột sống kì đà – thỏ, đặc điểm tiến hoá của bộ xương ở cạn; ảnh mẫu xương chim
 - [05 - Giải phẫu chuột bạch](/blog/giai-phau-chuot-bach/): nội quan chuột qua ảnh mẫu mổ (chưa có báo cáo viết tay)
-- 06 - Tham quan Bảo tàng Động vật: Bảo tàng Sinh học ĐHKHTN, mẫu cá xương và cá sụn tiêu biểu
+- [06 - Tham quan Bảo tàng Động vật](/blog/tham-quan-bao-tang-sinh-hoc-dong-vat-co-xuong-song/): Bảo tàng Sinh học ĐHKHTN, mẫu cá xương và cá sụn tiêu biểu
 - 07 - Lớp Cá xương - Tổng hợp lý thuyết: vảy, bộ xương, cơ, thần kinh, tiêu hoá, hô hấp, phân loại cá xương (Chondrostei → cá vây tay)
 
 ## Tài liệu tham khảo

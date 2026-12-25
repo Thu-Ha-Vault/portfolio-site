@@ -296,9 +296,9 @@ Shevchenko et al. (1996) cho thấy protein từ gel nhuộm bạc cho bản đ�
 
 ## 5. 2-DE trong proteomics hôm nay
 
-Görg et al. (2004) gọi 2-DE với IPG kết hợp khối phổ là "workhorse" của proteomics, vì gel cho bản đồ protein nguyên vẹn, phản ánh mức biểu hiện, đồng dạng và biến đổi sau dịch mã. Các phương pháp LC-MS/MS phân tích peptide, nên mất thông tin pI và Mr của protein ban đầu (bài về LC-MS/MS). Rabilloud et al. (2010) điểm lại các giới hạn đã biết của gel 2D nhưng cũng nhấn mạnh các ưu điểm hay bị đánh giá thấp: bền, phân giải cao và tách được protein nguyên vẹn.
+Görg et al. (2004) gọi 2-DE với IPG kết hợp khối phổ là "workhorse" của proteomics, vì gel cho bản đồ protein nguyên vẹn, phản ánh mức biểu hiện, đồng dạng và biến đổi sau dịch mã. Các phương pháp LC-MS/MS phân tích peptide, nên mất thông tin pI và Mr của protein ban đầu ([bài về LC-MS/MS](/blog/sac-ky-long-khoi-pho-lc-ms-ms-va-nhan-dang-protein/)). Rabilloud et al. (2010) điểm lại các giới hạn đã biết của gel 2D nhưng cũng nhấn mạnh các ưu điểm hay bị đánh giá thấp: bền, phân giải cao và tách được protein nguyên vẹn.
 
-Trong chuỗi bài proteomics huyết tương, gel 2D là bước đầu: ảnh gel được định lượng bằng phần mềm ([bài phân tích ảnh gel 2D](/blog/phan-tich-hinh-anh-ban-gel-dien-di-hai-chieu-su-dung-phan-mem-phoretix/)), spot được cắt và thuỷ phân ([bài thuỷ phân trong gel](/blog/thuy-phan-protein-trong-gel-dien-di/)), rồi nhận dạng bằng khối phổ (bài MALDI-TOF MS). Bối cảnh rộng hơn của proteomics và cấu trúc protein có ở [bài tổng quan về proteomics](/blog/proteomics-va-cau-truc-protein/).
+Trong chuỗi bài proteomics huyết tương, gel 2D là bước đầu: ảnh gel được định lượng bằng phần mềm ([bài phân tích ảnh gel 2D](/blog/phan-tich-hinh-anh-ban-gel-dien-di-hai-chieu-su-dung-phan-mem-phoretix/)), spot được cắt và thuỷ phân ([bài thuỷ phân trong gel](/blog/thuy-phan-protein-trong-gel-dien-di/)), rồi nhận dạng bằng khối phổ ([bài MALDI-TOF MS](/blog/phan-tich-khoi-pho-maldi-tof-ms-va-nhan-dang-protein-pmf/)). Bối cảnh rộng hơn của proteomics và cấu trúc protein có ở [bài tổng quan về proteomics](/blog/proteomics-va-cau-truc-protein/).
 
 ## 6. Câu hỏi thường gặp
 

@@ -294,7 +294,7 @@ Mỗi nghiên cứu dùng bộ gel và tiêu chí riêng, nên không thể xế
 8. Kiểm định có hiệu chỉnh so sánh bội bằng FDR.
 9. Xác nhận spot khác biệt bằng phương pháp độc lập.
 
-Spot nào qua được chín bước này mới đáng đem cắt khỏi gel, [thuỷ phân bằng trypsin trong gel](/blog/thuy-phan-protein-trong-gel-dien-di/) và nhận dạng bằng khối phổ MALDI-TOF MS, hai bước tiếp theo của quy trình proteomics dựa trên gel.
+Spot nào qua được chín bước này mới đáng đem cắt khỏi gel, [thuỷ phân bằng trypsin trong gel](/blog/thuy-phan-protein-trong-gel-dien-di/) và nhận dạng bằng [khối phổ MALDI-TOF MS](/blog/phan-tich-khoi-pho-maldi-tof-ms-va-nhan-dang-protein-pmf/), hai bước tiếp theo của quy trình proteomics dựa trên gel.
 
 ## Câu hỏi thường gặp
 

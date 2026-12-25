@@ -123,9 +123,9 @@ A motif like this only becomes trustworthy with two further things: conservation
 
 ## 4. The enzyme: structural evidence
 
-**Mass and oligomeric state.** The final fraction gave a single band slightly below 30 kDa on SDS-PAGE and a mass of 28 kDa by MALDI-TOF-MS, with no contaminants detected by either method (Langenegger et al., 2018) (→ MALDI-TOF MS).
+**Mass and oligomeric state.** The final fraction gave a single band slightly below 30 kDa on SDS-PAGE and a mass of 28 kDa by MALDI-TOF-MS, with no contaminants detected by either method (Langenegger et al., 2018) (→ [MALDI-TOF MS](/en/blog/phan-tich-khoi-pho-maldi-tof-ms-va-nhan-dang-protein-pmf/)).
 
-**Heterodimer.** LC-MS on the reduced and alkylated protein resolved two chains. The light chain has a monoisotopic mass of 1621.935 Da in its carboxyamidomethylated Cys form, matching the theoretical 1621.934 Da; it is C-terminally amidated and linked to the heavy chain by **one** disulfide bridge (Langenegger et al., 2018) (→ LC-MS/MS, [in-gel protein digestion](/en/blog/thuy-phan-protein-trong-gel-dien-di/)).
+**Heterodimer.** LC-MS on the reduced and alkylated protein resolved two chains. The light chain has a monoisotopic mass of 1621.935 Da in its carboxyamidomethylated Cys form, matching the theoretical 1621.934 Da; it is C-terminally amidated and linked to the heavy chain by **one** disulfide bridge (Langenegger et al., 2018) (→ [LC-MS/MS](/en/blog/sac-ky-long-khoi-pho-lc-ms-ms-va-nhan-dang-protein/), [in-gel protein digestion](/en/blog/thuy-phan-protein-trong-gel-dien-di/)).
 
 **From cDNA.** An 840 bp open reading frame encodes the signal peptide Met1–Gly18, the light chain Lys19–Gln33, a Gly34–Arg35 spacer and the heavy chain Ile36–Thr280. The venom gland transcriptome yields two isoforms: VSP1_a1 at about 90% of reads and VSP1_a2 at about 10%, differing at F98Y and D176N, both confirmed at the protein level, plus an isobaric I100L change that mass spectrometry cannot distinguish (Langenegger et al., 2018).
 
