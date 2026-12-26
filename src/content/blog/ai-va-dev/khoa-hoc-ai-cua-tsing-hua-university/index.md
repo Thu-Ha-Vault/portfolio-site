@@ -27,10 +27,10 @@ isIndex: true
 - 06 - Application of Structural Equation Modeling
 - 07 - Application of Structural Equation Modeling 1
 - 08 - Social Psychology
-- 09 - Sociology of Education
+- [09 - Sociology of Education](/blog/sociology-of-education/)
 - [10 - Causal Inference](/blog/causal-inference/)
-- 11 - The Major Schools of Educational Theory
-- 12 - Educational Psychology
+- [11 - The Major Schools of Educational Theory](/blog/the-major-schools-of-educational-theory/)
+- [12 - Educational Psychology](/blog/educational-psychology/)
 - 13 - Artificial Intelligence in Education (→ GitHub)
 ## Project Assignment
 

@@ -74,7 +74,7 @@ Kanfer and Ackerman (1989) ran three experiments with 1,010 U.S. Air Force train
 
 Seijts and Latham (2001) tested this directly with 96 people working on a class-scheduling task, the kind of task you have to learn how to do. A specific, difficult outcome goal led to **lower** performance than "do your best," while a specific, difficult learning goal (for example, "find N strategies") led to **higher** performance than "do your best." Goal commitment was also higher in the learning-goal group. Locke and Latham (2019) count the question of when to set a learning goal instead of a performance goal among the theory's new findings since 1990.
 
-For projects, the implication is this. If the team doesn't yet know how to do the work (new technology, new product), setting a very hard outcome goal from day one can backfire. Discovery phases call for learning goals; switch to hard outcome goals once the approach is clear. The same idea shows up in educational psychology, where goal setting is part of self-regulated learning (Educational Psychology).
+For projects, the implication is this. If the team doesn't yet know how to do the work (new technology, new product), setting a very hard outcome goal from day one can backfire. Discovery phases call for learning goals; switch to hard outcome goals once the approach is clear. The same idea shows up in educational psychology, where goal setting is part of self-regulated learning ([Educational Psychology](/en/blog/educational-psychology/)).
 
 <div class="callout callout-example">
 <p class="callout-title">What a learning goal looks like</p>

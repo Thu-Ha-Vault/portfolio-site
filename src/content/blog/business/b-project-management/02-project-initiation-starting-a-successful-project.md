@@ -73,7 +73,7 @@ Kanfer và Ackerman (1989) làm ba thí nghiệm với 1.010 học viên Không 
 
 Seijts và Latham (2001) kiểm tra trực tiếp ý này với 96 người làm một nhiệm vụ xếp lịch lớp học, loại nhiệm vụ cần học cách làm. Mục tiêu kết quả cụ thể và khó cho hiệu suất **thấp hơn** lời dặn "cố hết sức", còn mục tiêu học hỏi cụ thể và khó (ví dụ "tìm ra N chiến lược") cho hiệu suất **cao hơn** "cố hết sức". Cam kết với mục tiêu cũng cao hơn ở nhóm learning goal. Locke và Latham (2019) coi câu hỏi "khi nào đặt learning goal thay cho performance goal" là một trong những phát hiện mới của lý thuyết sau năm 1990.
 
-Hàm ý cho dự án: nếu đội chưa biết cách làm (công nghệ mới, sản phẩm mới), đặt mục tiêu kết quả thật khó ngay từ đầu có thể phản tác dụng. Giai đoạn khám phá cần mục tiêu học hỏi; khi cách làm đã rõ thì mới chuyển sang mục tiêu kết quả khó. Ý này cũng xuất hiện trong tâm lý học giáo dục, nơi đặt mục tiêu là một phần của tự điều chỉnh việc học (Educational Psychology).
+Hàm ý cho dự án: nếu đội chưa biết cách làm (công nghệ mới, sản phẩm mới), đặt mục tiêu kết quả thật khó ngay từ đầu có thể phản tác dụng. Giai đoạn khám phá cần mục tiêu học hỏi; khi cách làm đã rõ thì mới chuyển sang mục tiêu kết quả khó. Ý này cũng xuất hiện trong tâm lý học giáo dục, nơi đặt mục tiêu là một phần của tự điều chỉnh việc học ([Educational Psychology](/blog/educational-psychology/)).
 
 <div class="callout callout-example">
 <p class="callout-title">Learning goal trông như thế nào</p>
