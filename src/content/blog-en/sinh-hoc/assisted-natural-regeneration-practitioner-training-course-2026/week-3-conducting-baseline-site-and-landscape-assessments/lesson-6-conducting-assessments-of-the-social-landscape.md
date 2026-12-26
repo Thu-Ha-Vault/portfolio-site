@@ -364,7 +364,7 @@ Once the tree survey is done, you have half a baseline. Before you close off a s
 4. Has the community agreed, and can it refuse?
 5. Who will monitor, and with which indicators?
 
-Implementation examples are in the article on ANR case studies without enrichment planting; how to present results to communities and funders is in [the article on communicating ANR benefits](/en/blog/communicating-the-benefits-of-anr/).
+Implementation examples are in [the article on ANR case studies without enrichment planting](/en/blog/case-studies-of-anr-part-1-without-enrichment-planting/); how to present results to communities and funders is in [the article on communicating ANR benefits](/en/blog/communicating-the-benefits-of-anr/).
 
 ## References
 

@@ -223,7 +223,7 @@ The two regions also differ in soil and history. Zambales has ultramafic soils t
 
 *Sources: Oluwajuwon et al. (2026); Giles et al. (2026).*
 
-Read through the filter framework, Bohol still had ecological memory, so clearing filter 2 (grass and fire) was enough to speed up succession. Zambales was blocked at filter 1 and partly by its soil, so weeding and fire control were not enough. For sites like Zambales, Giles et al. (2026) suggest improving microsite conditions (widespread mulching, localized addition of organic matter, nurse shrubs or nurse trees) and enrichment or nucleation planting with native species that tolerate ultramafic soil, drought and fire. These are practical recommendations that have not yet been tested experimentally on site. ANR cases with and without enrichment planting are covered in the article on case studies.
+Read through the filter framework, Bohol still had ecological memory, so clearing filter 2 (grass and fire) was enough to speed up succession. Zambales was blocked at filter 1 and partly by its soil, so weeding and fire control were not enough. For sites like Zambales, Giles et al. (2026) suggest improving microsite conditions (widespread mulching, localized addition of organic matter, nurse shrubs or nurse trees) and enrichment or nucleation planting with native species that tolerate ultramafic soil, drought and fire. These are practical recommendations that have not yet been tested experimentally on site. ANR cases with and without enrichment planting are covered in [the article on case studies](/en/blog/case-studies-of-anr-part-1-without-enrichment-planting/).
 
 ## 7. The Vietnamese context: cogongrass hills and forest protection for regeneration
 

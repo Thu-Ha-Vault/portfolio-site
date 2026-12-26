@@ -359,7 +359,7 @@ Khảo sát cây xong, bạn mới có một nửa baseline. Trước khi khoanh
 4. Cộng đồng đã đồng ý chưa, và có thể từ chối không?
 5. Ai sẽ giám sát, bằng chỉ số nào?
 
-Các ví dụ triển khai có trong bài case study ANR không trồng bổ sung; cách trình bày kết quả cho cộng đồng và nhà tài trợ có trong [bài về truyền thông lợi ích ANR](/blog/communicating-the-benefits-of-anr/).
+Các ví dụ triển khai có trong [bài case study ANR không trồng bổ sung](/blog/case-studies-of-anr-part-1-without-enrichment-planting/); cách trình bày kết quả cho cộng đồng và nhà tài trợ có trong [bài về truyền thông lợi ích ANR](/blog/communicating-the-benefits-of-anr/).
 
 ## Tài liệu tham khảo
 

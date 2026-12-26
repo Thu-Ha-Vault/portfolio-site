@@ -65,7 +65,7 @@ flowchart TB
 
 Ba phép so sánh không thay được cho nhau. Khu ANR có thể gấp đôi mật độ cây so với baseline mà không hơn gì đối chứng: khi đó tái sinh tự nhiên đã tự làm được việc ấy. Ngược lại, khu ANR có thể vượt xa đối chứng mà vẫn còn rất xa rừng tham chiếu.
 
-Thiếu đối chứng còn gây sai lệch ở cấp tổng hợp. Các meta-analysis so sánh tái sinh tự nhiên với trồng rừng bị **sai lệch do chọn địa điểm** (site selection bias) theo chiều dương, vì tái sinh tự nhiên thường được nghiên cứu ở nơi vốn có rừng thứ sinh (Reid et al., 2018). Các ca ANR đã kể dưới góc kết quả (→ các ca ANR không trồng bổ sung) được xem lại ở đây dưới góc thiết kế.
+Thiếu đối chứng còn gây sai lệch ở cấp tổng hợp. Các meta-analysis so sánh tái sinh tự nhiên với trồng rừng bị **sai lệch do chọn địa điểm** (site selection bias) theo chiều dương, vì tái sinh tự nhiên thường được nghiên cứu ở nơi vốn có rừng thứ sinh (Reid et al., 2018). Các ca ANR đã kể dưới góc kết quả (→ [các ca ANR không trồng bổ sung](/blog/case-studies-of-anr-part-1-without-enrichment-planting/)) được xem lại ở đây dưới góc thiết kế.
 
 ## 2. Khung suy luận nhân quả cho người làm thực địa
 

@@ -150,7 +150,7 @@ Bằng chứng chủ yếu là thực hành lâm sinh (mức C). FAO dẫn ướ
 
 Rào cản là thiếu nguồn hạt (seed limitation): thiếu loài phát tán kém, loài cuối diễn thế, hoặc loài có giá trị văn hoá, kinh tế. Trồng bổ sung (enrichment planting) đưa thêm cây khi tái sinh tự nhiên không đủ, và cả cho loài phát tán kém hoặc có thời điểm nảy mầm đặc thù (ANR Alliance et al., 2026, tr. 7); loài có giá trị văn hoá, kinh tế cao thuộc bậc 5. Trong bảng quyết định ở mục 5, tín hiệu cần trồng bổ sung là mật độ cây tái sinh dưới ngưỡng và thiếu rừng sót hoặc cây mẹ gần đó (FAO, 2019, tr. 9).
 
-Thông tư 29/2018 có biện pháp riêng "khoanh nuôi xúc tiến tái sinh tự nhiên có trồng bổ sung". Theo văn bản ban hành năm 2018, cây trồng bổ sung là loài bản địa, mật độ tính theo số cây tái sinh hiện có nhưng không quá 800 cây/ha (Bộ Nông nghiệp và Phát triển nông thôn, 2018). Kỹ thuật chi tiết có ở bài về ANR có trồng bổ sung.
+Thông tư 29/2018 có biện pháp riêng "khoanh nuôi xúc tiến tái sinh tự nhiên có trồng bổ sung". Theo văn bản ban hành năm 2018, cây trồng bổ sung là loài bản địa, mật độ tính theo số cây tái sinh hiện có nhưng không quá 800 cây/ha (Bộ Nông nghiệp và Phát triển nông thôn, 2018). Kỹ thuật chi tiết có ở [bài về ANR có trồng bổ sung](/blog/case-studies-of-anr-part-2-with-enrichment-planting/).
 
 ### 2.8. Biện pháp xã hội và tri thức bản địa
 

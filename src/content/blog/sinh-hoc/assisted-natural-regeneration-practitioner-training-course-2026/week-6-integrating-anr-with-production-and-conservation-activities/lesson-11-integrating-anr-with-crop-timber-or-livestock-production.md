@@ -201,7 +201,7 @@ ANR Alliance et al. (2026) nêu sáu rào cản: quyền với đất và cây k
 
 ## 7. Từ nông trại đến rừng sản xuất
 
-Trên đất cộng đồng, rừng thứ sinh và rừng sau khai thác, tái sinh tự nhiên cũng đi cùng được với cây lương thực, nông lâm kết hợp hoặc trồng bổ sung (enrichment planting) loài gỗ giá trị (→ các ca ANR có trồng bổ sung). Sáu ca dưới đây đi từ ruộng tới rừng.
+Trên đất cộng đồng, rừng thứ sinh và rừng sau khai thác, tái sinh tự nhiên cũng đi cùng được với cây lương thực, nông lâm kết hợp hoặc trồng bổ sung (enrichment planting) loài gỗ giá trị (→ [các ca ANR có trồng bổ sung](/blog/case-studies-of-anr-part-2-with-enrichment-planting/)). Sáu ca dưới đây đi từ ruộng tới rừng.
 
 **Firebreak trồng cây lương thực (Philippines).** Theo hướng dẫn ANR của FAO (2019), đường băng cản lửa nên rộng ít nhất 6–8 m và phải dọn lại ít nhất ba lần mỗi năm. Để việc dọn đỡ tốn kém, người dân được khuyến khích trồng khoai môn (*Colocasia esculenta*), đậu triều (*Cajanus cajan*), dứa, khoai lang, sắn, gừng và chuối trên đường băng; cây phải mọng nước và xanh để không thành vật liệu cháy. Người trồng nhờ vậy có lý do giữ lửa khỏi khu ANR.
 

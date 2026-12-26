@@ -222,7 +222,7 @@ Hai vùng cũng khác về đất và lịch sử. Đất Zambales là đất si
 
 *Nguồn: Oluwajuwon et al. (2026); Giles et al. (2026).*
 
-Đọc theo khung bộ lọc, Bohol còn ký ức sinh thái nên chỉ cần gỡ bộ lọc 2 (cỏ, lửa) là diễn thế tăng tốc. Zambales bị chặn ở bộ lọc 1 và một phần ở đất, nên làm cỏ và cản lửa không đủ. Với những nơi như Zambales, Giles et al. (2026) gợi ý cải tạo vi địa điểm (phủ gốc diện rộng, bổ sung chất hữu cơ cục bộ, dùng cây bụi hoặc cây phù trợ) và trồng bổ sung hoặc trồng đảo bằng loài bản địa chịu được đất siêu mafic, hạn và lửa. Đây là khuyến nghị thực hành, chưa được thí nghiệm kiểm chứng tại chỗ. Các ca ANR không trồng bổ sung và có trồng bổ sung được bàn tiếp trong bài về ca thực tế.
+Đọc theo khung bộ lọc, Bohol còn ký ức sinh thái nên chỉ cần gỡ bộ lọc 2 (cỏ, lửa) là diễn thế tăng tốc. Zambales bị chặn ở bộ lọc 1 và một phần ở đất, nên làm cỏ và cản lửa không đủ. Với những nơi như Zambales, Giles et al. (2026) gợi ý cải tạo vi địa điểm (phủ gốc diện rộng, bổ sung chất hữu cơ cục bộ, dùng cây bụi hoặc cây phù trợ) và trồng bổ sung hoặc trồng đảo bằng loài bản địa chịu được đất siêu mafic, hạn và lửa. Đây là khuyến nghị thực hành, chưa được thí nghiệm kiểm chứng tại chỗ. Các ca ANR không trồng bổ sung và có trồng bổ sung được bàn tiếp trong [bài về ca thực tế](/blog/case-studies-of-anr-part-1-without-enrichment-planting/).
 
 ## 7. Bối cảnh Việt Nam: đồi cỏ tranh và khoanh nuôi
 

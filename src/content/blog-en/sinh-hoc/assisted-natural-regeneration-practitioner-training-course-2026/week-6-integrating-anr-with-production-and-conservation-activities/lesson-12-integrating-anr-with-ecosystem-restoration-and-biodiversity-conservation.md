@@ -91,7 +91,7 @@ flowchart TB
 
 The "more active intervention" branch covers low colonization rates, dominance by invasive species, degraded soil, altered hydrology or the loss of natural disturbance regimes. The reintroduction branch covers missing seed sources or the absence of economically valuable species that local communities need. A single protected area can contain all three branches: a hillside next to old-growth forest that can recover on its own, a stretch of cogon grass that needs weeding and fire control, and a bare hilltop far from seed sources that needs planting. McDonald et al. (2023) develop this into a way of using the degree of natural regeneration potential to choose approaches within a single site.
 
-Specific barriers are discussed in [ecological barriers to ANR](/en/blog/biophysical-barriers-and-enabling-factors-for-assisted-natural-regeneration/); examples of when regeneration is enough are in cases without enrichment planting, and of when planting is needed in cases with enrichment planting.
+Specific barriers are discussed in [ecological barriers to ANR](/en/blog/biophysical-barriers-and-enabling-factors-for-assisted-natural-regeneration/); examples of when regeneration is enough are in [cases without enrichment planting](/en/blog/case-studies-of-anr-part-1-without-enrichment-planting/), and of when planting is needed in [cases with enrichment planting](/en/blog/case-studies-of-anr-part-2-with-enrichment-planting/).
 
 ## 3. The evidence: is natural regeneration better for biodiversity?
 

@@ -67,7 +67,7 @@ flowchart TB
 
 The three comparisons cannot stand in for one another. An ANR site can double its tree density relative to the baseline and still do no better than the control; in that case, natural regeneration did the job on its own. The reverse also happens: an ANR site can far outpace its control and still be a long way from the reference forest.
 
-Missing controls also cause bias at the level of synthesis. Meta-analyses comparing natural regeneration with tree planting carry a positive **site selection bias**, because natural regeneration tends to be studied where secondary forest was already present (Reid et al., 2018). The ANR cases described earlier in terms of outcomes (→ ANR cases without enrichment planting) are revisited here in terms of design.
+Missing controls also cause bias at the level of synthesis. Meta-analyses comparing natural regeneration with tree planting carry a positive **site selection bias**, because natural regeneration tends to be studied where secondary forest was already present (Reid et al., 2018). The ANR cases described earlier in terms of outcomes (→ [ANR cases without enrichment planting](/en/blog/case-studies-of-anr-part-1-without-enrichment-planting/)) are revisited here in terms of design.
 
 ## 2. A causal inference framework for field practitioners
 

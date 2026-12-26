@@ -146,7 +146,7 @@ Lý do cần trồng bổ sung (enrichment planting) được ủng hộ tốt. 
 
 Ở 13 điểm tại Costa Rica, sau khoảng 10 năm, ô tái sinh tự nhiên có mật độ cây tái sinh hạt nhỏ do động vật phát tán thấp nhất, còn ô trồng theo đảo (applied nucleation) và ô trồng kín có độ giàu loài cao hơn (Holl et al., 2017). Meta-analysis ở bốn biome cho thấy cây trồng dưới tán sống và lớn tốt nhất khi tầng trên giảm đến mật độ trung bình (Paquette et al., 2006).
 
-Lợi ích đa dạng sinh học thì ít được đo trực tiếp. Trong 74 bài về trồng bổ sung ở 14 nước, 79 % chỉ đo sống và sinh trưởng của cây trồng, 12 % đo đa dạng, và ít nhất 70 % theo dõi không quá 5 năm (Meli et al., 2026). Ở Quảng Ninh, mô hình khoanh nuôi có trồng bổ sung Lim xanh, Vối thuốc, Vù hương (100–300 cây/ha) cho tỉ lệ sống 30–86,7 %, cây sinh trưởng kém do cạnh tranh với tầng cây cao (Vũ Duy Văn et al., 2025). Xem thêm các ca ANR có trồng bổ sung.
+Lợi ích đa dạng sinh học thì ít được đo trực tiếp. Trong 74 bài về trồng bổ sung ở 14 nước, 79 % chỉ đo sống và sinh trưởng của cây trồng, 12 % đo đa dạng, và ít nhất 70 % theo dõi không quá 5 năm (Meli et al., 2026). Ở Quảng Ninh, mô hình khoanh nuôi có trồng bổ sung Lim xanh, Vối thuốc, Vù hương (100–300 cây/ha) cho tỉ lệ sống 30–86,7 %, cây sinh trưởng kém do cạnh tranh với tầng cây cao (Vũ Duy Văn et al., 2025). Xem thêm các ca [ANR có trồng bổ sung](/blog/case-studies-of-anr-part-2-with-enrichment-planting/).
 
 Về mốc "2–4 năm", chưa tìm thấy nghiên cứu nào so sánh trực tiếp các thời điểm trồng bổ sung sau khi bắt đầu ANR. Độ tàn che có bằng chứng; mốc năm thì chưa.
 

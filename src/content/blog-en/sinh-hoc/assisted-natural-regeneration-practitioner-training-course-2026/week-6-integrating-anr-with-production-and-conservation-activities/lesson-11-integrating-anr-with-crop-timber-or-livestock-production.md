@@ -202,7 +202,7 @@ ANR Alliance et al. (2026) list six barriers: insecure rights to land and trees;
 
 ## 7. From farms to production forests
 
-On community land, in secondary forests and in logged-over forests, natural regeneration can also be combined with food crops, agroforestry or enrichment planting of valuable timber species (→ ANR case studies with enrichment planting). The six cases below move from field to forest.
+On community land, in secondary forests and in logged-over forests, natural regeneration can also be combined with food crops, agroforestry or enrichment planting of valuable timber species (→ [ANR case studies with enrichment planting](/en/blog/case-studies-of-anr-part-2-with-enrichment-planting/)). The six cases below move from field to forest.
 
 **Firebreaks planted with food crops (Philippines).** Under FAO's ANR manual (FAO, 2019), firebreaks should be at least 6–8 m wide and cleared at least three times a year. To make clearing cheaper, people are encouraged to plant taro (*Colocasia esculenta*), pigeon pea (*Cajanus cajan*), pineapple, sweet potato, cassava, ginger and banana on the firebreaks; the plants must be succulent and green so they do not become fuel. That gives the growers a reason to keep fire out of the ANR site.
 

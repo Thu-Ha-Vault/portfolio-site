@@ -152,7 +152,7 @@ Compacted soil, lost topsoil or drought make it hard for seedlings to survive. T
 
 The barrier is seed limitation: missing poorly dispersed species, late-successional species, or species with cultural or economic value. Enrichment planting adds trees when natural regeneration falls short, and also brings in poorly dispersed species or species with particular germination timing (ANR Alliance et al., 2026, p. 7); species of high cultural or economic value belong to tier 5. In the decision table in section 5, the signal for enrichment planting is a regenerant density below the threshold and no remnant forest or mother trees nearby (FAO, 2019, p. 9).
 
-Circular 29/2018 has a separate measure, "protected natural regeneration with enrichment planting." Under the text as issued in 2018, enrichment species must be native, and planting density depends on the number of existing regenerants but may not exceed 800 trees/ha (Bộ Nông nghiệp và Phát triển nông thôn, 2018). Detailed techniques are in the article on ANR with enrichment planting.
+Circular 29/2018 has a separate measure, "protected natural regeneration with enrichment planting." Under the text as issued in 2018, enrichment species must be native, and planting density depends on the number of existing regenerants but may not exceed 800 trees/ha (Bộ Nông nghiệp và Phát triển nông thôn, 2018). Detailed techniques are in [the article on ANR with enrichment planting](/en/blog/case-studies-of-anr-part-2-with-enrichment-planting/).
 
 ### 2.8. Social measures and traditional knowledge
 
