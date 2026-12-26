@@ -2,11 +2,6 @@
  "host": "thuha.ceovanta.com",
  "log": [
   {
-   "at": "2026-12-10T05:35:41Z",
-   "status": 200,
-   "urls": 12
-  },
-  {
    "at": "2026-12-10T10:34:42Z",
    "status": 200,
    "urls": 16
@@ -250,16 +245,21 @@
    "at": "2026-12-26T10:18:49Z",
    "status": 200,
    "urls": 28
+  },
+  {
+   "at": "2026-12-26T10:50:29Z",
+   "status": 200,
+   "urls": 27
   }
  ],
  "sent": {
   "https://thuha.ceovanta.com/": {
-   "at": "2026-12-26T10:18:49Z",
-   "hash": "8fa4a91271483fdd"
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "f4951302a02ca49d"
   },
   "https://thuha.ceovanta.com/blog/": {
-   "at": "2026-12-26T10:18:49Z",
-   "hash": "560b90dceef65ac2"
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "d62565b5505468fd"
   },
   "https://thuha.ceovanta.com/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-25T04:52:15Z",
@@ -310,8 +310,8 @@
    "hash": "09de7076c893820d"
   },
   "https://thuha.ceovanta.com/blog/biophysical-barriers-and-enabling-factors-for-assisted-natural-regeneration/": {
-   "at": "2026-12-26T10:18:49Z",
-   "hash": "f4b52361e1fc929b"
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "41d3cc744d1eba25"
   },
   "https://thuha.ceovanta.com/blog/bo-xuong-dong-vat-co-xuong-song-o-can-bo-sat-thu-va-chim/": {
    "at": "2026-12-25T14:20:06Z",
@@ -349,6 +349,14 @@
    "at": "2026-12-16T10:35:06Z",
    "hash": "251cf83f9fc06fb4"
   },
+  "https://thuha.ceovanta.com/blog/case-studies-of-anr-part-1-without-enrichment-planting/": {
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "96c7a0f4577815e5"
+  },
+  "https://thuha.ceovanta.com/blog/case-studies-of-anr-part-2-with-enrichment-planting/": {
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "535cb7f29a944299"
+  },
   "https://thuha.ceovanta.com/blog/case-study/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "b824de5667c4d040"
@@ -374,12 +382,12 @@
    "hash": "6cccb5b39e269b13"
   },
   "https://thuha.ceovanta.com/blog/conducting-assessments-of-the-social-landscape/": {
-   "at": "2026-12-26T10:18:49Z",
-   "hash": "9bdc5b1426652f06"
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "c80c5d294f3c6b02"
   },
   "https://thuha.ceovanta.com/blog/conducting-biophysical-assessments-at-site-and-landscape-scale/": {
-   "at": "2026-12-26T10:18:49Z",
-   "hash": "f0cf27cec5afe13d"
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "dac03f3c07a6c95a"
   },
   "https://thuha.ceovanta.com/blog/cte-and-set-operations/": {
    "at": "2026-12-16T10:35:06Z",
@@ -546,12 +554,12 @@
    "hash": "89aa47e2d0e24cb3"
   },
   "https://thuha.ceovanta.com/blog/integrating-anr-with-crop-timber-or-livestock-production/": {
-   "at": "2026-12-26T10:18:49Z",
-   "hash": "cefa61d533708ea2"
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "91945340cc6cce66"
   },
   "https://thuha.ceovanta.com/blog/integrating-anr-with-ecosystem-restoration-and-biodiversity-conservation/": {
-   "at": "2026-12-26T10:18:49Z",
-   "hash": "f848db87ee29af31"
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "de826eff0eb1fe72"
   },
   "https://thuha.ceovanta.com/blog/introduction-to-anr/": {
    "at": "2026-12-26T10:18:49Z",
@@ -686,16 +694,16 @@
    "hash": "9b9850fed5eacb4c"
   },
   "https://thuha.ceovanta.com/blog/modalities-and-practices-of-anr-in-the-context/": {
-   "at": "2026-12-26T10:18:49Z",
-   "hash": "d844f4ab972338e1"
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "dcd8df0753acc7e9"
   },
   "https://thuha.ceovanta.com/blog/modes-et-structure-de-la-phrase-thuc-va-cau-truc-cau/": {
    "at": "2026-12-24T07:25:20Z",
    "hash": "4daa176630493c97"
   },
   "https://thuha.ceovanta.com/blog/monitoring-anr-part-1-establishing-baseline-control-and-reference-sites-and-data/": {
-   "at": "2026-12-26T05:18:46Z",
-   "hash": "8924dead79b00928"
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "b883bec10698be0d"
   },
   "https://thuha.ceovanta.com/blog/monitoring-anr-part-2-assessing-outcomes-and-adaptive-management/": {
    "at": "2026-12-26T05:18:46Z",
@@ -806,8 +814,8 @@
    "hash": "764ef193cac77ce9"
   },
   "https://thuha.ceovanta.com/blog/practitioner-perspectives-on-anr-implementation/": {
-   "at": "2026-12-26T10:18:49Z",
-   "hash": "b690a6a23b1b416e"
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "47f5730b56e79bb8"
   },
   "https://thuha.ceovanta.com/blog/prepare-data-for-exploration/": {
    "at": "2026-12-16T10:35:06Z",
@@ -1062,8 +1070,8 @@
    "hash": "67e096e52708878d"
   },
   "https://thuha.ceovanta.com/en/blog/": {
-   "at": "2026-12-26T10:18:49Z",
-   "hash": "d0313921e3803730"
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "c87f38242706eeeb"
   },
   "https://thuha.ceovanta.com/en/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-25T04:52:15Z",
@@ -1114,8 +1122,8 @@
    "hash": "f8a569aaa96bb95c"
   },
   "https://thuha.ceovanta.com/en/blog/biophysical-barriers-and-enabling-factors-for-assisted-natural-regeneration/": {
-   "at": "2026-12-26T10:18:49Z",
-   "hash": "3b462e57569d2175"
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "ba6ab91b3ee08b52"
   },
   "https://thuha.ceovanta.com/en/blog/bo-xuong-dong-vat-co-xuong-song-o-can-bo-sat-thu-va-chim/": {
    "at": "2026-12-25T14:20:06Z",
@@ -1153,6 +1161,14 @@
    "at": "2026-12-16T10:35:06Z",
    "hash": "2b8764711476b65f"
   },
+  "https://thuha.ceovanta.com/en/blog/case-studies-of-anr-part-1-without-enrichment-planting/": {
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "cb3a9546c0f4ccf2"
+  },
+  "https://thuha.ceovanta.com/en/blog/case-studies-of-anr-part-2-with-enrichment-planting/": {
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "9ac0ca23c6f29ee3"
+  },
   "https://thuha.ceovanta.com/en/blog/case-study/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "7c9fc1bfd551f76f"
@@ -1178,12 +1194,12 @@
    "hash": "0c637a818bdbbe39"
   },
   "https://thuha.ceovanta.com/en/blog/conducting-assessments-of-the-social-landscape/": {
-   "at": "2026-12-26T10:18:49Z",
-   "hash": "a120ac5a31edd0a6"
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "0c7210c7562f4373"
   },
   "https://thuha.ceovanta.com/en/blog/conducting-biophysical-assessments-at-site-and-landscape-scale/": {
-   "at": "2026-12-26T10:18:49Z",
-   "hash": "6f0e366bfeff2c73"
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "ae13cf9aee3ebc2a"
   },
   "https://thuha.ceovanta.com/en/blog/cte-and-set-operations/": {
    "at": "2026-12-16T10:35:06Z",
@@ -1350,12 +1366,12 @@
    "hash": "d342675bbcfc9549"
   },
   "https://thuha.ceovanta.com/en/blog/integrating-anr-with-crop-timber-or-livestock-production/": {
-   "at": "2026-12-26T10:18:49Z",
-   "hash": "4b5915b589d8727b"
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "095e1cca6456e63b"
   },
   "https://thuha.ceovanta.com/en/blog/integrating-anr-with-ecosystem-restoration-and-biodiversity-conservation/": {
-   "at": "2026-12-26T10:18:49Z",
-   "hash": "657dcd5cb373af54"
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "6d917aac80db3dde"
   },
   "https://thuha.ceovanta.com/en/blog/introduction-to-anr/": {
    "at": "2026-12-26T10:18:49Z",
@@ -1490,16 +1506,16 @@
    "hash": "939acf351ccab0ff"
   },
   "https://thuha.ceovanta.com/en/blog/modalities-and-practices-of-anr-in-the-context/": {
-   "at": "2026-12-26T10:18:49Z",
-   "hash": "882d51ea63cbf26a"
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "91d51c63e9a1d729"
   },
   "https://thuha.ceovanta.com/en/blog/modes-et-structure-de-la-phrase-thuc-va-cau-truc-cau/": {
    "at": "2026-12-24T07:25:20Z",
    "hash": "d5d84092dc50c0f6"
   },
   "https://thuha.ceovanta.com/en/blog/monitoring-anr-part-1-establishing-baseline-control-and-reference-sites-and-data/": {
-   "at": "2026-12-26T05:18:46Z",
-   "hash": "ac74c2af7af8f81d"
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "6f1d8363bb9d8971"
   },
   "https://thuha.ceovanta.com/en/blog/monitoring-anr-part-2-assessing-outcomes-and-adaptive-management/": {
    "at": "2026-12-26T05:18:46Z",
@@ -1610,8 +1626,8 @@
    "hash": "f3f783c7e51c798e"
   },
   "https://thuha.ceovanta.com/en/blog/practitioner-perspectives-on-anr-implementation/": {
-   "at": "2026-12-26T10:18:49Z",
-   "hash": "2d420bc087e7a10b"
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "b09c18898ad077e4"
   },
   "https://thuha.ceovanta.com/en/blog/prepare-data-for-exploration/": {
    "at": "2026-12-16T10:35:06Z",
@@ -1950,8 +1966,8 @@
    "hash": "7b6797785fdc90c6"
   },
   "https://thuha.ceovanta.com/topics/": {
-   "at": "2026-12-26T10:18:49Z",
-   "hash": "19894f07d0d4d999"
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "70826b7f2281978a"
   },
   "https://thuha.ceovanta.com/topics/ai-development/": {
    "at": "2026-12-08T07:11:02Z",
@@ -1962,8 +1978,8 @@
    "hash": "c73ec457fe59c8f2"
   },
   "https://thuha.ceovanta.com/topics/assisted-natural-regeneration-practitioner-training-course-2026/": {
-   "at": "2026-12-26T10:18:49Z",
-   "hash": "47c40562f3ea5328"
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "99d5c833927b2fa4"
   },
   "https://thuha.ceovanta.com/topics/biochemistry-and-molecular-biology/": {
    "at": "2026-12-26T01:51:07Z",
@@ -1982,8 +1998,8 @@
    "hash": "8c1bdbfee939932f"
   },
   "https://thuha.ceovanta.com/topics/biology/": {
-   "at": "2026-12-26T10:18:49Z",
-   "hash": "d6ce0b5768b20fe6"
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "df8e3bbd2fdab142"
   },
   "https://thuha.ceovanta.com/topics/biophysical-and-socioeconomic-barriers-and-enabling-factors/": {
    "at": "2026-12-26T10:18:49Z",
@@ -2000,6 +2016,10 @@
   "https://thuha.ceovanta.com/topics/business/": {
    "at": "2026-12-08T07:11:02Z",
    "hash": "ca3a136b04a63b44"
+  },
+  "https://thuha.ceovanta.com/topics/case-studies-of-anr-implementation-practices-and-outcomes/": {
+   "at": "2026-12-26T10:50:29Z",
+   "hash": "485700068c1ba983"
   },
   "https://thuha.ceovanta.com/topics/communicating-the-benefits-and-outcomes-of-anr/": {
    "at": "2026-12-26T05:54:49Z",
