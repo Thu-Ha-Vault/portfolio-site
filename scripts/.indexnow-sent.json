@@ -2,11 +2,6 @@
  "host": "thuha.ceovanta.com",
  "log": [
   {
-   "at": "2026-12-11T05:38:38Z",
-   "status": 200,
-   "urls": 16
-  },
-  {
    "at": "2026-12-11T10:29:02Z",
    "status": 200,
    "urls": 20
@@ -250,16 +245,21 @@
    "at": "2026-12-26T15:45:35Z",
    "status": 200,
    "urls": 22
+  },
+  {
+   "at": "2026-12-26T16:48:46Z",
+   "status": 200,
+   "urls": 13
   }
  ],
  "sent": {
   "https://thuha.ceovanta.com/": {
-   "at": "2026-12-26T15:45:35Z",
-   "hash": "5e1fa7d2dc3e66c2"
+   "at": "2026-12-26T16:48:46Z",
+   "hash": "95506563528e22a7"
   },
   "https://thuha.ceovanta.com/blog/": {
-   "at": "2026-12-26T15:45:35Z",
-   "hash": "5a2236ebb47f4b15"
+   "at": "2026-12-26T16:48:46Z",
+   "hash": "9fa282fd12b34567"
   },
   "https://thuha.ceovanta.com/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-25T04:52:15Z",
@@ -564,6 +564,10 @@
   "https://thuha.ceovanta.com/blog/he-sinh-thai-va-sinh-quyen/": {
    "at": "2026-12-26T05:18:46Z",
    "hash": "d80d5ebe32e1d0ce"
+  },
+  "https://thuha.ceovanta.com/blog/hoa-hoc-hoa-dai-cuong-hoa-phan-tich-hoa-huu-co/": {
+   "at": "2026-12-26T16:48:46Z",
+   "hash": "b39f6e9125eceab2"
   },
   "https://thuha.ceovanta.com/blog/hoat-do-enzyme/": {
    "at": "2026-12-26T00:51:41Z",
@@ -1021,6 +1025,10 @@
    "at": "2026-12-25T19:15:29Z",
    "hash": "958cc45ce0cc9744"
   },
+  "https://thuha.ceovanta.com/blog/toan-hoc-dai-so-tuyen-tinh-giai-tich-xac-suat-thong-ke/": {
+   "at": "2026-12-26T16:48:46Z",
+   "hash": "41dcaf1aa1c4d6de"
+  },
   "https://thuha.ceovanta.com/blog/toan-va-thong-ke-cho-sinh-hoc/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "58afb8702cc2c7e5"
@@ -1069,6 +1077,10 @@
    "at": "2026-12-16T10:35:06Z",
    "hash": "3006378f8bfae6a1"
   },
+  "https://thuha.ceovanta.com/blog/vat-ly-dai-cuong-co-nhiet-dien-quang/": {
+   "at": "2026-12-26T16:48:46Z",
+   "hash": "be2395aa0ceccd25"
+  },
   "https://thuha.ceovanta.com/blog/verbes-pronominaux-modaux-impersonnels-et-infinitif-dong-tu-phan-than-khuyet-thi/": {
    "at": "2026-12-24T05:50:45Z",
    "hash": "72021f8806fc2080"
@@ -1094,16 +1106,16 @@
    "hash": "8e574b83d183aa5f"
   },
   "https://thuha.ceovanta.com/blog/xac-dinh-mot-so-tinh-chat-cua-protein/": {
-   "at": "2026-12-26T00:51:41Z",
-   "hash": "4909d79268d08f10"
+   "at": "2026-12-26T16:48:46Z",
+   "hash": "cf0b7096fd2e992b"
   },
   "https://thuha.ceovanta.com/blog/xac-dinh-muc-do-o-nhiem-moi-truong-lao-dong-do-tac-dong-dong-thoi-cua-nhieu-yeu/": {
    "at": "2026-12-24T17:50:44Z",
    "hash": "67e096e52708878d"
   },
   "https://thuha.ceovanta.com/en/blog/": {
-   "at": "2026-12-26T15:45:35Z",
-   "hash": "d29f73b7b151f800"
+   "at": "2026-12-26T16:48:46Z",
+   "hash": "0c939853d47520d7"
   },
   "https://thuha.ceovanta.com/en/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-25T04:52:15Z",
@@ -1408,6 +1420,10 @@
   "https://thuha.ceovanta.com/en/blog/he-sinh-thai-va-sinh-quyen/": {
    "at": "2026-12-26T05:18:46Z",
    "hash": "de7e1a2f1b961a7a"
+  },
+  "https://thuha.ceovanta.com/en/blog/hoa-hoc-hoa-dai-cuong-hoa-phan-tich-hoa-huu-co/": {
+   "at": "2026-12-26T16:48:46Z",
+   "hash": "f4484883225b90fe"
   },
   "https://thuha.ceovanta.com/en/blog/hoat-do-enzyme/": {
    "at": "2026-12-26T00:51:41Z",
@@ -1865,6 +1881,10 @@
    "at": "2026-12-25T19:15:29Z",
    "hash": "194497e8b64b74fd"
   },
+  "https://thuha.ceovanta.com/en/blog/toan-hoc-dai-so-tuyen-tinh-giai-tich-xac-suat-thong-ke/": {
+   "at": "2026-12-26T16:48:46Z",
+   "hash": "ec57923208bb1414"
+  },
   "https://thuha.ceovanta.com/en/blog/toan-va-thong-ke-cho-sinh-hoc/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "ca662d0fe365905d"
@@ -1913,6 +1933,10 @@
    "at": "2026-12-16T10:35:06Z",
    "hash": "eec77e1f2f488b82"
   },
+  "https://thuha.ceovanta.com/en/blog/vat-ly-dai-cuong-co-nhiet-dien-quang/": {
+   "at": "2026-12-26T16:48:46Z",
+   "hash": "76b620948200a911"
+  },
   "https://thuha.ceovanta.com/en/blog/verbes-pronominaux-modaux-impersonnels-et-infinitif-dong-tu-phan-than-khuyet-thi/": {
    "at": "2026-12-24T05:50:45Z",
    "hash": "fd3365319861c959"
@@ -1938,8 +1962,8 @@
    "hash": "724bd4393d0da7d5"
   },
   "https://thuha.ceovanta.com/en/blog/xac-dinh-mot-so-tinh-chat-cua-protein/": {
-   "at": "2026-12-26T00:51:41Z",
-   "hash": "1aa86f63697cb5e9"
+   "at": "2026-12-26T16:48:46Z",
+   "hash": "98bbd619558e375c"
   },
   "https://thuha.ceovanta.com/projects/": {
    "at": "2026-12-24T05:50:45Z",
@@ -2030,8 +2054,8 @@
    "hash": "7b6797785fdc90c6"
   },
   "https://thuha.ceovanta.com/topics/": {
-   "at": "2026-12-26T15:45:35Z",
-   "hash": "ad89be012fd92905"
+   "at": "2026-12-26T16:48:46Z",
+   "hash": "03f3c1bba4c6227e"
   },
   "https://thuha.ceovanta.com/topics/ai-cybersecurity-and-governance-columbia-university/": {
    "at": "2026-12-26T11:47:51Z",
@@ -2216,6 +2240,10 @@
   "https://thuha.ceovanta.com/topics/tutorial/": {
    "at": "2026-12-08T07:11:02Z",
    "hash": "f168b0fba6335ee7"
+  },
+  "https://thuha.ceovanta.com/topics/university-courses/": {
+   "at": "2026-12-26T16:48:46Z",
+   "hash": "179714b87270ca03"
   },
   "https://thuha.ceovanta.com/topics/vertebrate-zoology/": {
    "at": "2026-12-25T19:50:09Z",
