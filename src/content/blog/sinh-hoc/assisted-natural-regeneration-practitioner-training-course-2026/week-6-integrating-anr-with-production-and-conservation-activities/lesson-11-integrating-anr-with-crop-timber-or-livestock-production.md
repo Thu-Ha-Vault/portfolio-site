@@ -171,7 +171,7 @@ Mật độ cây ở silvopastoral (558 cây/ha) cao hơn silvoarable trồng ng
 
 Hệ chăn thả thường được cho là chịu được nhiều cây hơn hệ trồng trọt, vì cây cho thức ăn mùa khô còn nhiều cây trồng cần nhiều sáng (ANR Alliance et al., 2026). Số liệu Kenya nghiêng về phía đó, nhưng chênh lệch mật độ cây không có ý nghĩa thống kê, nên đây mới là xu hướng. Khả năng chịu bóng của cỏ có cơ sở thực nghiệm: Jose và Dollinger (2019) dẫn thí nghiệm chậu của Pang et al. (2019a) trên 43 loài cỏ và cây họ Đậu làm thức ăn; dưới bóng vừa (45 % ánh sáng), năng suất năm cao hơn nắng toàn phần ở cả 43 loài, và cỏ C3 chịu bóng tốt hơn cỏ C4. Thí nghiệm loại bỏ cạnh tranh rễ và cấp đủ nước, dinh dưỡng, nên ngoài đồng mức lợi có thể nhỏ hơn.
 
-Hệ silvopastoral thâm canh ở Colombia và Mexico dùng cây và cây bụi bản địa để phục hồi đồng cỏ nuôi bò (Murgueitio et al., 2011), nhưng cây bụi làm thức ăn ở đó được trồng ở mật độ trên 10.000 cây/ha, không phải tái sinh tự nhiên (→ kinh nghiệm thực hành ANR).
+Hệ silvopastoral thâm canh ở Colombia và Mexico dùng cây và cây bụi bản địa để phục hồi đồng cỏ nuôi bò (Murgueitio et al., 2011), nhưng cây bụi làm thức ăn ở đó được trồng ở mật độ trên 10.000 cây/ha, không phải tái sinh tự nhiên (→ [kinh nghiệm thực hành ANR](/blog/practitioner-perspectives-on-anr-implementation/)).
 
 ## 5. Bao nhiêu cây là đủ?
 

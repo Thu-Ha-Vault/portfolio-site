@@ -172,7 +172,7 @@ Tree density in the silvopastoral system (558 trees/ha) was higher than in maize
 
 Grazing systems are often said to tolerate more trees than cropping systems, because trees provide dry-season fodder while many crops need a lot of light (ANR Alliance et al., 2026). The Kenyan data lean that way, but the difference in tree density was not statistically significant, so it is still only a trend. Grass shade tolerance does have experimental support: Jose and Dollinger (2019) cite a pot experiment by Pang et al. (2019a) on 43 forage grass and legume species; under moderate shade (45% light), annual yield was higher than in full sun for all 43 species, and C3 grasses tolerated shade better than C4 grasses. The experiment removed root competition and supplied ample water and nutrients, so the benefit in the field may be smaller.
 
-Intensive silvopastoral systems in Colombia and Mexico use native trees and shrubs to rehabilitate cattle pastures (Murgueitio et al., 2011), but the fodder shrubs there are planted at densities above 10,000 plants/ha, not naturally regenerated (→ practitioner experience with ANR).
+Intensive silvopastoral systems in Colombia and Mexico use native trees and shrubs to rehabilitate cattle pastures (Murgueitio et al., 2011), but the fodder shrubs there are planted at densities above 10,000 plants/ha, not naturally regenerated (→ [practitioner experience with ANR](/en/blog/practitioner-perspectives-on-anr-implementation/)).
 
 ## 5. How many trees are enough?
 

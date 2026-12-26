@@ -29,5 +29,5 @@ isIndex: true
 - [Week 5: Assessing the costs and benefits of ANR implementation](/topics/assessing-the-costs-and-benefits-of-anr-implementation/)
 - [Week 6: Integrating ANR with production and conservation activities](/topics/integrating-anr-with-production-and-conservation-activities/)
 - [Week 7: Monitoring and assessment of ANR](/topics/monitoring-and-assessment-of-anr/)
-- Week 8: Communicating the benefits and outcomes of ANR
+- [Week 8: Communicating the benefits and outcomes of ANR](/topics/communicating-the-benefits-and-outcomes-of-anr/)
 - _Glossary - Assisted natural regeneration (ANR)
