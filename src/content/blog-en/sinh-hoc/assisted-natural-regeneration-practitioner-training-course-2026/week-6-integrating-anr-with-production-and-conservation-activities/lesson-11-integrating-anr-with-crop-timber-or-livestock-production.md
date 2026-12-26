@@ -198,7 +198,7 @@ ANR Alliance et al. (2026) list six barriers: insecure rights to land and trees;
 
 **Gender.** FMNR is said to strengthen women's position because it meets the firewood needs women usually handle, but norms in some places restrict their rights to trees (ANR Alliance et al., 2026). Which effect wins out in a given place is still an open question that needs field data.
 
-**What helps.** The recommended measures are training that draws out local knowledge; project staff acting as facilitators rather than experts; farmer-to-farmer learning; action research with farmers; respect for self-determination over land and trees; and stronger local bylaws on access to trees and benefit sharing (ANR Alliance et al., 2026; Reij & Garrity, 2016). See also socio-economic barriers to ANR.
+**What helps.** The recommended measures are training that draws out local knowledge; project staff acting as facilitators rather than experts; farmer-to-farmer learning; action research with farmers; respect for self-determination over land and trees; and stronger local bylaws on access to trees and benefit sharing (ANR Alliance et al., 2026; Reij & Garrity, 2016). See also [socio-economic barriers to ANR](/en/blog/socio-economic-and-policy-barriers-and-enabling-factors-for-assisted-natural-reg/).
 
 ## 7. From farms to production forests
 

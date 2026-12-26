@@ -79,7 +79,7 @@ Các mô tả về VQG hay nêu lượng mưa 1.500–2.000 mm/năm, độ ẩm 
 
 </div>
 
-Bộ yếu tố này cũng là khung của đánh giá lý sinh hiện trường (xem đánh giá lý sinh ở quy mô điểm và cảnh quan).
+Bộ yếu tố này cũng là khung của đánh giá lý sinh hiện trường (xem [đánh giá lý sinh ở quy mô điểm và cảnh quan](/blog/conducting-biophysical-assessments-at-site-and-landscape-scale/)).
 
 ### 2.5. Thời tiết trong đợt thực tập 2023
 

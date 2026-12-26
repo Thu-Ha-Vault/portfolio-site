@@ -197,7 +197,7 @@ ANR Alliance et al. (2026) nêu sáu rào cản: quyền với đất và cây k
 
 **Giới.** FMNR được cho là trao quyền cho phụ nữ vì đáp ứng nhu cầu củi mà phụ nữ thường lo, nhưng chuẩn mực ở một số nơi lại hạn chế quyền của họ với cây (ANR Alliance et al., 2026). Bên nào trội hơn ở từng nơi vẫn là câu hỏi mở, cần số liệu thực địa.
 
-**Cách thúc đẩy.** Các biện pháp được khuyến nghị: đào tạo khơi tri thức địa phương; cán bộ dự án làm người hỗ trợ (facilitator) thay vì chuyên gia; để nông dân học nông dân; nghiên cứu hành động cùng nông dân; tôn trọng quyền tự quyết với đất và cây; củng cố quy ước địa phương về tiếp cận cây và chia sẻ lợi ích (ANR Alliance et al., 2026; Reij & Garrity, 2016). Xem thêm rào cản kinh tế – xã hội của ANR.
+**Cách thúc đẩy.** Các biện pháp được khuyến nghị: đào tạo khơi tri thức địa phương; cán bộ dự án làm người hỗ trợ (facilitator) thay vì chuyên gia; để nông dân học nông dân; nghiên cứu hành động cùng nông dân; tôn trọng quyền tự quyết với đất và cây; củng cố quy ước địa phương về tiếp cận cây và chia sẻ lợi ích (ANR Alliance et al., 2026; Reij & Garrity, 2016). Xem thêm [rào cản kinh tế – xã hội của ANR](/blog/socio-economic-and-policy-barriers-and-enabling-factors-for-assisted-natural-reg/).
 
 ## 7. Từ nông trại đến rừng sản xuất
 

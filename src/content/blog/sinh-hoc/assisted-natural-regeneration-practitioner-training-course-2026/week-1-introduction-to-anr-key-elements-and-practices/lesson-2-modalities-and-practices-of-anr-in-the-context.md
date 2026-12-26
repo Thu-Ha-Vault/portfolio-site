@@ -89,7 +89,7 @@ Hướng dẫn thực hành của FAO (2019, tr. 16) chia ANR thành sáu bướ
 
 Đánh dấu không gỡ rào cản sinh thái nào. Nó chỉ để người làm cỏ khỏi phát nhầm cây tái sinh. Người làm đi khắp khu, tìm cây gỗ trong đám cỏ, cắm cọc tre và chấm sơn lên đầu cọc cho dễ thấy (FAO, 2019, tr. 16). Khu đất không bị cháy hơn một năm có thể có hàng trăm cây tái sinh dưới cỏ, nên phải chọn: mục tiêu gỗ thì đánh dấu loài cây mục đích; mục tiêu đa dạng sinh học thì ưu tiên loài cuối diễn thế hơn cây tiên phong mọc dày. Trên địa hình dốc vừa, một người đánh dấu được 400–500 điểm trong 1 ha trong 8 giờ (FAO, 2019, tr. 17).
 
-Bằng chứng: mức C; chưa có thí nghiệm so sánh có và không đánh dấu. Ở Việt Nam, điều tra tái sinh thường dùng ô dạng bản trong ô tiêu chuẩn và thang năm cấp của Viện Điều tra Quy hoạch rừng (1995) cho cây triển vọng cao trên 1 m, từ dưới 2.000 cây/ha (kém) đến trên 12.000 cây/ha (rất tốt) (Đỗ Hữu Huy et al., 2020). Cách đặt ô có ở bài về khảo sát hiện trường.
+Bằng chứng: mức C; chưa có thí nghiệm so sánh có và không đánh dấu. Ở Việt Nam, điều tra tái sinh thường dùng ô dạng bản trong ô tiêu chuẩn và thang năm cấp của Viện Điều tra Quy hoạch rừng (1995) cho cây triển vọng cao trên 1 m, từ dưới 2.000 cây/ha (kém) đến trên 12.000 cây/ha (rất tốt) (Đỗ Hữu Huy et al., 2020). Cách đặt ô có ở [bài về khảo sát hiện trường](/blog/conducting-biophysical-assessments-at-site-and-landscape-scale/).
 
 ### 2.2. Đường băng cản lửa và kiểm soát cháy
 
@@ -130,7 +130,7 @@ Theo FAO (2019, tr. 42), nhóm ba người ép cỏ và ring-weeding lần đầ
 
 ### 2.4. Loại trừ chăn thả: rào, rào xã hội, buộc gia súc
 
-Gia súc gặm, giẫm và bẻ cây tái sinh. CI nêu ba cách (Wilson et al., 2022, tr. 41): rào cứng tốn kém và cần bảo trì; rào xã hội (social fencing), tức thoả thuận giữ gia súc ngoài khu tái sinh, rẻ hơn nhưng cần tất cả chủ gia súc tham gia; buộc gia súc đến khi tán cây cao hơn tầm gặm thì ít tốn ban đầu nhưng cũng cần mọi chủ gia súc đồng ý. Phần thể chế có ở bài về rào cản kinh tế – xã hội.
+Gia súc gặm, giẫm và bẻ cây tái sinh. CI nêu ba cách (Wilson et al., 2022, tr. 41): rào cứng tốn kém và cần bảo trì; rào xã hội (social fencing), tức thoả thuận giữ gia súc ngoài khu tái sinh, rẻ hơn nhưng cần tất cả chủ gia súc tham gia; buộc gia súc đến khi tán cây cao hơn tầm gặm thì ít tốn ban đầu nhưng cũng cần mọi chủ gia súc đồng ý. Phần thể chế có ở [bài về rào cản kinh tế – xã hội](/blog/socio-economic-and-policy-barriers-and-enabling-factors-for-assisted-natural-reg/).
 
 Đây là biện pháp có bằng chứng tốt nhất (mức A). Griscom et al. (2009) làm thí nghiệm nhân tố trên đồng cỏ khô nhiệt đới ở Panama: sau 3 năm, loại trừ gia súc làm tăng có ý nghĩa basal area, mật độ thân và độ giàu loài cây gỗ (p < 0,01); gần rừng ven sông, tác động lên đa dạng loài lớn nhất (chỉ số Shannon 3,23 so với 2,78). Uebel et al. (2017) so sánh ba loại hiện trường ở rừng mưa cận nhiệt đới Numinbah (Queensland, Australia), cách rừng còn lại tối đa 120 m: đang chăn thả, đã loại trừ chăn thả, và loại trừ chăn thả cộng 4–6 năm ANR, ở đây là diệt cây bụi ngoại lai bằng thuốc diệt cỏ (Shono et al., 2020). So với điểm không có ANR, điểm có ANR có độ che tán gấp 3, độ giàu loài cây gỗ và cây bụi bản địa gấp 4, mật độ thân cây bản địa hơn 40 lần. Tác giả kết luận chỉ loại trừ chăn thả là không đủ.
 

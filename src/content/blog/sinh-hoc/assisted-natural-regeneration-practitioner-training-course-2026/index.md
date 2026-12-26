@@ -24,7 +24,7 @@ isIndex: true
 
 - [Week 1: Introduction to ANR, key elements and practices](/topics/introduction-to-anr-key-elements-and-practices/)
 - [Week 2: Biophysical and socioeconomic barriers and enabling factors](/topics/biophysical-and-socioeconomic-barriers-and-enabling-factors/)
-- Week 3: Conducting baseline site and landscape assessments
+- [Week 3: Conducting baseline site and landscape assessments](/topics/conducting-baseline-site-and-landscape-assessments/)
 - Week 4: Case studies of ANR implementation Practices and outcomes
 - [Week 5: Assessing the costs and benefits of ANR implementation](/topics/assessing-the-costs-and-benefits-of-anr-implementation/)
 - [Week 6: Integrating ANR with production and conservation activities](/topics/integrating-anr-with-production-and-conservation-activities/)

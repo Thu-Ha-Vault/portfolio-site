@@ -221,7 +221,7 @@ ANR linh hoạt, có thể tích hợp gỗ, cây ăn quả, cây trồng và l�
 
 Mặt còn lại cũng rõ. Chazdon và Guariguata (2016) chỉ ra các thách thức kinh tế, xã hội và pháp lý, và cho rằng cần khuyến khích, quản trị và điều kiện pháp lý phù hợp. Rừng trồng có lợi thế rõ về sản xuất gỗ (Hua et al., 2022), một đánh đổi thật với hộ cần thu nhập ngắn hạn. FAO (2019, tr. 1–2) liệt kê lý do tái sinh tự nhiên hay bị bỏ qua: quyền sử dụng đất không rõ, thiếu khuyến khích cho cộng đồng, và khuyến khích ngược ưu tiên phát rừng non để trồng rừng. Bằng chứng định lượng về thu nhập hộ gia đình từ các dự án ANR hiện chưa tìm thấy trong tài liệu bình duyệt.
 
-Kết luận: lợi ích sinh kế là tiềm năng có điều kiện, không phải kết quả mặc định (→ rào cản kinh tế – xã hội). Mức tin cậy: thấp.
+Kết luận: lợi ích sinh kế là tiềm năng có điều kiện, không phải kết quả mặc định (→ [rào cản kinh tế – xã hội](/blog/socio-economic-and-policy-barriers-and-enabling-factors-for-assisted-natural-reg/)). Mức tin cậy: thấp.
 
 ### 4.5. Bảng chấm điểm bằng chứng
 

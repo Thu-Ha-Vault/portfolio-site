@@ -222,7 +222,7 @@ ANR is flexible and can incorporate timber, fruit trees, crops and non-timber fo
 
 The other side is just as clear. Chazdon and Guariguata (2016) point to economic, social and legal challenges and argue that appropriate incentives, governance and legal conditions are needed. Plantations have a clear advantage in wood production (Hua et al., 2022), a real trade-off for households that need short-term income. FAO (2019, pp. 1–2) lists reasons natural regeneration is often overlooked: unclear land tenure, a lack of incentives for communities, and perverse incentives that favor clearing young forest for plantations. Quantitative evidence on household income from ANR projects has not yet been found in the peer-reviewed literature.
 
-Conclusion: livelihood benefits are a conditional potential, not a default outcome (→ socioeconomic barriers). Confidence: low.
+Conclusion: livelihood benefits are a conditional potential, not a default outcome (→ [socioeconomic barriers](/en/blog/socio-economic-and-policy-barriers-and-enabling-factors-for-assisted-natural-reg/)). Confidence: low.
 
 ### 4.5. Evidence scorecard
 

@@ -79,7 +79,7 @@ Descriptions of the park often quote annual rainfall of 1,500–2,000 mm, 86% hu
 
 </div>
 
-The same set of factors also frames a biophysical site assessment (see biophysical assessment at site and landscape scale).
+The same set of factors also frames a biophysical site assessment (see [biophysical assessment at site and landscape scale](/en/blog/conducting-biophysical-assessments-at-site-and-landscape-scale/)).
 
 ### 2.5. Weather during the 2023 field course
 

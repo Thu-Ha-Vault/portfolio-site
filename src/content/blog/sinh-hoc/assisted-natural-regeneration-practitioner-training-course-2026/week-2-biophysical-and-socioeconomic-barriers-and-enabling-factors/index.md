@@ -21,4 +21,4 @@ description: Lesson 3 Lesson 4
 isIndex: true
 ---
 - [Lesson 3](/blog/biophysical-barriers-and-enabling-factors-for-assisted-natural-regeneration/)
-- Lesson 4
+- [Lesson 4](/blog/socio-economic-and-policy-barriers-and-enabling-factors-for-assisted-natural-reg/)

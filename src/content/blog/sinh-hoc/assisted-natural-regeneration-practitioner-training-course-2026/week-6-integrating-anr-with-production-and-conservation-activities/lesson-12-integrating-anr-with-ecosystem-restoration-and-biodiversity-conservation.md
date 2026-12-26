@@ -158,7 +158,7 @@ Các tài liệu hướng dẫn ANR thường liệt kê một loạt lợi ích
 
 ## 5. ANR trong bốn bối cảnh bảo tồn
 
-**Quyền sử dụng đất quyết định kết quả.** ANR, kể cả FNR, có thể làm ở khu bảo tồn công, khu bảo tồn tư nhân hoặc cộng đồng, cảnh quan sử dụng hỗn hợp và hành lang. Quyền sử dụng (tenure) quyết định ai ra quyết định, loại can thiệp, cách quản lý và ai chăm sóc lâu dài, gắn với khả năng duy trì tài chính và giám sát (ANR Alliance et al., 2026). Ở quy mô cảnh quan, ANR phải phối hợp nhiều chủ đất; xem thêm rào cản kinh tế – xã hội.
+**Quyền sử dụng đất quyết định kết quả.** ANR, kể cả FNR, có thể làm ở khu bảo tồn công, khu bảo tồn tư nhân hoặc cộng đồng, cảnh quan sử dụng hỗn hợp và hành lang. Quyền sử dụng (tenure) quyết định ai ra quyết định, loại can thiệp, cách quản lý và ai chăm sóc lâu dài, gắn với khả năng duy trì tài chính và giám sát (ANR Alliance et al., 2026). Ở quy mô cảnh quan, ANR phải phối hợp nhiều chủ đất; xem thêm [rào cản kinh tế – xã hội](/blog/socio-economic-and-policy-barriers-and-enabling-factors-for-assisted-natural-reg/).
 
 **Khu bảo tồn.** Trong khu bảo tồn, ANR "mở khoá" tái sinh bằng cách gỡ rào cản như cây và động vật xâm hại, xử lý thuỷ văn bị phá và các xâm nhập dạng tuyến (đường, đường ống), đồng thời tăng khả năng chống chịu với cháy rừng và biến đổi khí hậu. Vì tiềm năng tái sinh khác nhau giữa các điểm, ANR cho phép xếp ưu tiên và hỗ trợ đúng chỗ (ANR Alliance et al., 2026). Ở VQG Vũ Quang (Hà Tĩnh), mật độ cây tái sinh dưới tán là 2.500–10.833 cây/ha, và ở hai trạng thái rừng IIIA1, IIIA2, cây tái sinh từ hạt chiếm 54,5–96,2 % (Đỗ Hữu Huy et al., 2020): đó là dấu hiệu tiềm năng tái sinh còn lớn.
 

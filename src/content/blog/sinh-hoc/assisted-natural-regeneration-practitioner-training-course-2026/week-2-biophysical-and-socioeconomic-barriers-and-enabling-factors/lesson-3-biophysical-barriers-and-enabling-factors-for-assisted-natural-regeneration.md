@@ -236,7 +236,7 @@ Với đất trống phủ cỏ tranh, nghiên cứu bình duyệt trực tiếp
 
 ## 8. Từ chẩn đoán đến can thiệp
 
-Khung bộ lọc chỉ có ích khi biến được thành câu hỏi ngoài thực địa. Các chỉ thị tiềm năng tái sinh cần ghi nhận gồm tầng đất mặt và chất hữu cơ, seed bank và seed rain, gốc chồi, cây sót, cây bụi, động vật phát tán và mảnh rừng trong tầm phát tán (Giles et al., 2026). McDonald et al. (2023) dùng chính "mức tiềm năng tái sinh tự nhiên" để chọn cách phục hồi cho một địa điểm. Chazdon (2008) nhấn mạnh cách phục hồi phù hợp phụ thuộc mức suy thoái của rừng, đất và thảm thực vật còn lại. Phương pháp khảo sát chi tiết được bàn trong bài về đánh giá sinh thái – vật lý.
+Khung bộ lọc chỉ có ích khi biến được thành câu hỏi ngoài thực địa. Các chỉ thị tiềm năng tái sinh cần ghi nhận gồm tầng đất mặt và chất hữu cơ, seed bank và seed rain, gốc chồi, cây sót, cây bụi, động vật phát tán và mảnh rừng trong tầm phát tán (Giles et al., 2026). McDonald et al. (2023) dùng chính "mức tiềm năng tái sinh tự nhiên" để chọn cách phục hồi cho một địa điểm. Chazdon (2008) nhấn mạnh cách phục hồi phù hợp phụ thuộc mức suy thoái của rừng, đất và thảm thực vật còn lại. Phương pháp khảo sát chi tiết được bàn trong [bài về đánh giá sinh thái – vật lý](/blog/conducting-biophysical-assessments-at-site-and-landscape-scale/).
 
 ```mermaid
 flowchart TB
@@ -288,7 +288,7 @@ Khu A là nương rẫy bỏ hoang, còn gốc chồi và vài cây gỗ sót, s
 
 Một khu đất cần trợ giúp bao nhiêu tuỳ vào ký ức sinh thái và lịch sử sử dụng đất của nó, như ca Bohol và Zambales cho thấy (Oluwajuwon et al., 2026). Gỡ một rào cản thường chưa đủ, như ở Úc (Uebel et al., 2017); kết quả ổn định nhất đến từ việc gỡ nhiều rào cản cùng lúc (Shoo & Catterall, 2013).
 
-Còn ba khoảng trống: bằng chứng thực nghiệm ở Đông Nam Á và Việt Nam, tác động trực tiếp của chăn thả lên đất, và vai trò định lượng của khí hậu. Trước khi chi tiền cho một khu đất, bạn có thể đi một vòng với bốn câu hỏi ở Hình 3: còn cây sót và chồi gốc không, rừng nguồn có gần không, cỏ dày, cháy hay gia súc có lặp lại không, đất mặt còn không. Câu trả lời cho biết nên để rừng tự về, gỡ cỏ và lửa, hay phải trồng. Rào cản kinh tế, xã hội và chính sách được bàn trong bài tiếp theo.
+Còn ba khoảng trống: bằng chứng thực nghiệm ở Đông Nam Á và Việt Nam, tác động trực tiếp của chăn thả lên đất, và vai trò định lượng của khí hậu. Trước khi chi tiền cho một khu đất, bạn có thể đi một vòng với bốn câu hỏi ở Hình 3: còn cây sót và chồi gốc không, rừng nguồn có gần không, cỏ dày, cháy hay gia súc có lặp lại không, đất mặt còn không. Câu trả lời cho biết nên để rừng tự về, gỡ cỏ và lửa, hay phải trồng. Rào cản kinh tế, xã hội và chính sách được bàn trong [bài tiếp theo](/blog/socio-economic-and-policy-barriers-and-enabling-factors-for-assisted-natural-reg/).
 
 ## Tài liệu tham khảo
 

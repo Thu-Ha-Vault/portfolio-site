@@ -237,7 +237,7 @@ For open land covered by cogongrass, there is little peer-reviewed research in V
 
 ## 8. From diagnosis to intervention
 
-The filter framework is only useful once it turns into questions you can ask in the field. Indicators of regeneration potential to record include topsoil and organic matter, seed bank and seed rain, resprouting stumps, remnant trees, shrubs, seed-dispersing animals and forest patches within dispersal range (Giles et al., 2026). McDonald et al. (2023) use "degree of natural regeneration potential" itself to choose a restoration approach for a site. Chazdon (2008) stresses that the right approach depends on how degraded the forest, soil and remaining vegetation are. Survey methods are covered in detail in the article on biophysical assessments.
+The filter framework is only useful once it turns into questions you can ask in the field. Indicators of regeneration potential to record include topsoil and organic matter, seed bank and seed rain, resprouting stumps, remnant trees, shrubs, seed-dispersing animals and forest patches within dispersal range (Giles et al., 2026). McDonald et al. (2023) use "degree of natural regeneration potential" itself to choose a restoration approach for a site. Chazdon (2008) stresses that the right approach depends on how degraded the forest, soil and remaining vegetation are. Survey methods are covered in detail in [the article on biophysical assessments](/en/blog/conducting-biophysical-assessments-at-site-and-landscape-scale/).
 
 ```mermaid
 flowchart TB
@@ -289,7 +289,7 @@ On many abandoned pastures in humid regions, dispersal limitation is the first b
 
 How much help a site needs depends on its ecological memory and land-use history, as the Bohol and Zambales case shows (Oluwajuwon et al., 2026). Removing a single barrier is often not enough, as in Australia (Uebel et al., 2017); the most consistent results come from removing several barriers at once (Shoo & Catterall, 2013).
 
-Three gaps remain: experimental evidence from Southeast Asia and Vietnam, the direct effect of grazing on soil, and the quantitative role of climate. Before spending money on a site, walk it with the four questions in Figure 3: are there remnant trees and resprouts, is source forest nearby, are dense grass, fire or livestock recurring, and is the topsoil still there? The answers tell you whether to let the forest return on its own, deal with grass and fire, or plant. Socioeconomic and policy barriers are covered in the next article.
+Three gaps remain: experimental evidence from Southeast Asia and Vietnam, the direct effect of grazing on soil, and the quantitative role of climate. Before spending money on a site, walk it with the four questions in Figure 3: are there remnant trees and resprouts, is source forest nearby, are dense grass, fire or livestock recurring, and is the topsoil still there? The answers tell you whether to let the forest return on its own, deal with grass and fire, or plant. Socioeconomic and policy barriers are covered in [the next article](/en/blog/socio-economic-and-policy-barriers-and-enabling-factors-for-assisted-natural-reg/).
 
 ## References
 
