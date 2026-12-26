@@ -308,7 +308,7 @@ Chu trình sinh địa hoá thường chia làm hai kiểu (Odum & Barrett, 2004
 
 Tài nguyên "tái sinh" chỉ tái sinh khi bị khai thác chậm hơn tốc độ phục hồi: nguồn cá bị đánh bắt quá mức hay rừng bị chặt trắng có thể không tự hồi phục.
 
-Phục hồi hệ sinh thái đưa tài nguyên tái sinh trở lại trạng thái tự duy trì. Hướng dẫn tái sinh tự nhiên có hỗ trợ của Learning for Nature (2026) nhấn mạnh rằng nhiều hệ suy thoái vẫn tự phục hồi được nếu gỡ bỏ rào cản tái sinh, với mục tiêu khôi phục cấu trúc, chức năng và đa dạng loài ở quy mô cảnh quan (xem ANR và phục hồi hệ sinh thái). Rừng ngập mặn ven biển là ví dụ gần gũi ở Việt Nam ([Phù Long](/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/)).
+Phục hồi hệ sinh thái đưa tài nguyên tái sinh trở lại trạng thái tự duy trì. Hướng dẫn tái sinh tự nhiên có hỗ trợ của Learning for Nature (2026) nhấn mạnh rằng nhiều hệ suy thoái vẫn tự phục hồi được nếu gỡ bỏ rào cản tái sinh, với mục tiêu khôi phục cấu trúc, chức năng và đa dạng loài ở quy mô cảnh quan (xem [ANR và phục hồi hệ sinh thái](/blog/integrating-anr-with-ecosystem-restoration-and-biodiversity-conservation/)). Rừng ngập mặn ven biển là ví dụ gần gũi ở Việt Nam ([Phù Long](/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/)).
 
 ## 8. Kết luận: học "10%" thế nào cho đúng
 

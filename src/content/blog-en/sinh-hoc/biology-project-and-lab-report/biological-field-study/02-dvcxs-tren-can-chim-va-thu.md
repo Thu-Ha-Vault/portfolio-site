@@ -234,7 +234,7 @@ The output backs up the argument in section 4.1: even with a very small SD, a co
 
 *H. alongensis* is endemic to Vietnam and roosts in caves in limestone karst (Thong et al., 2012a; Thong, 2013). It is listed as Vulnerable (VU) in the 2019 IUCN Red List assessment (Thong & Bates, 2019). Thong (2013) names cave tourism and bat hunting as the two main threats. And Trung Trang Cave is a show cave.
 
-A large colony calling around 78 kHz has now been recorded twice in the same cave, in 2011 (Abramov & Kruskop, 2012) and in 2023. If future surveys follow the same protocol, that series of records could become a simple monitoring indicator, much like the outcome assessment and adaptive management described in the lesson on monitoring forest restoration outcomes.
+A large colony calling around 78 kHz has now been recorded twice in the same cave, in 2011 (Abramov & Kruskop, 2012) and in 2023. If future surveys follow the same protocol, that series of records could become a simple monitoring indicator, much like the outcome assessment and adaptive management described in the [lesson on monitoring forest restoration outcomes](/en/blog/monitoring-anr-part-2-assessing-outcomes-and-adaptive-management/).
 
 ## 5. Appendix: birds recorded on the transect
 

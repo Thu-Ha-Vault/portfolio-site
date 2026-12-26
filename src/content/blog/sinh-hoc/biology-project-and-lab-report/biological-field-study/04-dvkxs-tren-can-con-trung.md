@@ -234,7 +234,7 @@ Mỗi loại bẫy chỉ lấy được một phần của quần xã côn trùn
 
 Với bộ mẫu này, Ĉ ở mức loài chỉ 0,016–0,182, đường tích luỹ gần như trùng đường 1:1 (Hình 3), và Chao1 dao động từ 56,8 đến 72,5. Kết luận đúng là chưa đủ dữ liệu để ước lượng độ phong phú loài, chứ không phải "tuyến Ao Ếch có khoảng 70 loài bướm"; 12 mẫu cũng không dùng được để so sánh đa dạng giữa các tuyến hay các năm. Ĉ = 0,847 ở mức họ trông cao chỉ vì số họ bướm vốn rất ít, và không nói gì về số loài.
 
-Bộ mẫu vẫn có giá trị như một danh sách ghi nhận hiện diện (presence-only) có ngày, giờ, tuyến và ảnh để kiểm tra lại. Giá trị đó tăng khi định danh theo hệ thống hiện đại, công khai mức tin cậy từng mẫu, và đặt cạnh khảo sát dài hạn trên cùng tuyến (Lê Bảo Thanh et al., 2025). Giám sát đa dạng chỉ có nghĩa khi thiết kế lặp lại được (đánh giá kết quả và quản lý thích ứng). Thiết kế tối thiểu cho một đợt thực tập sau:
+Bộ mẫu vẫn có giá trị như một danh sách ghi nhận hiện diện (presence-only) có ngày, giờ, tuyến và ảnh để kiểm tra lại. Giá trị đó tăng khi định danh theo hệ thống hiện đại, công khai mức tin cậy từng mẫu, và đặt cạnh khảo sát dài hạn trên cùng tuyến (Lê Bảo Thanh et al., 2025). Giám sát đa dạng chỉ có nghĩa khi thiết kế lặp lại được ([đánh giá kết quả và quản lý thích ứng](/blog/monitoring-anr-part-2-assessing-outcomes-and-adaptive-management/)). Thiết kế tối thiểu cho một đợt thực tập sau:
 
 1. Một transect cố định, đi lặp lại vài buổi cùng khung giờ.
 2. Ghi giờ bắt đầu, giờ kết thúc, quãng đường, số người thu, thời tiết.

@@ -232,7 +232,7 @@ Kết quả khớp với lập luận ở mục 4.1: dù SD rất nhỏ, một �
 
 *H. alongensis* là loài đặc hữu Việt Nam, sống trong hang trên núi đá vôi (Thong et al., 2012a; Thong, 2013), được xếp hạng Sắp nguy cấp (Vulnerable, VU) trong đánh giá của Sách Đỏ IUCN năm 2019 (Thong & Bates, 2019). Thong (2013) nêu hai mối đe doạ chính là du lịch hang động và săn bắt dơi. Mà Động Trung Trang lại chính là một hang du lịch.
 
-Một đàn dơi lớn kêu quanh 78 kHz đã được ghi nhận hai lần trong cùng hang, năm 2011 (Abramov & Kruskop, 2012) và năm 2023. Nếu các đợt khảo sát sau ghi theo cùng giao thức, chuỗi ghi nhận này có thể thành một chỉ số giám sát đơn giản, giống cách đánh giá kết quả và quản lý thích ứng trong bài về giám sát kết quả phục hồi rừng.
+Một đàn dơi lớn kêu quanh 78 kHz đã được ghi nhận hai lần trong cùng hang, năm 2011 (Abramov & Kruskop, 2012) và năm 2023. Nếu các đợt khảo sát sau ghi theo cùng giao thức, chuỗi ghi nhận này có thể thành một chỉ số giám sát đơn giản, giống cách đánh giá kết quả và quản lý thích ứng trong [bài về giám sát kết quả phục hồi rừng](/blog/monitoring-anr-part-2-assessing-outcomes-and-adaptive-management/).
 
 ## 5. Phụ lục: chim ghi nhận trên tuyến
 

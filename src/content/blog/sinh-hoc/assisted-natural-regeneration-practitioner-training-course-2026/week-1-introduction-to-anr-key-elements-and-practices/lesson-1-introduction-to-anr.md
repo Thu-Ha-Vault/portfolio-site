@@ -312,7 +312,7 @@ Việt Nam là một ví dụ rõ về câu hỏi tăng che phủ bằng cách n
 
 ## 7. Kết luận
 
-ANR là một vùng trên dải can thiệp, không phải phương pháp luôn tốt hơn trồng rừng; nó hợp lý khi địa điểm còn cây con, chồi gốc hoặc nguồn hạt, đất chưa kiệt và rào cản kiểm soát được. Với một khu cụ thể, việc đầu tiên là đếm cây tái sinh trên đủ số ô, rồi xác định nguồn hạt và các rào cản. Sau đó chọn mức can thiệp thấp nhất đủ để rừng quay lại và theo dõi vài năm (mục 5). Các bài tiếp theo đi sâu vào kỹ thuật ANR, rào cản sinh thái và xã hội (mục 3 và 4.4), [lợi ích tài chính](/blog/assessing-the-benefits-of-anr-and-modeling-financial-flows-over-time/) và vai trò của ANR trong bảo tồn.
+ANR là một vùng trên dải can thiệp, không phải phương pháp luôn tốt hơn trồng rừng; nó hợp lý khi địa điểm còn cây con, chồi gốc hoặc nguồn hạt, đất chưa kiệt và rào cản kiểm soát được. Với một khu cụ thể, việc đầu tiên là đếm cây tái sinh trên đủ số ô, rồi xác định nguồn hạt và các rào cản. Sau đó chọn mức can thiệp thấp nhất đủ để rừng quay lại và theo dõi vài năm (mục 5). Các bài tiếp theo đi sâu vào kỹ thuật ANR, rào cản sinh thái và xã hội (mục 3 và 4.4), [lợi ích tài chính](/blog/assessing-the-benefits-of-anr-and-modeling-financial-flows-over-time/) và [vai trò của ANR trong bảo tồn](/blog/integrating-anr-with-ecosystem-restoration-and-biodiversity-conservation/).
 
 ## Thuật ngữ
 

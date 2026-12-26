@@ -213,7 +213,7 @@ Trên đất cộng đồng, rừng thứ sinh và rừng sau khai thác, tái s
 
 **Atlantic Forest (Brazil).** Khu nghiên cứu 36 ha trước kia là một khảm đồng cỏ và rừng non. Ba mươi ba năm trước, 26 ha được trồng bổ sung cây con của ba loài gỗ mọc nhanh địa phương; 10 ha liền kề để tự tái sinh, không trồng gì. Tổng basal area của cây gỗ ở hai lâm phần gần bằng nhau (26,9 và 23,8 m²/ha). Chênh lệch nằm ở ba loài được trồng: 13,7 m²/ha ở rừng làm giàu so với 7,4 m²/ha ở rừng không quản lý, dù mật độ của chúng tương tự (350 và 289 cây/ha, không khác biệt có ý nghĩa). Trữ lượng gỗ là 104 so với 78,4 m³/ha, loài trồng chiếm 67 % so với 45 % (Fantini et al., 2019).
 
-**Exclosure ở Ethiopia.** Khoanh vùng loại trừ người và gia súc trên đất thoái hoá làm tăng độ phong phú loài gỗ thường 25–50 %, mật độ cây con và cây mầm cao hơn 40–90 % so với nơi không bảo vệ (Tazebew et al., 2026, tổng quan 45 tài liệu). Ca này thiên về bảo tồn, xem thêm bài ANR và bảo tồn đa dạng sinh học.
+**Exclosure ở Ethiopia.** Khoanh vùng loại trừ người và gia súc trên đất thoái hoá làm tăng độ phong phú loài gỗ thường 25–50 %, mật độ cây con và cây mầm cao hơn 40–90 % so với nơi không bảo vệ (Tazebew et al., 2026, tổng quan 45 tài liệu). Ca này thiên về bảo tồn, xem thêm [bài ANR và bảo tồn đa dạng sinh học](/blog/integrating-anr-with-ecosystem-restoration-and-biodiversity-conservation/).
 
 **Bảng 3.** Sáu ca kết hợp ANR với sản xuất
 

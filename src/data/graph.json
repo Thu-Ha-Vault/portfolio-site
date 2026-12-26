@@ -2,7 +2,7 @@
   "nodes": [
     {
       "topic": "biology",
-      "notes": 140,
+      "notes": 143,
       "url": "/topics/biology/",
       "title": "Sinh học"
     },
@@ -29,7 +29,7 @@
     {
       "a": "ai-development",
       "b": "biology",
-      "weight": 11
+      "weight": 12
     },
     {
       "a": "ai-development",

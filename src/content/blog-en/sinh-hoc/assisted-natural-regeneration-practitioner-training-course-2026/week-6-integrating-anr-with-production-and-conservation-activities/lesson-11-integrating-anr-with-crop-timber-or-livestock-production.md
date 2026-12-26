@@ -214,7 +214,7 @@ On community land, in secondary forests and in logged-over forests, natural rege
 
 **Atlantic Forest (Brazil).** The 36 ha study area was once a mosaic of pasture and young forest. Thirty-three years ago, 26 ha were enrichment-planted with seedlings of three fast-growing local timber species; the adjoining 10 ha were left to regenerate on their own, with no planting. Total tree basal area was similar in the two stands (26.9 and 23.8 m²/ha). The difference lies in the three planted species: 13.7 m²/ha in the enriched forest versus 7.4 m²/ha in the unmanaged forest, even though their density was similar (350 and 289 trees/ha, not significantly different). Timber volume was 104 versus 78.4 m³/ha, with planted species making up 67% versus 45% (Fantini et al., 2019).
 
-**Exclosures in Ethiopia.** Closing degraded land to people and livestock raised woody species richness by 25–50% and seedling and sapling density by 40–90% compared with unprotected land (Tazebew et al., 2026, a review of 45 documents). This case leans toward conservation; see also ANR and biodiversity conservation.
+**Exclosures in Ethiopia.** Closing degraded land to people and livestock raised woody species richness by 25–50% and seedling and sapling density by 40–90% compared with unprotected land (Tazebew et al., 2026, a review of 45 documents). This case leans toward conservation; see also [ANR and biodiversity conservation](/en/blog/integrating-anr-with-ecosystem-restoration-and-biodiversity-conservation/).
 
 **Table 3.** Six cases combining ANR with production
 

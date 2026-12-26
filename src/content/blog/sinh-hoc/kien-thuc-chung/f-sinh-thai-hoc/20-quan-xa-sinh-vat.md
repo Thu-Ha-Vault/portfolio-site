@@ -224,7 +224,7 @@ Inhibition gần với ý "cạnh tranh là động lực của diễn thế". F
 
 ### 5.4. Ứng dụng: phục hồi tự nhiên có trợ giúp
 
-Phục hồi tự nhiên có trợ giúp (assisted natural regeneration, ANR) là cách đẩy nhanh, không thay thế, diễn thế tự nhiên bằng cách gỡ các rào cản như đất thoái hoá, cạnh tranh với cỏ dại và nhiễu động lặp lại như cháy, chăn thả, chặt gỗ (Shono et al., 2007). Cỏ dại lấn át cây gỗ con là inhibition; cây tiên phong che bóng cho cây gỗ chịu bóng là facilitation. Chi tiết về rào cản và cách lồng ANR vào bảo tồn có trong rào cản tái sinh tự nhiên và ANR trong phục hồi hệ sinh thái.
+Phục hồi tự nhiên có trợ giúp (assisted natural regeneration, ANR) là cách đẩy nhanh, không thay thế, diễn thế tự nhiên bằng cách gỡ các rào cản như đất thoái hoá, cạnh tranh với cỏ dại và nhiễu động lặp lại như cháy, chăn thả, chặt gỗ (Shono et al., 2007). Cỏ dại lấn át cây gỗ con là inhibition; cây tiên phong che bóng cho cây gỗ chịu bóng là facilitation. Chi tiết về rào cản và cách lồng ANR vào bảo tồn có trong rào cản tái sinh tự nhiên và [ANR trong phục hồi hệ sinh thái](/blog/integrating-anr-with-ecosystem-restoration-and-biodiversity-conservation/).
 
 ## 6. Thử áp dụng: danh lục loài VQG Cát Bà nói được gì
 

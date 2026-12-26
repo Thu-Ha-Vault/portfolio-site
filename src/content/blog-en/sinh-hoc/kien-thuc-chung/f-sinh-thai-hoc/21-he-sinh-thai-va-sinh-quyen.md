@@ -309,7 +309,7 @@ Biogeochemical cycles are often divided into two types (Odum & Barrett, 2004). *
 
 "Renewable" resources renew only if harvested more slowly than they recover: overfished stocks or clear-cut forests may not come back on their own.
 
-Ecosystem restoration brings renewable resources back to a self-sustaining state. The assisted natural regeneration guidance from Learning for Nature (2026) stresses that many degraded systems can still recover on their own once the barriers to regeneration are removed, with the aim of restoring structure, function, and species diversity at the landscape scale (see ANR and ecosystem restoration). Coastal mangroves are a familiar example in Vietnam ([Phu Long](/en/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/)).
+Ecosystem restoration brings renewable resources back to a self-sustaining state. The assisted natural regeneration guidance from Learning for Nature (2026) stresses that many degraded systems can still recover on their own once the barriers to regeneration are removed, with the aim of restoring structure, function, and species diversity at the landscape scale (see [ANR and ecosystem restoration](/en/blog/integrating-anr-with-ecosystem-restoration-and-biodiversity-conservation/)). Coastal mangroves are a familiar example in Vietnam ([Phu Long](/en/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/)).
 
 ## 8. Conclusion: how to learn "10%" correctly
 

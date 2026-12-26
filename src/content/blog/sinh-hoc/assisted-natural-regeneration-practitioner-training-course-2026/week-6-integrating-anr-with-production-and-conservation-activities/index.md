@@ -21,4 +21,4 @@ description: Lesson 11 Lesson 12
 isIndex: true
 ---
 - [Lesson 11](/blog/integrating-anr-with-crop-timber-or-livestock-production/)
-- Lesson 12
+- [Lesson 12](/blog/integrating-anr-with-ecosystem-restoration-and-biodiversity-conservation/)
