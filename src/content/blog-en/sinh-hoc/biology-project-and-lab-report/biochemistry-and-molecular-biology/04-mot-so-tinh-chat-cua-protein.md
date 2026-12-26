@@ -330,7 +330,7 @@ If you teach or redesign this lab, these four changes are worth making first:
 
 Table 5 was calculated with the formula in Section 2.2. The three highest-pH tubes need less than 0.5 ml of acid, so they call for a micropipette; a 0.02 ml error in the 5.55 tube already shifts the pH by about 0.06. The new series puts two tubes inside the 4.41–5.06 range that the five-tube series leaves empty, enough to tell whether the peak lies closer to 4.55 or to 4.80.
 
-The charged groups and tertiary structure discussed here also govern enzyme activity as a function of pH and temperature, the subject of two articles on amylase under different temperatures, pH, and ions and enzyme stability.
+The charged groups and tertiary structure discussed here also govern enzyme activity as a function of pH and temperature, the subject of two articles on [amylase under different temperatures, pH, and ions](/en/blog/xac-dinh-mot-so-tinh-chat-cua-enzyme/) and [enzyme stability](/en/blog/xac-dinh-mot-so-tinh-chat-cua-enzyme-tiep/).
 
 ## Frequently asked questions
 

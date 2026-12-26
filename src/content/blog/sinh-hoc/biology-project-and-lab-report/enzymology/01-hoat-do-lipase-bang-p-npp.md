@@ -153,7 +153,7 @@ $$\text{Hoạt độ (U/ml)} = \frac{\Delta A \times V_{\text{tổng}} \times D 
 - **Activity (U/ml)**: nồng độ hoạt tính trong dịch.
 - **Total activity (U)**: activity × thể tích; dùng tính hiệu suất tinh sạch.
 - **Specific activity (U/mg protein)**: chỉ số độ sạch; phải nêu phương pháp đo protein.
-- **Residual và relative activity (%)**: residual so với chính mẫu trước khi xử lý; relative so với giá trị cao nhất trong dãy điều kiện. Chú thích hình phải ghi rõ cách nào (→ độ bền và tính đặc hiệu của enzyme).
+- **Residual và relative activity (%)**: residual so với chính mẫu trước khi xử lý; relative so với giá trị cao nhất trong dãy điều kiện. Chú thích hình phải ghi rõ cách nào (→ [độ bền và tính đặc hiệu của enzyme](/blog/xac-dinh-mot-so-tinh-chat-cua-enzyme-tiep/)).
 
 <div class="callout callout-example">
 <p class="callout-title">Ví dụ tính tay (số giả định)</p>
@@ -222,7 +222,7 @@ flowchart TB
     E --> G["Báo cáo: residual activity<br/>(% so với trước khi ủ)"]
 ```
 
-Đo pH optimum bằng p-NPP gặp đúng vấn đề ở mục 1.2: cùng lượng pNP cho màu khác nhau ở pH 6 và pH 9, nên một đường chuẩn chung kéo đường cong pH tối ưu về phía kiềm chỉ vì màu (→ ảnh hưởng của nhiệt độ, pH và ion lên amylase).
+Đo pH optimum bằng p-NPP gặp đúng vấn đề ở mục 1.2: cùng lượng pNP cho màu khác nhau ở pH 6 và pH 9, nên một đường chuẩn chung kéo đường cong pH tối ưu về phía kiềm chỉ vì màu (→ [ảnh hưởng của nhiệt độ, pH và ion lên amylase](/blog/xac-dinh-mot-so-tinh-chat-cua-enzyme/)).
 
 ### 5.2. Nhiệt độ tối ưu và độ bền nhiệt
 

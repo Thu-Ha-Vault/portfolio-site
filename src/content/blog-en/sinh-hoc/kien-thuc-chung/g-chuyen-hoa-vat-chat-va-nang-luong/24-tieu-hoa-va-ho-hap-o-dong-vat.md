@@ -134,7 +134,7 @@ Salivary amylase is usually described as "active in the mouth, then inactivated 
 
 ### A pH experiment
 
-In a familiar biochemistry lab exercise, diluted saliva is mixed with starch in phosphate buffer at several pH values, and every few minutes a drop is placed on a porcelain spot plate with Lugol's iodine. Intact starch stains blue-black; as it is broken down, the color shifts to brown, orange, then yellow. Figure 2 shows one run at seven pH levels from 5.3 to 8.4 (full protocol: the pH, temperature and ion experiment with amylase).
+In a familiar biochemistry lab exercise, diluted saliva is mixed with starch in phosphate buffer at several pH values, and every few minutes a drop is placed on a porcelain spot plate with Lugol's iodine. Intact starch stains blue-black; as it is broken down, the color shifts to brown, orange, then yellow. Figure 2 shows one run at seven pH levels from 5.3 to 8.4 (full protocol: [the pH, temperature and ion experiment with amylase](/en/blog/xac-dinh-mot-so-tinh-chat-cua-enzyme/)).
 
 ![Lugol color over time at seven pH levels, coded on an ad hoc ordinal scale: 0 = blue-black, 1 = dark brown, 2 = brown, 3 = yellow-brown or orange, 4 = yellow](/vault-assets/bv-24-tieu-hoa-va-ho-hap-o-ong-vat-3-en-15018461.webp)
 *Figure 2. Lugol color over time at seven pH levels, coded on an ad hoc ordinal scale: 0 = blue-black, 1 = dark brown, 2 = brown, 3 = yellow-brown or orange, 4 = yellow. Blank cell: not tested at minute 13. One tube per pH.*

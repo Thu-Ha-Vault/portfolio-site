@@ -49,7 +49,7 @@ The extracellular lipase of *Pseudomonas brenneri* H3, isolated from forest soil
 
 Lipases (triacylglycerol acylhydrolase, EC 3.1.1.3) hydrolyze the ester bonds of triacylglycerols at the interface between an oil phase and a water phase. Chemically they are serine hydrolases: the Ser–His–Asp/Glu catalytic triad attacks the carbonyl carbon of the ester bond, and no metal ion takes part in the mechanism. Most bacterial lipases are secreted, so harvesting them from the fermentation broth is the whole purification story at the start. They work across wide pH and temperature ranges and are well known for tolerating organic solvents (Gupta et al., 2004). The solvent-tolerant group alone is large enough to have a review of its own (Salihu & Alam, 2015).
 
-That tolerance opens up the most valuable set of applications. In water, the equilibrium of an ester reaction leans toward hydrolysis. Once the water content drops very low, the equilibrium reverses and the lipase becomes an ester-synthesis catalyst, as long as it survives a medium in which most proteins denature (→ enzyme stability and specificity).
+That tolerance opens up the most valuable set of applications. In water, the equilibrium of an ester reaction leans toward hydrolysis. Once the water content drops very low, the equilibrium reverses and the lipase becomes an ester-synthesis catalyst, as long as it survives a medium in which most proteins denature (→ [enzyme stability and specificity](/en/blog/xac-dinh-mot-so-tinh-chat-cua-enzyme-tiep/)).
 
 ### 1.2. Biodiesel is FAME, and FAME forms in three steps
 

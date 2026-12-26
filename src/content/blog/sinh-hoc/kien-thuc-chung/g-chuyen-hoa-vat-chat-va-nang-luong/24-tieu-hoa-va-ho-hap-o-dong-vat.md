@@ -132,7 +132,7 @@ Amylase nước bọt thường được tả là "hoạt động ở miệng r�
 
 ### Một thí nghiệm pH
 
-Trong thí nghiệm thực hành Hoá sinh quen thuộc, nước bọt pha loãng được trộn với tinh bột trong đệm phosphate ở nhiều pH, rồi cứ vài phút nhỏ một giọt lên bản sứ có Lugol. Tinh bột còn nguyên cho màu xanh đen; khi bị cắt dần, màu chuyển nâu, cam, rồi vàng. Hình 2 là kết quả một lần làm với bảy mức pH từ 5,3 đến 8,4 (chi tiết quy trình: thí nghiệm pH, nhiệt độ và ion với amylase).
+Trong thí nghiệm thực hành Hoá sinh quen thuộc, nước bọt pha loãng được trộn với tinh bột trong đệm phosphate ở nhiều pH, rồi cứ vài phút nhỏ một giọt lên bản sứ có Lugol. Tinh bột còn nguyên cho màu xanh đen; khi bị cắt dần, màu chuyển nâu, cam, rồi vàng. Hình 2 là kết quả một lần làm với bảy mức pH từ 5,3 đến 8,4 (chi tiết quy trình: [thí nghiệm pH, nhiệt độ và ion với amylase](/blog/xac-dinh-mot-so-tinh-chat-cua-enzyme/)).
 
 ![Màu Lugol theo thời gian ở bảy mức pH, mã hoá thành thang thứ bậc tự đặt: 0 = xanh đen, 1 = nâu đen, 2 = nâu, 3 = nâu vàng hoặc cam, 4 = vàng](/vault-assets/bv-24-tieu-hoa-va-ho-hap-o-ong-vat-3-b6f7d768.webp)
 *Hình 2. Màu Lugol theo thời gian ở bảy mức pH, mã hoá thành thang thứ bậc tự đặt: 0 = xanh đen, 1 = nâu đen, 2 = nâu, 3 = nâu vàng hoặc cam, 4 = vàng. Ô trống: không thử ở phút 13. Một ống cho mỗi pH.*

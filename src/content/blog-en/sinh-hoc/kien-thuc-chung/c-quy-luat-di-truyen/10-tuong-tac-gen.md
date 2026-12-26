@@ -92,7 +92,7 @@ When an F2 has three classes, 9:6:1, 9:3:4 and 12:3:1 are all candidates. A test
 
 ## 3. The biochemistry: why ratios reflect mechanisms
 
-The table in section 2 shows *how* the cells are pooled; the biochemical pathway shows *why*. Suppose a pigment is made in two steps: enzyme A converts a colorless precursor X into Y, then enzyme B converts Y into pigment Z. Each enzyme is encoded by one gene, and the recessive alleles a and b produce nonfunctional enzymes (see [from gene to protein](/en/blog/nhan-doi-dna-phien-ma-va-dich-ma/) and enzyme specificity).
+The table in section 2 shows *how* the cells are pooled; the biochemical pathway shows *why*. Suppose a pigment is made in two steps: enzyme A converts a colorless precursor X into Y, then enzyme B converts Y into pigment Z. Each enzyme is encoded by one gene, and the recessive alleles a and b produce nonfunctional enzymes (see [from gene to protein](/en/blog/nhan-doi-dna-phien-ma-va-dich-ma/) and [enzyme specificity](/en/blog/xac-dinh-mot-so-tinh-chat-cua-enzyme-tiep/)).
 
 ```mermaid
 flowchart TB

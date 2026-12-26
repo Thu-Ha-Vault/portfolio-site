@@ -39,8 +39,8 @@ isIndex: true
 
 ### Enzyme
 - [08 - Định tính enzyme và hoạt độ amylase](/blog/dinh-tinh-va-xac-dinh-hoat-do-cua-enzyme/): định tính amylase, urease; hoạt độ amylase nước bọt theo Wohlgemuth (16 đơn vị)
-- 09 - Ảnh hưởng của nhiệt độ, pH và ion lên amylase: nhiệt độ tối thích 55 °C, pH tối thích 6,8, NaCl hoạt hoá – CuSO₄ kìm hãm
-- 10 - Độ bền và tính đặc hiệu của enzyme: độ bền nhiệt/pH của α-amylase; tính đặc hiệu của urease, amylase, saccharase
+- [09 - Ảnh hưởng của nhiệt độ, pH và ion lên amylase](/blog/xac-dinh-mot-so-tinh-chat-cua-enzyme/): nhiệt độ tối thích 55 °C, pH tối thích 6,8, NaCl hoạt hoá – CuSO₄ kìm hãm
+- [10 - Độ bền và tính đặc hiệu của enzyme](/blog/xac-dinh-mot-so-tinh-chat-cua-enzyme-tiep/): độ bền nhiệt/pH của α-amylase; tính đặc hiệu của urease, amylase, saccharase
 
 ### Sinh học phân tử
 - 11 - Phân tích kết quả thực hành Sinh học phân tử: biến nạp, tách plasmid pGEM, enzyme giới hạn, PCR, multiplex PCR, điện di gel agarose

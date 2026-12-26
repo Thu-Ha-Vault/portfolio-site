@@ -155,7 +155,7 @@ Here ΔA is blank-corrected absorbance; $V_{\text{total}}$ is the volume at read
 - **Activity (U/ml)**: the concentration of catalytic activity in the solution.
 - **Total activity (U)**: activity × volume; used to calculate purification yield.
 - **Specific activity (U/mg protein)**: an index of purity; always state the protein assay used.
-- **Residual and relative activity (%)**: residual is relative to the same sample before treatment; relative is relative to the highest value in a series of conditions. Figure legends should say which one is used (→ enzyme stability and specificity).
+- **Residual and relative activity (%)**: residual is relative to the same sample before treatment; relative is relative to the highest value in a series of conditions. Figure legends should say which one is used (→ [enzyme stability and specificity](/en/blog/xac-dinh-mot-so-tinh-chat-cua-enzyme-tiep/)).
 
 <div class="callout callout-example">
 <p class="callout-title">Worked example (hypothetical numbers)</p>
@@ -224,7 +224,7 @@ flowchart TB
     E --> G["Report: residual activity<br/>(% of pre-incubation value)"]
 ```
 
-Measuring the pH optimum with p-NPP runs straight into the problem from section 1.2. The same amount of pNP gives a different color at pH 6 than at pH 9, so a single shared standard curve drags the pH-optimum curve toward the alkaline side purely because of color (→ effects of temperature, pH, and ions on amylase).
+Measuring the pH optimum with p-NPP runs straight into the problem from section 1.2. The same amount of pNP gives a different color at pH 6 than at pH 9, so a single shared standard curve drags the pH-optimum curve toward the alkaline side purely because of color (→ [effects of temperature, pH, and ions on amylase](/en/blog/xac-dinh-mot-so-tinh-chat-cua-enzyme/)).
 
 ### 5.2. Temperature optimum and thermal stability
 

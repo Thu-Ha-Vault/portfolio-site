@@ -245,7 +245,7 @@ Enzyme cắt theo cách khác thì màu cũng đi đường khác. Theo tổng q
 
 ### 5.7. Thuỷ phân bằng acid và bằng enzyme
 
-Acid cắt liên kết glycoside gần như không chọn lọc vị trí trên chuỗi đã tan. Với hạt tinh bột chưa hồ hoá, acid tấn công vùng vô định hình trước vùng tinh thể (Wang & Copeland, 2015); TN3 dùng tinh bột đã hồ hoá trong dung dịch nên khác điều kiện này. Enzyme chọn lọc hơn: α-amylase cắt liên kết α-1,4 ở giữa chuỗi, và các enzyme họ α-amylase khác nhau về sản phẩm tạo ra. Phần lớn công nghiệp sản xuất maltodextrin và siro glucose đã chuyển từ thuỷ phân bằng acid sang dùng enzyme (van der Maarel et al., 2002). Cùng thang màu Lugol tím đen → nâu đỏ → vàng được dùng lại khi đọc thuỷ phân tinh bột bằng amylase trong bài [hoạt độ amylase](/blog/dinh-tinh-va-xac-dinh-hoat-do-cua-enzyme/) và bài ảnh hưởng của nhiệt độ, pH và ion lên amylase.
+Acid cắt liên kết glycoside gần như không chọn lọc vị trí trên chuỗi đã tan. Với hạt tinh bột chưa hồ hoá, acid tấn công vùng vô định hình trước vùng tinh thể (Wang & Copeland, 2015); TN3 dùng tinh bột đã hồ hoá trong dung dịch nên khác điều kiện này. Enzyme chọn lọc hơn: α-amylase cắt liên kết α-1,4 ở giữa chuỗi, và các enzyme họ α-amylase khác nhau về sản phẩm tạo ra. Phần lớn công nghiệp sản xuất maltodextrin và siro glucose đã chuyển từ thuỷ phân bằng acid sang dùng enzyme (van der Maarel et al., 2002). Cùng thang màu Lugol tím đen → nâu đỏ → vàng được dùng lại khi đọc thuỷ phân tinh bột bằng amylase trong bài [hoạt độ amylase](/blog/dinh-tinh-va-xac-dinh-hoat-do-cua-enzyme/) và bài [ảnh hưởng của nhiệt độ, pH và ion lên amylase](/blog/xac-dinh-mot-so-tinh-chat-cua-enzyme/).
 
 ## 6. Amylodextrin, erythrodextrin, achroodextrin hay maltodextrin
 

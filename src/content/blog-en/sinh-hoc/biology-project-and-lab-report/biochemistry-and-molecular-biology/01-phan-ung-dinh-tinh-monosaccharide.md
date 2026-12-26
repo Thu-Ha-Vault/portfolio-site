@@ -329,7 +329,7 @@ DNS overestimation has been measured directly. Across twelve commercial enzyme p
 
 No color test can tell you each sugar separately. HPLC with a refractive index detector (HPLC-RID) separates and quantifies fructose, glucose, sucrose and maltose together. In a study of Corinthian currants, the method reached R² > 0.999, detection limits of 6.23–186.66 mg/L and quantitation limits of 18.89–565.65 mg/L depending on the sugar (Nikolidaki et al., 2017). The cost is the instrument and a pure standard for each sugar.
 
-DNS and Lugol's iodine come back when measuring amylase activity ([amylase activity](/en/blog/dinh-tinh-va-xac-dinh-hoat-do-cua-enzyme/)) and when following invertase hydrolysis of sucrose (enzyme stability and specificity).
+DNS and Lugol's iodine come back when measuring amylase activity ([amylase activity](/en/blog/dinh-tinh-va-xac-dinh-hoat-do-cua-enzyme/)) and when following invertase hydrolysis of sucrose ([enzyme stability and specificity](/en/blog/xac-dinh-mot-so-tinh-chat-cua-enzyme-tiep/)).
 
 <div class="callout callout-note">
 <p class="callout-title">What to record when running carbohydrate qualitative tests</p>

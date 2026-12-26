@@ -203,7 +203,7 @@ Thỏ Himalaya có lông trắng ở thân nhưng đen ở tai, mũi, bàn chân
 
 Gene ở đây mã hoá tyrosinase, enzyme khởi đầu chuỗi tổng hợp sắc tố melanin. Bằng chứng phân tử rõ nhất đến từ chuột Himalaya: mRNA của allele Himalaya bình thường, nhưng enzyme tạo ra kém glycosyl hoá, không bền và nhạy nhiệt (Halaban et al., 1988); thay đổi nằm ở một amino acid, His420Arg (Kwon et al., 1989). Ở người, một dạng bạch tạng có tyrosinase mất hoạt tính trên khoảng 35–37 °C, nên sắc tố chỉ xuất hiện ở vùng da mát (King et al., 1991). Mèo Xiêm có kiểu lông "đầu mút" tương tự, gắn với đột biến TYR G302R (Lyons et al., 2005). Ở thỏ, các dòng khác nhau mang các biến thể khác nhau của gene tyrosinase (Aigner et al., 2000), nhưng bằng chứng trực tiếp về tính nhạy nhiệt hiện rõ nhất ở chuột và người.
 
-Vậy cách nói chính xác là: nhiệt độ thấp không "bật" gene; gene vẫn phiên mã ở mọi nơi. Nhiệt độ quyết định **protein** có giữ được hoạt tính hay không. Vùng thân ấm làm enzyme mất hoạt tính, lông trắng; vùng mút lạnh hơn cho enzyme hoạt động, lông đen. Đây là cùng nguyên lý với thí nghiệm về nhiệt độ và hoạt tính amylase, chỉ khác là diễn ra ngay trong cơ thể sống.
+Vậy cách nói chính xác là: nhiệt độ thấp không "bật" gene; gene vẫn phiên mã ở mọi nơi. Nhiệt độ quyết định **protein** có giữ được hoạt tính hay không. Vùng thân ấm làm enzyme mất hoạt tính, lông trắng; vùng mút lạnh hơn cho enzyme hoạt động, lông đen. Đây là cùng nguyên lý với thí nghiệm về [nhiệt độ và hoạt tính amylase](/blog/xac-dinh-mot-so-tinh-chat-cua-enzyme/), chỉ khác là diễn ra ngay trong cơ thể sống.
 
 ### Cẩm tú cầu: Al³⁺ và một phức hợp màu
 

@@ -47,7 +47,7 @@ Lipase ngoại bào của *Pseudomonas brenneri* H3, phân lập từ đất r�
 
 Lipase (triacylglycerol acylhydrolase, EC 3.1.1.3) thuỷ phân liên kết ester của triacylglycerol tại bề mặt phân cách giữa pha dầu và pha nước. Về mặt hoá học, lipase là serine hydrolase: bộ ba xúc tác Ser–His–Asp/Glu tấn công carbon carbonyl của liên kết ester, không có ion kim loại nào trong cơ chế. Lipase vi khuẩn phần lớn được tiết ra ngoài tế bào, nên thu hồi từ dịch lên men là xong. Chúng chạy được trên dải pH và nhiệt độ rộng, và nổi tiếng bền trong dung môi hữu cơ (Gupta et al., 2004). Riêng nhóm bền dung môi đã đủ đông để có tổng quan dành riêng (Salihu & Alam, 2015).
 
-Tính bền đó mở ra nhóm ứng dụng đáng giá nhất. Trong nước, cân bằng của phản ứng ester nghiêng về phía thuỷ phân. Khi lượng nước xuống rất thấp, cân bằng đảo chiều và lipase thành xúc tác tổng hợp ester, miễn là nó sống được trong môi trường mà phần lớn protein bị biến tính (→ độ bền và tính đặc hiệu của enzyme).
+Tính bền đó mở ra nhóm ứng dụng đáng giá nhất. Trong nước, cân bằng của phản ứng ester nghiêng về phía thuỷ phân. Khi lượng nước xuống rất thấp, cân bằng đảo chiều và lipase thành xúc tác tổng hợp ester, miễn là nó sống được trong môi trường mà phần lớn protein bị biến tính (→ [độ bền và tính đặc hiệu của enzyme](/blog/xac-dinh-mot-so-tinh-chat-cua-enzyme-tiep/)).
 
 ### 1.2. Biodiesel là FAME, và FAME sinh ra qua ba bước
 

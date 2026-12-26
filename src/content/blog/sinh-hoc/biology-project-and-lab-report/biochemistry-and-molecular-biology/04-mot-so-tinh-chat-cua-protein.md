@@ -329,7 +329,7 @@ Nếu bạn dạy hoặc thiết kế lại bài thực hành này, bốn thay �
 
 Bảng 5 tính bằng công thức ở mục 2.2. Ba ống pH cao cần dưới 0,5 ml acid nên phải dùng micropipet; sai số 0,02 ml ở ống 5,55 đã làm pH lệch khoảng 0,06. Dãy mới đặt hai ống vào khoảng 4,41–5,06 mà dãy năm ống để trống, đủ để biết đỉnh nằm gần 4,55 hay gần 4,80.
 
-Các nhóm tích điện và cấu trúc bậc ba bàn ở đây cũng quyết định hoạt độ enzyme theo pH và nhiệt độ, chủ đề của hai bài về amylase theo nhiệt độ, pH và ion và độ bền enzyme.
+Các nhóm tích điện và cấu trúc bậc ba bàn ở đây cũng quyết định hoạt độ enzyme theo pH và nhiệt độ, chủ đề của hai bài về [amylase theo nhiệt độ, pH và ion](/blog/xac-dinh-mot-so-tinh-chat-cua-enzyme/) và [độ bền enzyme](/blog/xac-dinh-mot-so-tinh-chat-cua-enzyme-tiep/).
 
 ## Câu hỏi thường gặp
 

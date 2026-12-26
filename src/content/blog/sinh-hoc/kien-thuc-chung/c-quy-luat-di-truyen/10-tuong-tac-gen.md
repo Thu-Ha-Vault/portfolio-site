@@ -91,7 +91,7 @@ Khi F2 có 3 lớp, cả 9 : 6 : 1, 9 : 3 : 4 và 12 : 3 : 1 đều có thể l�
 
 ## 3. Cơ sở sinh hoá: vì sao tỉ lệ phản ánh cơ chế
 
-Bảng ở mục 2 cho biết *cách gộp*; con đường sinh hoá cho biết *vì sao* gộp như vậy. Giả sử sắc tố được tạo qua hai bước: tiền chất X không màu được enzyme A biến thành Y, rồi enzyme B biến Y thành sắc tố Z. Mỗi enzyme do một gen mã hoá; alen lặn a hoặc b tạo enzyme mất chức năng (xem [từ gen đến protein](/blog/nhan-doi-dna-phien-ma-va-dich-ma/) và tính đặc hiệu của enzyme).
+Bảng ở mục 2 cho biết *cách gộp*; con đường sinh hoá cho biết *vì sao* gộp như vậy. Giả sử sắc tố được tạo qua hai bước: tiền chất X không màu được enzyme A biến thành Y, rồi enzyme B biến Y thành sắc tố Z. Mỗi enzyme do một gen mã hoá; alen lặn a hoặc b tạo enzyme mất chức năng (xem [từ gen đến protein](/blog/nhan-doi-dna-phien-ma-va-dich-ma/) và [tính đặc hiệu của enzyme](/blog/xac-dinh-mot-so-tinh-chat-cua-enzyme-tiep/)).
 
 ```mermaid
 flowchart TB
