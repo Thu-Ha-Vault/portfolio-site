@@ -2,11 +2,6 @@
  "host": "thuha.ceovanta.com",
  "log": [
   {
-   "at": "2026-12-10T15:40:37Z",
-   "status": 200,
-   "urls": 10
-  },
-  {
    "at": "2026-12-11T00:29:23Z",
    "status": 200,
    "urls": 14
@@ -250,16 +245,21 @@
    "at": "2026-12-26T11:47:51Z",
    "status": 200,
    "urls": 38
+  },
+  {
+   "at": "2026-12-26T15:17:15Z",
+   "status": 200,
+   "urls": 18
   }
  ],
  "sent": {
   "https://thuha.ceovanta.com/": {
-   "at": "2026-12-26T11:47:51Z",
-   "hash": "2306cc4b4cc22235"
+   "at": "2026-12-26T15:17:15Z",
+   "hash": "12a0292a52171fc1"
   },
   "https://thuha.ceovanta.com/blog/": {
-   "at": "2026-12-26T11:47:51Z",
-   "hash": "56d5016f857cef48"
+   "at": "2026-12-26T15:17:15Z",
+   "hash": "c01b15d43acb44fc"
   },
   "https://thuha.ceovanta.com/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-25T04:52:15Z",
@@ -366,8 +366,8 @@
    "hash": "b824de5667c4d040"
   },
   "https://thuha.ceovanta.com/blog/causal-inference/": {
-   "at": "2026-12-26T11:47:51Z",
-   "hash": "9b295dcb47a247fe"
+   "at": "2026-12-26T15:17:15Z",
+   "hash": "17e32aab4f318f10"
   },
   "https://thuha.ceovanta.com/blog/cell-commitment-and-differential-gene-expression/": {
    "at": "2026-12-25T04:52:15Z",
@@ -484,6 +484,10 @@
   "https://thuha.ceovanta.com/blog/economics-of-education/": {
    "at": "2026-12-26T11:47:51Z",
    "hash": "1a9b57340c6ae454"
+  },
+  "https://thuha.ceovanta.com/blog/educational-psychology/": {
+   "at": "2026-12-26T15:17:15Z",
+   "hash": "b60514a8454b43ad"
   },
   "https://thuha.ceovanta.com/blog/epigenomics-metagenomics-va-da-omics/": {
    "at": "2026-12-16T10:35:06Z",
@@ -854,8 +858,8 @@
    "hash": "5d02cda7dbd07278"
   },
   "https://thuha.ceovanta.com/blog/project-initiation-starting-a-successful-project/": {
-   "at": "2026-12-16T10:35:06Z",
-   "hash": "c9647a4432d18217"
+   "at": "2026-12-26T15:17:15Z",
+   "hash": "3055c46640ed5dc1"
   },
   "https://thuha.ceovanta.com/blog/project-planning-putting-it-all-together/": {
    "at": "2026-12-16T10:35:06Z",
@@ -921,9 +925,13 @@
    "at": "2026-12-26T11:47:51Z",
    "hash": "8673298679d72d4d"
   },
+  "https://thuha.ceovanta.com/blog/sociology-of-education/": {
+   "at": "2026-12-26T15:17:15Z",
+   "hash": "2e094dde34bf0a13"
+  },
   "https://thuha.ceovanta.com/blog/statistic-and-regression/": {
-   "at": "2026-12-26T11:47:51Z",
-   "hash": "e358e00ca6388fd3"
+   "at": "2026-12-26T15:17:15Z",
+   "hash": "85fa1427074cc9ca"
   },
   "https://thuha.ceovanta.com/blog/su-phat-sinh-va-phat-trien-cua-su-song/": {
    "at": "2026-12-25T09:59:00Z",
@@ -964,6 +972,10 @@
   "https://thuha.ceovanta.com/blog/the-fundamentals-of-laboratory-systems/": {
    "at": "2026-12-26T01:51:07Z",
    "hash": "20f99a7bfabf9dbe"
+  },
+  "https://thuha.ceovanta.com/blog/the-major-schools-of-educational-theory/": {
+   "at": "2026-12-26T15:17:15Z",
+   "hash": "785f03be5db6e471"
   },
   "https://thuha.ceovanta.com/blog/thi-nghiem-vi-sinh-vat-hoc-microbiology-laboratory-methods/": {
    "at": "2026-12-26T00:19:30Z",
@@ -1082,8 +1094,8 @@
    "hash": "67e096e52708878d"
   },
   "https://thuha.ceovanta.com/en/blog/": {
-   "at": "2026-12-26T11:47:51Z",
-   "hash": "d224ffed37af9345"
+   "at": "2026-12-26T15:17:15Z",
+   "hash": "52516a13aabf8319"
   },
   "https://thuha.ceovanta.com/en/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-25T04:52:15Z",
@@ -1190,8 +1202,8 @@
    "hash": "7c9fc1bfd551f76f"
   },
   "https://thuha.ceovanta.com/en/blog/causal-inference/": {
-   "at": "2026-12-26T11:47:51Z",
-   "hash": "df8488e42a98f746"
+   "at": "2026-12-26T15:17:15Z",
+   "hash": "08c0fe332ca181a8"
   },
   "https://thuha.ceovanta.com/en/blog/cell-commitment-and-differential-gene-expression/": {
    "at": "2026-12-25T04:52:15Z",
@@ -1308,6 +1320,10 @@
   "https://thuha.ceovanta.com/en/blog/economics-of-education/": {
    "at": "2026-12-26T11:47:51Z",
    "hash": "a960897675c44793"
+  },
+  "https://thuha.ceovanta.com/en/blog/educational-psychology/": {
+   "at": "2026-12-26T15:17:15Z",
+   "hash": "03d73173a28af918"
   },
   "https://thuha.ceovanta.com/en/blog/epigenomics-metagenomics-va-da-omics/": {
    "at": "2026-12-16T10:35:06Z",
@@ -1678,8 +1694,8 @@
    "hash": "7ed04b1693b7ab3a"
   },
   "https://thuha.ceovanta.com/en/blog/project-initiation-starting-a-successful-project/": {
-   "at": "2026-12-16T10:35:06Z",
-   "hash": "5eb1867f4be950f5"
+   "at": "2026-12-26T15:17:15Z",
+   "hash": "eaf6c603f04c13be"
   },
   "https://thuha.ceovanta.com/en/blog/project-planning-putting-it-all-together/": {
    "at": "2026-12-16T10:35:06Z",
@@ -1745,9 +1761,13 @@
    "at": "2026-12-26T11:47:51Z",
    "hash": "e4642bff6178fe73"
   },
+  "https://thuha.ceovanta.com/en/blog/sociology-of-education/": {
+   "at": "2026-12-26T15:17:15Z",
+   "hash": "fc9aad7b0a16cfe7"
+  },
   "https://thuha.ceovanta.com/en/blog/statistic-and-regression/": {
-   "at": "2026-12-26T11:47:51Z",
-   "hash": "5fdaf675e35add12"
+   "at": "2026-12-26T15:17:15Z",
+   "hash": "d06c7263c1fb7f37"
   },
   "https://thuha.ceovanta.com/en/blog/su-phat-sinh-va-phat-trien-cua-su-song/": {
    "at": "2026-12-25T09:59:00Z",
@@ -1788,6 +1808,10 @@
   "https://thuha.ceovanta.com/en/blog/the-fundamentals-of-laboratory-systems/": {
    "at": "2026-12-26T01:51:07Z",
    "hash": "0d1dd7cb6b98cf27"
+  },
+  "https://thuha.ceovanta.com/en/blog/the-major-schools-of-educational-theory/": {
+   "at": "2026-12-26T15:17:15Z",
+   "hash": "1f811feb6513593f"
   },
   "https://thuha.ceovanta.com/en/blog/thi-nghiem-vi-sinh-vat-hoc-microbiology-laboratory-methods/": {
    "at": "2026-12-26T00:19:30Z",
@@ -1990,16 +2014,16 @@
    "hash": "7b6797785fdc90c6"
   },
   "https://thuha.ceovanta.com/topics/": {
-   "at": "2026-12-26T11:47:51Z",
-   "hash": "6ed2192ba22b04d9"
+   "at": "2026-12-26T15:17:15Z",
+   "hash": "070cae59ba9c05c4"
   },
   "https://thuha.ceovanta.com/topics/ai-cybersecurity-and-governance-columbia-university/": {
    "at": "2026-12-26T11:47:51Z",
    "hash": "8ae26ed85467aac4"
   },
   "https://thuha.ceovanta.com/topics/ai-development/": {
-   "at": "2026-12-26T11:47:51Z",
-   "hash": "cb7193120026c4da"
+   "at": "2026-12-26T15:17:15Z",
+   "hash": "6948e68ebb1ac85b"
   },
   "https://thuha.ceovanta.com/topics/assessing-the-costs-and-benefits-of-anr-implementation/": {
    "at": "2026-12-26T11:47:51Z",
@@ -2126,8 +2150,8 @@
    "hash": "20fa4d89b9c4ee58"
   },
   "https://thuha.ceovanta.com/topics/khoa-hoc-ai-cua-tsing-hua-university/": {
-   "at": "2026-12-26T11:47:51Z",
-   "hash": "fc334771073945aa"
+   "at": "2026-12-26T15:17:15Z",
+   "hash": "782ed4c625286c2b"
   },
   "https://thuha.ceovanta.com/topics/kien-thuc-chung/": {
    "at": "2026-12-09T00:32:26Z",
