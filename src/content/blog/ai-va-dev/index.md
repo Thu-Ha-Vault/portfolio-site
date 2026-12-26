@@ -13,6 +13,6 @@ isIndex: true
 ---
 ## Map of Content
 - [Khoá học AI của Tsing Hua University](/topics/khoa-hoc-ai-cua-tsing-hua-university/)
-- GitHub
+- [GitHub](/topics/github/)
 - [AI Cybersecurity and Governance (Columbia University)](/topics/ai-cybersecurity-and-governance-columbia-university/)
 - Xem thêm: Tin học đại cương – tài liệu Tin học năm nhất (HUS), nền tảng trước khi học AI và DEV

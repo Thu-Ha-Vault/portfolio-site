@@ -81,7 +81,7 @@ The difference lies in the second and third rows. The object of education is a d
 
 "Who teaches" asks who is qualified to teach and how such people should be recruited and trained. The plan in section 4 intervenes exactly here. "Whom" asks whether education should be universal or selective, which ties into the sorting function of schools analyzed by the [sociology of education](/en/blog/sociology-of-education/). "Why" asks what change education should bring about in learners. Biesta (2015) divides the purposes of education into three domains: qualification, socialization, and subjectification, and treats the question of purpose as the most fundamental of all. A test-prep program can excel in the first domain and say nothing about the third.
 
-"What" and "how" ask which knowledge is selected, which methods are used, and what role technology plays (see AI in education). Running through all five is a normative question, "what counts as good education?", a reminder that educational practice is never value-neutral.
+"What" and "how" ask which knowledge is selected, which methods are used, and what role technology plays (see [AI in education](/en/blog/artificial-intelligence-in-education/)). Running through all five is a normative question, "what counts as good education?", a reminder that educational practice is never value-neutral.
 
 ### 2.3. Four types of practice
 

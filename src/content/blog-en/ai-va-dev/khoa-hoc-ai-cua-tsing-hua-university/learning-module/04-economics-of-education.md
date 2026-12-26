@@ -321,7 +321,7 @@ Returns are not uniform either. They differ by level of schooling and sex (Psach
 
 Table 3 does not force you to pick one column, because the evidence in section 4 shows all three mechanisms at work. If signaling matters mainly for elite university degrees (Barrera-Osorio & Bayona-Rodríguez, 2019) while skills matter in specialized programs (Arteaga, 2018), sensible policy is to invest in programs and make hiring information more transparent at the same time.
 
-One open question is whether new skill-assessment tools, including AI-based ones, will reduce the signaling value of credentials. The logic of group D suggests they will, because when employers have better information from the start, the diploma is less necessary. But this is a hypothesis, not a finding (see also AI in education).
+One open question is whether new skill-assessment tools, including AI-based ones, will reduce the signaling value of credentials. The logic of group D suggests they will, because when employers have better information from the start, the diploma is less necessary. But this is a hypothesis, not a finding (see also [AI in education](/en/blog/artificial-intelligence-in-education/)).
 
 ## 7. Box: school quality capitalized into house prices
 

@@ -80,7 +80,7 @@ Khác biệt nằm ở hàng thứ hai và thứ ba. Đối tượng của giáo
 
 "Ai dạy" (Who) hỏi ai đủ tư cách làm người dạy, và tuyển chọn, bồi dưỡng họ thế nào. Kế hoạch ở mục 4 can thiệp đúng vào đây. "Dạy ai" (Whom) hỏi giáo dục nên phổ cập hay chọn lọc, gắn với chức năng phân loại của nhà trường mà [xã hội học giáo dục](/blog/sociology-of-education/) phân tích. "Để làm gì" (Why) hỏi giáo dục cần tạo ra thay đổi gì ở người học. Biesta (2015) chia mục đích giáo dục thành ba miền: trang bị năng lực (qualification), xã hội hoá (socialisation) và hình thành chủ thể (subjectification), và coi câu hỏi mục đích là câu hỏi nền tảng nhất. Một chương trình luyện thi có thể rất tốt ở miền thứ nhất mà im lặng về miền thứ ba.
 
-"Dạy gì" (What) và "dạy thế nào" (How) hỏi về tri thức được chọn, về phương pháp và vai trò của công nghệ (xem AI trong giáo dục). Chạy qua cả năm là câu hỏi chuẩn tắc "thế nào là giáo dục tốt": thực tiễn giáo dục không bao giờ trung lập về giá trị.
+"Dạy gì" (What) và "dạy thế nào" (How) hỏi về tri thức được chọn, về phương pháp và vai trò của công nghệ (xem [AI trong giáo dục](/blog/artificial-intelligence-in-education/)). Chạy qua cả năm là câu hỏi chuẩn tắc "thế nào là giáo dục tốt": thực tiễn giáo dục không bao giờ trung lập về giá trị.
 
 ### 2.3. Bốn kiểu thực tiễn
 

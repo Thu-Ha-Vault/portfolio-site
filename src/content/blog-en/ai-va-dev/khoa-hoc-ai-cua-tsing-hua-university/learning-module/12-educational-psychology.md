@@ -231,7 +231,7 @@ Fan et al. (2025) ran a randomized experiment with 117 college students writing 
 
 Bastani et al. (2025) ran an experiment with nearly 1,000 high school math students. Using GPT-4 during practice raised practice scores by 48% with GPT Base and by 127% with GPT Tutor, which had pedagogical guardrails. Once the tool was taken away, students who had used GPT Base did 17% worse than students who never had access. GPT Tutor's guardrails removed most of that harm.
 
-Viewed through Zimmerman's cycle, AI without guardrails takes over the Performance phase: learners don't observe how they solve a problem, because the machine has already solved it. It also blurs the Self-reflection phase, since work that looks good thanks to the tool makes it hard to know what you actually know. A tutor with guardrails keeps both phases intact by making the learner do the core work (→ AI in education).
+Viewed through Zimmerman's cycle, AI without guardrails takes over the Performance phase: learners don't observe how they solve a problem, because the machine has already solved it. It also blurs the Self-reflection phase, since work that looks good thanks to the tool makes it hard to know what you actually know. A tutor with guardrails keeps both phases intact by making the learner do the core work (→ [AI in education](/en/blog/artificial-intelligence-in-education/)).
 
 ## 8. The constructivist foundation: why the learner sits at the center
 

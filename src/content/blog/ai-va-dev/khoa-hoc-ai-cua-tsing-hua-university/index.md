@@ -31,7 +31,7 @@ isIndex: true
 - [10 - Causal Inference](/blog/causal-inference/)
 - [11 - The Major Schools of Educational Theory](/blog/the-major-schools-of-educational-theory/)
 - [12 - Educational Psychology](/blog/educational-psychology/)
-- 13 - Artificial Intelligence in Education (→ GitHub)
+- [13 - Artificial Intelligence in Education](/blog/artificial-intelligence-in-education/) (→ [GitHub](/topics/github/))
 ## Project Assignment
 
 00 - Assignment Instructions

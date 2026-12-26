@@ -231,7 +231,7 @@ Fan et al. (2025) làm thử nghiệm ngẫu nhiên với 117 sinh viên viết 
 
 Bastani et al. (2025) thực nghiệm với gần 1.000 học sinh trung học môn toán. Dùng GPT-4 khi luyện tập làm điểm luyện tập tăng 48 % với GPT Base và 127 % với GPT Tutor có rào chắn sư phạm. Khi công cụ bị lấy đi, nhóm từng dùng GPT Base kém hơn nhóm chưa từng dùng 17 %. Rào chắn của GPT Tutor giảm phần lớn tác hại đó.
 
-Đặt vào chu trình Zimmerman, AI không rào chắn làm thay pha Performance: người học không tự quan sát cách mình giải, vì máy đã giải. Nó cũng làm mờ pha Self-reflection, vì bài làm tốt nhờ công cụ khiến người học khó biết mình thật sự biết gì. Gia sư có rào chắn giữ lại hai pha này bằng cách buộc người học tự làm phần cốt lõi (→ AI trong giáo dục).
+Đặt vào chu trình Zimmerman, AI không rào chắn làm thay pha Performance: người học không tự quan sát cách mình giải, vì máy đã giải. Nó cũng làm mờ pha Self-reflection, vì bài làm tốt nhờ công cụ khiến người học khó biết mình thật sự biết gì. Gia sư có rào chắn giữ lại hai pha này bằng cách buộc người học tự làm phần cốt lõi (→ [AI trong giáo dục](/blog/artificial-intelligence-in-education/)).
 
 ## 8. Nền kiến tạo: vì sao người học được đặt vào trung tâm
 

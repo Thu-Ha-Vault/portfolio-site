@@ -321,7 +321,7 @@ Thước đo "số năm đi học" còn coi mọi năm học như nhau và coi v
 
 Bảng 3 không buộc bạn chọn một cột, vì bằng chứng ở mục 4 cho thấy cả ba cơ chế cùng tồn tại. Nếu tín hiệu quan trọng chủ yếu ở bằng đại học danh tiếng (Barrera-Osorio & Bayona-Rodríguez, 2019) còn kỹ năng quan trọng ở chương trình đào tạo chuyên ngành (Arteaga, 2018), chính sách hợp lý là vừa đầu tư vào chương trình vừa làm thông tin tuyển dụng minh bạch hơn.
 
-Một câu hỏi còn bỏ ngỏ: công cụ đánh giá kỹ năng mới, kể cả công cụ dựa trên AI, có làm giảm giá trị tín hiệu của bằng cấp không? Logic của nhóm D gợi ý là có, vì khi nhà tuyển dụng có thông tin tốt hơn ngay từ đầu thì tấm bằng bớt cần thiết. Nhưng đây là giả thuyết, chưa phải phát hiện (xem thêm AI trong giáo dục).
+Một câu hỏi còn bỏ ngỏ: công cụ đánh giá kỹ năng mới, kể cả công cụ dựa trên AI, có làm giảm giá trị tín hiệu của bằng cấp không? Logic của nhóm D gợi ý là có, vì khi nhà tuyển dụng có thông tin tốt hơn ngay từ đầu thì tấm bằng bớt cần thiết. Nhưng đây là giả thuyết, chưa phải phát hiện (xem thêm [AI trong giáo dục](/blog/artificial-intelligence-in-education/)).
 
 ## 7. Hộp: chất lượng trường được vốn hoá vào giá nhà
 
