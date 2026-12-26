@@ -152,7 +152,7 @@ Mẫu chỉ có lá thường khó đi quá họ hoặc chi, nên người thu �
 
 Lý do đầu nằm ở chính chi: khoảng 740 loài, 101 loài ở Việt Nam, vài năm lại có loài mới, nên khoá in năm 2002 không thể bao hết. Lý do sau là ảnh chỉ giữ được một phần các ký tự Mez dùng để chia phân chi. Ảnh không có thước thì không đo được lá, quả. Hoa chưa mổ thì không xem được nhị. Muốn kiểm nốt vi khuẩn cần ảnh cận cảnh mép lá, và chỉ đoạn cành mang cụm hoa mới cho biết cụm hoa mọc ở đâu.
 
-Điều kiện đủ vì thế còn gồm thước đo, ảnh cận cảnh đúng ký tự và một khoá định loại cập nhật. Nấm cũng hay dừng ở chi vì những lý do tương tự, xem bài về nấm Trametes.
+Điều kiện đủ vì thế còn gồm thước đo, ảnh cận cảnh đúng ký tự và một khoá định loại cập nhật. Nấm cũng hay dừng ở chi vì những lý do tương tự, xem [bài về nấm Trametes](/blog/thuc-vat-bac-thap-nam-tao-mau-nam-trametes-sp/).
 
 ### 4.2. Hệ thống học thay đổi: ghi tên họ trên nhãn thế nào
 

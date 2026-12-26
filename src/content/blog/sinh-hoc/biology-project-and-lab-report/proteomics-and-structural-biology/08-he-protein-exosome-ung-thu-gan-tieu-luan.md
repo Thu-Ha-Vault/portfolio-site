@@ -160,7 +160,7 @@ Hai chi tiết khác gợi ý nên thận trọng. Theo Merle et al. (2015), ph�
 
 **Thống kê.** Danh sách 27 SDEP dựa trên n = 3 so với n = 3, với p chưa hiệu chỉnh đa phép thử. Nếu kiểm định cả 281 protein ở mức α = 0,05, số kết quả dương tính giả kỳ vọng là $m \times \alpha = 281 \times 0{,}05 \approx 14$ ngay cả khi không có khác biệt thật nào. Con số này không nói 27 SDEP là giả, chỉ nói chưa tách được tín hiệu khỏi nhiễu. Western blot ở phần "mẫu gộp" dùng lại chính các mẫu khám phá, nên chỉ nhóm 7 so với 7 là kiểm chứng trên người khác.
 
-**Thiết kế lâm sàng.** Nghiên cứu không báo cáo ROC/AUC, nhóm đối chứng không phải bệnh nhân viêm gan mạn hay xơ gan, và không đo AFP song song. Bốn protein vì vậy là ứng viên của giai đoạn khám phá, chưa phải dấu ấn chẩn đoán. Phản biện chi tiết theo MISEV2023 nằm ở bài tiếp theo của series.
+**Thiết kế lâm sàng.** Nghiên cứu không báo cáo ROC/AUC, nhóm đối chứng không phải bệnh nhân viêm gan mạn hay xơ gan, và không đo AFP song song. Bốn protein vì vậy là ứng viên của giai đoạn khám phá, chưa phải dấu ấn chẩn đoán. Phản biện chi tiết theo MISEV2023 nằm ở [bài tiếp theo của series](/blog/slide-nghien-cuu-xac-dinh-he-protein-exosome-trong-benh-nhan-ung-thu-gan/).
 
 ## 4. Bức tranh rộng: mười nghiên cứu proteomics EV huyết tương trong HCC
 

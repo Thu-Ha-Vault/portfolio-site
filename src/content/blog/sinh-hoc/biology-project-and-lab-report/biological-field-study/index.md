@@ -28,7 +28,7 @@ isIndex: true
 - [05 - ĐVKXS dưới nước - Giáp xác](/blog/dong-vat-khong-xuong-song-duoi-nuoc-giap-xac-cua/): điều tra rừng ngập mặn – bãi triều; 5 họ cua (Brachyura)
 - [06 - Cơ sở sinh thái học - Rừng ngập mặn Phù Long](/blog/co-so-sinh-thai-hoc-o-tieu-chuan-va-chi-so-da-dang/): ô tiêu chuẩn, mật độ, hệ số liên kết V, Margalef, Shannon–Wiener, Sørensen
 - [07 - Thực vật bậc cao - Ardisia](/blog/thuc-vat-bac-cao-thu-mau-va-dinh-loai-ardisia-sp/): thu mẫu, ép tiêu bản và định loại *Ardisia* sp.
-- 08 - Thực vật bậc thấp - Nấm Trametes: phiếu mô tả nấm lỗ *Trametes* sp. trên gỗ mục
+- [08 - Thực vật bậc thấp - Nấm Trametes](/blog/thuc-vat-bac-thap-nam-tao-mau-nam-trametes-sp/): phiếu mô tả nấm lỗ *Trametes* sp. trên gỗ mục
 - Ảnh thực địa: 32 ảnh thực địa (phiếu báo cáo, *Ardisia*, nấm mũ, nấm lỗ)
 
 ## Tài liệu tham khảo

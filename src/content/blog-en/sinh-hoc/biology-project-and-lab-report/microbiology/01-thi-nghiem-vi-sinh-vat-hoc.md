@@ -273,7 +273,7 @@ Today, disc testing follows CLSI M02, 14th edition, 2024 (CLSI, 2024), or the EU
 
 Mold exoenzymes are usually harvested from surface culture on a semi-solid medium. A typical recipe is 70% bran, 25% rice husk, and 5% inducing substrate at 60–65% moisture, autoclaved at 121 °C for 30 minutes, inoculated with *Aspergillus oryzae*, and incubated at 37 °C for 36 hours; *B. subtilis* enzymes come from submerged culture instead (Lê Xuân Phương, n.d.). The inducer is chosen to match the enzyme: starch for amylase, protein for protease, cellulose for cellulase.
 
-**Amylase** is measured by the Wohlgemuth method, based on a two-fold dilution series of the enzyme solution and the color reaction of the remaining starch with iodine (Lê Xuân Phương, n.d.). A time-based approach using starch hydrolysis with Lugol's iodine is covered in the article on amylase activity.
+**Amylase** is measured by the Wohlgemuth method, based on a two-fold dilution series of the enzyme solution and the color reaction of the remaining starch with iodine (Lê Xuân Phương, n.d.). A time-based approach using starch hydrolysis with Lugol's iodine is covered in the article on [amylase activity](/en/blog/dinh-tinh-va-xac-dinh-hoat-do-cua-enzyme/).
 
 **Protease** is measured by a modified Anson method: the enzyme hydrolyzes hemoglobin or casein, the reaction is stopped with trichloroacetic acid (TCA), and the TCA-soluble peptides are developed with Folin–Ciocalteu reagent and converted to tyrosine using a standard curve (Lê Xuân Phương, n.d.). Anson's (1938) original method used hemoglobin to assay pepsin, trypsin, papain, and cathepsin; an application of this family of assays appears in the article on [protease purification](/en/blog/tinh-sach-enzyme/).
 

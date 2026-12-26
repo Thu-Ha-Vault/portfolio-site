@@ -153,7 +153,7 @@ Leaf-only specimens rarely get past family or genus, which is why collectors are
 
 The first lies in the genus itself: about 740 species, 101 in Vietnam, and a new one every few years, so a key printed in 2002 cannot cover them all. The second is that photos capture only part of the characters Mez used to define subgenera. Without a scale you cannot measure leaves or fruit. Without a dissected flower you cannot see the stamens. Checking for bacterial nodules takes close-ups of the leaf margin, and only the stem segment bearing the inflorescence shows where it arises.
 
-Sufficient conditions therefore include a scale, close-ups of the right characters, and an up-to-date key. Fungi often stop at genus for similar reasons; see the article on Trametes.
+Sufficient conditions therefore include a scale, close-ups of the right characters, and an up-to-date key. Fungi often stop at genus for similar reasons; see the [article on Trametes](/en/blog/thuc-vat-bac-thap-nam-tao-mau-nam-trametes-sp/).
 
 ### 4.2. Shifting classification: which family name goes on the label
 

@@ -61,7 +61,7 @@ flowchart TB
 <div class="callout callout-warning">
 <p class="callout-title">"Lower plants" are not one evolutionary branch</p>
 
-Brown algae and diatoms belong to the Stramenopiles (within the SAR group), not to the plant kingdom. Red and green algae share the Archaeplastida branch with land plants (Adl et al., 2019; Burki et al., 2020). Fungi, once lumped in with them, are now a kingdom of their own (see the Trametes bracket fungus). "Algae" is a name based on lifestyle: photosynthetic eukaryotes, most of them aquatic.
+Brown algae and diatoms belong to the Stramenopiles (within the SAR group), not to the plant kingdom. Red and green algae share the Archaeplastida branch with land plants (Adl et al., 2019; Burki et al., 2020). Fungi, once lumped in with them, are now a kingdom of their own (see [the Trametes bracket fungus](/en/blog/thuc-vat-bac-thap-nam-tao-mau-nam-trametes-sp/)). "Algae" is a name based on lifestyle: photosynthetic eukaryotes, most of them aquatic.
 
 </div>
 

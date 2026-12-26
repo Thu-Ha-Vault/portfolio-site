@@ -38,7 +38,7 @@ isIndex: true
 - [07 - Phản ứng nhận biết và định lượng vitamin](/blog/vitamin-nhan-biet-vitamin-d-b2-va-dinh-luong-vitamin-c/): vitamin D + anilin, khử riboflavin (B2), định lượng vitamin C trong thìa là bằng iod
 
 ### Enzyme
-- 08 - Định tính enzyme và hoạt độ amylase: định tính amylase, urease; hoạt độ amylase nước bọt theo Wohlgemuth (16 đơn vị)
+- [08 - Định tính enzyme và hoạt độ amylase](/blog/dinh-tinh-va-xac-dinh-hoat-do-cua-enzyme/): định tính amylase, urease; hoạt độ amylase nước bọt theo Wohlgemuth (16 đơn vị)
 - 09 - Ảnh hưởng của nhiệt độ, pH và ion lên amylase: nhiệt độ tối thích 55 °C, pH tối thích 6,8, NaCl hoạt hoá – CuSO₄ kìm hãm
 - 10 - Độ bền và tính đặc hiệu của enzyme: độ bền nhiệt/pH của α-amylase; tính đặc hiệu của urease, amylase, saccharase
 

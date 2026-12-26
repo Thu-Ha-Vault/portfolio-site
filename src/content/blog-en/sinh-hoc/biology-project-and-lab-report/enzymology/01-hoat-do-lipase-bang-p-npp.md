@@ -370,7 +370,7 @@ Any item you cannot fill in is an item your reader has to guess.
 
 The p-NPP assay works well for screening strains, comparing fermentation conditions, or tracking a purification within one lab. For a U/mg figure to mean something to anyone else, you need a pNP standard curve in the right mixture, evidence of initial rate, a full set of blanks, and a dimensionally complete formula. To claim the enzyme is a lipase, add an assay on a triglyceride.
 
-The next article in the series looks more closely at the *P. brenneri* lipase and its use for biodiesel (→ [lipase from *Pseudomonas brenneri*](/en/blog/danh-gia-hoat-tinh-cua-enzyme-lipase-tu-pseudomonas-brenneri-va-ung-dung-trong-t/)). The article on amylase activity shows the same principles applied to a different assay.
+The next article in the series looks more closely at the *P. brenneri* lipase and its use for biodiesel (→ [lipase from *Pseudomonas brenneri*](/en/blog/danh-gia-hoat-tinh-cua-enzyme-lipase-tu-pseudomonas-brenneri-va-ung-dung-trong-t/)). The article on [amylase activity](/en/blog/dinh-tinh-va-xac-dinh-hoat-do-cua-enzyme/) shows the same principles applied to a different assay.
 
 ## References
 

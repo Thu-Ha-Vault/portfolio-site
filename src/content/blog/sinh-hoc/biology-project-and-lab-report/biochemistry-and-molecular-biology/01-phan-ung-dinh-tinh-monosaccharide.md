@@ -328,7 +328,7 @@ Mức ước lượng thừa của DNS đã được đo cụ thể. Trên mư�
 
 Muốn biết riêng từng loại đường thì không phép thử màu nào làm được. HPLC với detector chiết suất (HPLC-RID) tách và định lượng đồng thời fructose, glucose, sucrose và maltose. Trong một nghiên cứu trên nho khô Corinth, phương pháp đạt R² > 0,999, giới hạn phát hiện 6,23–186,66 mg/L và giới hạn định lượng 18,89–565,65 mg/L tuỳ loại đường (Nikolidaki et al., 2017). Cái giá phải trả là thiết bị và chuẩn tinh khiết cho từng đường.
 
-DNS và thuốc thử Lugol sẽ xuất hiện lại khi đo hoạt độ amylase (hoạt độ amylase) và khi theo dõi invertase thuỷ phân sucrose (độ bền và tính đặc hiệu của enzyme).
+DNS và thuốc thử Lugol sẽ xuất hiện lại khi đo hoạt độ amylase ([hoạt độ amylase](/blog/dinh-tinh-va-xac-dinh-hoat-do-cua-enzyme/)) và khi theo dõi invertase thuỷ phân sucrose (độ bền và tính đặc hiệu của enzyme).
 
 <div class="callout callout-note">
 <p class="callout-title">Ghi gì khi làm phép thử định tính carbohydrate</p>

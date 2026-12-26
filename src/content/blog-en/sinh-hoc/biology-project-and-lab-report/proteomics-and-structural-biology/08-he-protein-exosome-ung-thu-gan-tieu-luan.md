@@ -161,7 +161,7 @@ Two other details argue for caution. According to Merle et al. (2015), most comp
 
 **Statistics.** The list of 27 SDEPs rests on n = 3 versus n = 3, with p-values not corrected for multiple testing. If all 281 proteins are tested at α = 0.05, the expected number of false positives is $m \times \alpha = 281 \times 0.05 \approx 14$ even if no real difference exists. That number does not say the 27 SDEPs are false. It says signal has not yet been separated from noise. The Western blot on the "pooled" samples reuses the discovery samples themselves, so only the 7-versus-7 set is a check on different people.
 
-**Clinical design.** The study reports no ROC/AUC, the controls are not patients with chronic hepatitis or cirrhosis, and AFP was not measured alongside. The four proteins are therefore discovery-phase candidates, not diagnostic markers. A detailed critique against MISEV2023 is in the next article in this series.
+**Clinical design.** The study reports no ROC/AUC, the controls are not patients with chronic hepatitis or cirrhosis, and AFP was not measured alongside. The four proteins are therefore discovery-phase candidates, not diagnostic markers. A detailed critique against MISEV2023 is in [the next article in this series](/en/blog/slide-nghien-cuu-xac-dinh-he-protein-exosome-trong-benh-nhan-ung-thu-gan/).
 
 ## 4. The wider picture: ten plasma EV proteomics studies in HCC
 

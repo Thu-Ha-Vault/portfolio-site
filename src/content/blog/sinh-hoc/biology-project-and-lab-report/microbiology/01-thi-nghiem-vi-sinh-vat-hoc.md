@@ -272,7 +272,7 @@ Ngày nay phép thử khoanh giấy theo CLSI M02, ấn bản 14 năm 2024 (CLSI
 
 Enzyme ngoại bào của nấm mốc thường được thu bằng nuôi cấy bề mặt trên môi trường bán rắn. Một công thức điển hình gồm cám 70%, trấu 25% và 5% cơ chất cảm ứng, độ ẩm 60–65%, hấp 121 °C trong 30 phút, cấy *Aspergillus oryzae* và ủ 37 °C trong 36 giờ; enzyme của *B. subtilis* thì thu từ nuôi cấy chìm (Lê Xuân Phương, n.d.). Cơ chất cảm ứng chọn theo enzyme cần thu: tinh bột cho amylase, protein cho protease, cellulose cho cellulase.
 
-**Amylase** được đo theo phương pháp Wohlgemuth, dựa trên dãy pha loãng bậc hai của dịch enzyme và phản ứng màu của tinh bột còn lại với iodine (Lê Xuân Phương, n.d.). Cách đo theo thời gian thuỷ phân tinh bột với Lugol có trong bài hoạt độ amylase.
+**Amylase** được đo theo phương pháp Wohlgemuth, dựa trên dãy pha loãng bậc hai của dịch enzyme và phản ứng màu của tinh bột còn lại với iodine (Lê Xuân Phương, n.d.). Cách đo theo thời gian thuỷ phân tinh bột với Lugol có trong bài [hoạt độ amylase](/blog/dinh-tinh-va-xac-dinh-hoat-do-cua-enzyme/).
 
 **Protease** được đo theo phương pháp Anson cải tiến: enzyme thuỷ phân hemoglobin hoặc casein, phản ứng dừng bằng trichloroacetic acid (TCA), phần peptide tan trong TCA được hiện màu bằng thuốc thử Folin–Ciocalteu và quy ra tyrosine theo đường chuẩn (Lê Xuân Phương, n.d.). Phương pháp gốc của Anson (1938) dùng hemoglobin để định lượng pepsin, trypsin, papain và cathepsin; một ứng dụng của nhóm assay này có trong bài [tinh sạch protease](/blog/tinh-sach-enzyme/).
 

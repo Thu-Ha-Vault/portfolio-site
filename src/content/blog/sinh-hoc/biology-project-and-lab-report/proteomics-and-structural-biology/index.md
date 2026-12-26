@@ -30,6 +30,6 @@ isIndex: true
 
 ## Seminar
 - [08 - Hệ protein exosome ung thư gan (Tiểu luận)](/blog/seminar-nghien-cuu-xac-dinh-he-protein-exosome-trong-benh-nhan-ung-thu-gan-su-du/): tiểu luận – proteomics EV huyết tương bệnh nhân HCC, marker bổ thể C1QB, C1QC, C4BPA, C4BPB
-- 09 - Hệ protein exosome ung thư gan (Slide): slide trình bày cùng đề tài (12/2024)
+- [09 - Hệ protein exosome ung thư gan (Slide)](/blog/slide-nghien-cuu-xac-dinh-he-protein-exosome-trong-benh-nhan-ung-thu-gan/): slide trình bày cùng đề tài (12/2024)
 
 ## Tất cả note

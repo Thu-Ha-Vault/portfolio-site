@@ -60,7 +60,7 @@ flowchart TB
 <div class="callout callout-warning">
 <p class="callout-title">"Thực vật bậc thấp" không phải một nhánh tiến hoá</p>
 
-Tảo nâu và tảo silic thuộc Stramenopiles (nằm trong nhóm SAR), không thuộc giới Thực vật. Tảo đỏ và tảo lục cùng nhánh Archaeplastida với cây trên cạn (Adl et al., 2019; Burki et al., 2020). Nấm, từng bị gộp chung, nay là một giới riêng (xem nấm lỗ Trametes). "Tảo" là tên gọi theo lối sống: sinh vật nhân thực quang hợp, phần lớn sống dưới nước.
+Tảo nâu và tảo silic thuộc Stramenopiles (nằm trong nhóm SAR), không thuộc giới Thực vật. Tảo đỏ và tảo lục cùng nhánh Archaeplastida với cây trên cạn (Adl et al., 2019; Burki et al., 2020). Nấm, từng bị gộp chung, nay là một giới riêng (xem [nấm lỗ Trametes](/blog/thuc-vat-bac-thap-nam-tao-mau-nam-trametes-sp/)). "Tảo" là tên gọi theo lối sống: sinh vật nhân thực quang hợp, phần lớn sống dưới nước.
 
 </div>
 
