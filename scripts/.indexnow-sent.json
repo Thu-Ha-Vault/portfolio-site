@@ -2,11 +2,6 @@
  "host": "thuha.ceovanta.com",
  "log": [
   {
-   "at": "2026-12-09T00:32:26Z",
-   "status": 200,
-   "urls": 10
-  },
-  {
    "at": "2026-12-09T05:49:33Z",
    "status": 200,
    "urls": 8
@@ -250,16 +245,21 @@
    "at": "2026-12-26T01:51:07Z",
    "status": 200,
    "urls": 24
+  },
+  {
+   "at": "2026-12-26T02:26:03Z",
+   "status": 200,
+   "urls": 14
   }
  ],
  "sent": {
   "https://thuha.ceovanta.com/": {
-   "at": "2026-12-26T01:51:07Z",
-   "hash": "e0a99ddbe404f135"
+   "at": "2026-12-26T02:26:03Z",
+   "hash": "fda75d25a45b9020"
   },
   "https://thuha.ceovanta.com/blog/": {
-   "at": "2026-12-26T01:51:07Z",
-   "hash": "16ffe4c390cef751"
+   "at": "2026-12-26T02:26:03Z",
+   "hash": "e268079ebc266108"
   },
   "https://thuha.ceovanta.com/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-25T04:52:15Z",
@@ -284,6 +284,10 @@
   "https://thuha.ceovanta.com/blog/assess-for-success-marketing-analytics-and-measurement/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "6e2017cf3d23d528"
+  },
+  "https://thuha.ceovanta.com/blog/assessing-the-benefits-of-anr-and-modeling-financial-flows-over-time/": {
+   "at": "2026-12-26T02:26:03Z",
+   "hash": "a4553b83f965e10e"
   },
   "https://thuha.ceovanta.com/blog/attract-and-engage-customers-with-digital-marketing/": {
    "at": "2026-12-16T10:35:06Z",
@@ -525,9 +529,13 @@
    "at": "2026-12-16T10:35:06Z",
    "hash": "89aa47e2d0e24cb3"
   },
+  "https://thuha.ceovanta.com/blog/integrating-anr-with-crop-timber-or-livestock-production/": {
+   "at": "2026-12-26T02:26:03Z",
+   "hash": "2eb85cacea7cf65a"
+  },
   "https://thuha.ceovanta.com/blog/introduction-to-anr/": {
-   "at": "2026-12-26T01:51:07Z",
-   "hash": "413869f94111d8f2"
+   "at": "2026-12-26T02:26:03Z",
+   "hash": "6bcf6372465d726e"
   },
   "https://thuha.ceovanta.com/blog/introduction-to-data-analysis-using-python/": {
    "at": "2026-12-16T10:35:06Z",
@@ -1014,8 +1022,8 @@
    "hash": "67e096e52708878d"
   },
   "https://thuha.ceovanta.com/en/blog/": {
-   "at": "2026-12-26T01:51:07Z",
-   "hash": "3262edf2e0e05413"
+   "at": "2026-12-26T02:26:03Z",
+   "hash": "7ceaa220d9e12dfa"
   },
   "https://thuha.ceovanta.com/en/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-25T04:52:15Z",
@@ -1040,6 +1048,10 @@
   "https://thuha.ceovanta.com/en/blog/assess-for-success-marketing-analytics-and-measurement/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "38ef1c48f0f6ed88"
+  },
+  "https://thuha.ceovanta.com/en/blog/assessing-the-benefits-of-anr-and-modeling-financial-flows-over-time/": {
+   "at": "2026-12-26T02:26:03Z",
+   "hash": "fc1b70792c5838ef"
   },
   "https://thuha.ceovanta.com/en/blog/attract-and-engage-customers-with-digital-marketing/": {
    "at": "2026-12-16T10:35:06Z",
@@ -1281,9 +1293,13 @@
    "at": "2026-12-16T10:35:06Z",
    "hash": "d342675bbcfc9549"
   },
+  "https://thuha.ceovanta.com/en/blog/integrating-anr-with-crop-timber-or-livestock-production/": {
+   "at": "2026-12-26T02:26:03Z",
+   "hash": "37ada4c0a280605c"
+  },
   "https://thuha.ceovanta.com/en/blog/introduction-to-anr/": {
-   "at": "2026-12-26T01:51:07Z",
-   "hash": "adac09242a629840"
+   "at": "2026-12-26T02:26:03Z",
+   "hash": "1489ec22b25c585d"
   },
   "https://thuha.ceovanta.com/en/blog/introduction-to-data-analysis-using-python/": {
    "at": "2026-12-16T10:35:06Z",
@@ -1854,16 +1870,20 @@
    "hash": "7b6797785fdc90c6"
   },
   "https://thuha.ceovanta.com/topics/": {
-   "at": "2026-12-26T01:51:07Z",
-   "hash": "49d5d1b15de824f4"
+   "at": "2026-12-26T02:26:03Z",
+   "hash": "83548b6686ec8dc1"
   },
   "https://thuha.ceovanta.com/topics/ai-development/": {
    "at": "2026-12-08T07:11:02Z",
    "hash": "1d2fdd4880d8f4e8"
   },
+  "https://thuha.ceovanta.com/topics/assessing-the-costs-and-benefits-of-anr-implementation/": {
+   "at": "2026-12-26T02:26:03Z",
+   "hash": "c73ec457fe59c8f2"
+  },
   "https://thuha.ceovanta.com/topics/assisted-natural-regeneration-practitioner-training-course-2026/": {
-   "at": "2026-12-26T01:51:07Z",
-   "hash": "907dc0c27af5686a"
+   "at": "2026-12-26T02:26:03Z",
+   "hash": "787e6824746a3f36"
   },
   "https://thuha.ceovanta.com/topics/biochemistry-and-molecular-biology/": {
    "at": "2026-12-26T01:51:07Z",
@@ -1882,8 +1902,8 @@
    "hash": "8c1bdbfee939932f"
   },
   "https://thuha.ceovanta.com/topics/biology/": {
-   "at": "2026-12-26T01:51:07Z",
-   "hash": "c1dd573a624aa9b5"
+   "at": "2026-12-26T02:26:03Z",
+   "hash": "32bf7269aee372f8"
   },
   "https://thuha.ceovanta.com/topics/biostatistics-and-bioinformatics/": {
    "at": "2026-12-08T07:11:02Z",
@@ -1944,6 +1964,10 @@
   "https://thuha.ceovanta.com/topics/grammar/": {
    "at": "2026-12-24T08:17:46Z",
    "hash": "0870b9a09c163ab8"
+  },
+  "https://thuha.ceovanta.com/topics/integrating-anr-with-production-and-conservation-activities/": {
+   "at": "2026-12-26T02:26:03Z",
+   "hash": "c1074c55ff99a0e4"
   },
   "https://thuha.ceovanta.com/topics/introduction-to-anr-key-elements-and-practices/": {
    "at": "2026-12-26T01:51:07Z",
