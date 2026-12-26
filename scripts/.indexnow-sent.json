@@ -2,11 +2,6 @@
  "host": "thuha.ceovanta.com",
  "log": [
   {
-   "at": "2026-12-08T07:11:02Z",
-   "status": 200,
-   "urls": 231
-  },
-  {
    "at": "2026-12-08T10:33:40Z",
    "status": 200,
    "urls": 10
@@ -250,16 +245,21 @@
    "at": "2026-12-25T20:45:12Z",
    "status": 200,
    "urls": 34
+  },
+  {
+   "at": "2026-12-26T00:19:30Z",
+   "status": 200,
+   "urls": 34
   }
  ],
  "sent": {
   "https://thuha.ceovanta.com/": {
-   "at": "2026-12-25T20:45:12Z",
-   "hash": "a024fec408c57a69"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "06c01aac6b705828"
   },
   "https://thuha.ceovanta.com/blog/": {
-   "at": "2026-12-25T20:45:12Z",
-   "hash": "8e1c08a6419662dc"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "e234ec14b9d568be"
   },
   "https://thuha.ceovanta.com/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-25T04:52:15Z",
@@ -314,12 +314,12 @@
    "hash": "95a34dc8f0479340"
   },
   "https://thuha.ceovanta.com/blog/cac-phan-ung-dinh-tinh-monosaccharide/": {
-   "at": "2026-12-24T19:18:28Z",
-   "hash": "c7b383df0c6e1d09"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "029da6cd4cc5506e"
   },
   "https://thuha.ceovanta.com/blog/cac-phan-ung-dinh-tinh-polysaccharide/": {
-   "at": "2026-12-25T09:22:38Z",
-   "hash": "e9ee7155813953d3"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "b5d69c8e9fb837bf"
   },
   "https://thuha.ceovanta.com/blog/cac-thao-tac-voi-du-lieu-trong-r/": {
    "at": "2026-12-16T10:35:06Z",
@@ -412,6 +412,10 @@
   "https://thuha.ceovanta.com/blog/dinh-dang-du-lieu-va-co-so-du-lieu-sinh-hoc/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "388c9668ecc6877b"
+  },
+  "https://thuha.ceovanta.com/blog/dinh-tinh-va-xac-dinh-hoat-do-cua-enzyme/": {
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "32f828d10b72c80c"
   },
   "https://thuha.ceovanta.com/blog/dong-vat-co-xuong-song-duoi-nuoc-ca-luong-cu-bo-sat/": {
    "at": "2026-12-25T16:18:20Z",
@@ -506,8 +510,8 @@
    "hash": "2d55b5c3554ab2c5"
   },
   "https://thuha.ceovanta.com/blog/hoat-do-enzyme/": {
-   "at": "2026-12-25T15:43:22Z",
-   "hash": "e94e4e51010e2798"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "42d1d9582bdd4523"
   },
   "https://thuha.ceovanta.com/blog/identification-of-a-precursor-processing-protease-from-the-spider-cupiennius-sal/": {
    "at": "2026-12-25T19:15:29Z",
@@ -830,12 +834,16 @@
    "hash": "2dbaab26a1a239ff"
   },
   "https://thuha.ceovanta.com/blog/seminar-nghien-cuu-xac-dinh-he-protein-exosome-trong-benh-nhan-ung-thu-gan-su-du/": {
-   "at": "2026-12-25T20:45:12Z",
-   "hash": "b4bac83a90c3eb65"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "0b587b7dac48fd75"
   },
   "https://thuha.ceovanta.com/blog/share-data-through-the-art-of-visualization/": {
    "at": "2026-12-25T04:52:15Z",
    "hash": "fd53ff2e8b3f07fe"
+  },
+  "https://thuha.ceovanta.com/blog/slide-nghien-cuu-xac-dinh-he-protein-exosome-trong-benh-nhan-ung-thu-gan/": {
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "765f01969edbf550"
   },
   "https://thuha.ceovanta.com/blog/statistic-and-regression/": {
    "at": "2026-12-16T10:35:06Z",
@@ -878,20 +886,24 @@
    "hash": "c6e94e348a80390c"
   },
   "https://thuha.ceovanta.com/blog/thi-nghiem-vi-sinh-vat-hoc-microbiology-laboratory-methods/": {
-   "at": "2026-12-25T09:22:38Z",
-   "hash": "4a77eea50230667a"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "a95aaee6d5a23dbb"
   },
   "https://thuha.ceovanta.com/blog/think-outside-the-inbox-email-marketing/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "71e8c04b6eb9e1df"
   },
   "https://thuha.ceovanta.com/blog/thuc-vat-bac-cao-thu-mau-va-dinh-loai-ardisia-sp/": {
-   "at": "2026-12-25T20:45:12Z",
-   "hash": "0f75573ebfa12c01"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "59c58ec5ca8678ba"
+  },
+  "https://thuha.ceovanta.com/blog/thuc-vat-bac-thap-nam-tao-mau-nam-trametes-sp/": {
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "b095e77552ecb21d"
   },
   "https://thuha.ceovanta.com/blog/thuc-vat-bac-thap-tao-va-vong-doi-xen-ke-the-he/": {
-   "at": "2026-12-25T04:20:20Z",
-   "hash": "2ea212635abf71be"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "bfcb9a7b96fe6d64"
   },
   "https://thuha.ceovanta.com/blog/thuy-phan-protein-trong-gel-dien-di/": {
    "at": "2026-12-25T19:15:29Z",
@@ -918,8 +930,8 @@
    "hash": "fe3e0efc0d867b01"
   },
   "https://thuha.ceovanta.com/blog/tong-quan-thuc-tap-thien-nhien-cat-ba-2023/": {
-   "at": "2026-12-25T20:45:12Z",
-   "hash": "c2a1fa59fddda020"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "dd37d7a73db6c6ab"
   },
   "https://thuha.ceovanta.com/blog/transcriptomics-rna-seq-va-single-cell/": {
    "at": "2026-12-25T20:45:12Z",
@@ -962,8 +974,8 @@
    "hash": "72021f8806fc2080"
   },
   "https://thuha.ceovanta.com/blog/vitamin-nhan-biet-vitamin-d-b2-va-dinh-luong-vitamin-c/": {
-   "at": "2026-12-25T20:45:12Z",
-   "hash": "e50fe5ed90cbb329"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "2c08804e4aea44c2"
   },
   "https://thuha.ceovanta.com/blog/window-functions/": {
    "at": "2026-12-16T10:35:06Z",
@@ -982,8 +994,8 @@
    "hash": "67e096e52708878d"
   },
   "https://thuha.ceovanta.com/en/blog/": {
-   "at": "2026-12-25T20:45:12Z",
-   "hash": "e9cae471357b5dc3"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "f7c548c0bd628dcd"
   },
   "https://thuha.ceovanta.com/en/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-25T04:52:15Z",
@@ -1038,12 +1050,12 @@
    "hash": "7ef552de3ca96274"
   },
   "https://thuha.ceovanta.com/en/blog/cac-phan-ung-dinh-tinh-monosaccharide/": {
-   "at": "2026-12-24T19:18:28Z",
-   "hash": "37ef87c9de848568"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "9e647f6e136fc21d"
   },
   "https://thuha.ceovanta.com/en/blog/cac-phan-ung-dinh-tinh-polysaccharide/": {
-   "at": "2026-12-25T09:22:38Z",
-   "hash": "658aa52908028425"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "a7b4fb6dbef739b7"
   },
   "https://thuha.ceovanta.com/en/blog/cac-thao-tac-voi-du-lieu-trong-r/": {
    "at": "2026-12-16T10:35:06Z",
@@ -1136,6 +1148,10 @@
   "https://thuha.ceovanta.com/en/blog/dinh-dang-du-lieu-va-co-so-du-lieu-sinh-hoc/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "af841da237b84a90"
+  },
+  "https://thuha.ceovanta.com/en/blog/dinh-tinh-va-xac-dinh-hoat-do-cua-enzyme/": {
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "c11f861cd2746903"
   },
   "https://thuha.ceovanta.com/en/blog/dong-vat-co-xuong-song-duoi-nuoc-ca-luong-cu-bo-sat/": {
    "at": "2026-12-25T16:18:20Z",
@@ -1230,8 +1246,8 @@
    "hash": "c6ee2892c909e9a2"
   },
   "https://thuha.ceovanta.com/en/blog/hoat-do-enzyme/": {
-   "at": "2026-12-25T15:43:22Z",
-   "hash": "2a80c941b63c4487"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "fe7c23eb0fdd81e5"
   },
   "https://thuha.ceovanta.com/en/blog/identification-of-a-precursor-processing-protease-from-the-spider-cupiennius-sal/": {
    "at": "2026-12-25T19:15:29Z",
@@ -1554,12 +1570,16 @@
    "hash": "a471df85cd11317b"
   },
   "https://thuha.ceovanta.com/en/blog/seminar-nghien-cuu-xac-dinh-he-protein-exosome-trong-benh-nhan-ung-thu-gan-su-du/": {
-   "at": "2026-12-25T20:45:12Z",
-   "hash": "f5a6d52ed7db6d4d"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "fa10bd6a2ca5fd98"
   },
   "https://thuha.ceovanta.com/en/blog/share-data-through-the-art-of-visualization/": {
    "at": "2026-12-25T04:52:15Z",
    "hash": "0e7abe00671b9bbe"
+  },
+  "https://thuha.ceovanta.com/en/blog/slide-nghien-cuu-xac-dinh-he-protein-exosome-trong-benh-nhan-ung-thu-gan/": {
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "503b194ff02a60c7"
   },
   "https://thuha.ceovanta.com/en/blog/statistic-and-regression/": {
    "at": "2026-12-16T10:35:06Z",
@@ -1602,20 +1622,24 @@
    "hash": "fd68e2e5731fd465"
   },
   "https://thuha.ceovanta.com/en/blog/thi-nghiem-vi-sinh-vat-hoc-microbiology-laboratory-methods/": {
-   "at": "2026-12-25T09:22:38Z",
-   "hash": "6c3c799232a8715d"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "3cefd5275689ed17"
   },
   "https://thuha.ceovanta.com/en/blog/think-outside-the-inbox-email-marketing/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "7dfdcad69357941c"
   },
   "https://thuha.ceovanta.com/en/blog/thuc-vat-bac-cao-thu-mau-va-dinh-loai-ardisia-sp/": {
-   "at": "2026-12-25T20:45:12Z",
-   "hash": "33a82ab99f47f164"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "c2925046337dc0ea"
+  },
+  "https://thuha.ceovanta.com/en/blog/thuc-vat-bac-thap-nam-tao-mau-nam-trametes-sp/": {
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "fc09ebfe929b322d"
   },
   "https://thuha.ceovanta.com/en/blog/thuc-vat-bac-thap-tao-va-vong-doi-xen-ke-the-he/": {
-   "at": "2026-12-25T04:20:20Z",
-   "hash": "9b5c5fe1a989da61"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "eca84e83b12b69fd"
   },
   "https://thuha.ceovanta.com/en/blog/thuy-phan-protein-trong-gel-dien-di/": {
    "at": "2026-12-25T19:15:29Z",
@@ -1642,8 +1666,8 @@
    "hash": "320c808a4355d3d1"
   },
   "https://thuha.ceovanta.com/en/blog/tong-quan-thuc-tap-thien-nhien-cat-ba-2023/": {
-   "at": "2026-12-25T20:45:12Z",
-   "hash": "038d39ac6b89f015"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "7b4e0d966db1a061"
   },
   "https://thuha.ceovanta.com/en/blog/transcriptomics-rna-seq-va-single-cell/": {
    "at": "2026-12-25T20:45:12Z",
@@ -1686,8 +1710,8 @@
    "hash": "fd3365319861c959"
   },
   "https://thuha.ceovanta.com/en/blog/vitamin-nhan-biet-vitamin-d-b2-va-dinh-luong-vitamin-c/": {
-   "at": "2026-12-25T20:45:12Z",
-   "hash": "10fd45bea047a30b"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "d6d84ff2c5c5a246"
   },
   "https://thuha.ceovanta.com/en/blog/window-functions/": {
    "at": "2026-12-16T10:35:06Z",
@@ -1790,32 +1814,32 @@
    "hash": "7b6797785fdc90c6"
   },
   "https://thuha.ceovanta.com/topics/": {
-   "at": "2026-12-25T20:45:12Z",
-   "hash": "1ace73e1ad9db382"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "77976104317c798d"
   },
   "https://thuha.ceovanta.com/topics/ai-development/": {
    "at": "2026-12-08T07:11:02Z",
    "hash": "1d2fdd4880d8f4e8"
   },
   "https://thuha.ceovanta.com/topics/biochemistry-and-molecular-biology/": {
-   "at": "2026-12-25T20:45:12Z",
-   "hash": "196f27bf3dfc774a"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "818167de38464f4b"
   },
   "https://thuha.ceovanta.com/topics/bioinformatics/": {
-   "at": "2026-12-25T20:45:12Z",
-   "hash": "d0f38e0b97a81e89"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "0d1dc772f8837e1c"
   },
   "https://thuha.ceovanta.com/topics/biological-field-study/": {
-   "at": "2026-12-25T20:45:12Z",
-   "hash": "3f6776412a10e88e"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "026ed9ef9695a9e9"
   },
   "https://thuha.ceovanta.com/topics/biology-project-and-lab-report/": {
-   "at": "2026-12-25T20:45:12Z",
-   "hash": "4c5d1741bf2d1261"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "5951af778857167d"
   },
   "https://thuha.ceovanta.com/topics/biology/": {
-   "at": "2026-12-25T20:45:12Z",
-   "hash": "2a8482c54a87f76d"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "3e08d141eaaed5bb"
   },
   "https://thuha.ceovanta.com/topics/biostatistics-and-bioinformatics/": {
    "at": "2026-12-08T07:11:02Z",
@@ -1906,8 +1930,8 @@
    "hash": "dfec92946418fee4"
   },
   "https://thuha.ceovanta.com/topics/proteomics-and-structural-biology/": {
-   "at": "2026-12-25T20:45:12Z",
-   "hash": "d2866e68e29e2af2"
+   "at": "2026-12-26T00:19:30Z",
+   "hash": "6bd8633c4dacbef8"
   },
   "https://thuha.ceovanta.com/topics/sql/": {
    "at": "2026-12-08T07:11:02Z",
