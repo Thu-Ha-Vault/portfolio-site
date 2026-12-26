@@ -227,7 +227,7 @@ Inhibition is close to the idea that "competition drives succession." Facilitati
 
 ### 5.4. Application: assisted natural regeneration
 
-Assisted natural regeneration (ANR) speeds up natural succession rather than replacing it, by removing barriers such as degraded soil, competition from weeds, and repeated disturbance from fire, grazing, and logging (Shono et al., 2007). Weeds crowding out tree seedlings are inhibition; pioneer trees shading shade-tolerant timber species are facilitation. For more on these barriers and on folding ANR into conservation, see barriers to natural regeneration and [ANR in ecosystem restoration](/en/blog/integrating-anr-with-ecosystem-restoration-and-biodiversity-conservation/).
+Assisted natural regeneration (ANR) speeds up natural succession rather than replacing it, by removing barriers such as degraded soil, competition from weeds, and repeated disturbance from fire, grazing, and logging (Shono et al., 2007). Weeds crowding out tree seedlings are inhibition; pioneer trees shading shade-tolerant timber species are facilitation. For more on these barriers and on folding ANR into conservation, see [barriers to natural regeneration](/en/blog/biophysical-barriers-and-enabling-factors-for-assisted-natural-regeneration/) and [ANR in ecosystem restoration](/en/blog/integrating-anr-with-ecosystem-restoration-and-biodiversity-conservation/).
 
 ## 6. A worked case: what the Cát Bà National Park species list can tell you
 

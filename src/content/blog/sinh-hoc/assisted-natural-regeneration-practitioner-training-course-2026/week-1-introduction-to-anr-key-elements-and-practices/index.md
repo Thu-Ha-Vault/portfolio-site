@@ -29,7 +29,7 @@ isIndex: true
 	- [Core Principles](/blog/introduction-to-anr/#core-principles)
 	- [Benefits of ANR](/blog/introduction-to-anr/#benefits-of-anr)
 	- [Key Takeaways](/blog/introduction-to-anr/#key-takeaways)
-- Lesson 2: Modalities and practices of assisted natural regeneration
-	- Conditions Suitable for ANR
-	- Key ANR Practices
-	- ANR vs Conventional Tree Planting
+- [Lesson 2: Modalities and practices of assisted natural regeneration](/blog/modalities-and-practices-of-anr-in-the-context/)
+	- [Conditions Suitable for ANR](/blog/modalities-and-practices-of-anr-in-the-context/#conditions-suitable-for-anr)
+	- [Key ANR Practices](/blog/modalities-and-practices-of-anr-in-the-context/#key-anr-practices)
+	- [ANR vs Conventional Tree Planting](/blog/modalities-and-practices-of-anr-in-the-context/#anr-vs-conventional-tree-planting)

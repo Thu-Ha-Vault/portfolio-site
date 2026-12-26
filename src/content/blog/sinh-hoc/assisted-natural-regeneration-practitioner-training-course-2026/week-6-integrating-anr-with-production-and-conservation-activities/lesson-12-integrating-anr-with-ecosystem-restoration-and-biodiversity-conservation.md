@@ -90,7 +90,7 @@ flowchart TB
 
 Nhánh "can thiệp chủ động hơn" ứng với tỷ lệ xâm chiếm thấp, loài xâm hại chiếm ưu thế, đất thoái hoá, thuỷ văn bị thay đổi hoặc mất chế độ xáo trộn tự nhiên. Nhánh tái du nhập ứng với thiếu nguồn hạt hoặc vắng loài có giá trị kinh tế mà cộng đồng cần. Cùng một khu bảo tồn có thể có cả ba nhánh: sườn đồi giáp rừng già để tự phục hồi, bãi cỏ tranh cần trừ cỏ và ngăn lửa, đỉnh đồi trọc xa nguồn hạt cần trồng. McDonald et al. (2023) phát triển ý này thành cách dùng mức độ tiềm năng tái sinh tự nhiên để chọn cách tiếp cận ngay trong một địa điểm.
 
-Rào cản cụ thể được bàn ở bài rào cản sinh thái của ANR; ví dụ khi nào tái sinh là đủ ở các ca không trồng bổ sung, và khi nào phải trồng ở các ca có trồng bổ sung.
+Rào cản cụ thể được bàn ở bài [rào cản sinh thái của ANR](/blog/biophysical-barriers-and-enabling-factors-for-assisted-natural-regeneration/); ví dụ khi nào tái sinh là đủ ở các ca không trồng bổ sung, và khi nào phải trồng ở các ca có trồng bổ sung.
 
 ## 3. Bằng chứng: tái sinh tự nhiên có tốt hơn cho đa dạng sinh học?
 

@@ -249,7 +249,7 @@ In *T. versicolor*, Jönsson and Nyman (1992) characterized a LiP gene, and Joha
 
 The capacity is very old. From 31 genomes, Floudas et al. (2012) found that lignin-degrading peroxidases expanded in the lineage leading to the ancestor of Agaricomycetes, a white-rot species, and then contracted in parallel in brown-rot and mycorrhizal lineages. Molecular-clock estimates suggest that lignin degradation may have arisen around the same time as the sharp drop in organic carbon burial at the end of the Carboniferous.
 
-In moist forests like Cat Ba's, white-rot fungi help return the carbon in dead branches and trunks to the cycle; any link to assisted natural regeneration here is only a suggestion.
+In moist forests like Cat Ba's, white-rot fungi help return the carbon in dead branches and trunks to the cycle; any link to [assisted natural regeneration](/en/blog/biophysical-barriers-and-enabling-factors-for-assisted-natural-regeneration/) here is only a suggestion.
 
 ## 5. Conclusion and a checklist for next time
 

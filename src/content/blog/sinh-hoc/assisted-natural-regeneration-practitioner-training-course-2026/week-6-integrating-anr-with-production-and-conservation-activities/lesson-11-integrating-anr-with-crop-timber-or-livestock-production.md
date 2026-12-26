@@ -74,7 +74,7 @@ Theo phân tích hệ thống của Sendzimir et al. (2011), không có tác nh�
 
 Ở 316 ô trong vùng parkland tại Ghana và Burkina Faso, cường độ sử dụng đất (chăn thả, canh tác) và giới hạn phát tán hạt (dispersal limitation) làm giảm tái sinh, còn mức thoái hoá đất thì không; dùng đất càng mạnh, lớp tái sinh càng nghiêng về cây thấp, hạt nhỏ (Lohbeck et al., 2020). Từ đó, tác giả cho rằng cần có cây mẹ của loài mong muốn ở gần, cần bảo vệ tái sinh khỏi chăn thả, và nơi tái sinh không đủ thì phải trồng thêm.
 
-Ở Việt Nam, đất gò đồi bỏ hoá ở Yên Mô (Ninh Bình) có 29.500–41.000 cây tái sinh/ha, 40–64 % mọc từ hạt, phần lớn là loài ưa sáng mọc nhanh (Vũ Quang Nam & Đào Ngọc Chương, 2017); để so sánh, rừng ở VQG Vũ Quang (Hà Tĩnh) có 2.500–10.833 cây tái sinh/ha tuỳ ô (Đỗ Hữu Huy et al., 2020). Vốn tự nhiên trên đất nông nghiệp bỏ hoá vì thế có thể rất lớn (→ rào cản sinh thái của ANR).
+Ở Việt Nam, đất gò đồi bỏ hoá ở Yên Mô (Ninh Bình) có 29.500–41.000 cây tái sinh/ha, 40–64 % mọc từ hạt, phần lớn là loài ưa sáng mọc nhanh (Vũ Quang Nam & Đào Ngọc Chương, 2017); để so sánh, rừng ở VQG Vũ Quang (Hà Tĩnh) có 2.500–10.833 cây tái sinh/ha tuỳ ô (Đỗ Hữu Huy et al., 2020). Vốn tự nhiên trên đất nông nghiệp bỏ hoá vì thế có thể rất lớn (→ [rào cản sinh thái của ANR](/blog/biophysical-barriers-and-enabling-factors-for-assisted-natural-regeneration/)).
 
 Lợi thế hay được nêu của cây mọc từ gốc cũ là hệ rễ có sẵn, nhưng chưa tìm thấy nghiên cứu so sánh trực tiếp tỉ lệ sống hay tốc độ lớn giữa cây FMNR và cây con trồng trong cùng điều kiện.
 

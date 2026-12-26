@@ -145,7 +145,7 @@ flowchart TB
 
 ### 3.4. Succession does not follow a single path
 
-Arroyo-Rodríguez et al. (2017) show that secondary succession in human-modified tropical landscapes follows multiple pathways. In recently modified landscapes that still hold species-rich native forest, the process is fast and predictable; in landscapes that have been heavily disturbed for a long time, it slows down or stalls. That is why ANR needs monitoring and adaptive management. See also the article on biophysical barriers.
+Arroyo-Rodríguez et al. (2017) show that secondary succession in human-modified tropical landscapes follows multiple pathways. In recently modified landscapes that still hold species-rich native forest, the process is fast and predictable; in landscapes that have been heavily disturbed for a long time, it slows down or stalls. That is why ANR needs monitoring and adaptive management. See also [the article on biophysical barriers](/en/blog/biophysical-barriers-and-enabling-factors-for-assisted-natural-regeneration/).
 
 ## 4. Four claims about ANR and the evidence
 
@@ -313,7 +313,7 @@ In Vietnam, enclosure for natural regeneration is not a new idea; regeneration s
 
 ## 7. Conclusion
 
-ANR is one zone on the intervention continuum, not a method that always beats tree planting; it makes sense where a site still has seedlings, stump sprouts or seed sources, the soil is not exhausted and the barriers can be controlled. For a specific site, the first step is to count regenerating trees across enough subplots, then identify seed sources and barriers. After that, choose the lowest level of intervention that will bring the forest back, and monitor for a few years (Section 5). Later articles cover ANR techniques, biophysical and social barriers (Sections 3 and 4.4), [financial benefits](/en/blog/assessing-the-benefits-of-anr-and-modeling-financial-flows-over-time/) and [the role of ANR in conservation](/en/blog/integrating-anr-with-ecosystem-restoration-and-biodiversity-conservation/).
+ANR is one zone on the intervention continuum, not a method that always beats tree planting; it makes sense where a site still has seedlings, stump sprouts or seed sources, the soil is not exhausted and the barriers can be controlled. For a specific site, the first step is to count regenerating trees across enough subplots, then identify seed sources and barriers. After that, choose the lowest level of intervention that will bring the forest back, and monitor for a few years (Section 5). Later articles cover [ANR techniques](/en/blog/modalities-and-practices-of-anr-in-the-context/), biophysical and social barriers (Sections 3 and 4.4), [financial benefits](/en/blog/assessing-the-benefits-of-anr-and-modeling-financial-flows-over-time/) and [the role of ANR in conservation](/en/blog/integrating-anr-with-ecosystem-restoration-and-biodiversity-conservation/).
 
 ## Glossary
 

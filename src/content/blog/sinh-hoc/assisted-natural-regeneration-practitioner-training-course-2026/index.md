@@ -23,7 +23,7 @@ isIndex: true
 ## Map of Content
 
 - [Week 1: Introduction to ANR, key elements and practices](/topics/introduction-to-anr-key-elements-and-practices/)
-- Week 2: Biophysical and socioeconomic barriers and enabling factors
+- [Week 2: Biophysical and socioeconomic barriers and enabling factors](/topics/biophysical-and-socioeconomic-barriers-and-enabling-factors/)
 - Week 3: Conducting baseline site and landscape assessments
 - Week 4: Case studies of ANR implementation Practices and outcomes
 - [Week 5: Assessing the costs and benefits of ANR implementation](/topics/assessing-the-costs-and-benefits-of-anr-implementation/)

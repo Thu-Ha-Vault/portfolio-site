@@ -247,7 +247,7 @@ flowchart TB
 
 Khả năng này rất cổ. Từ 31 genome, Floudas et al. (2012) thấy peroxidase phân giải lignin mở rộng ở dòng dẫn tới tổ tiên Agaricomycetes, một loài mục trắng, rồi thu hẹp song song ở các dòng mục nâu và nấm rễ. Đồng hồ phân tử gợi ý khả năng phân giải lignin có thể xuất hiện cùng lúc với sự giảm mạnh tốc độ chôn vùi carbon hữu cơ cuối kỷ Than đá.
 
-Ở rừng ẩm như Cát Bà, nấm mục trắng góp phần đưa carbon trong cành, thân chết trở lại chu trình; liên hệ với tái sinh tự nhiên có hỗ trợ ở đây mới là gợi ý.
+Ở rừng ẩm như Cát Bà, nấm mục trắng góp phần đưa carbon trong cành, thân chết trở lại chu trình; liên hệ với [tái sinh tự nhiên có hỗ trợ](/blog/biophysical-barriers-and-enabling-factors-for-assisted-natural-regeneration/) ở đây mới là gợi ý.
 
 ## 5. Kết luận và checklist cho lần sau
 

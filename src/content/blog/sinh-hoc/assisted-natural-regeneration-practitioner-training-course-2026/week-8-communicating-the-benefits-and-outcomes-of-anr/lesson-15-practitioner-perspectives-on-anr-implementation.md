@@ -95,7 +95,7 @@ Trồng chủ động còn có thể nhanh hơn. Ở rừng bị khai thác gỗ
 
 ### 3.2. "Chọn đúng phương pháp cho từng điểm": ủng hộ
 
-Đây là bài học có nền vững nhất. Tái sinh tự nhiên là công cụ phục hồi rừng nhiệt đới ở quy mô lớn, nhưng chỉ khi có đủ điều kiện (Chazdon & Guariguata, 2016). Holl và Aide (2011) khuyên trước khi chọn cách phục hồi, hãy dự đoán kết quả của tái sinh thụ động từ sức chống chịu của hệ sinh thái, lịch sử sử dụng đất và cảnh quan xung quanh, rồi xét mục tiêu và nguồn lực. ANR tăng tốc diễn thế chứ không thay thế nó, bằng cách gỡ rào cản như cỏ dại, lửa và chăn thả (Shono et al., 2007; xem rào cản sinh thái của ANR).
+Đây là bài học có nền vững nhất. Tái sinh tự nhiên là công cụ phục hồi rừng nhiệt đới ở quy mô lớn, nhưng chỉ khi có đủ điều kiện (Chazdon & Guariguata, 2016). Holl và Aide (2011) khuyên trước khi chọn cách phục hồi, hãy dự đoán kết quả của tái sinh thụ động từ sức chống chịu của hệ sinh thái, lịch sử sử dụng đất và cảnh quan xung quanh, rồi xét mục tiêu và nguồn lực. ANR tăng tốc diễn thế chứ không thay thế nó, bằng cách gỡ rào cản như cỏ dại, lửa và chăn thả (Shono et al., 2007; xem [rào cản sinh thái của ANR](/blog/biophysical-barriers-and-enabling-factors-for-assisted-natural-regeneration/)).
 
 Dữ liệu từ 316 ô FMNR ở Ghana và Burkina Faso cho thấy cường độ sử dụng đất và giới hạn phát tán (dispersal limitation) hạn chế tái sinh, còn mức thoái hoá đất thì không. Có cây mẹ ở gần là điều kiện tiên quyết; nơi tái sinh không đủ thì cần trồng bổ sung (Lohbeck et al., 2020). Tiềm năng tái sinh nay lập bản đồ được ở độ phân giải 30 m (Williams et al., 2024), hữu ích cho khảo sát nền.
 
