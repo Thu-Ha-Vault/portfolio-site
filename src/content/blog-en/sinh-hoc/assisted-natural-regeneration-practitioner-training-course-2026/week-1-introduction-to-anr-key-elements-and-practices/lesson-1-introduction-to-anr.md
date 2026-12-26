@@ -313,7 +313,7 @@ In Vietnam, enclosure for natural regeneration is not a new idea; regeneration s
 
 ## 7. Conclusion
 
-ANR is one zone on the intervention continuum, not a method that always beats tree planting; it makes sense where a site still has seedlings, stump sprouts or seed sources, the soil is not exhausted and the barriers can be controlled. For a specific site, the first step is to count regenerating trees across enough subplots, then identify seed sources and barriers. After that, choose the lowest level of intervention that will bring the forest back, and monitor for a few years (Section 5). Later articles cover ANR techniques, biophysical and social barriers (Sections 3 and 4.4), financial benefits and the role of ANR in conservation.
+ANR is one zone on the intervention continuum, not a method that always beats tree planting; it makes sense where a site still has seedlings, stump sprouts or seed sources, the soil is not exhausted and the barriers can be controlled. For a specific site, the first step is to count regenerating trees across enough subplots, then identify seed sources and barriers. After that, choose the lowest level of intervention that will bring the forest back, and monitor for a few years (Section 5). Later articles cover ANR techniques, biophysical and social barriers (Sections 3 and 4.4), [financial benefits](/en/blog/assessing-the-benefits-of-anr-and-modeling-financial-flows-over-time/) and the role of ANR in conservation.
 
 ## Glossary
 
