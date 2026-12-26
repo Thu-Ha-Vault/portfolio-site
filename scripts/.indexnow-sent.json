@@ -2,11 +2,6 @@
  "host": "thuha.ceovanta.com",
  "log": [
   {
-   "at": "2026-12-10T10:34:42Z",
-   "status": 200,
-   "urls": 16
-  },
-  {
    "at": "2026-12-10T15:40:37Z",
    "status": 200,
    "urls": 10
@@ -250,16 +245,21 @@
    "at": "2026-12-26T10:50:29Z",
    "status": 200,
    "urls": 27
+  },
+  {
+   "at": "2026-12-26T11:47:51Z",
+   "status": 200,
+   "urls": 38
   }
  ],
  "sent": {
   "https://thuha.ceovanta.com/": {
-   "at": "2026-12-26T10:50:29Z",
-   "hash": "f4951302a02ca49d"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "2306cc4b4cc22235"
   },
   "https://thuha.ceovanta.com/blog/": {
-   "at": "2026-12-26T10:50:29Z",
-   "hash": "d62565b5505468fd"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "56d5016f857cef48"
   },
   "https://thuha.ceovanta.com/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-25T04:52:15Z",
@@ -286,8 +286,12 @@
    "hash": "6e2017cf3d23d528"
   },
   "https://thuha.ceovanta.com/blog/assessing-the-benefits-of-anr-and-modeling-financial-flows-over-time/": {
-   "at": "2026-12-26T02:26:03Z",
-   "hash": "a4553b83f965e10e"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "c8122d0db4bcb764"
+  },
+  "https://thuha.ceovanta.com/blog/assessing-the-costs-of-anr/": {
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "0858beb3b0767e40"
   },
   "https://thuha.ceovanta.com/blog/attract-and-engage-customers-with-digital-marketing/": {
    "at": "2026-12-16T10:35:06Z",
@@ -354,16 +358,16 @@
    "hash": "96c7a0f4577815e5"
   },
   "https://thuha.ceovanta.com/blog/case-studies-of-anr-part-2-with-enrichment-planting/": {
-   "at": "2026-12-26T10:50:29Z",
-   "hash": "535cb7f29a944299"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "f5c52beaeadd4cff"
   },
   "https://thuha.ceovanta.com/blog/case-study/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "b824de5667c4d040"
   },
   "https://thuha.ceovanta.com/blog/causal-inference/": {
-   "at": "2026-12-16T10:35:06Z",
-   "hash": "439fe0d5fa700782"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "9b295dcb47a247fe"
   },
   "https://thuha.ceovanta.com/blog/cell-commitment-and-differential-gene-expression/": {
    "at": "2026-12-25T04:52:15Z",
@@ -393,6 +397,10 @@
    "at": "2026-12-16T10:35:06Z",
    "hash": "4d4eb3394a6fd786"
   },
+  "https://thuha.ceovanta.com/blog/cybersecurity-primer/": {
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "acb00eedbe7ca353"
+  },
   "https://thuha.ceovanta.com/blog/danh-gia-hoat-tinh-cua-enzyme-lipase-tu-pseudomonas-brenneri-va-ung-dung-trong-t/": {
    "at": "2026-12-26T00:51:41Z",
    "hash": "6a0b393e2035c817"
@@ -410,8 +418,8 @@
    "hash": "a6e62831898a9400"
   },
   "https://thuha.ceovanta.com/blog/data-mining/": {
-   "at": "2026-12-16T10:35:06Z",
-   "hash": "4bbd78d7e020ddc7"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "c05a2680cb67e471"
   },
   "https://thuha.ceovanta.com/blog/di-truyen-hoc-nguoi-va-di-truyen-y-hoc/": {
    "at": "2026-12-25T05:53:05Z",
@@ -472,6 +480,10 @@
   "https://thuha.ceovanta.com/blog/dot-bien-nhiem-sac-the/": {
    "at": "2026-12-25T05:53:05Z",
    "hash": "edaf15b6fd50e623"
+  },
+  "https://thuha.ceovanta.com/blog/economics-of-education/": {
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "1a9b57340c6ae454"
   },
   "https://thuha.ceovanta.com/blog/epigenomics-metagenomics-va-da-omics/": {
    "at": "2026-12-16T10:35:06Z",
@@ -558,8 +570,8 @@
    "hash": "91945340cc6cce66"
   },
   "https://thuha.ceovanta.com/blog/integrating-anr-with-ecosystem-restoration-and-biodiversity-conservation/": {
-   "at": "2026-12-26T10:50:29Z",
-   "hash": "de826eff0eb1fe72"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "3272d0c8b71bd93a"
   },
   "https://thuha.ceovanta.com/blog/introduction-to-anr/": {
    "at": "2026-12-26T10:18:49Z",
@@ -694,16 +706,16 @@
    "hash": "9b9850fed5eacb4c"
   },
   "https://thuha.ceovanta.com/blog/modalities-and-practices-of-anr-in-the-context/": {
-   "at": "2026-12-26T10:50:29Z",
-   "hash": "dcd8df0753acc7e9"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "ea94b7a437346c66"
   },
   "https://thuha.ceovanta.com/blog/modes-et-structure-de-la-phrase-thuc-va-cau-truc-cau/": {
    "at": "2026-12-24T07:25:20Z",
    "hash": "4daa176630493c97"
   },
   "https://thuha.ceovanta.com/blog/monitoring-anr-part-1-establishing-baseline-control-and-reference-sites-and-data/": {
-   "at": "2026-12-26T10:50:29Z",
-   "hash": "b883bec10698be0d"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "3847163108c75039"
   },
   "https://thuha.ceovanta.com/blog/monitoring-anr-part-2-assessing-outcomes-and-adaptive-management/": {
    "at": "2026-12-26T05:18:46Z",
@@ -814,12 +826,12 @@
    "hash": "764ef193cac77ce9"
   },
   "https://thuha.ceovanta.com/blog/practitioner-perspectives-on-anr-implementation/": {
-   "at": "2026-12-26T10:50:29Z",
-   "hash": "47f5730b56e79bb8"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "d97e055289e339ee"
   },
   "https://thuha.ceovanta.com/blog/prepare-data-for-exploration/": {
-   "at": "2026-12-16T10:35:06Z",
-   "hash": "4ebae3604f885807"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "885db623e11ac201"
   },
   "https://thuha.ceovanta.com/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/": {
    "at": "2026-12-24T06:45:59Z",
@@ -906,12 +918,12 @@
    "hash": "765f01969edbf550"
   },
   "https://thuha.ceovanta.com/blog/socio-economic-and-policy-barriers-and-enabling-factors-for-assisted-natural-reg/": {
-   "at": "2026-12-26T10:18:49Z",
-   "hash": "7694d5dfe559cabb"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "8673298679d72d4d"
   },
   "https://thuha.ceovanta.com/blog/statistic-and-regression/": {
-   "at": "2026-12-16T10:35:06Z",
-   "hash": "47528c6932a61054"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "e358e00ca6388fd3"
   },
   "https://thuha.ceovanta.com/blog/su-phat-sinh-va-phat-trien-cua-su-song/": {
    "at": "2026-12-25T09:59:00Z",
@@ -1070,8 +1082,8 @@
    "hash": "67e096e52708878d"
   },
   "https://thuha.ceovanta.com/en/blog/": {
-   "at": "2026-12-26T10:50:29Z",
-   "hash": "c87f38242706eeeb"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "d224ffed37af9345"
   },
   "https://thuha.ceovanta.com/en/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-25T04:52:15Z",
@@ -1098,8 +1110,12 @@
    "hash": "38ef1c48f0f6ed88"
   },
   "https://thuha.ceovanta.com/en/blog/assessing-the-benefits-of-anr-and-modeling-financial-flows-over-time/": {
-   "at": "2026-12-26T02:26:03Z",
-   "hash": "fc1b70792c5838ef"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "61b01c94478caf16"
+  },
+  "https://thuha.ceovanta.com/en/blog/assessing-the-costs-of-anr/": {
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "a9a7ff720d1bcbba"
   },
   "https://thuha.ceovanta.com/en/blog/attract-and-engage-customers-with-digital-marketing/": {
    "at": "2026-12-16T10:35:06Z",
@@ -1166,16 +1182,16 @@
    "hash": "cb3a9546c0f4ccf2"
   },
   "https://thuha.ceovanta.com/en/blog/case-studies-of-anr-part-2-with-enrichment-planting/": {
-   "at": "2026-12-26T10:50:29Z",
-   "hash": "9ac0ca23c6f29ee3"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "dedf56a2c860fd2a"
   },
   "https://thuha.ceovanta.com/en/blog/case-study/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "7c9fc1bfd551f76f"
   },
   "https://thuha.ceovanta.com/en/blog/causal-inference/": {
-   "at": "2026-12-16T10:35:06Z",
-   "hash": "57e060dd1ec2ebe8"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "df8488e42a98f746"
   },
   "https://thuha.ceovanta.com/en/blog/cell-commitment-and-differential-gene-expression/": {
    "at": "2026-12-25T04:52:15Z",
@@ -1205,6 +1221,10 @@
    "at": "2026-12-16T10:35:06Z",
    "hash": "7be1c556a2ee0d80"
   },
+  "https://thuha.ceovanta.com/en/blog/cybersecurity-primer/": {
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "24a659663d1e036d"
+  },
   "https://thuha.ceovanta.com/en/blog/danh-gia-hoat-tinh-cua-enzyme-lipase-tu-pseudomonas-brenneri-va-ung-dung-trong-t/": {
    "at": "2026-12-26T00:51:41Z",
    "hash": "c319371dd71c94cb"
@@ -1222,8 +1242,8 @@
    "hash": "ebccf3e27452fa4d"
   },
   "https://thuha.ceovanta.com/en/blog/data-mining/": {
-   "at": "2026-12-16T10:35:06Z",
-   "hash": "2fe6d89b722d65a9"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "fb4d9bf17ca20208"
   },
   "https://thuha.ceovanta.com/en/blog/di-truyen-hoc-nguoi-va-di-truyen-y-hoc/": {
    "at": "2026-12-25T05:53:05Z",
@@ -1284,6 +1304,10 @@
   "https://thuha.ceovanta.com/en/blog/dot-bien-nhiem-sac-the/": {
    "at": "2026-12-25T05:53:05Z",
    "hash": "c9efec1cfeefb7c0"
+  },
+  "https://thuha.ceovanta.com/en/blog/economics-of-education/": {
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "a960897675c44793"
   },
   "https://thuha.ceovanta.com/en/blog/epigenomics-metagenomics-va-da-omics/": {
    "at": "2026-12-16T10:35:06Z",
@@ -1370,8 +1394,8 @@
    "hash": "095e1cca6456e63b"
   },
   "https://thuha.ceovanta.com/en/blog/integrating-anr-with-ecosystem-restoration-and-biodiversity-conservation/": {
-   "at": "2026-12-26T10:50:29Z",
-   "hash": "6d917aac80db3dde"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "2a526a70d365937d"
   },
   "https://thuha.ceovanta.com/en/blog/introduction-to-anr/": {
    "at": "2026-12-26T10:18:49Z",
@@ -1506,16 +1530,16 @@
    "hash": "939acf351ccab0ff"
   },
   "https://thuha.ceovanta.com/en/blog/modalities-and-practices-of-anr-in-the-context/": {
-   "at": "2026-12-26T10:50:29Z",
-   "hash": "91d51c63e9a1d729"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "1fcf131ff4eba528"
   },
   "https://thuha.ceovanta.com/en/blog/modes-et-structure-de-la-phrase-thuc-va-cau-truc-cau/": {
    "at": "2026-12-24T07:25:20Z",
    "hash": "d5d84092dc50c0f6"
   },
   "https://thuha.ceovanta.com/en/blog/monitoring-anr-part-1-establishing-baseline-control-and-reference-sites-and-data/": {
-   "at": "2026-12-26T10:50:29Z",
-   "hash": "6f1d8363bb9d8971"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "f3aecc00a13d911b"
   },
   "https://thuha.ceovanta.com/en/blog/monitoring-anr-part-2-assessing-outcomes-and-adaptive-management/": {
    "at": "2026-12-26T05:18:46Z",
@@ -1626,12 +1650,12 @@
    "hash": "f3f783c7e51c798e"
   },
   "https://thuha.ceovanta.com/en/blog/practitioner-perspectives-on-anr-implementation/": {
-   "at": "2026-12-26T10:50:29Z",
-   "hash": "b09c18898ad077e4"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "a6df828c9ad74dc4"
   },
   "https://thuha.ceovanta.com/en/blog/prepare-data-for-exploration/": {
-   "at": "2026-12-16T10:35:06Z",
-   "hash": "9a81befa3125607d"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "5758086f87acda97"
   },
   "https://thuha.ceovanta.com/en/blog/present-passe-recent-et-passe-compose-hien-tai-qua-khu-gan-va-passe-compose/": {
    "at": "2026-12-24T06:45:59Z",
@@ -1718,12 +1742,12 @@
    "hash": "503b194ff02a60c7"
   },
   "https://thuha.ceovanta.com/en/blog/socio-economic-and-policy-barriers-and-enabling-factors-for-assisted-natural-reg/": {
-   "at": "2026-12-26T10:18:49Z",
-   "hash": "a9a30f2739e1f3a1"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "e4642bff6178fe73"
   },
   "https://thuha.ceovanta.com/en/blog/statistic-and-regression/": {
-   "at": "2026-12-16T10:35:06Z",
-   "hash": "79a932d6dfdd7d43"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "5fdaf675e35add12"
   },
   "https://thuha.ceovanta.com/en/blog/su-phat-sinh-va-phat-trien-cua-su-song/": {
    "at": "2026-12-25T09:59:00Z",
@@ -1966,20 +1990,24 @@
    "hash": "7b6797785fdc90c6"
   },
   "https://thuha.ceovanta.com/topics/": {
-   "at": "2026-12-26T10:50:29Z",
-   "hash": "70826b7f2281978a"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "6ed2192ba22b04d9"
+  },
+  "https://thuha.ceovanta.com/topics/ai-cybersecurity-and-governance-columbia-university/": {
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "8ae26ed85467aac4"
   },
   "https://thuha.ceovanta.com/topics/ai-development/": {
-   "at": "2026-12-08T07:11:02Z",
-   "hash": "1d2fdd4880d8f4e8"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "cb7193120026c4da"
   },
   "https://thuha.ceovanta.com/topics/assessing-the-costs-and-benefits-of-anr-implementation/": {
-   "at": "2026-12-26T02:26:03Z",
-   "hash": "c73ec457fe59c8f2"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "06a667e188b46dff"
   },
   "https://thuha.ceovanta.com/topics/assisted-natural-regeneration-practitioner-training-course-2026/": {
-   "at": "2026-12-26T10:50:29Z",
-   "hash": "99d5c833927b2fa4"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "9df0a2704129f329"
   },
   "https://thuha.ceovanta.com/topics/biochemistry-and-molecular-biology/": {
    "at": "2026-12-26T01:51:07Z",
@@ -1998,8 +2026,8 @@
    "hash": "8c1bdbfee939932f"
   },
   "https://thuha.ceovanta.com/topics/biology/": {
-   "at": "2026-12-26T10:50:29Z",
-   "hash": "df8e3bbd2fdab142"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "e97eeecf5815062b"
   },
   "https://thuha.ceovanta.com/topics/biophysical-and-socioeconomic-barriers-and-enabling-factors/": {
    "at": "2026-12-26T10:18:49Z",
@@ -2098,8 +2126,8 @@
    "hash": "20fa4d89b9c4ee58"
   },
   "https://thuha.ceovanta.com/topics/khoa-hoc-ai-cua-tsing-hua-university/": {
-   "at": "2026-12-08T07:11:02Z",
-   "hash": "71a32cc85bad26e5"
+   "at": "2026-12-26T11:47:51Z",
+   "hash": "fc334771073945aa"
   },
   "https://thuha.ceovanta.com/topics/kien-thuc-chung/": {
    "at": "2026-12-09T00:32:26Z",
