@@ -143,7 +143,7 @@ Các tài liệu hướng dẫn ANR thường liệt kê một loạt lợi ích
 
 **Kết nối cảnh quan.** Gilbert-Norton et al. (2010), meta-analysis 78 thí nghiệm từ 35 nghiên cứu, thấy hành lang tăng di chuyển giữa các mảnh sinh cảnh khoảng 50 %. Hiệu quả với động vật không xương sống, động vật có xương sống không phải chim và thực vật cao hơn với chim, vốn bay qua được vùng trống.
 
-**Chi phí và quy mô.** ANR rẻ vì giảm hoặc bỏ chi phí ươm, nuôi và trồng cây con, và hiệu quả nhất khi làm ở quy mô cảnh quan (Shono et al., 2007). Mô hình hoá cho Rừng Đại Tây Dương (Brazil) ước tính tái sinh tự nhiên có định hướng giúp giảm chi phí US$ 90,6 tỷ, tức 77 %, so với trồng cây (Crouzeilles et al., 2020). Ở Trung Quốc, ưu tiên 30 % diện tích theo chiến lược đa mục tiêu giúp giảm 31,55 % chi phí so với rừng trồng đơn loài (Qiu et al., 2025). Cả hai là mô hình, chưa phải chi phí thực tế dài hạn (→ chi phí ANR).
+**Chi phí và quy mô.** ANR rẻ vì giảm hoặc bỏ chi phí ươm, nuôi và trồng cây con, và hiệu quả nhất khi làm ở quy mô cảnh quan (Shono et al., 2007). Mô hình hoá cho Rừng Đại Tây Dương (Brazil) ước tính tái sinh tự nhiên có định hướng giúp giảm chi phí US$ 90,6 tỷ, tức 77 %, so với trồng cây (Crouzeilles et al., 2020). Ở Trung Quốc, ưu tiên 30 % diện tích theo chiến lược đa mục tiêu giúp giảm 31,55 % chi phí so với rừng trồng đơn loài (Qiu et al., 2025). Cả hai là mô hình, chưa phải chi phí thực tế dài hạn (→ [chi phí ANR](/blog/assessing-the-costs-of-anr/)).
 
 **Bảng 3.** Lợi ích, bằng chứng và mức tin cậy
 

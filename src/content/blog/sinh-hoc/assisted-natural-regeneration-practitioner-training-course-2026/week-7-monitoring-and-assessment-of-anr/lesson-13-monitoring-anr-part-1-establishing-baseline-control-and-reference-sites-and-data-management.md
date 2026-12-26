@@ -99,7 +99,7 @@ Hai lỗi hay gặp: đổi bộ chỉ thị giữa baseline và các lần đo 
 
 ## 4. Khu đối chứng: chọn ở đâu, giống tới đâu, cách bao xa
 
-Khu đối chứng cho phép định lượng tốc độ phục hồi so với tái sinh không trợ giúp, tính chi phí – hiệu quả và tránh thổi phồng kết quả (Oluwajuwon & Giles, 2026; → chi phí của ANR). Khu đối chứng tốt giống khu ANR về sinh thái và kinh tế – xã hội ở baseline, nằm ngoài ảnh hưởng của can thiệp nhưng đủ gần để chịu cùng biến động tự nhiên như thời tiết (Stewart-Oaten et al., 1986).
+Khu đối chứng cho phép định lượng tốc độ phục hồi so với tái sinh không trợ giúp, tính chi phí – hiệu quả và tránh thổi phồng kết quả (Oluwajuwon & Giles, 2026; → [chi phí của ANR](/blog/assessing-the-costs-of-anr/)). Khu đối chứng tốt giống khu ANR về sinh thái và kinh tế – xã hội ở baseline, nằm ngoài ảnh hưởng của can thiệp nhưng đủ gần để chịu cùng biến động tự nhiên như thời tiết (Stewart-Oaten et al., 1986).
 
 ### Khoảng cách: gợi ý, không phải quy chuẩn
 

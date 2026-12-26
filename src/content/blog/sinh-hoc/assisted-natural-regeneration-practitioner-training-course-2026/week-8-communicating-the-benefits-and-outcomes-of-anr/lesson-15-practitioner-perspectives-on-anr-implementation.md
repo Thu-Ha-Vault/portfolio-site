@@ -83,7 +83,7 @@ Nghiên cứu tái sinh tự nhiên thường đặt ở nơi tái sinh vốn th
 
 Với 2955 ô giám sát trong 6 chương trình ở Brazil, cả hai cách đều biến động lớn, nhưng phục hồi thụ động có độ che tán thấp hơn, mật độ loài thấp hơn và ít cây có đường kính ngang ngực (dbh) trên 5 cm hơn (Brancalion et al., 2016).
 
-Về chi phí, ANR rẻ hơn rõ khi đặt đúng chỗ. Ở Rừng Đại Tây Dương (Brazil), nhắm tái sinh có trợ giúp vào nơi tiềm năng cao có thể giảm chi phí triển khai 90,6 tỉ USD, tức 77 %, so với trồng cây (Crouzeilles et al., 2020). Ở quy mô toàn cầu, bức tranh chia đôi: trên 138 nước thu nhập thấp và trung bình, tái sinh tự nhiên có chi phí giảm phát thải thấp hơn ở 46 % diện tích phù hợp, rừng trồng (plantation) thấp hơn ở 54 % (Busch et al., 2024; Hình 1).
+Về [chi phí](/blog/assessing-the-costs-of-anr/), ANR rẻ hơn rõ khi đặt đúng chỗ. Ở Rừng Đại Tây Dương (Brazil), nhắm tái sinh có trợ giúp vào nơi tiềm năng cao có thể giảm chi phí triển khai 90,6 tỉ USD, tức 77 %, so với trồng cây (Crouzeilles et al., 2020). Ở quy mô toàn cầu, bức tranh chia đôi: trên 138 nước thu nhập thấp và trung bình, tái sinh tự nhiên có chi phí giảm phát thải thấp hơn ở 46 % diện tích phù hợp, rừng trồng (plantation) thấp hơn ở 54 % (Busch et al., 2024; Hình 1).
 
 ![Tỉ lệ diện tích phù hợp cho tái trồng rừng mà mỗi phương pháp có chi phí giảm phát thải thấp hơn, 138 nước thu nhập thấp và trung bình](/vault-assets/bv-lesson-15-practitioner-perspectives-on-a-2-5fcc1e8e.webp)
 

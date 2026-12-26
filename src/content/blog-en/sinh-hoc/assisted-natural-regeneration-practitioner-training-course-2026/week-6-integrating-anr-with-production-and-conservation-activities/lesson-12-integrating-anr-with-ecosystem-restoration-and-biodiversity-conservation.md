@@ -144,7 +144,7 @@ ANR guidance documents usually list a string of biodiversity benefits. The level
 
 **Landscape connectivity.** Gilbert-Norton et al. (2010), in a meta-analysis of 78 experiments from 35 studies, found that corridors increased movement between habitat patches by about 50%. The effect was larger for invertebrates, non-avian vertebrates and plants than for birds, which can fly across open ground.
 
-**Cost and scale.** ANR is cheap because it reduces or eliminates the cost of raising, tending and planting seedlings, and it works best at landscape scale (Shono et al., 2007). Modeling for Brazil's Atlantic Forest estimated that targeted natural regeneration could cut costs by US$ 90.6 billion, or 77%, compared with planting (Crouzeilles et al., 2020). In China, prioritizing 30% of the area under a multi-objective strategy cut costs by 31.55% compared with monoculture plantations (Qiu et al., 2025). Both are models, not long-term field costs (→ costs of ANR).
+**Cost and scale.** ANR is cheap because it reduces or eliminates the cost of raising, tending and planting seedlings, and it works best at landscape scale (Shono et al., 2007). Modeling for Brazil's Atlantic Forest estimated that targeted natural regeneration could cut costs by US$ 90.6 billion, or 77%, compared with planting (Crouzeilles et al., 2020). In China, prioritizing 30% of the area under a multi-objective strategy cut costs by 31.55% compared with monoculture plantations (Qiu et al., 2025). Both are models, not long-term field costs (→ [costs of ANR](/en/blog/assessing-the-costs-of-anr/)).
 
 **Table 3.** Benefits, evidence and confidence
 

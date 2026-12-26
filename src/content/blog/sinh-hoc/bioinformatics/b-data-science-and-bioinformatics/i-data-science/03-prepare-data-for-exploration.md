@@ -203,7 +203,7 @@ Article 29 Working Party, nhóm gồm đại diện các cơ quan bảo vệ d�
 | Mã hoá (encryption) | biện pháp an ninh, vẫn là dữ liệu cá nhân | người giữ khoá |
 | Gộp giá trị, k-anonymity có đánh giá rủi ro | có thể tiến tới ẩn danh | tuỳ mức gộp và dữ liệu ngoài |
 
-Cần tách **an ninh dữ liệu** khỏi **ẩn danh hoá**: mã hoá bảo vệ dữ liệu khỏi người không có khoá, như khi máy chủ bị xâm nhập (→ Cybersecurity Primer), nhưng với người có khoá, đó vẫn là dữ liệu cá nhân.
+Cần tách **an ninh dữ liệu** khỏi **ẩn danh hoá**: mã hoá bảo vệ dữ liệu khỏi người không có khoá, như khi máy chủ bị xâm nhập (→ [Cybersecurity Primer](/blog/cybersecurity-primer/)), nhưng với người có khoá, đó vẫn là dữ liệu cá nhân.
 
 Ở Mỹ, quy định HIPAA tại 45 C.F.R. § 164.514(b) cũng không coi xoá cột là đủ: hoặc chuyên gia thống kê xác định rủi ro nhận ra cá nhân là rất nhỏ, hoặc xoá 18 nhóm định danh **và** bên công bố không biết rằng thông tin còn lại có thể dùng để nhận ra người đó.
 

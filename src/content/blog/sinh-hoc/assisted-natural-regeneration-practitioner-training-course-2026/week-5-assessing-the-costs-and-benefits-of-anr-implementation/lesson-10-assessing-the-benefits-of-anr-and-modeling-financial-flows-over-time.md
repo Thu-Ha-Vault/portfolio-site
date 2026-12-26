@@ -175,7 +175,7 @@ Với dự án công dài hạn, social discount rate thường thấp. Khảo s
 
 Nông hộ thì khác. Holden et al. (1998) đo tỷ lệ ưa thích thời gian (rate of time preference) của hộ nông thôn ở Indonesia, Zambia và Ethiopia bằng câu hỏi giả định về tiêu dùng hiện tại và tương lai. Mức đo được nhìn chung rất cao; nghèo tài sản hoặc thiếu tiền mặt đi kèm mức cao hơn; và nhóm tác giả kết luận người nghèo ít có khả năng đầu tư vào bảo tồn. Ở r = 50%, lợi ích năm thứ 8 chỉ còn khoảng 4% giá trị danh nghĩa.
 
-Quyết định học tiếp cũng theo logic đó: chi phí đến ngay (học phí, thu nhập bỏ lỡ), lợi ích đến sau nhiều năm (→ Economics of Education).
+Quyết định học tiếp cũng theo logic đó: chi phí đến ngay (học phí, thu nhập bỏ lỡ), lợi ích đến sau nhiều năm (→ [Economics of Education](/blog/economics-of-education/)).
 
 ## 7. Thực hành: mô hình dòng tiền cho 1 ha
 
@@ -188,7 +188,7 @@ Ví dụ dưới đây được dựng riêng cho bài để minh hoạ phương
 
 Giả định cho 1 ha ANR có trồng bổ sung, tính bằng USD theo giá thực, khung 20 năm:
 - Năm 0: chi phí thiết lập 400 (băng cản lửa, rào, làm cỏ quanh gốc, cây trồng bổ sung).
-- Năm 1–5: bảo dưỡng 80/năm; năm 6–20: tuần tra và phòng cháy 30/năm (chi tiết các hạng mục: → chi phí của ANR).
+- Năm 1–5: bảo dưỡng 80/năm; năm 6–20: tuần tra và phòng cháy 30/năm (chi tiết các hạng mục: → [chi phí của ANR](/blog/assessing-the-costs-of-anr/)).
 - Chi phí cơ hội (thu nhập chăn thả bị mất) 60/năm từ năm 0 đến năm 20, vì đất ngừng chăn thả ngay từ năm 0.
 - Lợi ích: NTFP (quả, thức ăn gia súc) 150/năm ở năm 4–7 và 300/năm ở năm 8–20; khai thác gỗ, tre chọn lọc 600 ở năm 15 và năm 20.
 

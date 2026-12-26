@@ -203,7 +203,7 @@ The Article 29 Working Party, a group of representatives of European data protec
 | Encryption | a security measure; still personal data | whoever holds the key |
 | Generalization, k-anonymity with risk assessment | can approach anonymization | depends on the level of generalization and on outside data |
 
-**Data security** has to be kept separate from **anonymization**: encryption protects data from people without the key, for example when a server is breached (→ Cybersecurity Primer), but for whoever holds the key, it is still personal data.
+**Data security** has to be kept separate from **anonymization**: encryption protects data from people without the key, for example when a server is breached (→ [Cybersecurity Primer](/en/blog/cybersecurity-primer/)), but for whoever holds the key, it is still personal data.
 
 In the United States, the HIPAA rule at 45 C.F.R. § 164.514(b) likewise does not treat deleting columns as sufficient: either a statistical expert determines that the risk of identifying an individual is very small, or the 18 categories of identifiers are removed **and** the disclosing party has no actual knowledge that the remaining information could be used to identify the person.
 

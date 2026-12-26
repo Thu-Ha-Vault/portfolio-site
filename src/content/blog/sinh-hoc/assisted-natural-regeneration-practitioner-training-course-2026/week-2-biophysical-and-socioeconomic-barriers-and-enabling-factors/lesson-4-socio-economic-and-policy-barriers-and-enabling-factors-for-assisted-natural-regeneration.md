@@ -136,7 +136,7 @@ Ostrom (2009) đề xuất khung hệ sinh thái – xã hội, xác định 10 
 
 Opportunity cost (chi phí cơ hội) của đất là thu nhập chủ đất bỏ lỡ khi để rừng mọc thay vì trồng cây khác. Dấu hiệu nhận diện là cây hàng hoá giá trị cao, giá đất cao hoặc quyền khai khoáng (Wilson et al., n.d.).
 
-Ở Brazil, trong 42 chương trình phục hồi trên 698.398 ha, phục hồi thụ động chỉ chiếm 14,2% diện tích, so với 78,4% chủ động và 7,4% hỗn hợp. Tỷ lệ thụ động cao hơn ở Amazon, trong các chương trình gắn với lâm nghiệp (silviculture) và nơi độ che phủ rừng còn lại trên 50% (Brancalion et al., 2016). Niger nằm ở đầu kia: đất đã suy thoái nặng nên opportunity cost rất thấp (Wilson et al., n.d.). Rừng tái sinh cũng thường kém giá trị kinh tế hơn rừng trồng thương mại, nông lâm kết hợp hay ruộng, vì cây cần nhiều thập kỷ mới đạt cỡ thương phẩm (Chazdon et al., 2020). Chi phí và dòng tiền của ANR được bàn ở bài 9 và [bài 10](/blog/assessing-the-benefits-of-anr-and-modeling-financial-flows-over-time/).
+Ở Brazil, trong 42 chương trình phục hồi trên 698.398 ha, phục hồi thụ động chỉ chiếm 14,2% diện tích, so với 78,4% chủ động và 7,4% hỗn hợp. Tỷ lệ thụ động cao hơn ở Amazon, trong các chương trình gắn với lâm nghiệp (silviculture) và nơi độ che phủ rừng còn lại trên 50% (Brancalion et al., 2016). Niger nằm ở đầu kia: đất đã suy thoái nặng nên opportunity cost rất thấp (Wilson et al., n.d.). Rừng tái sinh cũng thường kém giá trị kinh tế hơn rừng trồng thương mại, nông lâm kết hợp hay ruộng, vì cây cần nhiều thập kỷ mới đạt cỡ thương phẩm (Chazdon et al., 2020). Chi phí và dòng tiền của ANR được bàn ở [bài 9](/blog/assessing-the-costs-of-anr/) và [bài 10](/blog/assessing-the-benefits-of-anr-and-modeling-financial-flows-over-time/).
 
 ### 4.2. PES thiên vị rừng trồng
 

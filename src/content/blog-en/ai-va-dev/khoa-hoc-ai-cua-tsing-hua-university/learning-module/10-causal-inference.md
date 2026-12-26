@@ -182,7 +182,7 @@ The exclusion restriction can't be tested directly, but you can test one of its 
 
 ### 4.4. Whose effect does IV estimate?
 
-Under the LATE framework (Imbens & Angrist, 1994; Angrist et al., 1996), the quarter-of-birth IV measures the return to schooling for people *whom the law kept in school a little longer*, that is, those who intended to leave early. It is not the return for every worker, nor for people who go to college. When comparing it with OLS, keep in mind that the two numbers describe two different populations. The theory of returns to education (human capital vs. signaling) is covered in the article on the economics of education; here quarter of birth is just a technical case.
+Under the LATE framework (Imbens & Angrist, 1994; Angrist et al., 1996), the quarter-of-birth IV measures the return to schooling for people *whom the law kept in school a little longer*, that is, those who intended to leave early. It is not the return for every worker, nor for people who go to college. When comparing it with OLS, keep in mind that the two numbers describe two different populations. The theory of returns to education (human capital vs. signaling) is covered in the article on [the economics of education](/en/blog/economics-of-education/); here quarter of birth is just a technical case.
 
 ### 4.5. Weak instruments and how diagnostics evolved
 

@@ -179,7 +179,7 @@ Exclusion restriction không kiểm định được trực tiếp, nhưng có t
 
 ### 4.4. IV ước lượng tác động cho ai
 
-Theo khung LATE (Imbens & Angrist, 1994; Angrist et al., 1996), IV quý sinh đo lợi suất giáo dục của những người *bị luật giữ lại trường thêm một thời gian*, tức nhóm có ý định rời trường sớm. Đó không phải lợi suất của mọi người lao động, cũng không phải của người học đại học. Khi so sánh với OLS, cần nhớ hai con số đang nói về hai tổng thể khác nhau. Phần lý thuyết về lợi suất giáo dục (vốn con người hay tín hiệu) nằm ở bài kinh tế học giáo dục; ở đây quý sinh chỉ là một ca kỹ thuật.
+Theo khung LATE (Imbens & Angrist, 1994; Angrist et al., 1996), IV quý sinh đo lợi suất giáo dục của những người *bị luật giữ lại trường thêm một thời gian*, tức nhóm có ý định rời trường sớm. Đó không phải lợi suất của mọi người lao động, cũng không phải của người học đại học. Khi so sánh với OLS, cần nhớ hai con số đang nói về hai tổng thể khác nhau. Phần lý thuyết về lợi suất giáo dục (vốn con người hay tín hiệu) nằm ở bài [kinh tế học giáo dục](/blog/economics-of-education/); ở đây quý sinh chỉ là một ca kỹ thuật.
 
 ### 4.5. Công cụ yếu và tiến hoá của chẩn đoán
 

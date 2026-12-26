@@ -2,7 +2,7 @@
   "nodes": [
     {
       "topic": "biology",
-      "notes": 152,
+      "notes": 153,
       "url": "/topics/biology/",
       "title": "Sinh học"
     },
@@ -20,7 +20,7 @@
     },
     {
       "topic": "ai-development",
-      "notes": 3,
+      "notes": 5,
       "url": "/topics/ai-development/",
       "title": "AI và DEV"
     }
@@ -29,7 +29,7 @@
     {
       "a": "ai-development",
       "b": "biology",
-      "weight": 13
+      "weight": 16
     },
     {
       "a": "ai-development",

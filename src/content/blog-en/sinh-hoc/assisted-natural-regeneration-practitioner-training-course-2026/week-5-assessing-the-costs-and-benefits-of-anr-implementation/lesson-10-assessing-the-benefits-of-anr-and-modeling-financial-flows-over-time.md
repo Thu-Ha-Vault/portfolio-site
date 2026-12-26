@@ -176,7 +176,7 @@ For long-term public projects, social discount rates tend to be low. A survey of
 
 Farm households are another matter. Holden et al. (1998) measured the rate of time preference of rural households in Indonesia, Zambia and Ethiopia with hypothetical questions about present and future consumption. The measured rates were generally very high; being asset-poor or short of cash went with higher rates; and the authors concluded that poor people are less likely to invest in conservation. At r = 50%, a benefit in year 8 is worth only about 4% of its face value.
 
-The decision to stay in school follows the same logic: the costs come now (tuition, forgone earnings) and the benefits come years later (→ Economics of Education).
+The decision to stay in school follows the same logic: the costs come now (tuition, forgone earnings) and the benefits come years later (→ [Economics of Education](/en/blog/economics-of-education/)).
 
 ## 7. Hands-on: a cash-flow model for one hectare
 
@@ -189,7 +189,7 @@ The example below was built for this article to illustrate the method. The numbe
 
 Assumptions for one hectare of ANR with enrichment planting, in real-price USD, over a 20-year horizon:
 - Year 0: establishment cost of 400 (firebreaks, fencing, ring weeding, enrichment seedlings).
-- Years 1–5: maintenance of 80/yr; years 6–20: patrols and fire prevention at 30/yr (for a breakdown of cost items: → the costs of ANR).
+- Years 1–5: maintenance of 80/yr; years 6–20: patrols and fire prevention at 30/yr (for a breakdown of cost items: → [the costs of ANR](/en/blog/assessing-the-costs-of-anr/)).
 - Opportunity cost (lost grazing income) of 60/yr from year 0 through year 20, because grazing stops in year 0.
 - Benefits: NTFPs (fruit, fodder) of 150/yr in years 4–7 and 300/yr in years 8–20; selective timber and bamboo harvests of 600 in year 15 and year 20.
 

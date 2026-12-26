@@ -101,7 +101,7 @@ Two common mistakes: changing the indicator set between the baseline and later s
 
 ## 4. Control sites: where, how similar, how far
 
-Control sites let you quantify the rate of recovery against unassisted regeneration, calculate cost-effectiveness and avoid overstating results (Oluwajuwon & Giles, 2026; → the costs of ANR). A good control site resembles the ANR site ecologically and socioeconomically at baseline, lies outside the influence of the intervention, yet is close enough to experience the same natural variation, such as weather (Stewart-Oaten et al., 1986).
+Control sites let you quantify the rate of recovery against unassisted regeneration, calculate cost-effectiveness and avoid overstating results (Oluwajuwon & Giles, 2026; → [the costs of ANR](/en/blog/assessing-the-costs-of-anr/)). A good control site resembles the ANR site ecologically and socioeconomically at baseline, lies outside the influence of the intervention, yet is close enough to experience the same natural variation, such as weather (Stewart-Oaten et al., 1986).
 
 ### Distance: a suggestion, not a standard
 

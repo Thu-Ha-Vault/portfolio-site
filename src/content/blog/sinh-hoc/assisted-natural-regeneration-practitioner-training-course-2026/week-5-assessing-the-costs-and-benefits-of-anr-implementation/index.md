@@ -22,5 +22,5 @@ description: >-
   and modeling financial flows over time
 isIndex: true
 ---
-- Lesson 9 Assessing the costs of ANR
+- [Lesson 9 Assessing the costs of ANR](/blog/assessing-the-costs-of-anr/)
 - [Lesson 10 Assessing the benefits of ANR and modeling financial flows over time](/blog/assessing-the-benefits-of-anr-and-modeling-financial-flows-over-time/)

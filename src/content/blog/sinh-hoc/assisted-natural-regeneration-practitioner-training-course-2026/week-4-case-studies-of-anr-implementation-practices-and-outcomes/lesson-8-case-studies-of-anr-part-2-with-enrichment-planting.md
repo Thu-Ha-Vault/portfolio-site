@@ -312,7 +312,7 @@ Nếu bạn đang cân nhắc trồng bổ sung cho một khu cụ thể, thứ 
 4. Kiểm tra phân khu và ngưỡng mật độ theo Thông tư 29/2018/TT-BNNPTNT.
 5. Khi đã thấy cần, trồng theo đám dưới tán hoặc trong khoảng trống, bằng hạt từ cây mẹ tại chỗ.
 
-Chi phí của trồng bổ sung được bàn ở chi phí của ANR; vai trò của ANR trong khu bảo tồn và hành lang được bàn ở [ANR và bảo tồn đa dạng sinh học](/blog/integrating-anr-with-ecosystem-restoration-and-biodiversity-conservation/).
+Chi phí của trồng bổ sung được bàn ở [chi phí của ANR](/blog/assessing-the-costs-of-anr/); vai trò của ANR trong khu bảo tồn và hành lang được bàn ở [ANR và bảo tồn đa dạng sinh học](/blog/integrating-anr-with-ecosystem-restoration-and-biodiversity-conservation/).
 
 ## Tài liệu tham khảo
 

@@ -84,7 +84,7 @@ Natural regeneration studies are usually placed where regeneration is already fa
 
 Across 2,955 monitoring plots in 6 programs in Brazil, both approaches varied widely, but passive restoration had lower canopy cover, lower species density and fewer trees with a diameter at breast height (dbh) above 5 cm (Brancalion et al., 2016).
 
-On costs, ANR is clearly cheaper when it is put in the right place. In Brazil's Atlantic Forest, targeting assisted regeneration at high-potential areas could cut implementation costs by US$90.6 billion, or 77%, compared with planting (Crouzeilles et al., 2020). At the global scale the picture splits. Across 138 low- and middle-income countries, natural regeneration has the lower mitigation cost on 46% of suitable land and plantations on 54% (Busch et al., 2024; Figure 1).
+On [costs](/en/blog/assessing-the-costs-of-anr/), ANR is clearly cheaper when it is put in the right place. In Brazil's Atlantic Forest, targeting assisted regeneration at high-potential areas could cut implementation costs by US$90.6 billion, or 77%, compared with planting (Crouzeilles et al., 2020). At the global scale the picture splits. Across 138 low- and middle-income countries, natural regeneration has the lower mitigation cost on 46% of suitable land and plantations on 54% (Busch et al., 2024; Figure 1).
 
 ![Share of the area suitable for reforestation where each approach has the lower mitigation cost, 138 low- and middle-income countries](/vault-assets/bv-lesson-15-practitioner-perspectives-on-a-2-en-8d05b7a3.webp)
 

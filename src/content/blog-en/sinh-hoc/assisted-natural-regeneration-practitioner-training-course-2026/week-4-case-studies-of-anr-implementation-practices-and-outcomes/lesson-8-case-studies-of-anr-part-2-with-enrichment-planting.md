@@ -313,7 +313,7 @@ If you are weighing enrichment planting for a specific site, the evidence above 
 4. Check the management zone and the density thresholds in Circular 29/2018/TT-BNNPTNT.
 5. Once the need is clear, plant in clusters under the canopy or in gaps, using seed from local parent trees.
 
-The costs of enrichment planting are covered in the costs of ANR; the role of ANR in protected areas and corridors is covered in [ANR and biodiversity conservation](/en/blog/integrating-anr-with-ecosystem-restoration-and-biodiversity-conservation/).
+The costs of enrichment planting are covered in [the costs of ANR](/en/blog/assessing-the-costs-of-anr/); the role of ANR in protected areas and corridors is covered in [ANR and biodiversity conservation](/en/blog/integrating-anr-with-ecosystem-restoration-and-biodiversity-conservation/).
 
 ## References
 

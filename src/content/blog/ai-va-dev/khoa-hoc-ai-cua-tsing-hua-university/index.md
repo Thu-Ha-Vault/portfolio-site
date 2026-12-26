@@ -22,7 +22,7 @@ isIndex: true
 - [01 - Data Mining](/blog/data-mining/) (→ [Data Science](/topics/data-science/))
 - 02 - Towards Artificial General Intelligence
 - 03 - Qualitative Research
-- 04 - Economics of Education
+- [04 - Economics of Education](/blog/economics-of-education/)
 - [05 - Statistic and Regression](/blog/statistic-and-regression/) (→ [Statistics and Biostatistics](/topics/statistics-and-biostatistics/))
 - 06 - Application of Structural Equation Modeling
 - 07 - Application of Structural Equation Modeling 1
