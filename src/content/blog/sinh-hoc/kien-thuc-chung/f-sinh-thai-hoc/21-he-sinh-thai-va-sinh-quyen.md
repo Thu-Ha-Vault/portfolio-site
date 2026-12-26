@@ -251,7 +251,7 @@ Global Carbon Budget theo dõi hằng năm lượng carbon con người thải r
 
 Tổng phát thải là 11,6 GtC. Khí quyển giữ 7,9 GtC; đại dương và đất liền hấp thụ 5,3 GtC. Mất cân bằng ngân sách là phần các ước lượng độc lập chưa khớp nhau, nghĩa là các số này có sai số. Tính ra, đại dương hấp thụ gần 30% tổng phát thải năm 2024 (3,4 trên 11,6 GtC). Báo cáo cũng ước tính phát thải từ nhiên liệu hoá thạch năm 2025 tăng khoảng 1,0% so với 2024.
 
-Vì sinh quyển hút lại một phần đáng kể CO₂ phát thải, phục hồi rừng được xem là một cách tăng lưu trữ carbon (xem tái sinh tự nhiên có hỗ trợ (ANR)).
+Vì sinh quyển hút lại một phần đáng kể CO₂ phát thải, phục hồi rừng được xem là một cách tăng lưu trữ carbon (xem [tái sinh tự nhiên có hỗ trợ (ANR)](/blog/introduction-to-anr/)).
 
 ## 6. Chu trình nitrogen: vi sinh vật là người gác cổng
 

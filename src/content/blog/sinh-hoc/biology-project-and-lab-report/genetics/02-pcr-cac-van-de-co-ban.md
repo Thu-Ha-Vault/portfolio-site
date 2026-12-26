@@ -223,7 +223,7 @@ Không biện pháp nào thay được đối chứng âm, tức một ống đ�
 | 4 | không băng | không băng |
 | 5 | 1 băng đậm | không băng |
 
-Bốn trong mười giếng đối chứng âm có băng (S− ở 3/5 nhóm, M− ở 1/5 nhóm), nên kết quả mẫu chạy cùng các đối chứng này không thể coi là sạch. Mỗi nhóm chỉ chạy một lần, nên không xác định được nguồn nhiễm. Các khả năng gồm nhiễm chéo khi pipet, nhiễm sản phẩm PCR trước, và nhiễm DNA plasmid vì buổi thực hành có cả bước tách plasmid (xem kết quả thực hành sinh học phân tử). Kích thước băng giúp phân biệt: dimer mồi chạy dưới 100 base gần đáy làn (Lorenz, 2012), còn băng đậm đúng kích thước sản phẩm trong đối chứng âm gần như chắc chắn là DNA đích đã lọt vào ống.
+Bốn trong mười giếng đối chứng âm có băng (S− ở 3/5 nhóm, M− ở 1/5 nhóm), nên kết quả mẫu chạy cùng các đối chứng này không thể coi là sạch. Mỗi nhóm chỉ chạy một lần, nên không xác định được nguồn nhiễm. Các khả năng gồm nhiễm chéo khi pipet, nhiễm sản phẩm PCR trước, và nhiễm DNA plasmid vì buổi thực hành có cả bước tách plasmid (xem [kết quả thực hành sinh học phân tử](/blog/bao-cao-tong-ket-thuc-hanh-sinh-hoc-phan-tu-phan-tich-ket-qua/)). Kích thước băng giúp phân biệt: dimer mồi chạy dưới 100 base gần đáy làn (Lorenz, 2012), còn băng đậm đúng kích thước sản phẩm trong đối chứng âm gần như chắc chắn là DNA đích đã lọt vào ống.
 
 ## 6. Các biến thể PCR và vấn đề mỗi biến thể giải quyết
 

@@ -43,7 +43,7 @@ isIndex: true
 - [10 - Độ bền và tính đặc hiệu của enzyme](/blog/xac-dinh-mot-so-tinh-chat-cua-enzyme-tiep/): độ bền nhiệt/pH của α-amylase; tính đặc hiệu của urease, amylase, saccharase
 
 ### Sinh học phân tử
-- 11 - Phân tích kết quả thực hành Sinh học phân tử: biến nạp, tách plasmid pGEM, enzyme giới hạn, PCR, multiplex PCR, điện di gel agarose
+- [11 - Phân tích kết quả thực hành Sinh học phân tử](/blog/bao-cao-tong-ket-thuc-hanh-sinh-hoc-phan-tu-phan-tich-ket-qua/): biến nạp, tách plasmid pGEM, enzyme giới hạn, PCR, multiplex PCR, điện di gel agarose
 
 ## Tài liệu gốc
 - File gốc (PDF báo cáo Hoá sinh, DOCX báo cáo Sinh học phân tử) nằm trong `assets/`.

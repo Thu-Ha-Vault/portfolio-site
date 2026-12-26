@@ -252,7 +252,7 @@ The Global Carbon Budget tracks each year how much carbon humans emit and where 
 
 Total emissions were 11.6 GtC. The atmosphere kept 7.9 GtC; the ocean and land absorbed 5.3 GtC. The budget imbalance is the part where independent estimates do not yet agree, which means these figures carry uncertainty. Worked out, the ocean absorbed nearly 30% of total 2024 emissions (3.4 of 11.6 GtC). The report also estimates that fossil fuel emissions in 2025 rose about 1.0% over 2024.
 
-Because the biosphere takes back a sizable share of emitted CO₂, forest restoration is seen as one way to increase carbon storage (see assisted natural regeneration (ANR)).
+Because the biosphere takes back a sizable share of emitted CO₂, forest restoration is seen as one way to increase carbon storage (see [assisted natural regeneration (ANR)](/en/blog/introduction-to-anr/)).
 
 ## 6. The nitrogen cycle: microbes are the gatekeepers
 

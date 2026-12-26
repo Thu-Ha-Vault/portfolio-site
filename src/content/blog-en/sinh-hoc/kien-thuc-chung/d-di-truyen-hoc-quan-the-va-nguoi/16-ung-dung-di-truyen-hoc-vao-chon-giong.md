@@ -248,7 +248,7 @@ flowchart TB
     E --> F["Culture, express the gene, collect the product"]
 ```
 
-This is also the sequence of a basic molecular biology lab: plasmid isolation, restriction digestion, transformation of *E. coli*, and colony selection on antibiotic plates (see analyzing molecular biology lab results).
+This is also the sequence of a basic molecular biology lab: plasmid isolation, restriction digestion, transformation of *E. coli*, and colony selection on antibiotic plates (see [analyzing molecular biology lab results](/en/blog/bao-cao-tong-ket-thuc-hanh-sinh-hoc-phan-tu-phan-tich-ket-qua/)).
 
 ### 6.2. Bacteria that make human hormones
 

@@ -224,7 +224,7 @@ No other measure replaces the negative control, a tube with every component exce
 | 4 | no band | no band |
 | 5 | 1 strong band | no band |
 
-Four of the ten negative-control lanes had a band (S− in 3 of 5 groups, M− in 1 of 5), so sample results run alongside these controls cannot be treated as clean. Each group ran only once, so the contamination source cannot be identified. Possibilities include cross-contamination during pipetting, carry-over of earlier PCR product, and plasmid DNA contamination, since the session also included a plasmid extraction step (see molecular biology lab results). Band size helps tell them apart: primer dimers run below 100 bases near the bottom of the lane (Lorenz, 2012), while a strong band at the exact product size in a negative control almost certainly means target DNA got into the tube.
+Four of the ten negative-control lanes had a band (S− in 3 of 5 groups, M− in 1 of 5), so sample results run alongside these controls cannot be treated as clean. Each group ran only once, so the contamination source cannot be identified. Possibilities include cross-contamination during pipetting, carry-over of earlier PCR product, and plasmid DNA contamination, since the session also included a plasmid extraction step (see [molecular biology lab results](/en/blog/bao-cao-tong-ket-thuc-hanh-sinh-hoc-phan-tu-phan-tich-ket-qua/)). Band size helps tell them apart: primer dimers run below 100 bases near the bottom of the lane (Lorenz, 2012), while a strong band at the exact product size in a negative control almost certainly means target DNA got into the tube.
 
 ## 6. PCR variants and the problem each one solves
 

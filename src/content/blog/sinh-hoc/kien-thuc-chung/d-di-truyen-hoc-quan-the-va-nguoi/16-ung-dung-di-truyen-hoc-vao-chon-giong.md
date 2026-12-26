@@ -246,7 +246,7 @@ flowchart TB
     E --> F["Nuôi cấy, biểu hiện gen, thu sản phẩm"]
 ```
 
-Đây cũng là trình tự của bài thực hành sinh học phân tử cơ bản: tách plasmid, cắt giới hạn, biến nạp *E. coli*, chọn khuẩn lạc trên môi trường có kháng sinh (xem phân tích kết quả thực hành Sinh học phân tử).
+Đây cũng là trình tự của bài thực hành sinh học phân tử cơ bản: tách plasmid, cắt giới hạn, biến nạp *E. coli*, chọn khuẩn lạc trên môi trường có kháng sinh (xem [phân tích kết quả thực hành Sinh học phân tử](/blog/bao-cao-tong-ket-thuc-hanh-sinh-hoc-phan-tu-phan-tich-ket-qua/)).
 
 ### 6.2. Vi khuẩn sản xuất hormone người
 
