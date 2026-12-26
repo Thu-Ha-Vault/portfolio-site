@@ -123,7 +123,7 @@ Mỗi ống chứa 0,1 mmol acetate (1 ml CH₃COONa 0,1 N) và 0,01–0,8 mmol 
 
 $$\mathrm{pH} = \mathrm{p}K_a + \log\frac{[\mathrm{A^-}]}{[\mathrm{HA}]}$$
 
-với pKa của acetic acid là 4,756 ở 25 °C (National Center for Biotechnology Information [NCBI], n.d.-a). Cách pha đệm từ một acid yếu và muối của nó được nhắc lại trong phần acid–base và hệ đệm. Phương trình này dùng nồng độ thay cho hoạt độ, nên có sai số ở dung dịch loãng và khi lực ion thay đổi (Po & Senozan, 2001). Để hiệu chỉnh, hệ số hoạt độ của ion acetate được ước tính bằng phương trình Davies:
+với pKa của acetic acid là 4,756 ở 25 °C (National Center for Biotechnology Information [NCBI], n.d.-a). Cách pha đệm từ một acid yếu và muối của nó được nhắc lại trong phần [acid–base và hệ đệm](/blog/hoa-hoc-hoa-dai-cuong-hoa-phan-tich-hoa-huu-co/). Phương trình này dùng nồng độ thay cho hoạt độ, nên có sai số ở dung dịch loãng và khi lực ion thay đổi (Po & Senozan, 2001). Để hiệu chỉnh, hệ số hoạt độ của ion acetate được ước tính bằng phương trình Davies:
 
 $$\log\gamma = -0{,}509\,z^2\left(\frac{\sqrt{I}}{1+\sqrt{I}} - 0{,}3\,I\right)$$
 

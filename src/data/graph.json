@@ -23,6 +23,12 @@
       "notes": 10,
       "url": "/topics/ai-development/",
       "title": "AI và DEV"
+    },
+    {
+      "topic": "university-courses",
+      "notes": 3,
+      "url": "/topics/university-courses/",
+      "title": "Học phần đại cương (General Education Courses)"
     }
   ],
   "edges": [
@@ -40,6 +46,11 @@
       "a": "biology",
       "b": "business",
       "weight": 13
+    },
+    {
+      "a": "biology",
+      "b": "university-courses",
+      "weight": 17
     }
   ]
 }

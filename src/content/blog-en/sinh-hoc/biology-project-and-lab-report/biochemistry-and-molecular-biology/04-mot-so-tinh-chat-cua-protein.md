@@ -124,7 +124,7 @@ Each tube contains 0.1 mmol acetate (1 ml of 0.1 N CH₃COONa) and 0.01–0.8 mm
 
 $$\mathrm{pH} = \mathrm{p}K_a + \log\frac{[\mathrm{A^-}]}{[\mathrm{HA}]}$$
 
-with a pKa for acetic acid of 4.756 at 25 °C (National Center for Biotechnology Information [NCBI], n.d.-a). Making a buffer from a weak acid and its salt is reviewed in the section on acids, bases, and buffers. The equation uses concentrations in place of activities, so it carries error in dilute solutions and when ionic strength changes (Po & Senozan, 2001). To correct for this, the activity coefficient of the acetate ion was estimated with the Davies equation:
+with a pKa for acetic acid of 4.756 at 25 °C (National Center for Biotechnology Information [NCBI], n.d.-a). Making a buffer from a weak acid and its salt is reviewed in the section on [acids, bases, and buffers](/en/blog/hoa-hoc-hoa-dai-cuong-hoa-phan-tich-hoa-huu-co/). The equation uses concentrations in place of activities, so it carries error in dilute solutions and when ionic strength changes (Po & Senozan, 2001). To correct for this, the activity coefficient of the acetate ion was estimated with the Davies equation:
 
 $$\log\gamma = -0.509\,z^2\left(\frac{\sqrt{I}}{1+\sqrt{I}} - 0.3\,I\right)$$
 
