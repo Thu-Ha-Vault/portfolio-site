@@ -2,11 +2,6 @@
  "host": "thuha.ceovanta.com",
  "log": [
   {
-   "at": "2026-12-11T15:33:45Z",
-   "status": 200,
-   "urls": 16
-  },
-  {
    "at": "2026-12-12T00:35:19Z",
    "status": 200,
    "urls": 20
@@ -250,16 +245,21 @@
    "at": "2026-12-27T14:39:38Z",
    "status": 200,
    "urls": 17
+  },
+  {
+   "at": "2026-12-27T15:05:09Z",
+   "status": 200,
+   "urls": 8
   }
  ],
  "sent": {
   "https://thuha.ceovanta.com/": {
-   "at": "2026-12-27T14:39:38Z",
-   "hash": "59f176cd613325d4"
+   "at": "2026-12-27T15:05:09Z",
+   "hash": "307d183531e1dd3e"
   },
   "https://thuha.ceovanta.com/blog/": {
-   "at": "2026-12-27T14:39:38Z",
-   "hash": "6c2ec8ea1a774f6d"
+   "at": "2026-12-27T15:05:09Z",
+   "hash": "2423c602bd983510"
   },
   "https://thuha.ceovanta.com/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-25T04:52:15Z",
@@ -929,6 +929,10 @@
    "at": "2026-12-16T10:35:06Z",
    "hash": "9f7bb52d0ae838f3"
   },
+  "https://thuha.ceovanta.com/blog/scientific-english-in-biology-homework/": {
+   "at": "2026-12-27T15:05:09Z",
+   "hash": "3a778a59464ba53b"
+  },
   "https://thuha.ceovanta.com/blog/select-and-where-truy-van-co-ban/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "2dbaab26a1a239ff"
@@ -1126,8 +1130,8 @@
    "hash": "67e096e52708878d"
   },
   "https://thuha.ceovanta.com/en/blog/": {
-   "at": "2026-12-27T14:39:38Z",
-   "hash": "7e1118073d097fcd"
+   "at": "2026-12-27T15:05:09Z",
+   "hash": "e6ec373f3b2b58fc"
   },
   "https://thuha.ceovanta.com/en/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-25T04:52:15Z",
@@ -1797,6 +1801,10 @@
    "at": "2026-12-16T10:35:06Z",
    "hash": "3356fb58a73d71b9"
   },
+  "https://thuha.ceovanta.com/en/blog/scientific-english-in-biology-homework/": {
+   "at": "2026-12-27T15:05:09Z",
+   "hash": "81841ef5e634c2f5"
+  },
   "https://thuha.ceovanta.com/en/blog/select-and-where-truy-van-co-ban/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "a471df85cd11317b"
@@ -2078,8 +2086,8 @@
    "hash": "7b6797785fdc90c6"
   },
   "https://thuha.ceovanta.com/topics/": {
-   "at": "2026-12-27T14:39:38Z",
-   "hash": "be48b6113a7387d3"
+   "at": "2026-12-27T15:05:09Z",
+   "hash": "a47b5cc335b258ac"
   },
   "https://thuha.ceovanta.com/topics/ai-cybersecurity-and-governance-columbia-university/": {
    "at": "2026-12-26T11:47:51Z",
@@ -2172,6 +2180,10 @@
   "https://thuha.ceovanta.com/topics/ecology/": {
    "at": "2026-12-25T16:18:20Z",
    "hash": "457495f55b946dec"
+  },
+  "https://thuha.ceovanta.com/topics/english/": {
+   "at": "2026-12-27T15:05:09Z",
+   "hash": "1b2b0ed54f757d45"
   },
   "https://thuha.ceovanta.com/topics/enzymology/": {
    "at": "2026-12-25T14:59:13Z",
@@ -2266,8 +2278,8 @@
    "hash": "f168b0fba6335ee7"
   },
   "https://thuha.ceovanta.com/topics/university-courses/": {
-   "at": "2026-12-27T14:39:38Z",
-   "hash": "145104f921be95d5"
+   "at": "2026-12-27T15:05:09Z",
+   "hash": "48af831d66ebdc2a"
   },
   "https://thuha.ceovanta.com/topics/vertebrate-zoology/": {
    "at": "2026-12-25T19:50:09Z",
