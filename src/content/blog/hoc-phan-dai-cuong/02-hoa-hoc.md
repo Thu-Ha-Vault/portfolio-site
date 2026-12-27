@@ -322,7 +322,7 @@ Hiệu V_m − E_X là lực đẩy điện hoá (driving force) của từng io
 
 ### 5.5. Một thí nghiệm dạy học và máy đo pH
 
-Moran và cộng sự (1999) gắn một mảnh màng thẩm tách giữa hai nửa buồng kiểu Ussing. Khi [K⁺] phía "bào tương" cao, thế màng âm, với độ dốc khoảng −45 mV mỗi bậc mười [K⁺], thấp hơn mức Nernst 59 mV. Lý do là ion đối H₂PO₄⁻ cũng thấm một phần qua lỗ màng. Độ dốc chỉ đạt mức Nernst khi độ thấm của ion đối bằng 0. Sinh viên còn dùng điện dung màng để tính số ion cần đi qua màng. Con số này rất nhỏ so với lượng ion trong dung dịch, nên hai dung dịch vẫn trung hoà điện. Màng như một tụ điện được bàn kỹ trong Điện và Quang và [màng tế bào](/blog/mang-te-bao-va-trao-doi-chat-qua-mang/).
+Moran và cộng sự (1999) gắn một mảnh màng thẩm tách giữa hai nửa buồng kiểu Ussing. Khi [K⁺] phía "bào tương" cao, thế màng âm, với độ dốc khoảng −45 mV mỗi bậc mười [K⁺], thấp hơn mức Nernst 59 mV. Lý do là ion đối H₂PO₄⁻ cũng thấm một phần qua lỗ màng. Độ dốc chỉ đạt mức Nernst khi độ thấm của ion đối bằng 0. Sinh viên còn dùng điện dung màng để tính số ion cần đi qua màng. Con số này rất nhỏ so với lượng ion trong dung dịch, nên hai dung dịch vẫn trung hoà điện. Màng như một tụ điện được bàn kỹ trong [Điện và Quang](/blog/dien-va-quang-chep-tu-anh-chup-bang-lop-vat-ly-dai-cuong/) và [màng tế bào](/blog/mang-te-bao-va-trao-doi-chat-qua-mang/).
 
 Máy đo pH cũng là một điện cực Nernst. Điện cực thuỷ tinh tạo thế tỉ lệ với log hoạt độ H⁺, khoảng 59 mV mỗi đơn vị pH ở 25 °C. Máy đo hoạt độ chứ không đo nồng độ, nên pH đo được chính là đại lượng mà phương trình Davies ở mục 4.4 cố gắng tính.
 

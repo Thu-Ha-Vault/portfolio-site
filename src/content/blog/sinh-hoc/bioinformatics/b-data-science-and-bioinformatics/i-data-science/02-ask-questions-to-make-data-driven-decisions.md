@@ -36,7 +36,7 @@ Quy trình phân tích dữ liệu thường gồm sáu pha: hỏi (ask), chuẩ
 
 Leek và Peng (2015) cho rằng lỗi phổ biến nhất trong phân tích dữ liệu không nằm ở code hay phép kiểm định, mà ở việc nhầm **loại** câu hỏi. Một mối tương quan được đọc như quan hệ nhân quả, hay một phân tích khám phá được báo cáo như thể đã kiểm định giả thuyết, đều là cùng một kiểu lỗi: trả lời câu hỏi này nhưng tuyên bố về câu hỏi khác.
 
-Trong khoa học, quy trình nghiên cứu nào cũng bắt đầu bằng xác định vấn đề (→ Phương pháp nghiên cứu khoa học); pha Ask là cùng việc đó với tên khác. Bài lần lượt bàn các khung đặt câu hỏi (phần 2), bằng chứng về ra quyết định dựa trên dữ liệu (phần 3), big data và dashboard (phần 4), rồi áp tất cả vào một ví dụ có dữ liệu thật (phần 5).
+Trong khoa học, quy trình nghiên cứu nào cũng bắt đầu bằng xác định vấn đề (→ [Phương pháp nghiên cứu khoa học](/blog/phuong-phap-nghien-cuu-khoa-hoc-quy-trinh-7-buoc-va-cau-truc-bai-bao/)); pha Ask là cùng việc đó với tên khác. Bài lần lượt bàn các khung đặt câu hỏi (phần 2), bằng chứng về ra quyết định dựa trên dữ liệu (phần 3), big data và dashboard (phần 4), rồi áp tất cả vào một ví dụ có dữ liệu thật (phần 5).
 
 ## 2. Từ mục tiêu quản trị đến câu hỏi nghiên cứu
 

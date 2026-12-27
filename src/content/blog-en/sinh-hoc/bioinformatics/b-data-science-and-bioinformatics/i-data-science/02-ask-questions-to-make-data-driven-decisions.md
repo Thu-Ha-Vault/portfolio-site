@@ -36,7 +36,7 @@ The data analysis process is usually described in six phases: ask, prepare, proc
 
 Leek and Peng (2015) argue that the most common error in data analysis lies neither in the code nor in the statistical test, but in mistaking the **type** of question. A correlation read as a causal relationship and an exploratory analysis reported as if it had tested a hypothesis are the same kind of error: answering one question while making claims about another.
 
-In science, every research process begins with defining the problem (→ The scientific research method); the Ask phase is the same task under a different name. This article discusses question frameworks (Section 2), the evidence on data-driven decision-making (Section 3), and big data and dashboards (Section 4), then applies all of it to an example with real data (Section 5).
+In science, every research process begins with defining the problem (→ [The scientific research method](/en/blog/phuong-phap-nghien-cuu-khoa-hoc-quy-trinh-7-buoc-va-cau-truc-bai-bao/)); the Ask phase is the same task under a different name. This article discusses question frameworks (Section 2), the evidence on data-driven decision-making (Section 3), and big data and dashboards (Section 4), then applies all of it to an example with real data (Section 5).
 
 ## 2. From management objectives to research questions
 

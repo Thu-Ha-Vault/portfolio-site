@@ -229,7 +229,7 @@ Table 3 uses **assumed** relative uncertainties, only to illustrate how the budg
 | $t$ (30 min ± 10 s) | Type B, rectangular | 0.32 % | 1 % |
 | Activity | Combined | 3.2 % | 100 % |
 
-A linear sum of the same numbers gives 6.1 %, nearly double, because no component dominates. More replicates of $\Delta A$ pay off more than a better pipette. When you report an activity table as "mean ± …", state whether it is SD or SE, what $n$ is, and whether the 3 readings are technical replicates on one enzyme solution or 3 independent experiments (Cumming et al., 2007). These details belong in Materials and methods (see research methods); the Eurachem/CITAC guide has many worked examples for analytical measurements (Ellison & Williams, 2012).
+A linear sum of the same numbers gives 6.1 %, nearly double, because no component dominates. More replicates of $\Delta A$ pay off more than a better pipette. When you report an activity table as "mean ± …", state whether it is SD or SE, what $n$ is, and whether the 3 readings are technical replicates on one enzyme solution or 3 independent experiments (Cumming et al., 2007). These details belong in Materials and methods (see [research methods](/en/blog/phuong-phap-nghien-cuu-khoa-hoc-quy-trinh-7-buoc-va-cau-truc-bai-bao/)); the Eurachem/CITAC guide has many worked examples for analytical measurements (Ellison & Williams, 2012).
 
 ## 9. Common pitfalls
 
@@ -244,7 +244,7 @@ A linear sum of the same numbers gives 6.1 %, nearly double, because no componen
 
 The number after ± only means something when the reader knows whether it is SD, SE or $U$, and with which $k$ and $n$. In both examples the budget points to the part worth fixing: the timing for $g = 2h/t^2$, the dilution step for Wohlgemuth. The $g$ example also shows the limit of the method. The uncertainty contains only the sources you listed; the rest shows up only when you compare with an independent reference value.
 
-For your next lab report, write the measurement model before calculating anything, build a budget like Table 1, and state what ± means along with $n$ and $k$. The next article in the series, electricity and optics, reuses this procedure for cell membrane capacitance.
+For your next lab report, write the measurement model before calculating anything, build a budget like Table 1, and state what ± means along with $n$ and $k$. The next article in the series, [electricity and optics](/en/blog/dien-va-quang-chep-tu-anh-chup-bang-lop-vat-ly-dai-cuong/), reuses this procedure for cell membrane capacitance.
 
 ## Appendix: code that recomputes every number
 

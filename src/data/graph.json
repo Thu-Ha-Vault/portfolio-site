@@ -26,7 +26,7 @@
     },
     {
       "topic": "university-courses",
-      "notes": 3,
+      "notes": 6,
       "url": "/topics/university-courses/",
       "title": "Học phần đại cương (General Education Courses)"
     }
@@ -50,7 +50,7 @@
     {
       "a": "biology",
       "b": "university-courses",
-      "weight": 17
+      "weight": 21
     }
   ]
 }

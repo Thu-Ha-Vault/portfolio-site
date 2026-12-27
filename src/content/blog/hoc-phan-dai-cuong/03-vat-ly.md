@@ -226,7 +226,7 @@ Bảng 3 dùng các độ không đảm bảo tương đối **giả định**, 
 | $t$ (30 phút ± 10 s) | Loại B, chữ nhật | 0,32 % | 1 % |
 | Hoạt độ | Tổng hợp | 3,2 % | 100 % |
 
-Cộng tuyến tính cùng các số này cho 6,1 %, gần gấp đôi, vì không thành phần nào áp đảo. Thêm lần lặp cho $\Delta A$ có lợi hơn mua pipet tốt hơn. Khi báo bảng hoạt độ kiểu "trung bình ± …", ghi rõ đó là SD hay SE, $n$ bằng bao nhiêu, và 3 lần đo là lặp kỹ thuật trên cùng một dịch enzyme hay 3 thí nghiệm độc lập (Cumming et al., 2007). Những chi tiết này thuộc mục Materials and methods (xem phương pháp nghiên cứu khoa học); hướng dẫn Eurachem/CITAC có nhiều ví dụ cho phép đo phân tích (Ellison & Williams, 2012).
+Cộng tuyến tính cùng các số này cho 6,1 %, gần gấp đôi, vì không thành phần nào áp đảo. Thêm lần lặp cho $\Delta A$ có lợi hơn mua pipet tốt hơn. Khi báo bảng hoạt độ kiểu "trung bình ± …", ghi rõ đó là SD hay SE, $n$ bằng bao nhiêu, và 3 lần đo là lặp kỹ thuật trên cùng một dịch enzyme hay 3 thí nghiệm độc lập (Cumming et al., 2007). Những chi tiết này thuộc mục Materials and methods (xem [phương pháp nghiên cứu khoa học](/blog/phuong-phap-nghien-cuu-khoa-hoc-quy-trinh-7-buoc-va-cau-truc-bai-bao/)); hướng dẫn Eurachem/CITAC có nhiều ví dụ cho phép đo phân tích (Ellison & Williams, 2012).
 
 ## 9. Những bẫy thường gặp
 
@@ -241,7 +241,7 @@ Cộng tuyến tính cùng các số này cho 6,1 %, gần gấp đôi, vì khô
 
 Con số sau dấu ± chỉ có nghĩa khi người đọc biết nó là SD, SE hay $U$, với $k$ và $n$ nào. Ở cả hai ví dụ, ngân sách chỉ đúng chỗ cần sửa: với $g = 2h/t^2$ là phép đo thời gian, với Wohlgemuth là bước pha loãng. Ví dụ $g$ còn cho thấy giới hạn của phương pháp. Độ không đảm bảo chỉ chứa những nguồn bạn đã liệt kê; phần còn lại chỉ lộ ra khi so với một giá trị tham chiếu độc lập.
 
-Với báo cáo thực hành tới, hãy viết mô hình đo trước khi tính, lập một bảng ngân sách như Bảng 1, và ghi rõ ± là gì kèm $n$, $k$. Bài tiếp theo của loạt, điện và quang, dùng lại quy trình này cho điện dung màng tế bào.
+Với báo cáo thực hành tới, hãy viết mô hình đo trước khi tính, lập một bảng ngân sách như Bảng 1, và ghi rõ ± là gì kèm $n$, $k$. Bài tiếp theo của loạt, [điện và quang](/blog/dien-va-quang-chep-tu-anh-chup-bang-lop-vat-ly-dai-cuong/), dùng lại quy trình này cho điện dung màng tế bào.
 
 ## Phụ lục: code tính lại mọi con số
 
