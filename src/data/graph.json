@@ -29,6 +29,12 @@
       "notes": 6,
       "url": "/topics/university-courses/",
       "title": "Học phần đại cương (General Education Courses)"
+    },
+    {
+      "topic": "english",
+      "notes": 1,
+      "url": "/topics/english/",
+      "title": "Tiếng Anh (English)"
     }
   ],
   "edges": [
@@ -51,6 +57,21 @@
       "a": "biology",
       "b": "university-courses",
       "weight": 21
+    },
+    {
+      "a": "english",
+      "b": "university-courses",
+      "weight": 1
+    },
+    {
+      "a": "biology",
+      "b": "english",
+      "weight": 4
+    },
+    {
+      "a": "english",
+      "b": "french",
+      "weight": 1
     }
   ]
 }

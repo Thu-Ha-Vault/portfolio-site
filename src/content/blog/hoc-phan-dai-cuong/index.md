@@ -34,6 +34,6 @@ isIndex: true
 ## Liên quan
 - [Sinh học](/topics/biology/) – ngành chính; Thư viện tài liệu Sinh học
 - [Bioinformatics](/topics/bioinformatics/) – thống kê sinh học nối tiếp Xác suất thống kê
-- Tiếng Anh – IELTS, Scientific English
+- [Tiếng Anh](/topics/english/) – IELTS, Scientific English
 
 ## Tất cả note
