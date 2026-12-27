@@ -2,11 +2,6 @@
  "host": "thuha.ceovanta.com",
  "log": [
   {
-   "at": "2026-12-11T10:29:02Z",
-   "status": 200,
-   "urls": 20
-  },
-  {
    "at": "2026-12-11T15:33:45Z",
    "status": 200,
    "urls": 16
@@ -250,16 +245,21 @@
    "at": "2026-12-26T16:48:46Z",
    "status": 200,
    "urls": 13
+  },
+  {
+   "at": "2026-12-27T14:39:38Z",
+   "status": 200,
+   "urls": 17
   }
  ],
  "sent": {
   "https://thuha.ceovanta.com/": {
-   "at": "2026-12-26T16:48:46Z",
-   "hash": "95506563528e22a7"
+   "at": "2026-12-27T14:39:38Z",
+   "hash": "59f176cd613325d4"
   },
   "https://thuha.ceovanta.com/blog/": {
-   "at": "2026-12-26T16:48:46Z",
-   "hash": "9fa282fd12b34567"
+   "at": "2026-12-27T14:39:38Z",
+   "hash": "6c2ec8ea1a774f6d"
   },
   "https://thuha.ceovanta.com/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-25T04:52:15Z",
@@ -282,8 +282,8 @@
    "hash": "caafa2b9c1b38bf6"
   },
   "https://thuha.ceovanta.com/blog/ask-questions-to-make-data-driven-decisions/": {
-   "at": "2026-12-16T10:35:06Z",
-   "hash": "741fe87f20ee1ad8"
+   "at": "2026-12-27T14:39:38Z",
+   "hash": "edd044a07dd33e29"
   },
   "https://thuha.ceovanta.com/blog/assess-for-success-marketing-analytics-and-measurement/": {
    "at": "2026-12-16T10:35:06Z",
@@ -449,6 +449,10 @@
    "at": "2026-12-25T20:45:12Z",
    "hash": "339859a67aba1cb8"
   },
+  "https://thuha.ceovanta.com/blog/dien-va-quang-chep-tu-anh-chup-bang-lop-vat-ly-dai-cuong/": {
+   "at": "2026-12-27T14:39:38Z",
+   "hash": "964c9de0025267e3"
+  },
   "https://thuha.ceovanta.com/blog/dieu-hoa-hoat-dong-gen/": {
    "at": "2026-12-25T04:52:15Z",
    "hash": "1c98f3a3782475fa"
@@ -566,8 +570,8 @@
    "hash": "d80d5ebe32e1d0ce"
   },
   "https://thuha.ceovanta.com/blog/hoa-hoc-hoa-dai-cuong-hoa-phan-tich-hoa-huu-co/": {
-   "at": "2026-12-26T16:48:46Z",
-   "hash": "b39f6e9125eceab2"
+   "at": "2026-12-27T14:39:38Z",
+   "hash": "a1b452fa1ae4300f"
   },
   "https://thuha.ceovanta.com/blog/hoat-do-enzyme/": {
    "at": "2026-12-26T00:51:41Z",
@@ -696,6 +700,10 @@
   "https://thuha.ceovanta.com/blog/les-verbes-irreguliers-au-present-dong-tu-bat-quy-tac-o-thi-hien-tai/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "8854c268dd7ab930"
+  },
+  "https://thuha.ceovanta.com/blog/lich-su-dang-cong-san-viet-nam-cach-tiep-can-mot-so-van-de-kho/": {
+   "at": "2026-12-27T14:39:38Z",
+   "hash": "a9db563aa2d813ae"
   },
   "https://thuha.ceovanta.com/blog/lien-ket-gen-va-hoan-vi-gen/": {
    "at": "2026-12-16T10:35:06Z",
@@ -836,6 +844,10 @@
   "https://thuha.ceovanta.com/blog/phuong-phap-lay-mau/": {
    "at": "2026-12-25T16:18:20Z",
    "hash": "a4707c6e65f74732"
+  },
+  "https://thuha.ceovanta.com/blog/phuong-phap-nghien-cuu-khoa-hoc-quy-trinh-7-buoc-va-cau-truc-bai-bao/": {
+   "at": "2026-12-27T14:39:38Z",
+   "hash": "c4260cfe39d1ed0e"
   },
   "https://thuha.ceovanta.com/blog/ponctuation-nombres-et-dates-dau-cau-so-va-ngay-thang/": {
    "at": "2026-12-16T10:35:06Z",
@@ -1078,8 +1090,8 @@
    "hash": "3006378f8bfae6a1"
   },
   "https://thuha.ceovanta.com/blog/vat-ly-dai-cuong-co-nhiet-dien-quang/": {
-   "at": "2026-12-26T16:48:46Z",
-   "hash": "be2395aa0ceccd25"
+   "at": "2026-12-27T14:39:38Z",
+   "hash": "0170f11cef08866b"
   },
   "https://thuha.ceovanta.com/blog/verbes-pronominaux-modaux-impersonnels-et-infinitif-dong-tu-phan-than-khuyet-thi/": {
    "at": "2026-12-24T05:50:45Z",
@@ -1114,8 +1126,8 @@
    "hash": "67e096e52708878d"
   },
   "https://thuha.ceovanta.com/en/blog/": {
-   "at": "2026-12-26T16:48:46Z",
-   "hash": "0c939853d47520d7"
+   "at": "2026-12-27T14:39:38Z",
+   "hash": "7e1118073d097fcd"
   },
   "https://thuha.ceovanta.com/en/blog/3-dac-trung-thong-ke-cua-mot-mau-va-uoc-luong-tham-so-cua-tong-the/": {
    "at": "2026-12-25T04:52:15Z",
@@ -1138,8 +1150,8 @@
    "hash": "05851cd4c86d442d"
   },
   "https://thuha.ceovanta.com/en/blog/ask-questions-to-make-data-driven-decisions/": {
-   "at": "2026-12-16T10:35:06Z",
-   "hash": "9897312a9dcd8589"
+   "at": "2026-12-27T14:39:38Z",
+   "hash": "223d046846bf2202"
   },
   "https://thuha.ceovanta.com/en/blog/assess-for-success-marketing-analytics-and-measurement/": {
    "at": "2026-12-16T10:35:06Z",
@@ -1305,6 +1317,10 @@
    "at": "2026-12-25T20:45:12Z",
    "hash": "e517f15d8e81421a"
   },
+  "https://thuha.ceovanta.com/en/blog/dien-va-quang-chep-tu-anh-chup-bang-lop-vat-ly-dai-cuong/": {
+   "at": "2026-12-27T14:39:38Z",
+   "hash": "18d50b3a48c94bc9"
+  },
   "https://thuha.ceovanta.com/en/blog/dieu-hoa-hoat-dong-gen/": {
    "at": "2026-12-25T04:52:15Z",
    "hash": "a2739d8b518cb503"
@@ -1422,8 +1438,8 @@
    "hash": "de7e1a2f1b961a7a"
   },
   "https://thuha.ceovanta.com/en/blog/hoa-hoc-hoa-dai-cuong-hoa-phan-tich-hoa-huu-co/": {
-   "at": "2026-12-26T16:48:46Z",
-   "hash": "f4484883225b90fe"
+   "at": "2026-12-27T14:39:38Z",
+   "hash": "5e99cd6a98a24b64"
   },
   "https://thuha.ceovanta.com/en/blog/hoat-do-enzyme/": {
    "at": "2026-12-26T00:51:41Z",
@@ -1552,6 +1568,10 @@
   "https://thuha.ceovanta.com/en/blog/les-verbes-irreguliers-au-present-dong-tu-bat-quy-tac-o-thi-hien-tai/": {
    "at": "2026-12-16T10:35:06Z",
    "hash": "979aada21794e0be"
+  },
+  "https://thuha.ceovanta.com/en/blog/lich-su-dang-cong-san-viet-nam-cach-tiep-can-mot-so-van-de-kho/": {
+   "at": "2026-12-27T14:39:38Z",
+   "hash": "197947faf40baab1"
   },
   "https://thuha.ceovanta.com/en/blog/lien-ket-gen-va-hoan-vi-gen/": {
    "at": "2026-12-16T10:35:06Z",
@@ -1692,6 +1712,10 @@
   "https://thuha.ceovanta.com/en/blog/phuong-phap-lay-mau/": {
    "at": "2026-12-25T16:18:20Z",
    "hash": "9bf8e05d72821f7d"
+  },
+  "https://thuha.ceovanta.com/en/blog/phuong-phap-nghien-cuu-khoa-hoc-quy-trinh-7-buoc-va-cau-truc-bai-bao/": {
+   "at": "2026-12-27T14:39:38Z",
+   "hash": "899284c3533b093d"
   },
   "https://thuha.ceovanta.com/en/blog/ponctuation-nombres-et-dates-dau-cau-so-va-ngay-thang/": {
    "at": "2026-12-16T10:35:06Z",
@@ -1934,8 +1958,8 @@
    "hash": "eec77e1f2f488b82"
   },
   "https://thuha.ceovanta.com/en/blog/vat-ly-dai-cuong-co-nhiet-dien-quang/": {
-   "at": "2026-12-26T16:48:46Z",
-   "hash": "76b620948200a911"
+   "at": "2026-12-27T14:39:38Z",
+   "hash": "091239ae614026ca"
   },
   "https://thuha.ceovanta.com/en/blog/verbes-pronominaux-modaux-impersonnels-et-infinitif-dong-tu-phan-than-khuyet-thi/": {
    "at": "2026-12-24T05:50:45Z",
@@ -2054,8 +2078,8 @@
    "hash": "7b6797785fdc90c6"
   },
   "https://thuha.ceovanta.com/topics/": {
-   "at": "2026-12-26T16:48:46Z",
-   "hash": "03f3c1bba4c6227e"
+   "at": "2026-12-27T14:39:38Z",
+   "hash": "be48b6113a7387d3"
   },
   "https://thuha.ceovanta.com/topics/ai-cybersecurity-and-governance-columbia-university/": {
    "at": "2026-12-26T11:47:51Z",
@@ -2242,8 +2266,8 @@
    "hash": "f168b0fba6335ee7"
   },
   "https://thuha.ceovanta.com/topics/university-courses/": {
-   "at": "2026-12-26T16:48:46Z",
-   "hash": "179714b87270ca03"
+   "at": "2026-12-27T14:39:38Z",
+   "hash": "145104f921be95d5"
   },
   "https://thuha.ceovanta.com/topics/vertebrate-zoology/": {
    "at": "2026-12-25T19:50:09Z",
